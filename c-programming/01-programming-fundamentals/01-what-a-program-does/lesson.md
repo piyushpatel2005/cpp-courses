@@ -14,10 +14,30 @@ seo_keywords:
 - C beginners
 - what a program does
 ---
-# Count the donations
+# What is a program?
 
-At the neighborhood repair workshop, someone keeps track of donated tools. On paper, the instructions might say: start the tally at zero, add each donation, then show the total. A program gives the computer those instructions in enough detail to follow them. Skip the starting count and it cannot guess what you intended.
+At a high level, program is set of instructions to follow sequentially. Let's go step by step and understand this concept with an analogy.
 
-Suppose two people bring 2 and 3 tools. Those counts are the input. The program stores a running total, adds the counts, and displays 5 as output. If the total still contains yesterday's donations, the addition works but today's answer is wrong. The order of the steps matters as much as the arithmetic.
+At the neighborhood repair workshop, someone keeps track of donated tools. The way they keep track of donated tool is also an algorithm. On paper, the instructions might look something like this.
 
-Before writing C, try the same idea on paper: write four steps for counting donated books. Where does the total start, and when do you show it?
+1. start the tally of donated tools at zero
+2. Whenever someone donates a tool, add each donation to the total
+3. Finally, when someone asks for total tools available, show the total. 
+
+A program gives the computer those instructions in enough detail to follow them. If you skip the starting count and do not explicitly say to start the tally of tools at zero, it may produce incorrect result or it may not know how to calculate.
+
+## Sequence Matters
+
+Let's suppose you're asked to keep track of **daily** donated tools. That means you're supposed to calculate how many tools were donated yesterday, today, etc. Suppose two people visited today and brought 2 and 3 tools respectively. These two numbers are your inputs which you have to add to your daily total count and when someone asks you display total as 5. However, if you forgot to reset the total to zero at the beginning of the day, the total might contain yesterday's value and you add 2 + 3 in that total. This might produce incorrect results for today's donation. So, the order of operations matter.
+
+Your order of operations might look like this for keeping track of tools over days.
+
+1. At the beginning of the day, set the total count at zero.
+2. For every donation of tools, add the number of tools to the total.
+3. When someone asks for total, display the total.
+4. On the next day, start with step 1.
+
+<!-- TODO: Add diagram explaining above steps in loop -->
+
+When you're learning programming for the first time, it's always a good idea to write the sequence of steps on paper. 
+
