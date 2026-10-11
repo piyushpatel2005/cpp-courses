@@ -1,6 +1,10 @@
 #include <stdio.h>
 
-/* Define swap_counts here. */
+void swap_counts(int *left, int *right) {
+    (void) left;
+    (void) right;
+    /* Exchange the pointed-to integers here. */
+}
 
 int main(void) {
     int a = 4;

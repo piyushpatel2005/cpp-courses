@@ -16,15 +16,26 @@ validation_rules:
 - type: equals
   target: output
   value: 'Repairs: 14'
-  message: Check the complete printed output and line order.
+  message: "Expected Repairs: 14. Add the three array values after initializing them."
 hints:
 - Call malloc(n * sizeof *counts), check for NULL, assign each count, then free(counts).
 ---
 
 # Keep three counts until the report is printed
 
-The report uses three repair counts: 2, 5, and 7. Allocate room for exactly three integers and check the pointer before touching any element. `malloc` does not initialize those integers, so write all three before summing them. Free the storage after printing.
+A repair report needs the counts 2, 5, and 7. The supplied code already handles allocation failure, printing, and cleanup. Your work is to request the right storage and fill it.
+
+The unfinished starter exits with status 1 because its pointer is `NULL`. It does not print a report; the course runner may show an exit-status message instead. That is the supplied safety check working, not a compiler error.
+
+Edit `main.c`, then use **Run** to inspect the result and **Submit** to compare it with the expected output.
+
+The supplied `(void)n;` line tells the compiler that `n` is intentionally unused while you work. It does not change `n` or allocate anything; you may leave it in place after adding the allocation.
 
 ## Your Task
 
-1. Allocate space for three `int` elements with `malloc`, using `sizeof *counts`. If it returns `NULL`, return 1. Otherwise assign 2, 5, and 7 to indexes 0–2, print `Repairs: 14` followed by a newline using those elements, and `free` the allocation before returning 0.
+1. Replace `NULL` in the declaration of `counts` with `malloc(n * sizeof *counts)`. Leave the failure check immediately after it.
+2. After the check, assign 2, 5, and 7 to `counts[0]`, `counts[1]`, and `counts[2]`. The supplied sum should print `Repairs: 14`.
+
+The check compares the complete output, ignoring whitespace at the beginning and end. It does not inspect your source or prove memory safety. Follow the requested function calls and review the code as well as the result.
+
+Work in order. With only the allocation completed, the program can run safely but the final-output check will not pass yet. Keep the supplied `NULL` check and `free` call: correct printed numbers alone cannot show that storage was handled safely.

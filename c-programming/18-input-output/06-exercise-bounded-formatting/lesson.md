@@ -14,20 +14,20 @@ validation_rules:
     target: output
     value: "Shelf #3"
     message: "Print Shelf #3 on stdout (outer whitespace ignored)."
-  - type: regex
-    target: code
-    value: "snprintf\\s*\\(\\s*label\\s*,\\s*sizeof\\s+label"
-    message: "Use the requested C construct instead of printing a fixed answer."
 hints:
   - "Check written < 0 or (size_t)written >= sizeof label before puts."
 ---
 
-# Exercise: Format into a Bounded Buffer
+# Prepare the shelf label
 
-The shelf label is short, but it still has to fit in `label`. Format it into the array and check the return value before showing it.
+The starter has room for 32 characters including the terminator, and supplies the error/truncation guard and final `puts`. Replace only the placeholder assignment; the guard must stay before the print.
+
+Before your edit, `written` is -1, so the guard returns status 1 without printing the uninitialized array. The course runner may show an exit-status message for this unfinished state. After a successful formatting call, the same guard lets the completed label through.
+
+Edit `main.c`, then use **Run** to inspect the result and **Submit** to compare it with the expected output.
 
 ## Your Task
 
-1. Use `snprintf(label, sizeof label, ...)` to create `Shelf #3`; check error/truncation before printing it.
+1. Replace `-1` in the initialization of `written` with a call to `snprintf(label, sizeof label, ...)` that formats `"Shelf"` and `3` using `"%s #%d"`. The supplied print should show `Shelf #3`.
 
-A return value equal to the capacity means truncation. Do not print the label in that case, even if the buffer contains a terminated partial string.
+The check compares the complete output, ignoring whitespace at the beginning and end. It does not inspect your source or prove memory safety. Follow the requested function calls and review the code as well as the result.

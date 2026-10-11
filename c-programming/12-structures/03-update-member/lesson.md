@@ -13,7 +13,7 @@ seo_keywords: ["C programming", "update-member", "workshop records"]
 
 # Update a Record Member
 
-A carton of markers arrives after the donation count was recorded. You can update just `entry.boxes` with dot notation; the item name stays as it was.
+A carton of markers arrives after the donation count was recorded. `entry.boxes` is an integer member, so `+= 1` works just as it did for an ordinary integer variable. The update changes only that member; `entry.item` still points to the same name.
 
 ```c run
 #include <stdio.h>
@@ -26,4 +26,6 @@ int main(void) {
 }
 ```
 
-Run it once to see `Markers: 3 boxes`. Then remove `entry.boxes += 1;` temporarily: the count drops back to 2 while the name stays Markers.
+Before Run, trace `boxes`: it starts at 2, becomes 3 at the update, and is then printed. Without that update the output would be `Markers: 2 boxes`.
+
+When you have a pointer to a record instead of the record itself, use `->`. For example, after `struct Donation *p = &entry;`, `p->boxes` means `(*p).boxes`. The parentheses select the pointed-to record before its member. Both expressions refer to the same boxes member; neither makes a copy.

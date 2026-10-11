@@ -2,6 +2,7 @@
 
 int main(void) {
     int stock = 7;
-    /* Point to stock, update through the pointer, then print stock. */
+    /* Point to stock and update it through the pointer here. */
+    printf("Stock: %d\n", stock);
     return 0;
 }

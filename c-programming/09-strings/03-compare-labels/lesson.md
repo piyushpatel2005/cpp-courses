@@ -34,4 +34,4 @@ int main(void) {
 }
 ```
 
-Change one letter of `received` and Run again. The arrays each include their own terminator; the function compares their contents, not whether they occupy the same address. Try changing the first letter as well as the last; either change should select the other branch.
+Run the example and look for `Labels match`. If `received` held `"Belt"` instead, the `else` branch would print `Review label`. Both arrays must contain terminated strings. A memory address identifies where an object is stored; two different arrays can hold the same text. The pointers section will explain addresses, but you can already compare the text correctly with `strcmp`.

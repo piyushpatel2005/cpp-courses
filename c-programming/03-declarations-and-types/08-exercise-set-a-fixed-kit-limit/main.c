@@ -1,9 +1,12 @@
 #include <stdio.h>
 
 int main(void) {
-    /* Set the fixed limit and current stock. */
+    const int slot_limit = 12;
+    int filled = 7;
     {
-        /* Calculate and print the remaining slots here. */
+        /* Replace this addition with the available-slot calculation. */
+        int free_slots = slot_limit + filled;
+        printf("Free slots: %d\n", free_slots);
     }
     /* Print the fixed limit here. */
     return 0;

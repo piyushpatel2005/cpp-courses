@@ -26,11 +26,23 @@ validation_rules:
 hints:
 - Begin the drawer loop inside the body of the bay loop.
 ---
-
 # Label each tool drawer
 
-A repair station has two bays, each with two drawers. Label every drawer in bay 1 before moving to bay 2. Use one loop for bays and another inside it for drawers; both limits should stop at 2.
+The repair station has two bays, each with two drawers. Use the shelf example's structure, but choose the ranges and wording for these drawers.
 
 ## Your Task
 
-1. Use nested `for` loops for bays 1–2 and drawers 1–2; print each label as `Bay 1 Drawer 1` and so on, one per line. The final line must be `Bay 2 Drawer 2`. Do not write four separate print calls.
+1. Use an outer `for` loop for bays 1 through 2 and an inner `for` loop for drawers 1 through 2. Inside the inner body, print the bay and drawer as `Bay 1 Drawer 1` and so on, followed by a newline.
+
+Edit `main.c`, Run, then Submit. The complete output should be:
+
+```text
+Bay 1 Drawer 1
+Bay 1 Drawer 2
+Bay 2 Drawer 1
+Bay 2 Drawer 2
+```
+
+The drawer count must restart for bay 2. If it does not, check that its initialization belongs to the inner `for`. Keep one print call inside the nested loops rather than writing four fixed lines; the output check alone cannot distinguish those approaches.
+
+The workshop can now repeat labels and totals. In the next section, functions will let you give a reusable piece of work its own name, just as `printf` already has one.

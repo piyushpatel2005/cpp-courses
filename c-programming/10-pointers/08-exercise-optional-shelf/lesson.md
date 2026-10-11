@@ -16,7 +16,7 @@ validation_rules:
 - type: equals
   target: output
   value: Bay not assigned
-  message: Check the complete printed output and line order.
+  message: "Check selected == NULL before any dereference. The supplied NULL case should print Bay not assigned."
 hints:
 - Use if (selected == NULL); dereference only inside the else branch.
 ---
@@ -24,6 +24,8 @@ hints:
 # Handle an unassigned bay
 
 The delivery note has no bay assigned yet. Check `selected` before reading through it, and keep the supplied `NULL` value for submission. To try the other branch, set it to `&bay` temporarily, run the program, and restore `NULL` afterward.
+
+Edit `main.c`, Run, then Submit. The automatic check covers the null case; also run the safe `&bay` variation described above. Neither branch should read an uninitialized or expired object.
 
 ## Your Task
 

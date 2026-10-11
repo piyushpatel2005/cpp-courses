@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" role="img" aria-labelledby="title desc"><title id="title">The Helper Changes the Caller’s Elements</title><desc id="desc">add_one receives a pointer to the same trays array and updates elements 3 to 4 and 4 to 5. The caller retains the changed array after return.</desc><rect width="900" height="410" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
+<text x="450.0" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#172033">The Helper Changes the Caller’s Elements</text>
+<text x="240" y="95" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#172033">add_one invocation</text>
+<text x="680" y="95" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#172033">main’s array stays alive</text>
+<rect x="65" y="145" width="350" height="125" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="2"/>
+<text x="240.0" y="188.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">trays: copied pointer</text>
+<text x="240.0" y="213.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">count = 2</text>
+<text x="240.0" y="238.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">loop indexes: 0, then 1</text>
+<rect x="515" y="145" width="160" height="125" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
+<text x="595.0" y="201.12" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">trays[0]</text>
+<text x="595.0" y="226.12" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">3 becomes 4</text>
+<rect x="675" y="145" width="160" height="125" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
+<text x="755.0" y="201.12" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">trays[1]</text>
+<text x="755.0" y="226.12" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">4 becomes 5</text>
+<line x1="415" y1="207.5" x2="515" y2="207.5" stroke="#334155" stroke-width="2" marker-end="url(#tip)"/>
+<text x="450" y="324" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">Returning removes the helper’s parameters, not main’s array.</text>
+<text x="450" y="366" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">main resumes and prints Trays: 4, 5.</text>
+</svg>

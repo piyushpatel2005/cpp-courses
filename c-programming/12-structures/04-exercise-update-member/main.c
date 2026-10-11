@@ -2,6 +2,7 @@
 struct Stock { const char *label; int rolls; };
 int main(void) {
     struct Stock poster = {"Poster paper", 4};
-    /* Update poster.rolls; then print the result. */
+    /* Add two to the rolls member here. */
+    printf("%s: %d rolls\n", poster.label, poster.rolls);
     return 0;
 }

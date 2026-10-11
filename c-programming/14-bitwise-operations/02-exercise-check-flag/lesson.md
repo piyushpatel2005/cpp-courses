@@ -24,6 +24,14 @@ hints:
 
 The equipment log stores several states in `flags`. Inspection uses bit 2, worth 4 when set. Test that one position with `&`. Comparing the entire number to 4 would fail if another flag were on too.
 
+The starter uses `(void)name;` placeholders to avoid unused-variable warnings. These discard a value without changing it; they can remain while you add the requested code.
+
+Edit `main.c`, use Run to inspect the output, then Submit to check your work.
+
+The print call is supplied, including the cast for `%u`. Its placeholder result is zero.
+
 ## Your Task
 
-1. Use the supplied `inspection` mask to test `flags` with bitwise AND. Print `Inspected: 1` when the bit is set, or `Inspected: 0` otherwise, using `%u` and a boolean comparison in the print call. Keep the initial flags unchanged.
+1. Replace that zero with a comparison that tests `(flags & inspection)` against `0u`. Keep the original flags; Run should show `Inspected: 1`.
+
+Submit checks the final output, not the technique used. Follow the requested C steps even if a hard-coded print would match.

@@ -10,12 +10,20 @@ seo_title: "Comparisons and True or False | Learn C Programming"
 seo_description: "Use relational, equality, and logical operators to form C conditions."
 seo_keywords: ["C programming", "C comparisons", "learn C for beginners"]
 ---
-
 # Check the room capacity
 
-A meeting room has 15 spaces. Before admitting another person, the program needs a condition: an expression that is false (`0`) or true (nonzero). `==` compares two values, while `=` assigns one; `!=` means not equal. Use `&&` when both conditions must hold, `||` when either is enough, and `!` to reverse one. Comparisons themselves produce `0` or `1`, which `%d` can print.
+So far, expressions have calculated counts and measurements. A **comparison** calculates an answer to a yes-or-no question. A room with 12 attendees and 15 spaces still has room; a full room does not.
 
-Predict the three answers for 12 attendees before you run this:
+| Operator | Question |
+| --- | --- |
+| `<` | Is the left value less than the right? |
+| `<=` | Is it less than or equal to the right? |
+| `>` | Is it greater than the right? |
+| `>=` | Is it greater than or equal to the right? |
+| `==` | Are the values equal? |
+| `!=` | Are the values different? |
+
+Comparisons produce an `int`: 1 for true or 0 for false. This is a Boolean result, meaning a true/false answer. In a C condition, zero counts as false and any nonzero value counts as true; you do not need a separate Boolean type for these examples.
 
 ```c run
 #include <stdio.h>
@@ -30,8 +38,12 @@ int main(void) {
 }
 ```
 
-Set `attendees` to `15`. Which answer changes, and why?
+Run the example. `12 < 15` gives 1; `12 == 15` gives 0. The final expression combines two comparisons with `&&`, meaning both must be true. Twelve is greater than zero and no greater than the capacity, so `Valid` is 1.
 
-## A useful short circuit
+`||` means at least one condition is true. `!` reverses a truth value: `!0` is 1, and `!1` is 0. Do not confuse `==` with `=`: the first compares; the second assigns a value.
 
-A comparison such as `attendees < capacity` is either 0 or 1. In an `if`, any nonzero scalar value counts as true. `&&` and `||` stop evaluating as soon as the left side determines the result. For instance, `divisor != 0 && total / divisor > 2` avoids dividing by zero when `divisor` is 0. Parentheses make mixed conditions easier to read.
+## Stop when the answer is known
+
+`&&` checks its left operand first. If that is false, it skips the right operand. For example, `divisor != 0 && total / divisor > 2` skips the division when `divisor` is zero. This is called **short-circuit evaluation**. `||` skips its right operand when its left operand is already true.
+
+If the attendee count were 15, Space would be 0, Full would be 1, and Valid would still be 1. These boundary values help check whether you chose `<` or `<=` deliberately.

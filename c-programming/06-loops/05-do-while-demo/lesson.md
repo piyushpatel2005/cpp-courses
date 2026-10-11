@@ -13,12 +13,9 @@ seo_keywords:
 - 'demo: run once with do while'
 - learn C
 ---
-
 # Run once, then check
 
-A gate should report an attempt even when it has already reached its stopping value. An ordinary `while` could skip the report because it checks first. `do ... while` checks after the body, so it runs at least once. Its trailing `while (condition);` needs that semicolon.
-
-Here `attempt` begins at the stop value. Predict the output:
+A gate should report an attempt before deciding whether another attempt is allowed. An ordinary `while` checks first and might skip the body. A `do ... while` checks after the body, so the body runs at least once.
 
 ```c run
 #include <stdio.h>
@@ -34,8 +31,10 @@ int main(void) {
 }
 ```
 
-Start `attempt` at 1 and run it again: the body now gets more turns. Restore 3 afterward. The update still matters; a post-tested loop can run forever if its condition never becomes false.
+Trace this carefully. `attempt` begins at 3. The body prints `Attempt 3`, then `attempt++` changes it to 4. Only now does the program check `attempt < 3`. Four fails that test, so the loop ends and `Gate closed` prints.
 
-## Two loops, one inside the other
+The trailing `while (attempt < 3);` needs its semicolon. This is different from the `while` header that comes before a body.
 
-To label a grid, you can put `for (int col = 0; col < 3; col++)` inside `for (int row = 0; row < 2; row++)`. The inner loop starts over for each row: three columns in each of two rows. `break` exits the nearest enclosing loop only; `continue` skips to that loop’s next iteration. Neither exits both loops for you. The next demo puts the grid into action.
+Run the example and check for exactly those two lines. If the initial value were 1, the body would print attempts 1 and 2 before the value reached 3 and failed the test. Checking after the body changes when the test happens, not whether an update is needed.
+
+You have now seen test-before-work and work-before-test loops. The next lesson puts one loop inside another to label a shelf grid.

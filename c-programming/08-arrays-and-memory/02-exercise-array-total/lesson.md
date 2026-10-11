@@ -13,18 +13,22 @@ validation_rules:
   - type: equals
     target: output
     value: "Visitors: 20"
-    message: "Print exactly 'Visitors: 20' (ignoring surrounding whitespace)."
+    message: "Check that your loop visits indexes 0 through 3 and adds visitors[i] to total. Expected output: Visitors: 20."
 hints:
   - "Loop while i < 4 and add visitors[i] on every pass."
 ---
 
-# Exercise: Add Array Elements
+# Add four days of visitors
 
-The starter has four daily counts in `visitors` and a `total` set to zero. Add each element once, starting at index 0 and stopping after index 3. A condition of `i <= 4` would attempt an out-of-bounds access. Print the result after the loop.
+The starter has four daily counts in `visitors` and a `total` set to zero. Add each element once, starting at index 0 and stopping after index 3. A condition of `i <= 4` would attempt an out-of-bounds access. Leave the supplied print after your loop.
+
+After each addition, the running total should be 2, 7, 13, then 20. Edit `main.c`, Run, and Submit once that final total appears.
+
+The starter’s `(void) name;` lines only mark supplied values as intentionally unused while the task is unfinished. They do not change those values. You may keep them or remove them after using the values.
 
 ## Your Task
 
-1. Use a `for` loop to add all four elements of `visitors` to `total`; then print exactly `Visitors: 20` followed by a newline.
+1. Add a `for` loop that accumulates all four elements of `visitors` into `total`. The supplied print should produce `Visitors: 20` and a newline.
 
 ## Check your loop
 

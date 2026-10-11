@@ -35,4 +35,6 @@ int main(void) {
 }
 ```
 
-Before Run, predict 4 and 5. The function does not need to return the array: `trays[i]` accesses caller-owned elements. This differs from passing one plain `int`, which only copies that integer value. Try changing the initial values and check that the function still adds one to each.
+![The helper pointer reaches the caller array; changes to its elements remain after the helper returns.](caller-array-updates.svg)
+
+Before Run, predict 4 and 5. The function does not need to return the array: `trays[i]` accesses caller-owned elements. This differs from passing one plain `int`, which only copies that integer value. The pointer parameter itself is still copied. Reassigning that parameter would not replace the caller array. When the helper returns, its pointer and `count` parameters end their lifetimes, but `main` still owns the changed elements. With initial values 8 and 10, the same loop would produce 9 and 11.

@@ -16,28 +16,23 @@ seo_keywords:
 ---
 # What is a program?
 
-At a high level, program is set of instructions to follow sequentially. Let's go step by step and understand this concept with an analogy.
+At the neighborhood repair workshop, someone counts donated tools. A program is a set of instructions a computer can carry out. Before writing those instructions in C, we can work out the steps on paper. A step-by-step method for a task is called an **algorithm**.
 
-At the neighborhood repair workshop, someone keeps track of donated tools. The way they keep track of donated tool is also an algorithm. On paper, the instructions might look something like this.
+Suppose two visitors bring 2 tools and 3 tools today. The workshop needs today's total, not yesterday's.
 
-1. start the tally of donated tools at zero
-2. Whenever someone donates a tool, add each donation to the total
-3. Finally, when someone asks for total tools available, show the total. 
+1. Start today's count at zero.
+2. Add the first donation: the count becomes 2.
+3. Add the second donation: the count becomes 5.
+4. Show the count when someone asks.
 
-A program gives the computer those instructions in enough detail to follow them. If you skip the starting count and do not explicitly say to start the tally of tools at zero, it may produce incorrect result or it may not know how to calculate.
+The donation numbers are **input**: data the program works with. The count is a value it remembers while it works. The displayed total is **output**: a result it sends out.
 
-## Sequence Matters
+![Today's count starts at zero, becomes two after the first donation, then five after the second.](daily-donation-trace.svg)
 
-Let's suppose you're asked to keep track of **daily** donated tools. That means you're supposed to calculate how many tools were donated yesterday, today, etc. Suppose two people visited today and brought 2 and 3 tools respectively. These two numbers are your inputs which you have to add to your daily total count and when someone asks you display total as 5. However, if you forgot to reset the total to zero at the beginning of the day, the total might contain yesterday's value and you add 2 + 3 in that total. This might produce incorrect results for today's donation. So, the order of operations matter.
+## Why the order matters
 
-Your order of operations might look like this for keeping track of tools over days.
+If you add donations before resetting the count, you erase today's work. If you never reset it, yesterday's tools may be counted again. Correct instructions in the wrong order can still give a wrong answer.
 
-1. At the beginning of the day, set the total count at zero.
-2. For every donation of tools, add the number of tools to the total.
-3. When someone asks for total, display the total.
-4. On the next day, start with step 1.
+At the start of the next day, repeat the steps with a fresh count of zero. Programs can repeat work and choose between actions; they do not always run every instruction just once. Later, you'll write those repetitions as loops and those choices as conditions.
 
-<!-- TODO: Add diagram explaining above steps in loop -->
-
-When you're learning programming for the first time, it's always a good idea to write the sequence of steps on paper. 
-
+For now, trace one more donation on paper. If a visitor adds 4 tools after the count reaches 5, what should the workshop display? It should show 9. The computer needs instructions for that update, just as you did.

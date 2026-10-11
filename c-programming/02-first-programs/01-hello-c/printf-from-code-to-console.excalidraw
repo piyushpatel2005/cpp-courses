@@ -1,276 +1,373 @@
 {
   "type": "excalidraw",
   "version": 2,
-  "source": "InterCourses C lessons",
+  "source": "InterCourses C beginner lessons; companion to printf-from-code-to-console.svg",
   "elements": [
     {
-      "type": "text",
-      "id": "heading",
-      "x": 180,
-      "y": 21,
-      "width": 740,
-      "height": 36,
-      "text": "How printf reaches the console",
-      "originalText": "How printf reaches the console",
-      "fontSize": 27,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle"
-    },
-    {
+      "id": "card-1",
       "type": "rectangle",
-      "id": "box-0",
-      "x": 38.0,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
-      "roundness": {
-        "type": 3
-      },
+      "x": 40.0,
+      "y": 95.0,
+      "width": 240.0,
+      "height": 130.0,
+      "angle": 0,
+      "strokeColor": "#334155",
       "backgroundColor": "#a5d8ff",
       "fillStyle": "solid",
-      "strokeColor": "#273449",
-      "boundElements": [
-        {
-          "id": "text-0",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-0",
-      "x": 47.0,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "source\nmain.c",
-      "originalText": "source\nmain.c",
-      "fontSize": 18,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": "box-0",
-      "autoResize": false
-    },
-    {
-      "type": "arrow",
-      "id": "arrow-1",
-      "x": 269.25,
-      "y": 175.0,
-      "width": 33.0,
-      "height": 0,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          33.0,
-          0
-        ]
-      ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155",
-      "startBinding": {
-        "elementId": "box-0",
-        "fixedPoint": [
-          1,
-          0.5
-        ]
-      },
-      "endBinding": {
-        "elementId": "box-1",
-        "fixedPoint": [
-          0,
-          0.5
-        ]
-      }
-    },
-    {
-      "type": "rectangle",
-      "id": "box-1",
-      "x": 302.25,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
       "roundness": {
         "type": 3
       },
+      "boundElements": [
+        {
+          "id": "label-1",
+          "type": "text"
+        }
+      ],
+      "seed": 2,
+      "version": 1,
+      "versionNonce": 2,
+      "isDeleted": false
+    },
+    {
+      "id": "label-1",
+      "type": "text",
+      "x": 50.0,
+      "y": 132.0,
+      "width": 220.0,
+      "height": 56,
+      "text": "1. Enter main\nReach the printf call",
+      "originalText": "1. Enter main\nReach the printf call",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-1",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 102,
+      "version": 1,
+      "versionNonce": 102,
+      "isDeleted": false
+    },
+    {
+      "id": "card-2",
+      "type": "rectangle",
+      "x": 340.0,
+      "y": 95.0,
+      "width": 240.0,
+      "height": 130.0,
+      "angle": 0,
+      "strokeColor": "#334155",
       "backgroundColor": "#fff3bf",
       "fillStyle": "solid",
-      "strokeColor": "#273449",
-      "boundElements": [
-        {
-          "id": "text-1",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-1",
-      "x": 311.25,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "call\nprintf(...)",
-      "originalText": "call\nprintf(...)",
-      "fontSize": 18,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": "box-1",
-      "autoResize": false
-    },
-    {
-      "type": "arrow",
-      "id": "arrow-2",
-      "x": 533.5,
-      "y": 175.0,
-      "width": 33.0,
-      "height": 0,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          33.0,
-          0
-        ]
-      ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155",
-      "startBinding": {
-        "elementId": "box-1",
-        "fixedPoint": [
-          1,
-          0.5
-        ]
-      },
-      "endBinding": {
-        "elementId": "box-2",
-        "fixedPoint": [
-          0,
-          0.5
-        ]
-      }
-    },
-    {
-      "type": "rectangle",
-      "id": "box-2",
-      "x": 566.5,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
       "roundness": {
         "type": 3
       },
-      "backgroundColor": "#d0bfff",
-      "fillStyle": "solid",
-      "strokeColor": "#273449",
       "boundElements": [
         {
-          "id": "text-2",
+          "id": "label-2",
           "type": "text"
         }
-      ]
+      ],
+      "seed": 3,
+      "version": 1,
+      "versionNonce": 3,
+      "isDeleted": false
     },
     {
+      "id": "label-2",
       "type": "text",
-      "id": "text-2",
-      "x": 575.5,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "stdout\nLibrary open",
-      "originalText": "stdout\nLibrary open",
+      "x": 350.0,
+      "y": 132.0,
+      "width": 220.0,
+      "height": 56,
+      "text": "2. Call printf\n\"Library open\\n\"",
+      "originalText": "2. Call printf\n\"Library open\\n\"",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 2,
       "strokeColor": "#172033",
+      "backgroundColor": "transparent",
       "textAlign": "center",
       "verticalAlign": "middle",
-      "containerId": "box-2",
-      "autoResize": false
+      "containerId": "card-2",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 103,
+      "version": 1,
+      "versionNonce": 103,
+      "isDeleted": false
     },
     {
-      "type": "arrow",
-      "id": "arrow-3",
-      "x": 797.75,
-      "y": 175.0,
-      "width": 33.0,
-      "height": 0,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          33.0,
-          0
-        ]
-      ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155",
-      "startBinding": {
-        "elementId": "box-2",
-        "fixedPoint": [
-          1,
-          0.5
-        ]
-      },
-      "endBinding": {
-        "elementId": "box-3",
-        "fixedPoint": [
-          0,
-          0.5
-        ]
-      }
-    },
-    {
+      "id": "card-3",
       "type": "rectangle",
-      "id": "box-3",
-      "x": 830.75,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
-      "roundness": {
-        "type": 3
-      },
+      "x": 640.0,
+      "y": 95.0,
+      "width": 240.0,
+      "height": 130.0,
+      "angle": 0,
+      "strokeColor": "#334155",
       "backgroundColor": "#b2f2bb",
       "fillStyle": "solid",
-      "strokeColor": "#273449",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
       "boundElements": [
         {
-          "id": "text-3",
+          "id": "label-3",
           "type": "text"
         }
-      ]
+      ],
+      "seed": 4,
+      "version": 1,
+      "versionNonce": 4,
+      "isDeleted": false
     },
     {
+      "id": "label-3",
       "type": "text",
-      "id": "text-3",
-      "x": 839.75,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "console\nLibrary open",
-      "originalText": "console\nLibrary open",
+      "x": 650.0,
+      "y": 118.0,
+      "width": 220.0,
+      "height": 84,
+      "text": "3. Standard Output\nLibrary open\nthen a newline",
+      "originalText": "3. Standard Output\nLibrary open\nthen a newline",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-3",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 104,
+      "version": 1,
+      "versionNonce": 104,
+      "isDeleted": false
+    },
+    {
+      "id": "card-4",
+      "type": "rectangle",
+      "x": 220.0,
+      "y": 300.0,
+      "width": 480.0,
+      "height": 80.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#d0bfff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-4",
+          "type": "text"
+        }
+      ],
+      "seed": 5,
+      "version": 1,
+      "versionNonce": 5,
+      "isDeleted": false
+    },
+    {
+      "id": "label-4",
+      "type": "text",
+      "x": 230.0,
+      "y": 312.0,
+      "width": 460.0,
+      "height": 56,
+      "text": "4. Continue After The Call\nreturn 0; reports success, without printing 0",
+      "originalText": "4. Continue After The Call\nreturn 0; reports success, without printing 0",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-4",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 105,
+      "version": 1,
+      "versionNonce": 105,
+      "isDeleted": false
+    },
+    {
+      "id": "text-0",
+      "type": "text",
+      "x": 313.0,
+      "y": 15.0,
+      "width": 294.0,
+      "height": 31.25,
+      "text": "Follow The Print Call",
+      "originalText": "Follow The Print Call",
+      "fontSize": 25.0,
+      "fontFamily": 2,
       "strokeColor": "#172033",
       "textAlign": "center",
       "verticalAlign": "middle",
-      "containerId": "box-3",
-      "autoResize": false
+      "autoResize": false,
+      "lineHeight": 1.25,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 201,
+      "version": 1,
+      "versionNonce": 201,
+      "isDeleted": false
+    },
+    {
+      "id": "arrow-0",
+      "type": "arrow",
+      "x": 280.0,
+      "y": 160.0,
+      "width": 60.0,
+      "height": 0.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          60.0,
+          0.0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 301,
+      "version": 1,
+      "versionNonce": 301,
+      "isDeleted": false
+    },
+    {
+      "id": "arrow-1",
+      "type": "arrow",
+      "x": 580.0,
+      "y": 160.0,
+      "width": 60.0,
+      "height": 0.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          60.0,
+          0.0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 302,
+      "version": 1,
+      "versionNonce": 302,
+      "isDeleted": false
+    },
+    {
+      "id": "arrow-2",
+      "type": "arrow",
+      "x": 760.0,
+      "y": 225.0,
+      "width": 60.0,
+      "height": 115.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          115.0
+        ],
+        [
+          -60.0,
+          115.0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 303,
+      "version": 1,
+      "versionNonce": 303,
+      "isDeleted": false
     }
   ],
   "appState": {
-    "viewBackgroundColor": "#fffdf8"
+    "viewBackgroundColor": "#fffdf8",
+    "gridSize": null
   },
   "files": {}
 }

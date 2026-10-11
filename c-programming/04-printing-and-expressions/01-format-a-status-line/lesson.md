@@ -12,9 +12,7 @@ seo_keywords: ["C programming", "C match printf placeholders and arguments", "be
 ---
 # Print a fan repair status
 
-Two fans at bench D are ready. The label keeps the same wording, but the bench letter, count, and time come from variables.
-
-`printf` moves through its format string from left to right. `%c` takes a `char`, `%d` takes an `int`, and `%.1f` displays a `double` to one decimal place. Each conversion uses the next argument. A placeholder paired with the wrong argument type can cause undefined behavior, not merely a messy label.
+Two fans at bench D are ready after 1.5 hours. You already know the three value types; now focus on how one `printf` call places their values in a sentence.
 
 ```c run
 #include <stdio.h>
@@ -27,4 +25,15 @@ int main(void) {
     return 0;
 }
 ```
-Run the program, then match the bench letter, fan count, and hours in the output to the three arguments in the `printf` call.
+
+The format string is the first argument. Read its conversions left to right and pair them with the arguments after the string:
+
+| Conversion | Takes the value from | Prints |
+| --- | --- | --- |
+| `%c` | `bench` | D |
+| `%d` | `fans` | 2 |
+| `%.1f` | `hours` | 1.5 |
+
+The commas separate arguments in C source. Spaces and punctuation inside the string become part of the output. `\n` finishes the line.
+
+Run the example and check those three substitutions. The conversions must match the argument types; a mismatch can cause undefined behavior rather than a predictable formatting error. You'll write a radio test slip next, with different values but the same ordering rule.

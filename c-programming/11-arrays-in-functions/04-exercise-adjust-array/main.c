@@ -1,6 +1,11 @@
 #include <stdio.h>
 
-/* Define add_delivery here. */
+void add_delivery(int stations[], size_t count, int extra) {
+    (void) stations;
+    (void) count;
+    (void) extra;
+    /* Add extra to every element here. */
+}
 
 int main(void) {
     int stations[] = {3, 4, 5};

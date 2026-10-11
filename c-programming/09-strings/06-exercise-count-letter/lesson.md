@@ -16,7 +16,7 @@ validation_rules:
 - type: equals
   target: output
   value: 'Letters a: 3'
-  message: Check the complete printed output and line order.
+  message: "Start count at zero, visit letters until the null terminator, and increment only for lowercase a. Expected output: Letters a: 3."
 hints:
 - Stop the loop when label[i] == '\0'; increment count for the character 'a'.
 ---
@@ -25,6 +25,8 @@ hints:
 
 Count each lowercase `a` in the supplied sign label. Move through the string until `\0`, adding one only when the current character is `'a'`. An uppercase `A` should not contribute to this count.
 
+The print is already supplied. In `banana`, the matches occur at indexes 1, 3, and 5. Edit `main.c`, Run, then Submit. As a manual check, `"BANANA"` should give zero; restore `"banana"` afterward.
+
 ## Your Task
 
-1. Count lowercase `a` characters in the supplied `label` using a loop that stops at `\0`, and print exactly `Letters a: 3` followed by a newline. Do not hard-code the count.
+1. Count lowercase `a` characters in `label`, stopping at its null terminator. Update `count` only for a match; the supplied print should produce `Letters a: 3` and a newline.

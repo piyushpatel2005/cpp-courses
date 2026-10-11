@@ -18,10 +18,12 @@ hints: ["A one-digit value in `%3d` gets two leading spaces; `%%` uses no extra 
 ---
 # Line up a cleaning report
 
-The cleaning team wants its count, soap volume, and target on one line. Preserve the leading spaces before the count so a one-digit number sits in the same column as larger numbers.
+The cleaning team has cleaned seven items using 1.25 liters of soap. Its target is 70%. Give the count the same three-character field used in the repair report.
 
 ## Your Task
 
-1. Initialize `int cleaned` to 7 and `double liters` to 1.25. Print exactly `Clean:   7 | Soap: 1.25 L | Target: 70%` and a newline, using `%3d`, `%.2f`, and `%%` in the format string.
+1. Using `int cleaned = 7;` and `double liters = 1.25;`, print `Clean:   7 | Soap: 1.25 L | Target: 70%` and a newline. Format the values with `%3d`, `%.2f`, and `%%`.
 
-Look for two spaces before 7 and a percent sign after 70; `%3d` and `%%` produce them.
+Write your code inside `main` in `main.c`, then Run and Submit. Between the colon in `Clean:` and 7, there must be three spaces: one from `Clean: ` and two from the `%3d` field.
+
+The check preserves spaces inside the line. It cannot tell whether you used formatting or typed the final values directly, so inspect the format string as well.

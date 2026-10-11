@@ -19,7 +19,9 @@ seo_keywords:
 ![An array argument designates its first element but does not carry its element count.](array-and-length-arguments.svg)
 
 
-The desk has three readings to pass to a function. In a parameter list, `const int readings[]` is adjusted to a pointer to the first element. That pointer does not carry the array's length, and `sizeof readings` inside the function measures the pointer rather than the whole array. Pass the element count separately. The `const` qualifier prevents writes through this parameter.
+The desk has three readings to pass to a function. Two rules meet at this call. The array expression in `main` converts to a pointer to its first element. Separately, the parameter declaration `const int readings[]` is adjusted to `const int *readings`. The function receives that pointer value by copy, just as in the previous section.
+
+That pointer does not carry the array's length, and `sizeof readings` inside the function measures the pointer rather than the whole array. Pass the element count separately. The `const` qualifier prevents writes through this parameter; it does not make the caller’s original array permanently read-only.
 
 ```c run
 #include <stdio.h>
@@ -39,4 +41,8 @@ int main(void) {
 }
 ```
 
-`sizeof` counts elements in `main`, where `readings` is an array. It would not do that inside `first_reading`. Change the first value and predict the output. The next exercise uses the count to visit every element without reading past the end.
+`sizeof readings / sizeof readings[0]` counts elements in `main`, where `readings` is an array. Inside `first_reading`, `readings` is a separate pointer parameter despite having the same name. Taking its `sizeof` measures that pointer, not the caller array.
+
+The call supplies two copied values: the address of element 0 and the count 3. The array itself stays in `main` and remains alive while the helper runs. Passing a count does not make C check it: the caller must supply enough live elements for the promised count. Here `count == 0` means the helper returns 0 without reading any element; 0 is a chosen fallback, not a universal rule for empty data.
+
+Run the example and look for 18. The next exercise uses the count to visit every element, rather than just the first.

@@ -16,12 +16,16 @@ seo_keywords:
 ---
 # Where a program lives while it runs
 
-Let's understand how the program actually runs on your system. Let's understand what happens when you run the program.
+The donation count has to live somewhere while the program updates it. It helps to separate the computer's working memory from the files it keeps on storage.
 
-![Program loaded from storage into memory, run by the processor, with input and output managed by the operating system.](program-in-memory-and-os.svg)
+![A program moves from storage into working memory; the processor follows its instructions and the operating system manages resources.](program-in-memory-and-os.svg)
 
-The workshop's program starts as a file on storage. When someone runs it, the computer puts its instructions and working data in memory. The processor follows those instructions, doing calculations and comparisons. A keyboard, a file, or a terminal window lets the program receive input or send output.
+- **Storage**, such as a drive, holds saved files, including programs.
+- **Memory**, often called RAM, holds instructions and working values while a program runs.
+- The **processor**, or CPU, carries out instructions such as adding two counts or comparing them.
 
-The operating system starts programs and manages the resources they share. It arranges access to memory and files and receives a program's exit status. A C program can use its services to write to the terminal without knowing how the display hardware works.
+The **operating system** is the software that starts programs and manages shared resources. It arranges access to memory, files, and devices. A terminal is a text window where a program can display output; you do not need to know how the screen hardware works to print a message.
 
-Think about a donation count when the power goes out. A total held only in working memory is lost; one saved to a file can survive. For now, we'll print our results rather than save them.
+When a program finishes, its working values are not automatically saved. If the workshop's total exists only in memory, running the program again does not recover that total. Saving to a file is a separate action, which we'll learn later.
+
+In the next lesson, we'll distinguish the C text you write from the executable file that the computer can run.

@@ -11,9 +11,11 @@ seo_description: Read and change array elements using indexes from zero through 
 seo_keywords: ["C programming", "C arrays and indexes", "learn C for beginners"]
 ---
 
-# Arrays and Zero-Based Indexes
+# Keep three readings together
 
-Suppose three bins hold 4, 7, and 9 parts. `int scores[3] = {4, 7, 9};` keeps those counts in three adjacent `int` elements. Their indexes are 0, 1, and 2, so `scores[2]` is 9. C will not stop you from trying `scores[3]`, but that access is outside the array and has undefined behavior.
+Suppose you need to keep three temperature readings. An array gives those readings one name and numbered positions called *indexes*. In `int temps[3] = {18, 20, 22};`, the bracketed 3 reserves three `int` elements; the braces supply their initial values in order. The elements are contiguous: each follows the previous one without gaps between elements.
+
+Indexes start at zero, so `temps[0]` is 18 and `temps[2]` is 22. There is no `temps[3]` element. Reading or writing there has undefined behavior: C promises no particular result, not even a helpful error. Do not test an invalid index by running it.
 
 A loop can visit the elements by index. The condition `i < 3` stops before index 3.
 
@@ -52,4 +54,4 @@ Only the second element changes. The first still holds 5.
 
 ## Storage and bounds
 
-`temps` has three elements regardless of what happens to be stored nearby. C does not attach a length to an array. Here in `main`, `sizeof temps / sizeof temps[0]` calculates the element count. Once an array is passed to a function, its parameter is a pointer, so the same expression will not give you that count.
+The declared array has a fixed number of elements; assigning a new value to one element does not resize it. You must keep each index within that count. The next demo introduces `sizeof`, which can measure a whole array where it is declared. Later, pointers will explain why passing an array to a function needs a separate count.

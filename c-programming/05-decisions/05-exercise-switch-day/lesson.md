@@ -20,11 +20,14 @@ validation_rules:
 hints:
 - A case label ends with a colon; put break after each printf.
 ---
-
 # Match a desk to a service
 
-At the community center, the desk number determines which service name appears. Use the route example as a guide, but write cases for the desks. Keep `desk` at 3 for submission. You can try 1 and 8 first to check a named case and the fallback, then restore 3.
+At the community center, each desk number names a service. The starter supplies `desk = 3` and an empty switch structure. Add the case bodies inside it.
 
 ## Your Task
 
-1. Use `switch (desk)` with cases 1, 2, and 3 to print `Information`, `Bookings`, and `Repairs` respectively; print `Unknown desk` for all other values. Use `break` to prevent fall-through. With the supplied value, output exactly `Repairs` and a newline.
+1. Complete `switch (desk)` so desk 1 prints `Information`, desk 2 prints `Bookings`, desk 3 prints `Repairs`, and any other value prints `Unknown desk`. End each message with a newline and prevent fall-through with `break`.
+
+Edit `main.c` and Run with desk numbers 1, 2, 3, and 8. Each run should print one message, never several. Restore 3 before Submit; the expected submitted output is `Repairs`.
+
+The single output check sees only desk 3. It does not award separate checks for cases 1, 2, or the fallback, so those manual runs matter. Keep all the requested cases even after the submitted value passes.

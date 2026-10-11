@@ -12,9 +12,7 @@ seo_keywords: ["C programming", "C print percent signs and aligned values", "beg
 ---
 # Make the count easy to scan
 
-The repair report has a small completed count beside a time and a target percentage. Give the count enough room to line up when it grows.
-
-`%3d` sets a minimum width of three columns and right-aligns the number. `%.2f` shows two decimal places. Because `%` starts a conversion, write `%%` to print an actual percent sign; that one takes no argument.
+A report is easier to read when numbers occupy predictable columns. `printf` can pad a short number without changing its value.
 
 ```c run
 #include <stdio.h>
@@ -26,4 +24,11 @@ int main(void) {
     return 0;
 }
 ```
-With `done` set to 8, the count has two spaces before it. Try a two-digit count: it needs only one space within the three-column field.
+
+`%3d` gives the integer a minimum field width of three characters. With `done` equal to 8, that field is two spaces followed by `8`. A two-digit count would need one padding space. A longer number is printed in full; width is a minimum, not a limit.
+
+There is also a literal space after `Done:` in the format string. That makes **three spaces in total** between the colon and 8: one literal space plus two padding spaces.
+
+`%.2f` displays the time as `2.50`. `%%` writes one percent sign and uses no additional argument, so only `done` and `hours` follow the string.
+
+Run the report and check the spaces, decimal places, and final `80%`. Next, apply the same formatting to the cleaning team's report.

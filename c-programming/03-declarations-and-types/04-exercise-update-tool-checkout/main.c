@@ -1,6 +1,8 @@
 #include <stdio.h>
 
 int main(void) {
-    /* Track borrowed clamps, then process the return. */
+    int clamps_out = 9;
+    /* Process the return before printing. */
+    printf("Clamps out: %d\n", clamps_out);
     return 0;
 }

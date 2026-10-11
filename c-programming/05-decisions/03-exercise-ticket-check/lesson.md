@@ -17,15 +17,24 @@ validation_rules:
 hints:
   - "The comparison is age >= 12. Put one printf in each branch."
 ---
-
 # Choose the ticket message
 
-At the event booth, age 12 is the first age for a standard ticket. The starter already gives you `age`; write the branch that chooses the message. Use `>=` so 12 is included, not `=` (assignment).
+At the event booth, age 12 is the first age for a standard ticket. The starter supplies `age = 14` and an unfinished `if`/`else`. Its temporary `age == 0` condition is not the ticket rule; replace it. Both branches are safe to run but neither prints a message yet.
 
 ## Your Task
 
-1. If `age` is at least 12, print `Standard ticket`; otherwise print `Junior ticket`. Keep the fixed age at 14 so the submitted program prints exactly `Standard ticket` and a newline.
+1. Complete the `if`/`else` so ages at least 12 print `Standard ticket` and younger ages print `Junior ticket`. End the selected message with a newline.
 
-## Try either side of 12
+Edit `main.c`, Run, then Submit with `age` restored to 14. That submitted run should print just `Standard ticket`.
 
-Temporarily set `age` to 11, then 12. The first should print the junior message; the second, the standard one. Restore 14 before submitting. The output check only sees the age-14 result, so these two runs help you test the other path and the boundary.
+## Check the boundary yourself
+
+| Temporary age | Expected message |
+| --- | --- |
+| 11 | Junior ticket |
+| 12 | Standard ticket |
+| 14 | Standard ticket |
+
+Use `>=`, not `>`, to include 12. Do not put either message after the entire conditional, where it would print for every age.
+
+The automatic check sees only the age-14 output. It cannot independently check the junior branch or prove you used a conditional. Run the other two values in the table before restoring 14; passing Submit alone does not check every path.

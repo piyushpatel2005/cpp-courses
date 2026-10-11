@@ -1,8 +1,8 @@
 #include <stdio.h>
-
-/* Declare the union here. */
-
+union TicketValue { int bay; char priority; };
 int main(void) {
-    /* Store and print the priority member. */
+    union TicketValue ticket = {.priority = '?'};
+    /* Set the priority member here. */
+    printf("Priority: %c\n", ticket.priority);
     return 0;
 }

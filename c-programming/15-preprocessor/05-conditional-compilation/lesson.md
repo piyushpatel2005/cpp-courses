@@ -34,4 +34,6 @@ int main(void) {
 }
 ```
 
-Remove `#define TRACE` and run again. `Debug count: 4` should disappear, while `Repairs: 4` stays. Restore the definition afterward. With a local compiler, you could instead pass `-DTRACE` at build time.
+Run the example and check the debug line comes before the report. Without the `#define TRACE` line, preprocessing would leave only the report print. Even `#define TRACE 0` would still count as defined to `#ifdef`.
+
+An ordinary `if` selects a path while the program runs; both its branches must still be valid C. `#ifdef` instead selects source before compilation. With a local C compiler, `-DTRACE` can supply the macro at build time.

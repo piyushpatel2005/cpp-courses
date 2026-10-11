@@ -13,18 +13,20 @@ validation_rules:
   - type: equals
     target: output
     value: "Area: 25"
-    message: "Print exactly 'Area: 25' (ignoring surrounding whitespace)."
+    message: "Check that square returns side * side, then leave the supplied print and argument 5 unchanged. Expected output: Area: 25."
 hints:
   - "The return type is int, so return side * side; rather than printing inside the function."
 ---
 
 # Calculate a tile’s area
 
-A square tile with side 5 has an area the caller wants to print. The starter already calls `square(5)` from `main` and prints the result. Define `square` above `main` so its declaration is visible at the call. Have the function return the area; leave printing to `main`.
+A square tile with side 5 has an area the caller wants to print. The starter already calls `square(5)` from `main` and prints the result. The supplied `square` currently returns the side unchanged, so Run prints `Area: 5`. Replace that placeholder calculation; leave printing to `main`.
+
+The call receives an integer result, not printed text. Edit `main.c`, Run to see that result, then Submit.
 
 ## Your Task
 
-1. Define `int square(int side)` above `main` to return `side * side`. Keep the call in `main` so the program prints exactly `Area: 25` and a newline.
+1. Change the return expression in `square` to multiply `side` by itself. The supplied call and print should then produce `Area: 25` and a newline.
 
 ## Try a second side length
 

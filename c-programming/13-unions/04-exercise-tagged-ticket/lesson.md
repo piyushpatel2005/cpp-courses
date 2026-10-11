@@ -24,8 +24,14 @@ hints:
 
 This ticket stores a grade rather than a parts count. Check its `kind` before choosing which union member to print. Reading `value.count` when `value.grade` was stored would not give you the ticket's grade.
 
+Edit `main.c`, use Run to inspect the output, then Submit to check your work.
+
+The parts branch is supplied, and the grade branch is empty. The condition keeps the program from reading the wrong member while you work.
+
 ## Your Task
 
-1. Inspect `ticket.kind`. If it is `GRADE`, print `Grade: C` using the grade member; otherwise print the count member as `Parts: <number>`. Keep the supplied ticket as the grade case for submission.
+1. In the `GRADE` branch, print `ticket.value.grade` with `%c` so the supplied ticket produces `Grade: C` followed by a newline.
 
-To test the other branch, change the initializer and tag together, then restore the supplied grade case.
+To test the supplied parts branch, temporarily use `{.kind = PARTS, .value.count = 8}` as the initializer. Run should show `Parts: 8`. Restore the grade initializer before Submit.
+
+Submit checks the final output, not the technique used. Follow the requested C steps even if a hard-coded print would match.

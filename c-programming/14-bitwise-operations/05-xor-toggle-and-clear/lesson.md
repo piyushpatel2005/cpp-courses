@@ -31,4 +31,4 @@ int main(void) {
     return 0;
 }
 ```
-Trace the low four bits through each assignment. Toggling a bit twice returns it to where it started; clearing twice still leaves it off. For the exercise, you'll toggle.
+The comments show only the low four bits, not the full width of `unsigned int`. In particular, `~target` has ones in every higher position too; AND preserves those positions in `flags`. `^=`, `|=`, and `&=` each store their operator's result back in the left-hand variable. Trace the low four bits through each assignment. Toggling a bit twice returns it to where it started; clearing twice still leaves it off. For the exercise, you'll toggle.

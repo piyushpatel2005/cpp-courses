@@ -10,16 +10,11 @@ seo_title: "While Loops: Repeat While a Condition Holds | Learn C Programming"
 seo_description: "Trace a while loop whose condition is checked before each iteration."
 seo_keywords: ["C programming", "C while loop flow", "learn C for beginners"]
 ---
-
 # Keep going until the limit
 
-The program needs to print each available space until it reaches the limit. A `while` loop checks its condition before every pass, so a false starting condition skips the body entirely. Compared with `for`, the setup usually sits before the loop and the update inside it. This form is handy when the stopping condition matters more than a fixed number of passes.
+A `while` loop uses the same test-before-work idea as `for`, but places the setup and update in ordinary statements. The program below labels spaces 1 through 3.
 
-![While-loop flow: test before the body, update the counter, return to test, or exit](while-loop-control-flow.svg "While-loop flow: test before the body, update the counter, return to test, or exit")
-
-In the diagram, a count of 0 passes `count < 3`; at 3, the condition fails. Look for the statement that changes the count, or the loop might never stop.
-
-Run the space labels:
+![A while loop starts space at one, checks space less than or equal to three, prints and updates it, then returns to the test.](while-loop-control-flow.svg)
 
 ```c run
 #include <stdio.h>
@@ -35,7 +30,11 @@ int main(void) {
 }
 ```
 
-Start `space` at `4` for one run. The body is skipped; only `Done` appears. A loop can also jump by more than one each time. This one doubles its width:
+The setup sets `space` to 1 before the loop. Each successful check runs the braced body: print the current value, then add one. The checks see 1, 2, 3, and finally 4. Four fails `space <= 3`, so the program leaves the loop and prints `Done`.
+
+If `space` started at 4, the very first check would fail. The body would run zero times, but `Done` would still print. A `while` does not promise a first pass.
+
+## The update need not add one
 
 ```c run
 #include <stdio.h>
@@ -51,4 +50,6 @@ int main(void) {
 }
 ```
 
-The checks see 2, 4, 8, and 16. Only the first three print: 16 fails `width < 10`. Before writing a new `while` loop, identify both its stop condition and the update that moves toward it. The countdown exercise uses a decreasing value instead.
+This time the update doubles `width`. The program tests 2, 4, 8, then 16; only the first three values print because 16 fails `< 10`.
+
+Run both examples. For each, point to the initial value, the condition, and the update that eventually makes the condition false. A missing update can leave a loop running forever. In the countdown exercise, you'll move toward zero by subtracting instead.

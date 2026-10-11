@@ -14,20 +14,23 @@ validation_rules:
     target: output
     value: "Parts: 7"
     message: "Print Parts: 7 on stdout (outer whitespace ignored)."
-  - type: regex
-    target: code
-    value: "malloc\\s*\\(\\s*n\\s*\\*\\s*sizeof\\s*\\*\\s*parts\\s*\\)[\\s\\S]*if\\s*\\(\\s*parts\\s*==\\s*NULL\\s*\\)[\\s\\S]*free\\s*\\(\\s*parts\\s*\\)"
-    message: "Use the requested C construct instead of printing a fixed answer."
 hints:
   - "Use struct Part *parts; return on NULL before indexing."
 ---
 
-# Exercise: Allocate and Release Records
+# Allocate the parts report
 
-The report needs three `struct Part` records. Allocate enough room for them at run time, then fill their counts only after confirming the request succeeded.
+The report needs three `struct Part` records. An index selects a record; `.count` selects its count field. The supplied print reads those fields before releasing the allocation.
+
+The unfinished starter exits with status 1 because its pointer is `NULL`. It does not print a report; the course runner may show an exit-status message instead. That is the supplied safety check working, not a compiler error.
+
+Edit `main.c`, then use **Run** to inspect the result and **Submit** to compare it with the expected output.
 
 ## Your Task
 
-1. Allocate `n * sizeof *parts`, check NULL before use, fill counts 1, 2, 4, print `Parts: 7`, and free the allocation.
+1. Replace `NULL` in the declaration of `parts` with `malloc(n * sizeof *parts)`. Keep the failure check before all indexed writes.
+2. Replace the three zero counts with 1, 2, and 4 in order. The supplied sum should print `Parts: 7`.
 
-Read the counts for the print before calling `free`; after that call, the records are no longer available.
+The check compares the complete output, ignoring whitespace at the beginning and end. It does not inspect your source or prove memory safety. Follow the requested function calls and review the code as well as the result.
+
+Work in order. With only the allocation completed, the program can run safely but the final-output check will not pass yet. Keep the supplied `NULL` check and `free` call: correct printed numbers alone cannot show that storage was handled safely.

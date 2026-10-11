@@ -33,4 +33,4 @@ int add_minutes(int start, int extra) { /* definition */
 }
 ```
 
-Here `main` passes two integers to `add_minutes`, then `printf` displays the returned value. Try changing the second argument to 8. The prototype does not create another function; its return and parameter types must agree with the definition.
+Here `main` passes two integers to `add_minutes`, then `printf` displays the returned value. With a second argument of 8, the return value would be 18. The call still runs only when execution reaches it in `main`. The prototype does not create another function; its return and parameter types must agree with the definition.

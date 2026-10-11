@@ -1,6 +1,7 @@
 #include <stdio.h>
-/* Alias a struct with label and meters as RibbonRecord. */
+typedef struct { const char *label; int meters; } RibbonRecord;
 int main(void) {
-    /* Initialize and print a RibbonRecord. */
+    RibbonRecord ribbon = {"Pending", 0};
+    printf("%s: %d meters\n", ribbon.label, ribbon.meters);
     return 0;
 }

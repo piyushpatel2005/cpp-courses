@@ -18,10 +18,14 @@ hints: ["Start with `int screws = 12;` and pass the variables to printf in label
 ---
 # Label the parts bin
 
-The glue has a label, but the bin beside it doesn't. Give the screws and washers separate counts, then use those names to print the bin label.
+The glue has a label, but the screws and washers beside it do not. Keep a separate count for each kind of part, then put both into one label.
+
+Work inside `main` in `main.c`. Keep the include and the return statement; replace the comment with your declarations and print call.
 
 ## Your Task
 
-1. Inside `main`, declare and initialize `int screws` to 12 and `int washers` to 8. Print exactly `Bin: 12 screws, 8 washers` and a newline, using both variables.
+1. Make a bin label from `int screws = 12;` and `int washers = 8;`. Print their values as `Bin: 12 screws, 8 washers`, followed by a newline.
 
-In the printed label, the screws count comes before the washers count.
+Run the program before submitting. The first `%d` should read `screws`; the second should read `washers`. If the numbers are reversed, check the argument order rather than changing the counts.
+
+This check sees the final label. Read your source too: the counts should come from the two named variables, not numbers embedded in the string.

@@ -36,4 +36,15 @@ int main(void) {
 }
 ```
 
-Trace the call: `stock` is 7, `item` points to it, `*item` becomes 11, then `main` prints 11. Change 4 to 2 and predict the output. In the exercise, you will use two addresses to exchange counts instead of adding to one.
+Follow the call in order:
+
+1. `main` creates `stock` with value 7. Evaluating `&stock` produces its address.
+2. `correct_count` starts a new invocation. Its local pointer parameter `item` receives a copy of that address, not a copy of the integer object.
+3. `*item += 4` follows the copied address and changes `stock` to 11. `main` is waiting, but its `stock` remains alive.
+4. The closing brace returns control to `main`. The parameter `item` stops living. `stock` still lives in `main`, so the next statement prints 11.
+
+![Before, during, and after a pointer call: the parameter has its own frame, while the integer stays in main.](pointer-call-lifetime.svg)
+
+C still passes by value here. Saying “the object was passed by reference” hides the important copy: the argument is an address value. Assigning a different address to `item` would change only that local parameter. Assigning to `*item` changes the pointed-to integer instead. This helper requires a pointer to a live, writable `int`; it is not safe to call it with `NULL`, the null-pointer value used when no object is selected. A later lesson shows how to check that case.
+
+A pointer parameter ending its lifetime does not end the pointee's lifetime. The reverse matters too: keeping an address does not keep an object alive. We will return to that distinction after the array-pointer exercise. Next, use two addresses to exchange counts.

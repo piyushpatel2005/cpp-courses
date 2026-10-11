@@ -2,4 +2,4 @@ blocks:
   - index: 0
     expected_output: "Result: 8"
   - index: 1
-    expected_output: "Bill: 14"
+    expected_output: "Price: 5, bill: 14"

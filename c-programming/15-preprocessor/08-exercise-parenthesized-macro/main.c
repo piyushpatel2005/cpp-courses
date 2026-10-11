@@ -1,7 +1,5 @@
 #include <stdio.h>
-
-/* Define TRIPLE(x) here. */
-
+#define TRIPLE(x) (x) /* Replace the body with a grouped multiplication. */
 int main(void) {
     printf("Parts: %d\n", TRIPLE(2 + 3));
     return 0;

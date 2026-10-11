@@ -10,14 +10,11 @@ seo_title: "Variables and Formatted Output | Learn C Programming"
 seo_description: "Declare int, double, and char variables and display them with matching printf formats."
 seo_keywords: ["C programming", "C variables and printing", "learn C for beginners"]
 ---
+# Give a value a name
 
-# Give the count a name
+A printed sign stays the same each time. A ticket count needs a value the program can remember and update. A **variable** is named storage for a value. Its **type** tells C what kind of value it holds.
 
-A ticket counter needs to remember its count. `int seats = 8;` gives that count a name: `int` is the type, `seats` the name, and `8` the initial value. C checks types as it processes your program.
-
-To print a value, match its placeholder to its type: `%d` for `int`, `%f` for `double`, and `%c` for `char`. `%.1f` asks for one digit after the decimal point. Arguments after the format string must appear in placeholder order. A `char` is one character in single quotes; double quotes mark a string.
-
-Run the ticket count, then look at what the second assignment changes:
+Read `int seats = 8;` as “declare a whole-number variable called seats and initialize it to eight.” Declaring introduces the name; initializing gives it its first value. The `8` is an integer literal, a number written directly in the code.
 
 ```c run
 #include <stdio.h>
@@ -31,7 +28,17 @@ int main(void) {
 }
 ```
 
-The second assignment replaces the value, not its type. The next program prints a character and a fractional distance:
+The first print reads `tickets` while it holds 3. In `tickets = tickets + 2;`, C reads the old value on the right, calculates 5, then stores 5 on the left. `=` means assignment, not mathematical equality. The next print reads the updated value.
+
+## Match values to placeholders
+
+In `printf("Tickets: %d\n", tickets)`, the first argument is a **format string**. `%d` is a placeholder, also called a conversion specifier: it asks `printf` to display the next argument as an `int`. The comma separates arguments; it does not print.
+
+| Value type | Use it for | Print it with |
+| --- | --- | --- |
+| `int` | Whole-number counts, such as 3 | `%d` |
+| `double` | Values with a fractional part, such as 2.5 | `%f`, or `%.1f` for one decimal place |
+| `char` | A single character, such as `'B'` | `%c` |
 
 ```c run
 #include <stdio.h>
@@ -44,8 +51,8 @@ int main(void) {
 }
 ```
 
-Change `distance` to `3.75` and `%.1f` to `%.2f`. Check how many decimal places print.
+Match left to right: `%c` uses `zone`, then `%.1f` uses `distance`. Single quotes make a character literal such as `'B'`; double quotes make a string such as `"Zone"`. They are not interchangeable.
 
-## A value before a read
+Run both examples. The ticket output changes from 3 to 5, while the second example prints `2.5` with one decimal place. `%.2f` would display that same distance as `2.50`; formatting changes its display, not the stored value.
 
-`int seats = 8;` both declares and initializes `seats`. In `seats = seats + 1;`, C computes the right side first, then stores the new value; `=` is assignment, not an equation. Never read an uninitialized local variable. Integer `8` and floating-point `8.0` have different types, and using the wrong `printf` conversion is unsafe. Use integers for counts, floating-point values when fractions matter, and `%%` to print a literal percent sign.
+Always initialize a local variable before reading it. It has no reliable starting value otherwise. Keep each format conversion matched to its argument's type; a mismatch can make program behavior undefined, meaning C gives you no dependable result.

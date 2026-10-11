@@ -12,9 +12,7 @@ seo_keywords: ["C programming", "C choose int, double, and char", "beginner C ex
 ---
 # Record three kinds of value
 
-The hinge box needs a count, a weight, and a shelf letter on its label. Those are different kinds of data.
-
-Use `int` for the whole-number count, `double` for the fractional weight, and `char` for one character in single quotes. In `printf`, `%c`, `%d`, and `%.1f` take the arguments in that order; `%.1f` displays one decimal place. `'4'` is a character, not the number 4.
+The hinge box needs a count, a weight, and a shelf letter. Choose a type for each value before thinking about how to print it.
 
 ```c run
 #include <stdio.h>
@@ -27,4 +25,17 @@ int main(void) {
     return 0;
 }
 ```
-Run the label. Follow the arguments across the `printf` call: `shelf` goes with `%c`, `hinges` with `%d`, and `kilograms` with `%.1f`.
+
+`hinges` is an `int` because it counts whole items. `kilograms` is a `double` because the measurement can have a fractional part. `shelf` is a `char` initialized with the character literal `'B'`.
+
+Match the print arguments to their placeholders:
+
+| Placeholder | Argument | Displayed value |
+| --- | --- | --- |
+| `%c` | `shelf` | B |
+| `%d` | `hinges` | 6 |
+| `%.1f` | `kilograms` | 1.5 |
+
+Run the label and follow each value across that table. `'4'` would mean the character used to write a digit, not the count four. Likewise, `"B"` is a string, not the single-character value used here.
+
+Floating-point types are useful for measurements, but cannot represent every decimal fraction exactly. For these labels, the requested precision controls how many digits you display. The next exercise uses the same three types for a battery test.

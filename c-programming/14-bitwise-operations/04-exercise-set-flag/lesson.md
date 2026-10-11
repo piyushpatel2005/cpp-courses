@@ -24,6 +24,14 @@ hints:
 
 A kit already has its lowest flag on. The ready bit is worth 8. Combine it with the existing flags using OR rather than replacing the whole value. The printed number will let you check that both bits remain set.
 
+The starter uses `(void)name;` placeholders to avoid unused-variable warnings. These discard a value without changing it; they can remain while you add the requested code.
+
+Edit `main.c`, use Run to inspect the output, then Submit to check your work.
+
+The print call is supplied and initially shows `Flags: 1`.
+
 ## Your Task
 
-1. Set the `ready` bit in `flags` using `|` or `|=`, then print `Flags: 9` followed by a newline. Do not replace the existing flags with a literal 9.
+1. Before the print, set the `ready` bit in `flags` using `|` or `|=`. Run to check `Flags: 9`. Calculate from the mask rather than assigning a literal 9.
+
+Submit checks the final output, not the technique used. Follow the requested C steps even if a hard-coded print would match.

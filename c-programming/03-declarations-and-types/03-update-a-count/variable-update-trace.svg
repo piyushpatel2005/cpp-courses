@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390" role="img" aria-labelledby="title desc"><title id="title">Update The Same Variable</title><desc id="desc">Read pending as seven, calculate seven minus two as five, then overwrite pending with five. The later print reads five.</desc><rect width="920" height="390" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
+<text x="460.0" y="40" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#172033">Update The Same Variable</text>
+<rect x="35" y="105" width="230" height="130" rx="14" fill="#a5d8ff" stroke="#334155" stroke-width="2"/>
+<text x="150.0" y="162.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">1. Read pending</text>
+<text x="150.0" y="190.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">old value: 7</text>
+<rect x="345" y="105" width="230" height="130" rx="14" fill="#d0bfff" stroke="#334155" stroke-width="2"/>
+<text x="460.0" y="162.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">2. Calculate</text>
+<text x="460.0" y="190.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">7 - 2 gives 5</text>
+<rect x="655" y="105" width="230" height="130" rx="14" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
+<text x="770.0" y="162.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">3. Store In pending</text>
+<text x="770.0" y="190.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">new value: 5</text>
+<polyline points="265,170 345,170" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="575,170 655,170" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="460" y="295" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#172033">pending = pending - 2;</text>
+<text x="460" y="338" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">These are moments in time for one variable; the next print reads 5.</text></svg>

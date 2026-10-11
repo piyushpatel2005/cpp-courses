@@ -2,6 +2,10 @@
 
 int main(void) {
     int remaining = 4;
-    /* Add a while loop and a final message. */
+    while (remaining > 0) {
+        /* Print the current countdown value here. */
+        remaining = remaining - 1;
+    }
+    /* Print the final message here. */
     return 0;
 }

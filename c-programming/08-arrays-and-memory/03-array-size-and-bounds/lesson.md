@@ -19,7 +19,9 @@ seo_keywords:
 ![Array indexes start at zero; five integer elements use indexes zero through four.](array-indexed-slots.svg)
 
 
-There are five screw counts in this array, at indexes 0 through 4. Index 5 is outside it, and C will not check for you. To find the count without repeating the number 5, divide the size of the whole local array by the size of one element. The result is a `size_t` value, which `printf` displays with `%zu`.
+There are five screw counts in this array, at indexes 0 through 4. Index 5 is outside it, and C will not check for you. To find the count without repeating the number 5, divide the size of the whole local array by the size of one element. `sizeof screws` counts bytes in the whole array, while `sizeof screws[0]` counts bytes in one element. Their quotient counts elements without assuming an `int` has a particular byte size.
+
+The result has type `size_t`, an unsigned integer type used for sizes and counts; `printf` displays it with `%zu`. An empty `[]` in this initialized declaration lets C count the five initial values for you.
 
 ```c run
 #include <stdio.h>
@@ -33,4 +35,4 @@ int main(void) {
 }
 ```
 
-`count - 1` is the last valid index here because the array is nonempty. Try removing two initial values and running the code again; both printed values should change. This calculation works while `screws` is an array in the current scope. A function receiving it as a parameter needs the count passed separately.
+`count - 1` is the last valid index here because the array is nonempty. If the last two initial values were removed, the count would be 3 and the last value would be 6. Trace that variation on paper rather than changing this read-only example. This calculation works while `screws` is an array in the current scope. A function receiving it as a parameter needs the count passed separately.
