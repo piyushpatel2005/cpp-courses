@@ -12,9 +12,7 @@ seo_keywords: ["C programming", "C evaluate expressions before printing", "begin
 ---
 # Count bolts and work out an average
 
-There are two bags with four bolts each and three loose bolts. First calculate the total; then divide it by the number of bags.
-
-C multiplies before it adds in `bags * bolts_each + extra`. When both operands of `/` are `int`, `11 / 2` gives the integer 5. Convert `bolts` to `double` before dividing to keep the fractional part, which prints as 5.50 here. Converting the result after integer division cannot bring that fraction back.
+Two bags contain four bolts each, and three bolts are loose. If you share all the bolts evenly between the two bags, how many would each receive? The program prints both a whole-number quotient and a fractional average.
 
 ```c run
 #include <stdio.h>
@@ -24,10 +22,21 @@ int main(void) {
     int bolts_each = 4;
     int extra = 3;
     int bolts = bags * bolts_each + extra;
-    int full_bags = bolts / bags;
+    int whole_per_bag = bolts / bags;
     double average = (double) bolts / bags;
-    printf("Bolts: %d | Whole: %d | Average: %.2f\n", bolts, full_bags, average);
+    printf("Bolts: %d | Whole: %d | Average: %.2f\n", bolts, whole_per_bag, average);
     return 0;
 }
 ```
-Compare Whole and Average after running the program. Both use the same total; only the average converts an operand before division.
+
+Follow the values in statement order:
+
+| Step | Expression | Result |
+| --- | --- | --- |
+| Count all bolts | `bags * bolts_each + extra` | 11 |
+| Divide as integers | `bolts / bags` | 5 |
+| Convert, then divide | `(double) bolts / bags` | 5.5 |
+
+Multiplication happens before addition in the first expression. For the average, the cast converts the value of `bolts` before division. The variable `bolts` itself remains an `int`.
+
+Run the example and compare `Whole: 5` with `Average: 5.50`. Converting the result of integer division afterward would only give 5.0; it cannot bring the discarded fraction back. The print precision adds the final zero for display.

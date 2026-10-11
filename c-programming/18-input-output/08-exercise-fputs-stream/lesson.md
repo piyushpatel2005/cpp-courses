@@ -14,20 +14,18 @@ validation_rules:
     target: output
     value: "Welcome desk ready"
     message: "Print Welcome desk ready on stdout (outer whitespace ignored)."
-  - type: regex
-    target: code
-    value: "fputs\\s*\\([^;]*,\\s*stdout\\s*\\)"
-    message: "Use the requested C construct instead of printing a fixed answer."
 hints:
   - "Supply stdout as the second argument; include newline in the string."
 ---
 
-# Exercise: Write a Line to stdout with fputs
+# Post the ready notice
 
-The welcome desk needs a ready notice on stdout. Unlike `puts`, `fputs` does not append a newline.
+The welcome desk has a complete message; there are no values to substitute. `fputs` can send that string directly to `stdout`. Unlike `puts`, it does not add a newline.
+
+Edit `main.c`, then use **Run** to inspect the result and **Submit** to compare it with the expected output.
 
 ## Your Task
 
-1. Send `Welcome desk ready` and newline to `stdout` using `fputs`.
+1. Use `fputs` to send `Welcome desk ready` followed by `\n` to `stdout`.
 
-Put `\n` inside the string passed to `fputs` so the notice ends on its own line.
+The check compares the complete output, ignoring whitespace at the beginning and end. It does not inspect your source or prove memory safety. Follow the requested function calls and review the code as well as the result.

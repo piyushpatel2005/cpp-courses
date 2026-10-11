@@ -12,9 +12,7 @@ seo_keywords: ["C programming", "C declare and initialize variables", "beginner 
 ---
 # Give the shelf counts names
 
-A box of glue tubes arrived at the repair workshop. To print a useful shelf label, give the tube count and the shelf count their own names.
-
-`int tubes = 3;` creates a whole-number variable called `tubes` and starts it at 3. `shelves` gets its own declaration. The semicolon finishes each statement. A C name can contain a digit but cannot begin with one. Don't print an uninitialized local variable: it has no reliable starting count.
+A box of glue tubes has arrived at the repair workshop. This section slows down the declarations from the previous examples so you can write them yourself.
 
 ```c run
 #include <stdio.h>
@@ -26,4 +24,11 @@ int main(void) {
     return 0;
 }
 ```
-Run the program and find where each number in the label came from. Change `tubes` to 4 and see which part of the label changes; then restore 3.
+
+`int tubes = 3;` has three parts: a type (`int`), a name (`tubes`), and an initial value (`3`). The second declaration creates separate storage for `shelves`; it does not replace `tubes`.
+
+Names can contain letters, digits, and underscores, but cannot start with a digit. Use names such as `tube_count`, not `3tubes`; uppercase and lowercase letters are different. Avoid C keywords such as `int`, which already have a language meaning.
+
+Run the example and match each `%d` to its argument. The first reads `tubes`, and the second reads `shelves`. If the initial tube count were 4, only the first number would change.
+
+A declaration without an initializer, such as `int tubes;`, would not give this local variable a reliable starting count. Give your counts values before printing them. Next, you'll label a different bin.

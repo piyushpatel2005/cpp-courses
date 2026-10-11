@@ -30,4 +30,4 @@ int main(void) {
 }
 ```
 
-Run and note indexes 0 and 1. Change the label to `"OPEN"` and count its visible characters. A character array without a terminator is *not* safe for this pattern. The same loop shape can count a particular letter instead of printing each one.
+Run and note indexes 0 and 1. At index 2, the comparison finds the terminator and stops before printing it. A label of `"OPEN"` would print indexes 0 through 3 instead. A character array without a terminator is *not* safe for this pattern. The same loop shape can count a particular letter instead of printing each one.

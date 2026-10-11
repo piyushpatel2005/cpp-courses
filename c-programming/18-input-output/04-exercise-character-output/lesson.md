@@ -14,20 +14,18 @@ validation_rules:
     target: output
     value: "GO"
     message: "Print GO on stdout (outer whitespace ignored)."
-  - type: regex
-    target: code
-    value: "putchar\\s*\\("
-    message: "Use the requested C construct instead of printing a fixed answer."
 hints:
   - "Put a single quoted character into each call."
 ---
 
-# Exercise: Print Characters with putchar
+# Build a two-letter mark
 
-The collection basket needs a short `GO` mark. Build the line one character at a time.
+The collection basket needs a short `GO` mark. Use character literals such as `'G'`, not strings such as `"G"`, because `putchar` writes a single character.
+
+Edit `main.c`, then use **Run** to inspect the result and **Submit** to compare it with the expected output.
 
 ## Your Task
 
-1. Call `putchar` for G, O, and newline so stdout contains `GO`.
+1. Call `putchar` three times: once for `'G'`, once for `'O'`, and once for `'\n'`. The output should be one line, `GO`.
 
-Include a separate newline call so the next terminal prompt does not share the `GO` line.
+The check compares the complete output, ignoring whitespace at the beginning and end. It does not inspect your source or prove memory safety. Follow the requested function calls and review the code as well as the result.

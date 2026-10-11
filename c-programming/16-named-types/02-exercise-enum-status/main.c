@@ -1,6 +1,7 @@
 #include <stdio.h>
-/* Declare enum Signup here. */
+enum Signup { WAITING, CONFIRMED };
 int main(void) {
-    /* Compare a CONFIRMED state and print the result. */
+    enum Signup state = WAITING;
+    printf("Confirmed: %d\n", state == CONFIRMED);
     return 0;
 }

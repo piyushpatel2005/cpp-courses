@@ -17,8 +17,20 @@ seo_keywords:
 ---
 # Two common ways to run a program
 
-C usually goes through a compiler and linker before you run the resulting executable. A program in an interpreted language commonly runs through another program called an interpreter. That interpreter may translate the source to an intermediate form first. These are typical workflows, not permanent labels for languages: Python commonly uses an interpreter that may compile bytecode, and specialized interpreters can run C too.
+The last lesson used a build followed by a separate run. That is the usual C workflow:
 
-For a workshop sign, the C route is `main.c` → compiler/linker → executable → printed line. A common Python route is `sign.py` → Python interpreter → printed line. Both ultimately give the computer instructions to execute. Here we'll use C, which makes types, memory, and building an executable worth paying attention to.
+```text
+main.c → compiler and linker → executable → run → output
+```
 
-If you change the sign in `main.c` but run the executable you built earlier, you'll still see the old wording. Build again to include the edit.
+Another program, called an **interpreter**, can carry out a program's instructions without asking you to build a separate executable first. A common Python workflow looks like this:
+
+```text
+sign.py → Python interpreter → output
+```
+
+You do not need to learn Python here. The comparison is about the steps between source and output, not which language is better.
+
+These workflows can overlap. An interpreter may translate source into intermediate instructions before executing them; an implementation can combine compilation and interpretation. Calling C a compiled language describes its usual tools, not a rule that no other implementation is possible.
+
+For our C programs, remember the practical consequence: an edit changes the source file. It does not change an executable you built earlier. Rebuild before checking the new sign's wording.

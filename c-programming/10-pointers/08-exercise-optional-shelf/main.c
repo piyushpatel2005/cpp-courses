@@ -3,6 +3,8 @@
 int main(void) {
     int bay = 6;
     int *selected = NULL;
-    /* Check selected before using it; do not remove the bay variable. */
+    (void) bay;
+    (void) selected;
+    /* Add the null check and both output branches here. */
     return 0;
 }

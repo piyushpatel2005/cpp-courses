@@ -11,7 +11,7 @@ seo_description: "Use fputs with stdout and an explicit newline."
 seo_keywords: ["C programming", "fputs-stream", "workshop records"]
 ---
 
-# Write a Line to stdout with fputs
+# Choose the output stream
 
 The donation counter already has its message. `fputs(text, stdout)` sends it to normal output exactly as written; it does not supply a newline. This example writes to stdout, not to a local file.
 
@@ -23,4 +23,8 @@ int main(void) {
 }
 ```
 
-Run it, then remove `\n` from the string and compare where the next terminal prompt appears. Put the newline back to keep the notice on its own line.
+The output is `Donations ready` followed by a newline. Unlike `printf`, `fputs` does not interpret percent signs as placeholders. Its first argument is the text; its second is the destination stream.
+
+`puts("Ready")` adds a newline and always uses stdout. `fputs("Ready\n", stdout)` spells out both choices. If you omit `\n` from the latter, a later write will continue on the same line. The course Console is an output display, not a local shell prompt.
+
+The standard streams do not promise persistent files. `stdout` is where ordinary output goes in the current environment; here it is displayed as program output. The last lesson separates these browser exercises from optional keyboard input in a local terminal.

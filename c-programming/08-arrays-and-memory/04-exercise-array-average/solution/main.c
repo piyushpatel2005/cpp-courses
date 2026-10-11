@@ -7,6 +7,7 @@ int main(void) {
     for (size_t i = 0; i < count; i++) {
         total += ratings[i];
     }
-    printf("Average: %.1f\n", (double) total / count);
+    double average = (double) total / count;
+    printf("Average: %.1f\n", average);
     return 0;
 }

@@ -12,9 +12,7 @@ seo_keywords: ["C programming", "C assign a new value", "beginner C exercises"]
 ---
 # Correct the waiting count
 
-Seven lamps are waiting at intake. Two owners pick theirs up, so the queue board needs a new number.
-
-`int pending = 7;` creates the count. Later, `pending = pending - 2;` reads that count, subtracts two, and stores the result back in `pending`. The equals sign assigns a value; it is not claiming that the two sides are mathematically equal.
+Seven lamps are waiting at intake. Two owners collect theirs, leaving five. The program needs to replace a value it already has, rather than declare the same name again.
 
 ```c run
 #include <stdio.h>
@@ -26,4 +24,11 @@ int main(void) {
     return 0;
 }
 ```
-The board should say five lamps are waiting. If you start with eight instead, the same subtraction leaves six; put the starting count back to seven afterward.
+
+The declaration `int pending = 7;` initializes the variable. The later assignment has no `int`: `pending = pending - 2;` updates that existing variable.
+
+![Read pending as seven, calculate seven minus two, then store five in the same pending variable before printing.](variable-update-trace.svg)
+
+Read the right side first. It uses the old value, 7, and calculates 5. Only then does the assignment replace the stored value. The print call comes afterward, so it reads 5.
+
+Run the example. If you moved the print before the assignment, it would display 7 instead. That is the same sequence issue you saw with the donation tally: the order of valid statements changes the result.

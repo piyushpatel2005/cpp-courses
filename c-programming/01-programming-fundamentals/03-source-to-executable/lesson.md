@@ -15,10 +15,29 @@ seo_keywords:
 ---
 # From source file to running program
 
-![C source is compiled into object code, linked into an executable, and then run.](c-source-build-run-pipeline.svg)
+You write C instructions as text in a **source file**, usually with a `.c` ending. The file `main.c` is source code, not yet a runnable program. A build translates it into a form the execution environment can run.
 
-Write your C instructions in a text file such as `main.c`. The compiler checks the source and translates it into object code. The linker combines that object code with the library code it needs to make an executable. Running the executable starts the program. If you edit `main.c`, you must build again; the old executable does not change on its own.
+![Build stages: process headers, translate and assemble source into object code, link an executable, then run it to produce output.](c-source-build-run-pipeline.svg)
 
-With GCC, `gcc -std=c11 -Wall -Wextra main.c -o main` compiles and links the file. On a Unix-like terminal, `./main` runs it; on Windows, use the executable's name. A missing semicolon can stop compilation. A program that compiles but prints the wrong donation count has a different problem: its instructions are valid C, but the logic needs fixing.
+## Follow one build
 
-Follow the workshop sign through the diagram. A missing semicolon shows up at compilation; an incorrect starting count may not become obvious until you run the program.
+1. The **preprocessor** handles instructions such as `#include`, which brings in information from a header file.
+2. The **compiler** checks C syntax and translates the program. Assembly is a low-level notation for instructions; an assembler turns it into **object code**, instructions that still need to be connected with other program code. Tools often hide these separate steps behind one command.
+3. The **linker** connects object code with the other code it needs, including library functions. The result is an **executable**. Some library connections may be completed when the program loads.
+4. Running that executable starts the program. Its instructions can now produce output.
+
+A library is reusable code provided for programs to call. We'll use its `printf` function to print text shortly.
+
+## Building is different from running
+
+On a computer with GCC installed, this terminal command builds a file:
+
+```text
+gcc -std=c11 -Wall -Wextra main.c -o main
+```
+
+`gcc` names the tool. `-std=c11` selects the C version used in this course; `-Wall -Wextra` request useful warnings. `main.c` is the input file, and `-o main` names the executable. On a Unix-like system, `./main` runs it. Windows uses the resulting executable's name. These local commands are optional; the lesson Run controls handle execution on the site.
+
+If you change the source, build again. Running an old executable still runs the old instructions.
+
+A missing semicolon can stop a build with a compiler diagnostic: a message explaining a problem in the source. A program that builds but prints the wrong donation total has a **logic error**. The code is valid enough to run, but it does the wrong work. Read the first diagnostic first; one mistake can cause several later messages.

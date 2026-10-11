@@ -15,7 +15,11 @@ seo_keywords:
 ---
 # Compare two storage layouts
 
-A `struct` keeps both its fields at once. A `union` uses shared space for alternatives. The exact sizes depend on the implementation's type sizes and alignment, so don't expect a particular byte count. The union needs enough space for either field; the struct needs space for both, possibly with padding.
+A `struct` keeps both its fields at once. A `union` uses shared space for alternatives. The exact sizes depend on the implementation's type sizes and alignment, so don't expect a particular byte count. The union needs enough space for either field; the struct needs separate space for both.
+
+**Alignment** is a type's requirement for where an object may begin in memory. A compiler may insert unused **padding** bytes between struct members or at the end to meet these requirements. A union may also have end padding. Its size is at least the size of its largest member, not necessarily exactly that size. The following comparisons avoid assuming a byte count.
+
+![A struct has separate member regions; a union shares one region. Padding and widths are schematic.](separate-vs-shared-storage.svg)
 
 ```c run
 #include <stdio.h>

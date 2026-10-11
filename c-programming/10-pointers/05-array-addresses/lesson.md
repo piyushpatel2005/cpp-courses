@@ -32,4 +32,6 @@ int main(void) {
 }
 ```
 
-The first access reads index 0; after incrementing, `cursor` points at index 1. The array still has three elements and cannot be assigned a new address with `trays = cursor`. Change the second element and predict which printed lines change. For the exercise, you will move through four elements while keeping track of the length.
+![A cursor moves from element zero to element one; a separate one-past-end position is not an element.](array-pointer-offsets.svg)
+
+The first access reads index 0; after incrementing, `cursor` points at index 1. The array still has three elements and cannot be assigned a new address with `trays = cursor`. Both lines containing 5 read element 1. If that element were 8, both lines would change together; there is still only one element there. For the exercise, you will move through four elements while keeping track of the length.

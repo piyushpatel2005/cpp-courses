@@ -1,27 +1,41 @@
 ---
-title: "Exercise: Evaluate expressions before printing"
-slug: "exercise-calculate-repair-batches"
+title: 'Exercise: Evaluate expressions before printing'
+slug: exercise-calculate-repair-batches
 order: 8
-language: "c"
-lesson_type: "coding"
-runtime: "server"
-summary: "Use C expression precedence and convert before division for a fractional result."
-seo_title: "Exercise: Evaluate expressions before printing | Learn C Programming"
-seo_description: "Use C expression precedence and convert before division for a fractional result. Follow a neighborhood repair workshop example."
-seo_keywords: ["C programming", "C evaluate expressions before printing", "beginner C exercises"]
+language: c
+lesson_type: coding
+runtime: server
+summary: Use C expression precedence and convert before division for a fractional
+  result.
+seo_title: 'Exercise: Evaluate expressions before printing | Learn C Programming'
+seo_description: Use C expression precedence and convert before division for a fractional
+  result. Follow a neighborhood repair workshop example.
+seo_keywords:
+- C programming
+- C evaluate expressions before printing
+- beginner C exercises
+hints:
+- Convert `total` before dividing by `trays`; `%.2f` then rounds the display.
 validation_rules:
-  - type: equals
-    target: "output"
-    value: "Reflectors: 8 | Whole: 2 | Average: 2.67"
-    message: "Match the requested output exactly (surrounding whitespace is ignored)."
-hints: ["Convert `total` before dividing by `trays`; `%.2f` then rounds the display."]
+- type: equals
+  target: output
+  value: 'Reflectors: 8 | Whole: 2 | Average: 2.67'
+  message: Match the requested output exactly (surrounding whitespace is ignored).
 ---
 # Divide reflectors among trays
 
-Three trays hold two reflectors each, with two left over. Calculate the total, then show both the whole-number quotient and the fractional average. Use the total you computed for both divisions.
+Three trays each hold two reflectors, with two more reflectors waiting. Work out the total and both ways of dividing it among the trays.
+
+The starter provides `trays`, `per_tray`, and `extra`. It also prints `total`, `whole`, and `average`, which use temporary expressions so you can run each stage. Initially they print 7, 7, and 7.00; none is the requested result.
 
 ## Your Task
 
-1. Initialize `int trays = 3`, `int per_tray = 2`, and `int extra = 2`. Compute `total` as trays times per_tray plus extra, `whole` as total divided by trays using integer division, and `average` as a double using conversion before division. Print exactly `Reflectors: 8 | Whole: 2 | Average: 2.67` and a newline.
+1. Replace the temporary expressions for `total`, `whole`, and `average`: calculate the reflector total from the supplied values, divide it by `trays` as integers, then use conversion before division for the fractional average.
 
-Store the fractional result in a `double`. Converting before division retains the fraction that `%.2f` displays as 2.67.
+Keep the supplied print call. Work through the calculations in order, pressing Run after each one:
+
+- After fixing `total`, the report should begin `Reflectors: 8`.
+- After fixing `whole`, its field should read `Whole: 2`.
+- After fixing `average`, its field should read `Average: 2.67`.
+
+The complete line is `Reflectors: 8 | Whole: 2 | Average: 2.67`. Submit checks that whole line together; these Run checkpoints are not independent graded tasks. The check also cannot prove which expressions you used. Check for the cast before division in your source.

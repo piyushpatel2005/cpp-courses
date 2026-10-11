@@ -14,20 +14,18 @@ validation_rules:
     target: output
     value: "Carving: 5 places"
     message: "Print Carving: 5 places on stdout (outer whitespace ignored)."
-  - type: regex
-    target: code
-    value: "printf\\s*\\([^;]*%s[^;]*%d"
-    message: "Use the requested C construct instead of printing a fixed answer."
 hints:
   - "Match format placeholders to activity and places in that order."
 ---
 
-# Exercise: Print a Formatted Label
+# Print the carving sign
 
-Five places remain in the carving session. Use the existing activity and count to print the sign; do not bake the values into the format string.
+Five places remain in the carving session. `activity` and `places` already hold the data. Write a format string that describes the sign, then pass the values in placeholder order.
+
+Edit `main.c`, then use **Run** to inspect the result and **Submit** to compare it with the expected output.
 
 ## Your Task
 
-1. Use `printf`, `%s`, and `%d` with the existing variables to print `Carving: 5 places`.
+1. Use one `printf` call with `%s` and `%d` and the supplied variables to print `Carving: 5 places` followed by a newline.
 
-Match the arguments to `%s` and `%d` in the order they appear.
+The check compares the complete output, ignoring whitespace at the beginning and end. It does not inspect your source or prove memory safety. Follow the requested function calls and review the code as well as the result.

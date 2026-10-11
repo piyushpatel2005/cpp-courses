@@ -17,15 +17,16 @@ validation_rules:
 hints:
   - "Compute price * quantity - discount and use %d to print the integer."
 ---
-
 # Total after the discount
 
-A market stall needs the final price after a discount. The starter already has `stdio.h` and `main`; work in the marked area. Multiply price by quantity before subtracting the discount. Run the program to see the receipt, then Submit.
+A market stall charges 6 for each item. A customer buys 4 items and receives a discount of 3 from the whole purchase. Calculate the receipt rather than putting the finished answer directly into the print call.
+
+The starter supplies `price`, `quantity`, and `discount`, plus a print call that reads `total`. Its temporary addition uses all three values but gives the wrong receipt total, 13. Replace that expression while keeping the program runnable.
 
 ## Your Task
 
-1. Declare integer variables `price` = 6, `quantity` = 4, and `discount` = 3. Compute the final total using those variables, and print exactly `Total: 21` followed by a newline.
+1. Replace the initial value of `total` with an expression using `price`, `quantity`, and `discount` to calculate the purchase total after the discount.
 
-## Check the arithmetic
+Edit `main.c`, press Run, and check for `Total: 21`. Then Submit. Multiplication happens before subtraction, so calculate the cost of all four items before subtracting the one discount.
 
-`price * quantity` gives 24; subtracting `discount` leaves 21. Print the value you calculated, not a hard-coded 21. The output check catches spelling and punctuation, but cannot tell whether you used the variables. Take a look at your expression before submitting.
+The check compares the receipt text, not the expression. Make sure your calculation uses the supplied variables; writing 21 directly would skip the practice.

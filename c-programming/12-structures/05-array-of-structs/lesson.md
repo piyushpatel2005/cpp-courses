@@ -27,4 +27,4 @@ int main(void) {
 }
 ```
 
-Run the loop to get `Units: 7`. Change Glue from 5 to 6 and check that the total becomes 8. The condition `i < 2` keeps the loop inside the array.
+The outer braces initialize the array; each inner pair initializes one `struct Bin`. Trace the loop before Run: index 0 adds 2 to total, then index 1 adds 5. The result is `Units: 7`. `i < 2` stops before the invalid index 2. If the glue count were 6 instead, the same loop would total 8.

@@ -13,7 +13,7 @@ seo_keywords: ["C programming", "typedef-record", "workshop records"]
 
 # Alias a Record Type with typedef
 
-Several kits use the same record shape. `typedef` lets you call that anonymous struct type `KitRecord`, so each declaration can use a short name. This defines a type, not a kit; `KitRecord kit` creates an object of that type. Access its fields with dot notation.
+Several kits use the same record shape. The struct declaration below defines that shape without a struct tag. `typedef` gives the type the short name `KitRecord`. An alias is another name, not a new incompatible type. It does not create a kit; `KitRecord kit` creates an object of that type. Access its fields with dot notation.
 
 ```c run
 #include <stdio.h>
@@ -25,4 +25,6 @@ int main(void) {
 }
 ```
 
-The program prints `Brushes: 2`. Change `kit.count`'s initial value and run it again; the type name stays the same.
+Run and check `Brushes: 2`. `KitRecord` is a type name; `kit` is an object with storage for its members. Changing the object's count would not change the type.
+
+You can also alias a type you already know: `typedef int Count;` lets you declare `Count total = 3;`. A typedef does not reserve memory until you declare an object. In the next section, these record types will also describe objects in dynamically allocated storage.

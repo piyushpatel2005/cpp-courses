@@ -5,9 +5,9 @@ order: 2
 language: c
 lesson_type: coding
 runtime: server
-summary: Declare a union and read only the member most recently stored.
+summary: Update a union member and read only the member most recently stored.
 seo_title: 'Exercise: Record One Ticket Value | Learn C Programming'
-seo_description: Declare a union and read only the member most recently stored.
+seo_description: Update a union member and read only the member most recently stored.
 seo_keywords:
 - C programming
 - exercise union option
@@ -18,12 +18,18 @@ validation_rules:
   value: 'Priority: B'
   message: Check the complete printed output and line order.
 hints:
-- The declaration uses union TicketValue { int bay; char priority; };, followed by ticket.priority = 'B'.
+- Assign the character B to ticket.priority before printf.
 ---
 # Record the ticket's priority
 
-A repair ticket can carry a bay number or a priority letter. This batch needs the letter. Put both choices in a union, set `priority`, and print that same member; the earlier numeric value is no longer the one to use.
+A repair ticket can carry a bay number or a priority letter. This batch needs the letter. The supplied union lists both choices, but this ticket uses only `priority`. Change that member and read it back.
+
+Edit `main.c`, use Run to inspect the output, then Submit to check your work.
+
+The union type and a print of its `priority` member are supplied. The starting priority is `'?'`.
 
 ## Your Task
 
-1. Declare `union TicketValue` with an `int bay` and a `char priority`, then set the active `priority` member to `'B'`. Print `Priority: B` followed by a newline by reading `priority`.
+1. Set `ticket.priority` to `'B'` before the print. Run to check `Priority: B`. Do not store a bay number afterward: it would replace the value you intend to read.
+
+Submit checks the final output, not the technique used. Follow the requested C steps even if a hard-coded print would match.

@@ -12,9 +12,7 @@ seo_keywords: ["C programming", "C keep local names and constants clear", "begin
 ---
 # Keep a fixed rack capacity
 
-The paint rack holds ten cans even when some spaces are empty. Name that capacity once, then calculate the available spaces separately.
-
-`const int rack_capacity = 10;` declares a value you cannot assign to later. The inner braces form a block: `open_spots` exists only inside those braces. Outside them, `rack_capacity` is still in scope, but `open_spots` is not.
+The paint rack has ten spaces. The number of cans may change, but the rack's capacity should stay fixed while this program runs.
 
 ```c run
 #include <stdio.h>
@@ -30,4 +28,11 @@ int main(void) {
     return 0;
 }
 ```
-Run the program and read both lines. Move the `open_spots` print below the inner closing brace to see the compiler's scope error, then move it back.
+
+`const int rack_capacity = 10;` declares an integer you cannot later assign a different value to. You can still read it in a calculation. `cans` is an ordinary integer variable.
+
+The extra pair of braces creates an **inner block** inside `main`. A block groups statements and declarations. A local name is available from its declaration until that block's closing brace; this region is its **scope**.
+
+`open_spots` is declared inside the inner block, so its print call must stay there. `rack_capacity` is declared in the outer block, so both print calls can use it. Moving the first print below the inner closing brace would produce a compiler error because `open_spots` is no longer in scope.
+
+Run the unchanged example. The inner block calculates and prints four open spots; the outer block then prints the capacity of ten. Finishing an inner block does not end `main`.

@@ -1,8 +1,7 @@
 #include <stdio.h>
-
-/* Declare struct Crate here. */
-
+struct Crate { int items; double kilograms; };
 int main(void) {
-    /* Store both measurements and print them. */
+    struct Crate crate = {.items = 0, .kilograms = 0.0};
+    printf("Crate: %d items, %.1f kg\n", crate.items, crate.kilograms);
     return 0;
 }

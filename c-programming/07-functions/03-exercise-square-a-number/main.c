@@ -1,6 +1,8 @@
 #include <stdio.h>
 
-/* Define square here, before main. */
+int square(int side) {
+    return side; /* Replace this placeholder calculation. */
+}
 
 int main(void) {
     int area = square(5);

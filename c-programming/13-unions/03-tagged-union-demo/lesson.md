@@ -15,7 +15,9 @@ seo_keywords:
 ---
 # Keep track of which member is stored
 
-A union doesn't record which member you wrote last. A separate `kind` value can do that job. Here a `struct` holds both the tag and the union, so the program checks whether the ticket carries a tool count or a grade before printing.
+A union doesn't record which member you wrote last. A separate `kind` value can do that job. An `enum` introduces names for integer choices: here `TOOL_COUNT` is 0 and `QUALITY_GRADE` is 1. `enum Kind kind` stores one such choice. We will return to enums in the [Named Types section](/learn/c-programming/named-types/enum-status).
+
+Here a `struct` holds both the tag and the union, so the program checks whether the ticket carries a tool count or a grade before printing.
 
 ```c run
 #include <stdio.h>
@@ -40,4 +42,8 @@ int main(void) {
     return 0;
 }
 ```
-Try the grade case by changing `kind` to `QUALITY_GRADE` and the stored member to `grade = 'A'`. Change both together. A grade tag paired with a count would send the program to the wrong member.
+The nested union has no type name, but its member inside `Ticket` is named `value`. Read `ticket.value.count` in two steps: select the `value` union, then its `count` member. The initializer uses `.value.count = 4` to select that same nested member.
+
+Run and check `Tools: 4`. For a grade ticket, both initializer entries would need to change to `.kind = QUALITY_GRADE` and `.value.grade = 'A'`. C does not keep the tag and union synchronized for you. A mismatched tag makes the branch select the wrong member.
+
+![The tag is separate from the shared union storage and selects which member to read.](tag-selects-union-member.svg)

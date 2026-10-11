@@ -3,8 +3,11 @@
 /* Add the function prototype here. */
 
 int main(void) {
-    printf("Items: %d\n", items_in_boxes(4, 6));
+    /* Replace 0 with the conversion call after adding its prototype. */
+    printf("Items: %d\n", 0);
     return 0;
 }
 
-/* Add the matching definition here. */
+int items_in_boxes(int boxes, int per_box) {
+    return boxes * per_box;
+}

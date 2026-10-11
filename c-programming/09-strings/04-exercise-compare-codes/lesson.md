@@ -16,7 +16,7 @@ validation_rules:
 - type: equals
   target: output
   value: Release item
-  message: Check the complete printed output and line order.
+  message: "Test strcmp(entered, issued) == 0; matching strings should print Release item, not the fallback."
 hints:
 - strcmp returns zero when the character sequences are equal.
 ---
@@ -24,6 +24,8 @@ hints:
 # Release the right repair
 
 A pickup code has to match character for character before the item is released. Compare `entered` and `issued` with `strcmp(...) == 0`. Comparing their addresses with `==` would not tell you whether the text matches.
+
+Replace the starter’s fallback print with your decision. Edit `main.c`, Run, then Submit with the original strings restored. The matching case is checked automatically; the nonmatching case is your manual check.
 
 ## Your Task
 

@@ -12,6 +12,8 @@ seo_keywords:
 - C programming
 - exercise workshop sign
 - C beginner exercises
+hints:
+- Put each line in its own printf call and end it with \n.
 validation_rules:
 - type: equals
   target: output
@@ -19,13 +21,15 @@ validation_rules:
 
     Drop-offs welcome'
   message: Check the complete printed output and line order.
-hints:
-- Put each line in its own printf call and end it with \n.
 ---
 # Make an entrance sign
 
-The front desk printed one line; the entrance needs two. The starter already has `main` and the library include, so add the printing instructions where the comment is. Run the program to check the line breaks before submitting.
+The front desk's example printed one line. The entrance needs two. Open `main.c`: the include and `main` are already there. The text between `/*` and `*/` is a **comment** for you to read; C does not execute it.
+
+Add your calls inside `main`, before `return 0;`. An apostrophe in `Makers'` can go directly inside a double-quoted string.
 
 ## Your Task
 
-1. Print exactly `Makers' repair bench` on the first line and `Drop-offs welcome` on the second line. Use `printf` calls and a newline after each line; keep the rest of `main` intact.
+1. Print the two-line entrance sign with separate `printf` calls: first `Makers' repair bench`, then `Drop-offs welcome`. End each line with a newline.
+
+Build the sign in two small stages. Run after adding the first call and check its line. Then add the welcome call and Run again. Submit checks the complete two-line output together; it does not give separate credit for each stage or inspect which printing function you used.

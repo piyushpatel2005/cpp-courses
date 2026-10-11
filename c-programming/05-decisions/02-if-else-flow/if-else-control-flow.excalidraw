@@ -1,383 +1,587 @@
 {
   "type": "excalidraw",
   "version": 2,
-  "source": "InterCourses C beginner lessons",
+  "source": "InterCourses C beginner lessons; companion to if-else-control-flow.svg",
   "elements": [
     {
+      "id": "card-1",
+      "type": "rectangle",
+      "x": 330.0,
+      "y": 80.0,
+      "width": 300.0,
+      "height": 75.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-1",
+          "type": "text"
+        }
+      ],
+      "seed": 2,
+      "version": 1,
+      "versionNonce": 2,
+      "isDeleted": false
+    },
+    {
+      "id": "label-1",
       "type": "text",
-      "id": "heading",
-      "x": 120,
-      "y": 12,
-      "width": 740,
-      "height": 40,
-      "text": "How if and else Choose a Path",
-      "originalText": "How if and else Choose a Path",
-      "fontSize": 25,
-      "fontFamily": 1,
+      "x": 340.0,
+      "y": 103.5,
+      "width": 280.0,
+      "height": 28,
+      "text": "1. Set temperature = 8",
+      "originalText": "1. Set temperature = 8",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-1",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 102,
+      "version": 1,
+      "versionNonce": 102,
+      "isDeleted": false
+    },
+    {
+      "id": "card-2",
+      "type": "rectangle",
+      "x": 330.0,
+      "y": 205.0,
+      "width": 300.0,
+      "height": 85.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#fff3bf",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-2",
+          "type": "text"
+        }
+      ],
+      "seed": 3,
+      "version": 1,
+      "versionNonce": 3,
+      "isDeleted": false
+    },
+    {
+      "id": "label-2",
+      "type": "text",
+      "x": 340.0,
+      "y": 219.5,
+      "width": 280.0,
+      "height": 56,
+      "text": "2. temperature < 10?\n8 < 10 is true",
+      "originalText": "2. temperature < 10?\n8 < 10 is true",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-2",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 103,
+      "version": 1,
+      "versionNonce": 103,
+      "isDeleted": false
+    },
+    {
+      "id": "card-3",
+      "type": "rectangle",
+      "x": 50.0,
+      "y": 365.0,
+      "width": 330.0,
+      "height": 85.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-3",
+          "type": "text"
+        }
+      ],
+      "seed": 4,
+      "version": 1,
+      "versionNonce": 4,
+      "isDeleted": false
+    },
+    {
+      "id": "label-3",
+      "type": "text",
+      "x": 60.0,
+      "y": 379.5,
+      "width": 310.0,
+      "height": 56,
+      "text": "3a. True: Run if\nBring a coat",
+      "originalText": "3a. True: Run if\nBring a coat",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-3",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 104,
+      "version": 1,
+      "versionNonce": 104,
+      "isDeleted": false
+    },
+    {
+      "id": "card-4",
+      "type": "rectangle",
+      "x": 580.0,
+      "y": 365.0,
+      "width": 330.0,
+      "height": 85.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#d0bfff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-4",
+          "type": "text"
+        }
+      ],
+      "seed": 5,
+      "version": 1,
+      "versionNonce": 5,
+      "isDeleted": false
+    },
+    {
+      "id": "label-4",
+      "type": "text",
+      "x": 590.0,
+      "y": 379.5,
+      "width": 310.0,
+      "height": 56,
+      "text": "3b. False: Run else\nLight layers are fine",
+      "originalText": "3b. False: Run else\nLight layers are fine",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-4",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 105,
+      "version": 1,
+      "versionNonce": 105,
+      "isDeleted": false
+    },
+    {
+      "id": "card-5",
+      "type": "rectangle",
+      "x": 330.0,
+      "y": 505.0,
+      "width": 300.0,
+      "height": 75.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-5",
+          "type": "text"
+        }
+      ],
+      "seed": 6,
+      "version": 1,
+      "versionNonce": 6,
+      "isDeleted": false
+    },
+    {
+      "id": "label-5",
+      "type": "text",
+      "x": 340.0,
+      "y": 514.5,
+      "width": 280.0,
+      "height": 56,
+      "text": "4. After Either Branch\nCheck complete",
+      "originalText": "4. After Either Branch\nCheck complete",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-5",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 106,
+      "version": 1,
+      "versionNonce": 106,
+      "isDeleted": false
+    },
+    {
+      "id": "text-0",
+      "type": "text",
+      "x": 255.99999999999997,
+      "y": 15.0,
+      "width": 448.00000000000006,
+      "height": 31.25,
+      "text": "Choose One Branch, Then Continue",
+      "originalText": "Choose One Branch, Then Continue",
+      "fontSize": 25.0,
+      "fontFamily": 2,
       "strokeColor": "#172033",
       "textAlign": "center",
       "verticalAlign": "middle",
-      "autoResize": true
+      "autoResize": false,
+      "lineHeight": 1.25,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 201,
+      "version": 1,
+      "versionNonce": 201,
+      "isDeleted": false
     },
     {
-      "type": "arrow",
+      "id": "text-10",
+      "type": "text",
+      "x": 199.84,
+      "y": 207.0,
+      "width": 40.32000000000001,
+      "height": 22.5,
+      "text": "True",
+      "originalText": "True",
+      "fontSize": 18.0,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "autoResize": false,
+      "lineHeight": 1.25,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 211,
+      "version": 1,
+      "versionNonce": 211,
+      "isDeleted": false
+    },
+    {
+      "id": "text-11",
+      "type": "text",
+      "x": 719.8,
+      "y": 207.0,
+      "width": 50.400000000000006,
+      "height": 22.5,
+      "text": "False",
+      "originalText": "False",
+      "fontSize": 18.0,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "autoResize": false,
+      "lineHeight": 1.25,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 212,
+      "version": 1,
+      "versionNonce": 212,
+      "isDeleted": false
+    },
+    {
+      "id": "text-12",
+      "type": "text",
+      "x": 170.59999999999997,
+      "y": 593.0,
+      "width": 618.8000000000001,
+      "height": 21.25,
+      "text": "At 8: take the left path. At 16: take the right path. Never both.",
+      "originalText": "At 8: take the left path. At 16: take the right path. Never both.",
+      "fontSize": 17.0,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "autoResize": false,
+      "lineHeight": 1.25,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 213,
+      "version": 1,
+      "versionNonce": 213,
+      "isDeleted": false
+    },
+    {
       "id": "arrow-0",
-      "x": 490,
-      "y": 138,
-      "width": 0,
-      "height": 42,
+      "type": "arrow",
+      "x": 480.0,
+      "y": 155.0,
+      "width": 0.0,
+      "height": 50.0,
       "points": [
         [
-          0,
-          0
+          0.0,
+          0.0
         ],
         [
-          0,
-          42
+          0.0,
+          50.0
         ]
       ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155"
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 301,
+      "version": 1,
+      "versionNonce": 301,
+      "isDeleted": false
     },
     {
-      "type": "arrow",
       "id": "arrow-1",
-      "x": 215,
-      "y": 218,
-      "width": 150,
-      "height": 103,
+      "type": "arrow",
+      "x": 330.0,
+      "y": 247.5,
+      "width": 115.0,
+      "height": 117.5,
       "points": [
         [
-          150,
-          0
+          0.0,
+          0.0
         ],
         [
-          0,
-          0
+          -115.0,
+          0.0
         ],
         [
-          0,
-          103
+          -115.0,
+          117.5
         ]
       ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155"
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 302,
+      "version": 1,
+      "versionNonce": 302,
+      "isDeleted": false
     },
     {
-      "type": "text",
-      "id": "edge-label-1",
-      "x": 257,
-      "y": 184,
-      "width": 66,
-      "height": 26,
-      "text": "Yes",
-      "originalText": "Yes",
-      "fontSize": 18,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "autoResize": true
-    },
-    {
-      "type": "arrow",
       "id": "arrow-2",
-      "x": 615,
-      "y": 218,
-      "width": 150,
-      "height": 103,
+      "type": "arrow",
+      "x": 630.0,
+      "y": 247.5,
+      "width": 115.0,
+      "height": 117.5,
       "points": [
         [
-          0,
-          0
+          0.0,
+          0.0
         ],
         [
-          150,
-          0
+          115.0,
+          0.0
         ],
         [
-          150,
-          103
+          115.0,
+          117.5
         ]
       ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155"
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 303,
+      "version": 1,
+      "versionNonce": 303,
+      "isDeleted": false
     },
     {
-      "type": "text",
-      "id": "edge-label-2",
-      "x": 655,
-      "y": 184,
-      "width": 66,
-      "height": 26,
-      "text": "No",
-      "originalText": "No",
-      "fontSize": 18,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "autoResize": true
-    },
-    {
-      "type": "arrow",
       "id": "arrow-3",
-      "x": 215,
-      "y": 397,
-      "width": 275,
-      "height": 79,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          51
-        ],
-        [
-          275,
-          51
-        ],
-        [
-          275,
-          79
-        ]
-      ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155"
-    },
-    {
       "type": "arrow",
-      "id": "arrow-4",
-      "x": 635,
-      "y": 397,
-      "width": 130,
-      "height": 115,
+      "x": 215.0,
+      "y": 450.0,
+      "width": 115.0,
+      "height": 92.5,
       "points": [
         [
-          130,
-          0
+          0.0,
+          0.0
         ],
         [
-          130,
-          51
+          0.0,
+          92.5
         ],
         [
-          10,
-          51
-        ],
-        [
-          10,
-          115
-        ],
-        [
-          0,
-          115
+          115.0,
+          92.5
         ]
       ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155"
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 304,
+      "version": 1,
+      "versionNonce": 304,
+      "isDeleted": false
     },
     {
-      "type": "rectangle",
-      "id": "start",
-      "x": 390,
-      "y": 76,
-      "width": 200,
-      "height": 62,
-      "roundness": {
-        "type": 3
-      },
-      "backgroundColor": "#d6eaff",
-      "fillStyle": "solid",
-      "boundElements": [
-        {
-          "id": "text-start",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-start",
-      "x": 402,
-      "y": 86,
-      "width": 176,
-      "height": 42,
-      "text": "Enter main",
-      "originalText": "Enter main",
-      "fontSize": 19,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "autoResize": true,
-      "containerId": "start"
-    },
-    {
-      "type": "rectangle",
-      "id": "condition",
-      "x": 365,
-      "y": 180,
-      "width": 250,
-      "height": 76,
-      "roundness": {
-        "type": 3
-      },
-      "backgroundColor": "#fff3c4",
-      "fillStyle": "solid",
-      "boundElements": [
-        {
-          "id": "text-condition",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-condition",
-      "x": 377,
-      "y": 190,
-      "width": 226,
-      "height": 56,
-      "text": "temperature < 10?",
-      "originalText": "temperature < 10?",
-      "fontSize": 19,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "autoResize": true,
-      "containerId": "condition"
-    },
-    {
-      "type": "rectangle",
-      "id": "yes",
-      "x": 75,
-      "y": 321,
-      "width": 280,
-      "height": 76,
-      "roundness": {
-        "type": 3
-      },
-      "backgroundColor": "#d9f8e3",
-      "fillStyle": "solid",
-      "boundElements": [
-        {
-          "id": "text-yes",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-yes",
-      "x": 87,
-      "y": 331,
-      "width": 256,
-      "height": 56,
-      "text": "if: Bring a coat",
-      "originalText": "if: Bring a coat",
-      "fontSize": 19,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "autoResize": true,
-      "containerId": "yes"
-    },
-    {
-      "type": "rectangle",
-      "id": "no",
-      "x": 625,
-      "y": 321,
-      "width": 280,
-      "height": 76,
-      "roundness": {
-        "type": 3
-      },
-      "backgroundColor": "#e9ddff",
-      "fillStyle": "solid",
-      "boundElements": [
-        {
-          "id": "text-no",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-no",
-      "x": 637,
-      "y": 331,
-      "width": 256,
-      "height": 56,
-      "text": "else: Light layers",
-      "originalText": "else: Light layers",
-      "fontSize": 19,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "autoResize": true,
-      "containerId": "no"
-    },
-    {
-      "type": "rectangle",
-      "id": "join",
-      "x": 345,
-      "y": 476,
-      "width": 290,
-      "height": 72,
-      "roundness": {
-        "type": 3
-      },
-      "backgroundColor": "#d6eaff",
-      "fillStyle": "solid",
-      "boundElements": [
-        {
-          "id": "text-join",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-join",
-      "x": 357,
-      "y": 486,
-      "width": 266,
-      "height": 52,
-      "text": "Check complete",
-      "originalText": "Check complete",
-      "fontSize": 19,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "autoResize": true,
-      "containerId": "join"
-    },
-    {
-      "type": "text",
-      "id": "note-0",
-      "x": 105,
-      "y": 567,
-      "width": 770,
-      "height": 24,
-      "text": "Exactly one branch executes, then execution continues below the if/else.",
-      "originalText": "Exactly one branch executes, then execution continues below the if/else.",
-      "fontSize": 17,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "autoResize": true
+      "id": "arrow-4",
+      "type": "arrow",
+      "x": 745.0,
+      "y": 450.0,
+      "width": 115.0,
+      "height": 92.5,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          92.5
+        ],
+        [
+          -115.0,
+          92.5
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 305,
+      "version": 1,
+      "versionNonce": 305,
+      "isDeleted": false
     }
   ],
   "appState": {
-    "viewBackgroundColor": "#ffffff"
+    "viewBackgroundColor": "#fffdf8",
+    "gridSize": null
   },
   "files": {}
 }

@@ -1,7 +1,9 @@
 #include <stdio.h>
-/* Add a guarded default for BADGE_LIMIT. */
+#ifndef BADGE_LIMIT
+#define BADGE_LIMIT 4
+#endif
 int main(void) {
     const int occupied = 4;
-    /* Print the remaining slots. */
+    printf("Open slots: %d\n", BADGE_LIMIT - occupied);
     return 0;
 }

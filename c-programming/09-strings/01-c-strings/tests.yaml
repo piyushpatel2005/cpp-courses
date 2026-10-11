@@ -1,3 +1,5 @@
 blocks:
   - index: 0
     expected_output: "Label: Map\nFirst: M"
+  - index: 1
+    expected_output: "Capacity: 8\nLength: 3"

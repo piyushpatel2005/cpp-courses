@@ -10,17 +10,11 @@ seo_title: "Your First C Program | Learn C Programming"
 seo_description: "Read the parts of a complete C program and print a line with printf."
 seo_keywords: ["C programming", "C hello c", "learn C for beginners"]
 ---
+# Read a complete C program
 
-# A message from C
+You have printed the workshop's sign. Now read the same structure in a library shelf message so you can recognize what stays the same when the wording changes.
 
-![A printf call writes quoted text to standard output, and the terminal displays it.](printf-from-code-to-console.svg)
-
-
-
-
-The library needs a short shelf message. Start at `main`: that is where this C program runs. The braces hold its statements, and each statement ends with a semicolon. `#include <stdio.h>` makes the declaration of `printf` available. Inside a printed string, `\n` starts a new line.
-
-`int main(void)` takes no arguments and returns an integer exit status; `return 0;` reports success. `printf` sends the quoted string to standard output. Run this complete program. Then give the shelf a different message and run it again:
+![The printf function receives a string, writes it to standard output, and the console displays the message.](printf-from-code-to-console.svg)
 
 ```c run
 #include <stdio.h>
@@ -31,7 +25,11 @@ int main(void) {
 }
 ```
 
-The quoted text is data, not a C instruction. Two `printf` calls appear below; watch their order:
+Start the execution trace at `main`, not at the include. The header gives the compiler a declaration for `printf` during the build. At run time, `printf` sends `Library open` and a newline to **standard output**, the program's usual text output stream. The console shows that stream.
+
+The braces group `main`'s body. Here the call and the return statement each end with a semicolon. The closing brace does not need one. `return 0;` reports successful completion without adding text to the console.
+
+## Two calls, two lines
 
 ```c run
 #include <stdio.h>
@@ -43,10 +41,12 @@ int main(void) {
 }
 ```
 
-Remove the first `\n` for a run. Does `Shelf B` still begin on its own line? Put it back afterward.
+The first call prints `Shelf A`, then `\n` moves to the next line. The second prints `Shelf B`. A source-code line break between two calls does not itself create an output line break: the `\n` in the string does that.
 
-## Running a C file
+These Run blocks are fixed examples. To experiment, copy a complete example into a local `main.c` if you have a compiler, or use an editable exercise later. Without the first `\n`, the second program would print `Shelf AShelf B` on one line.
 
-Save the whole example as `main.c` if you want to try it locally. With GCC, run `gcc -std=c11 -Wall -Wextra main.c -o main`, then `./main` (on Windows, run the resulting executable instead). The compiler checks the source first and produces an executable only if compilation succeeds. The site's Run button does both steps when its C runner is available.
+## If a build fails
 
-Remove the semicolon after `printf` once and read the compiler error. A comment such as `/* shelf label */` is ignored; a missing semicolon is not. Restore it before moving on.
+A comment such as `/* shelf label */` is ignored by the compiler. Punctuation outside a comment still matters. If you accidentally delete a semicolon after `printf`, the compiler reports an error rather than running the incomplete new program. Read the first error, check that line and the line above it, restore the semicolon, and rebuild.
+
+For optional local practice, `gcc -std=c11 -Wall -Wextra main.c -o main` builds the file; `./main` runs it on a Unix-like system. You do not need this setup to continue with the course exercises.

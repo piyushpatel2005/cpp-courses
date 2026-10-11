@@ -29,4 +29,4 @@ int main(void) {
     return 0;
 }
 ```
-OR combines `0001` and `0100` into `0101`, or 5 in decimal. Try applying `flags | complete` a second time before printing; the value stays 5 because the bit was already on.
+OR combines `0001` and `0100` into `0101`, or 5 in decimal. A second assignment `flags = flags | complete;` would leave 5 unchanged because that bit is already on. `flags |= complete;` is the shorter compound-assignment spelling. OR sets selected bits; it does not toggle them.

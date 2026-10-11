@@ -12,9 +12,13 @@ seo_keywords: ["C programming", "C build lines with escapes and multiple calls",
 ---
 # Write a lantern pickup note
 
-A volunteer needs to mark a lantern as "ready" and include a pickup route with a backslash. Those marks need special treatment inside a C string.
+The lantern's note should include the word "ready" in quotation marks and a pickup route with a visible backslash. Inside a C string, those characters need **escape sequences**: backslash-led spellings that represent particular characters.
 
-The first `printf` has no `\n`, so the second call continues on the same line. `\"` writes a quotation mark, `\\` writes one backslash, and `\n` starts a new output line after the current one. These escape sequences belong in the source; the finished note shows the characters they represent.
+| Source spelling | What it writes |
+| --- | --- |
+| `\"` | One double quote |
+| `\\` | One backslash |
+| `\n` | A newline |
 
 ```c run
 #include <stdio.h>
@@ -26,4 +30,9 @@ int main(void) {
     return 0;
 }
 ```
-Run it and look at where `Shelf` begins. If you remove the `\n` after `ready` temporarily, it joins the lantern line. Put the newline back when you're done.
+
+Trace the three calls. The first writes `Lantern: `, including its trailing space, but no newline. The second continues that line with `"ready"`, then ends it. The third writes the route on a new line.
+
+Run the example. There are three calls but only two output lines. The number of calls does not determine the number of lines; the newlines do. Without the `\n` after `ready`, the route would join the first line.
+
+In the next exercise, the clock needs the same kinds of punctuation, but its own note.

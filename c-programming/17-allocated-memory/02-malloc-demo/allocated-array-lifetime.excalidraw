@@ -5,14 +5,44 @@
   "elements": [
     {
       "type": "text",
-      "id": "heading",
-      "x": 180,
-      "y": 21,
-      "width": 740,
-      "height": 36,
-      "text": "The pointer and allocation have different lifetimes",
-      "originalText": "The pointer and allocation have different lifetimes",
-      "fontSize": 27,
+      "id": "text-4",
+      "x": 200.125,
+      "y": 13.0,
+      "width": 519.75,
+      "height": 33.75,
+      "text": "Allocate, Initialize, Read, Release",
+      "originalText": "Allocate, Initialize, Read, Release",
+      "fontSize": 27.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-5",
+      "x": 148.14999999999998,
+      "y": 54.0,
+      "width": 623.7,
+      "height": 22.5,
+      "text": "main keeps its pointer; the allocation has a separate lifetime.",
+      "originalText": "main keeps its pointer; the allocation has a separate lifetime.",
+      "fontSize": 18.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-6",
+      "x": 246.325,
+      "y": 102.0,
+      "width": 427.35,
+      "height": 26.25,
+      "text": "1. malloc succeeds; NULL check passes",
+      "originalText": "1. malloc succeeds; NULL check passes",
+      "fontSize": 21.0,
       "fontFamily": 1,
       "strokeColor": "#172033",
       "textAlign": "center",
@@ -20,118 +50,98 @@
     },
     {
       "type": "rectangle",
-      "id": "box-0",
-      "x": 38.0,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
-      "roundness": {
-        "type": 3
-      },
+      "id": "box-7",
+      "x": 30.0,
+      "y": 150.0,
+      "width": 370.0,
+      "height": 90.0,
       "backgroundColor": "#a5d8ff",
       "fillStyle": "solid",
       "strokeColor": "#273449",
-      "boundElements": [
-        {
-          "id": "text-0",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-0",
-      "x": 47.0,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "local pointer\ncounts",
-      "originalText": "local pointer\ncounts",
-      "fontSize": 18,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": "box-0",
-      "autoResize": false
-    },
-    {
-      "type": "arrow",
-      "id": "arrow-1",
-      "x": 269.25,
-      "y": 175.0,
-      "width": 33.0,
-      "height": 0,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          33.0,
-          0
-        ]
-      ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155",
-      "startBinding": {
-        "elementId": "box-0",
-        "fixedPoint": [
-          1,
-          0.5
-        ]
-      },
-      "endBinding": {
-        "elementId": "box-1",
-        "fixedPoint": [
-          0,
-          0.5
-        ]
+      "roundness": {
+        "type": 3
       }
     },
     {
+      "type": "text",
+      "id": "text-8",
+      "x": 99.49999999999999,
+      "y": 168.0,
+      "width": 231.00000000000003,
+      "height": 25.0,
+      "text": "Automatic: main frame",
+      "originalText": "Automatic: main frame",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-9",
+      "x": 83.0,
+      "y": 196.0,
+      "width": 264.0,
+      "height": 25.0,
+      "text": "counts holds the address",
+      "originalText": "counts holds the address",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
       "type": "rectangle",
-      "id": "box-1",
-      "x": 302.25,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
-      "roundness": {
-        "type": 3
-      },
+      "id": "box-10",
+      "x": 520.0,
+      "y": 150.0,
+      "width": 370.0,
+      "height": 90.0,
       "backgroundColor": "#fff3bf",
       "fillStyle": "solid",
       "strokeColor": "#273449",
-      "boundElements": [
-        {
-          "id": "text-1",
-          "type": "text"
-        }
-      ]
+      "roundness": {
+        "type": 3
+      }
     },
     {
       "type": "text",
-      "id": "text-1",
-      "x": 311.25,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "malloc\n3 int slots",
-      "originalText": "malloc\n3 int slots",
-      "fontSize": 18,
+      "id": "text-11",
+      "x": 611.5,
+      "y": 168.0,
+      "width": 187.00000000000003,
+      "height": 25.0,
+      "text": "Allocated storage",
+      "originalText": "Allocated storage",
+      "fontSize": 20.0,
       "fontFamily": 1,
       "strokeColor": "#172033",
       "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": "box-1",
-      "autoResize": false
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-12",
+      "x": 529.0,
+      "y": 196.0,
+      "width": 352.0,
+      "height": 25.0,
+      "text": "Three int slots: not initialized",
+      "originalText": "Three int slots: not initialized",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
     },
     {
       "type": "arrow",
-      "id": "arrow-2",
-      "x": 533.5,
-      "y": 175.0,
-      "width": 33.0,
+      "id": "arrow-13",
+      "x": 400.0,
+      "y": 195.0,
+      "width": 120.0,
       "height": 0,
       "points": [
         [
@@ -139,21 +149,21 @@
           0
         ],
         [
-          33.0,
+          120.0,
           0
         ]
       ],
       "endArrowhead": "arrow",
       "strokeColor": "#334155",
       "startBinding": {
-        "elementId": "box-1",
+        "elementId": "box-7",
         "fixedPoint": [
           1,
           0.5
         ]
       },
       "endBinding": {
-        "elementId": "box-2",
+        "elementId": "box-10",
         "fixedPoint": [
           0,
           0.5
@@ -161,48 +171,114 @@
       }
     },
     {
+      "type": "text",
+      "id": "text-14",
+      "x": 269.42499999999995,
+      "y": 282.0,
+      "width": 381.15000000000003,
+      "height": 26.25,
+      "text": "2. Write each element in the loop",
+      "originalText": "2. Write each element in the loop",
+      "fontSize": 21.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
       "type": "rectangle",
-      "id": "box-2",
-      "x": 566.5,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
+      "id": "box-15",
+      "x": 30.0,
+      "y": 330.0,
+      "width": 370.0,
+      "height": 90.0,
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeColor": "#273449",
       "roundness": {
         "type": 3
-      },
+      }
+    },
+    {
+      "type": "text",
+      "id": "text-16",
+      "x": 99.49999999999999,
+      "y": 348.0,
+      "width": 231.00000000000003,
+      "height": 25.0,
+      "text": "Automatic: main frame",
+      "originalText": "Automatic: main frame",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-17",
+      "x": 83.0,
+      "y": 376.0,
+      "width": 264.0,
+      "height": 25.0,
+      "text": "counts holds the address",
+      "originalText": "counts holds the address",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "rectangle",
+      "id": "box-18",
+      "x": 520.0,
+      "y": 330.0,
+      "width": 370.0,
+      "height": 90.0,
       "backgroundColor": "#c3fae8",
       "fillStyle": "solid",
       "strokeColor": "#273449",
-      "boundElements": [
-        {
-          "id": "text-2",
-          "type": "text"
-        }
-      ]
+      "roundness": {
+        "type": 3
+      }
     },
     {
       "type": "text",
-      "id": "text-2",
-      "x": 575.5,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "use\nfill then print",
-      "originalText": "use\nfill then print",
-      "fontSize": 18,
+      "id": "text-19",
+      "x": 611.5,
+      "y": 348.0,
+      "width": 187.00000000000003,
+      "height": 25.0,
+      "text": "Allocated storage",
+      "originalText": "Allocated storage",
+      "fontSize": 20.0,
       "fontFamily": 1,
       "strokeColor": "#172033",
       "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": "box-2",
-      "autoResize": false
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-20",
+      "x": 567.5,
+      "y": 376.0,
+      "width": 275.0,
+      "height": 25.0,
+      "text": "Elements 0, 1, 2: 1, 2, 3",
+      "originalText": "Elements 0, 1, 2: 1, 2, 3",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
     },
     {
       "type": "arrow",
-      "id": "arrow-3",
-      "x": 797.75,
-      "y": 175.0,
-      "width": 33.0,
+      "id": "arrow-21",
+      "x": 400.0,
+      "y": 375.0,
+      "width": 120.0,
       "height": 0,
       "points": [
         [
@@ -210,21 +286,21 @@
           0
         ],
         [
-          33.0,
+          120.0,
           0
         ]
       ],
       "endArrowhead": "arrow",
       "strokeColor": "#334155",
       "startBinding": {
-        "elementId": "box-2",
+        "elementId": "box-15",
         "fixedPoint": [
           1,
           0.5
         ]
       },
       "endBinding": {
-        "elementId": "box-3",
+        "elementId": "box-18",
         "fixedPoint": [
           0,
           0.5
@@ -232,41 +308,244 @@
       }
     },
     {
-      "type": "rectangle",
-      "id": "box-3",
-      "x": 830.75,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
-      "roundness": {
-        "type": 3
-      },
-      "backgroundColor": "#ffd8a8",
-      "fillStyle": "solid",
-      "strokeColor": "#273449",
-      "boundElements": [
-        {
-          "id": "text-3",
-          "type": "text"
-        }
-      ]
-    },
-    {
       "type": "text",
-      "id": "text-3",
-      "x": 839.75,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "free\nstorage ends",
-      "originalText": "free\nstorage ends",
-      "fontSize": 18,
+      "id": "text-22",
+      "x": 298.29999999999995,
+      "y": 462.0,
+      "width": 323.40000000000003,
+      "height": 26.25,
+      "text": "3. Read initialized elements",
+      "originalText": "3. Read initialized elements",
+      "fontSize": 21.0,
       "fontFamily": 1,
       "strokeColor": "#172033",
       "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": "box-3",
-      "autoResize": false
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "rectangle",
+      "id": "box-23",
+      "x": 30.0,
+      "y": 510.0,
+      "width": 370.0,
+      "height": 90.0,
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeColor": "#273449",
+      "roundness": {
+        "type": 3
+      }
+    },
+    {
+      "type": "text",
+      "id": "text-24",
+      "x": 99.49999999999999,
+      "y": 528.0,
+      "width": 231.00000000000003,
+      "height": 25.0,
+      "text": "Automatic: main frame",
+      "originalText": "Automatic: main frame",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-25",
+      "x": 66.5,
+      "y": 556.0,
+      "width": 297.0,
+      "height": 25.0,
+      "text": "printf reads through counts",
+      "originalText": "printf reads through counts",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "rectangle",
+      "id": "box-26",
+      "x": 520.0,
+      "y": 510.0,
+      "width": 370.0,
+      "height": 90.0,
+      "backgroundColor": "#c3fae8",
+      "fillStyle": "solid",
+      "strokeColor": "#273449",
+      "roundness": {
+        "type": 3
+      }
+    },
+    {
+      "type": "text",
+      "id": "text-27",
+      "x": 611.5,
+      "y": 528.0,
+      "width": 187.00000000000003,
+      "height": 25.0,
+      "text": "Allocated storage",
+      "originalText": "Allocated storage",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-28",
+      "x": 573.0,
+      "y": 556.0,
+      "width": 264.0,
+      "height": 25.0,
+      "text": "1 + 2 + 3 gives Total: 6",
+      "originalText": "1 + 2 + 3 gives Total: 6",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "arrow",
+      "id": "arrow-29",
+      "x": 400.0,
+      "y": 555.0,
+      "width": 120.0,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          120.0,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "strokeColor": "#334155",
+      "startBinding": {
+        "elementId": "box-23",
+        "fixedPoint": [
+          1,
+          0.5
+        ]
+      },
+      "endBinding": {
+        "elementId": "box-26",
+        "fixedPoint": [
+          0,
+          0.5
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "id": "text-30",
+      "x": 280.975,
+      "y": 642.0,
+      "width": 358.05,
+      "height": 26.25,
+      "text": "4. free(counts); counts = NULL;",
+      "originalText": "4. free(counts); counts = NULL;",
+      "fontSize": 21.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "rectangle",
+      "id": "box-31",
+      "x": 30.0,
+      "y": 690.0,
+      "width": 370.0,
+      "height": 90.0,
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeColor": "#273449",
+      "roundness": {
+        "type": 3
+      }
+    },
+    {
+      "type": "text",
+      "id": "text-32",
+      "x": 99.49999999999999,
+      "y": 708.0,
+      "width": 231.00000000000003,
+      "height": 25.0,
+      "text": "Automatic: main frame",
+      "originalText": "Automatic: main frame",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-33",
+      "x": 99.49999999999999,
+      "y": 736.0,
+      "width": 231.00000000000003,
+      "height": 25.0,
+      "text": "counts now holds NULL",
+      "originalText": "counts now holds NULL",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "rectangle",
+      "id": "box-34",
+      "x": 520.0,
+      "y": 690.0,
+      "width": 370.0,
+      "height": 90.0,
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeColor": "#273449",
+      "roundness": {
+        "type": 3
+      }
+    },
+    {
+      "type": "text",
+      "id": "text-35",
+      "x": 611.5,
+      "y": 708.0,
+      "width": 187.00000000000003,
+      "height": 25.0,
+      "text": "Allocated storage",
+      "originalText": "Allocated storage",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
+    },
+    {
+      "type": "text",
+      "id": "text-36",
+      "x": 540.0,
+      "y": 736.0,
+      "width": 330.0,
+      "height": 25.0,
+      "text": "Allocation released; no access",
+      "originalText": "Allocation released; no access",
+      "fontSize": 20.0,
+      "fontFamily": 1,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle"
     }
   ],
   "appState": {

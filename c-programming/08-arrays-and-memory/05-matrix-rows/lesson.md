@@ -36,4 +36,4 @@ int main(void) {
 }
 ```
 
-Before running, trace row 0: it prints 2, 4, 6. The inner loop finishes, `printf("\n")` ends the line, and the outer loop moves to row 1. Keep each loop bound matched to its dimension; mixing them up can take an index outside the array.
+Before running, trace row 0: it prints 2, 4, 6. The inner loop finishes, `printf("\n")` ends the line, and the outer loop moves to row 1. Keep each loop bound matched to its dimension; mixing them up can take an index outside the array. Contiguous rows do not make `bins[0][3]` a valid way to access the next row: the column is outside row 0. Use `bins[1][0]`. The diagram shows element order, not measured addresses or a required byte size for `int`.

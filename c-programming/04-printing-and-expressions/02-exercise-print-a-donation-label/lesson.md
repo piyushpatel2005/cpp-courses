@@ -18,10 +18,12 @@ hints: ["Place `table`, `radios`, and `tested_hours` after the format string in 
 ---
 # Print a radio test slip
 
-Three donated radios at table E took 2.5 hours to test. Put the table letter, count, and time into one printed slip. The order of the arguments has to match the order of the placeholders.
+Three donated radios at table E took 2.5 hours to test. Put those values into one sentence, just as the fan example did for its bench.
 
 ## Your Task
 
-1. Initialize `char table` to `'E'`, `int radios` to 3, and `double tested_hours` to 2.5. Use a single `printf` call to print exactly `Table E: 3 radios in 2.5 hours` and a newline.
+1. Declare `char table = 'E';`, `int radios = 3;`, and `double tested_hours = 2.5;`. Use their values in one `printf` call to print `Table E: 3 radios in 2.5 hours`, then a newline.
 
-Read the placeholders and arguments left to right if the letter and numbers land in the wrong places.
+Write the code inside `main` in `main.c`. Run to inspect the slip, then Submit. Pair `%c`, `%d`, and `%.1f` with `table`, `radios`, and `tested_hours` in that order.
+
+The check compares the printed slip. It does not count your calls or inspect the declarations, so make sure your source follows the requested pattern as well.

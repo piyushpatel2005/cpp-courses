@@ -1,276 +1,577 @@
 {
   "type": "excalidraw",
   "version": 2,
-  "source": "InterCourses C lessons",
+  "source": "InterCourses C beginner lessons; companion to c-source-build-run-pipeline.svg",
   "elements": [
     {
-      "type": "text",
-      "id": "heading",
-      "x": 180,
-      "y": 21,
-      "width": 740,
-      "height": 36,
-      "text": "From source to a running C program",
-      "originalText": "From source to a running C program",
-      "fontSize": 27,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle"
-    },
-    {
+      "id": "card-1",
       "type": "rectangle",
-      "id": "box-0",
-      "x": 38.0,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
-      "roundness": {
-        "type": 3
-      },
+      "x": 100.0,
+      "y": 85.0,
+      "width": 600.0,
+      "height": 95.0,
+      "angle": 0,
+      "strokeColor": "#334155",
       "backgroundColor": "#a5d8ff",
       "fillStyle": "solid",
-      "strokeColor": "#273449",
-      "boundElements": [
-        {
-          "id": "text-0",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-0",
-      "x": 47.0,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "source\nmain.c",
-      "originalText": "source\nmain.c",
-      "fontSize": 18,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": "box-0",
-      "autoResize": false
-    },
-    {
-      "type": "arrow",
-      "id": "arrow-1",
-      "x": 269.25,
-      "y": 175.0,
-      "width": 33.0,
-      "height": 0,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          33.0,
-          0
-        ]
-      ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155",
-      "startBinding": {
-        "elementId": "box-0",
-        "fixedPoint": [
-          1,
-          0.5
-        ]
-      },
-      "endBinding": {
-        "elementId": "box-1",
-        "fixedPoint": [
-          0,
-          0.5
-        ]
-      }
-    },
-    {
-      "type": "rectangle",
-      "id": "box-1",
-      "x": 302.25,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
       "roundness": {
         "type": 3
       },
-      "backgroundColor": "#d0bfff",
-      "fillStyle": "solid",
-      "strokeColor": "#273449",
       "boundElements": [
         {
-          "id": "text-1",
+          "id": "label-1",
           "type": "text"
         }
-      ]
+      ],
+      "seed": 2,
+      "version": 1,
+      "versionNonce": 2,
+      "isDeleted": false
     },
     {
+      "id": "label-1",
       "type": "text",
-      "id": "text-1",
-      "x": 311.25,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "compiler\nchecks + translates",
-      "originalText": "compiler\nchecks + translates",
+      "x": 110.0,
+      "y": 104.5,
+      "width": 580.0,
+      "height": 56,
+      "text": "1. Write Source\nmain.c contains the C text",
+      "originalText": "1. Write Source\nmain.c contains the C text",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 2,
       "strokeColor": "#172033",
+      "backgroundColor": "transparent",
       "textAlign": "center",
       "verticalAlign": "middle",
-      "containerId": "box-1",
-      "autoResize": false
+      "containerId": "card-1",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 102,
+      "version": 1,
+      "versionNonce": 102,
+      "isDeleted": false
     },
     {
-      "type": "arrow",
-      "id": "arrow-2",
-      "x": 533.5,
-      "y": 175.0,
-      "width": 33.0,
-      "height": 0,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          33.0,
-          0
-        ]
-      ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155",
-      "startBinding": {
-        "elementId": "box-1",
-        "fixedPoint": [
-          1,
-          0.5
-        ]
-      },
-      "endBinding": {
-        "elementId": "box-2",
-        "fixedPoint": [
-          0,
-          0.5
-        ]
-      }
-    },
-    {
+      "id": "card-2",
       "type": "rectangle",
-      "id": "box-2",
-      "x": 566.5,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
-      "roundness": {
-        "type": 3
-      },
+      "x": 100.0,
+      "y": 215.0,
+      "width": 600.0,
+      "height": 95.0,
+      "angle": 0,
+      "strokeColor": "#334155",
       "backgroundColor": "#fff3bf",
       "fillStyle": "solid",
-      "strokeColor": "#273449",
-      "boundElements": [
-        {
-          "id": "text-2",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "id": "text-2",
-      "x": 575.5,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "linker\njoins libraries",
-      "originalText": "linker\njoins libraries",
-      "fontSize": 18,
-      "fontFamily": 1,
-      "strokeColor": "#172033",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": "box-2",
-      "autoResize": false
-    },
-    {
-      "type": "arrow",
-      "id": "arrow-3",
-      "x": 797.75,
-      "y": 175.0,
-      "width": 33.0,
-      "height": 0,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          33.0,
-          0
-        ]
-      ],
-      "endArrowhead": "arrow",
-      "strokeColor": "#334155",
-      "startBinding": {
-        "elementId": "box-2",
-        "fixedPoint": [
-          1,
-          0.5
-        ]
-      },
-      "endBinding": {
-        "elementId": "box-3",
-        "fixedPoint": [
-          0,
-          0.5
-        ]
-      }
-    },
-    {
-      "type": "rectangle",
-      "id": "box-3",
-      "x": 830.75,
-      "y": 108,
-      "width": 231.25,
-      "height": 134,
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
       "roundness": {
         "type": 3
       },
-      "backgroundColor": "#b2f2bb",
-      "fillStyle": "solid",
-      "strokeColor": "#273449",
       "boundElements": [
         {
-          "id": "text-3",
+          "id": "label-2",
           "type": "text"
         }
-      ]
+      ],
+      "seed": 3,
+      "version": 1,
+      "versionNonce": 3,
+      "isDeleted": false
     },
     {
+      "id": "label-2",
       "type": "text",
-      "id": "text-3",
-      "x": 839.75,
-      "y": 139,
-      "width": 213.25,
-      "height": 70,
-      "text": "executable\nrun ./main",
-      "originalText": "executable\nrun ./main",
+      "x": 110.0,
+      "y": 234.5,
+      "width": 580.0,
+      "height": 56,
+      "text": "2. Preprocess\nProcess #include and other directives",
+      "originalText": "2. Preprocess\nProcess #include and other directives",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-2",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 103,
+      "version": 1,
+      "versionNonce": 103,
+      "isDeleted": false
+    },
+    {
+      "id": "card-3",
+      "type": "rectangle",
+      "x": 100.0,
+      "y": 345.0,
+      "width": 600.0,
+      "height": 95.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#d0bfff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-3",
+          "type": "text"
+        }
+      ],
+      "seed": 4,
+      "version": 1,
+      "versionNonce": 4,
+      "isDeleted": false
+    },
+    {
+      "id": "label-3",
+      "type": "text",
+      "x": 110.0,
+      "y": 364.5,
+      "width": 580.0,
+      "height": 56,
+      "text": "3. Compile And Assemble\nCheck C; translate to object code (main.o)",
+      "originalText": "3. Compile And Assemble\nCheck C; translate to object code (main.o)",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-3",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 104,
+      "version": 1,
+      "versionNonce": 104,
+      "isDeleted": false
+    },
+    {
+      "id": "card-4",
+      "type": "rectangle",
+      "x": 100.0,
+      "y": 475.0,
+      "width": 600.0,
+      "height": 95.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#fff3bf",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-4",
+          "type": "text"
+        }
+      ],
+      "seed": 5,
+      "version": 1,
+      "versionNonce": 5,
+      "isDeleted": false
+    },
+    {
+      "id": "label-4",
+      "type": "text",
+      "x": 110.0,
+      "y": 494.5,
+      "width": 580.0,
+      "height": 56,
+      "text": "4. Link\nConnect object code and libraries \u2192 executable main",
+      "originalText": "4. Link\nConnect object code and libraries \u2192 executable main",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-4",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 105,
+      "version": 1,
+      "versionNonce": 105,
+      "isDeleted": false
+    },
+    {
+      "id": "card-5",
+      "type": "rectangle",
+      "x": 100.0,
+      "y": 605.0,
+      "width": 600.0,
+      "height": 95.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-5",
+          "type": "text"
+        }
+      ],
+      "seed": 6,
+      "version": 1,
+      "versionNonce": 6,
+      "isDeleted": false
+    },
+    {
+      "id": "label-5",
+      "type": "text",
+      "x": 110.0,
+      "y": 624.5,
+      "width": 580.0,
+      "height": 56,
+      "text": "5. Run The Executable\nEnter main; carry out the printf call",
+      "originalText": "5. Run The Executable\nEnter main; carry out the printf call",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-5",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 106,
+      "version": 1,
+      "versionNonce": 106,
+      "isDeleted": false
+    },
+    {
+      "id": "card-6",
+      "type": "rectangle",
+      "x": 100.0,
+      "y": 735.0,
+      "width": 600.0,
+      "height": 95.0,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "label-6",
+          "type": "text"
+        }
+      ],
+      "seed": 7,
+      "version": 1,
+      "versionNonce": 7,
+      "isDeleted": false
+    },
+    {
+      "id": "label-6",
+      "type": "text",
+      "x": 110.0,
+      "y": 754.5,
+      "width": 580.0,
+      "height": 56,
+      "text": "6. Observe Output\nRepair desk open",
+      "originalText": "6. Observe Output\nRepair desk open",
+      "fontSize": 18,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "backgroundColor": "transparent",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card-6",
+      "autoResize": false,
+      "lineHeight": 1.55,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 107,
+      "version": 1,
+      "versionNonce": 107,
+      "isDeleted": false
+    },
+    {
+      "id": "text-0",
+      "type": "text",
+      "x": 253.0,
+      "y": 15.0,
+      "width": 294.0,
+      "height": 31.25,
+      "text": "Build First, Then Run",
+      "originalText": "Build First, Then Run",
+      "fontSize": 25.0,
+      "fontFamily": 2,
       "strokeColor": "#172033",
       "textAlign": "center",
       "verticalAlign": "middle",
-      "containerId": "box-3",
-      "autoResize": false
+      "autoResize": false,
+      "lineHeight": 1.25,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 201,
+      "version": 1,
+      "versionNonce": 201,
+      "isDeleted": false
+    },
+    {
+      "id": "text-13",
+      "type": "text",
+      "x": 57.27999999999997,
+      "y": 878.0,
+      "width": 685.44,
+      "height": 21.25,
+      "text": "Editing main.c changes the source. Build again to change the executable.",
+      "originalText": "Editing main.c changes the source. Build again to change the executable.",
+      "fontSize": 17.0,
+      "fontFamily": 2,
+      "strokeColor": "#172033",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "autoResize": false,
+      "lineHeight": 1.25,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 214,
+      "version": 1,
+      "versionNonce": 214,
+      "isDeleted": false
+    },
+    {
+      "id": "arrow-0",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 180.0,
+      "width": 0.0,
+      "height": 35.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          35.0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 301,
+      "version": 1,
+      "versionNonce": 301,
+      "isDeleted": false
+    },
+    {
+      "id": "arrow-1",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 310.0,
+      "width": 0.0,
+      "height": 35.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          35.0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 302,
+      "version": 1,
+      "versionNonce": 302,
+      "isDeleted": false
+    },
+    {
+      "id": "arrow-2",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 440.0,
+      "width": 0.0,
+      "height": 35.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          35.0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 303,
+      "version": 1,
+      "versionNonce": 303,
+      "isDeleted": false
+    },
+    {
+      "id": "arrow-3",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 570.0,
+      "width": 0.0,
+      "height": 35.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          35.0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 304,
+      "version": 1,
+      "versionNonce": 304,
+      "isDeleted": false
+    },
+    {
+      "id": "arrow-4",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 700.0,
+      "width": 0.0,
+      "height": 35.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          35.0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "strokeColor": "#334155",
+      "backgroundColor": "transparent",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "boundElements": [],
+      "seed": 305,
+      "version": 1,
+      "versionNonce": 305,
+      "isDeleted": false
     }
   ],
   "appState": {
-    "viewBackgroundColor": "#fffdf8"
+    "viewBackgroundColor": "#fffdf8",
+    "gridSize": null
   },
   "files": {}
 }

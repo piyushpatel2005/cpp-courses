@@ -18,10 +18,12 @@ hints: ["Assignment reads `clamps_out` on the right before replacing it on the l
 ---
 # Update the checkout board
 
-Three clamps have been returned to the checkout desk. Start with the number borrowed, subtract the returns, and print the count that remains. Printing the answer as a fixed number would skip the update you're practicing.
+Nine clamps are borrowed, and three have just been returned. The starter already initializes `clamps_out` and prints it. Before you edit anything, Run shows `Clamps out: 9`.
 
 ## Your Task
 
-1. Initialize `int clamps_out` to 9, then use an assignment to subtract 3 from that variable. Print exactly `Clamps out: 6` with a newline using the updated variable.
+1. Before the supplied print call, assign a new value to `clamps_out` by subtracting 3 from its current value.
 
-If the board still says nine, move the assignment before the print call.
+Run again: the board should now say `Clamps out: 6`. Submit after checking that line. Use the existing variable on both sides of the assignment; do not redeclare it or change the original borrowed count.
+
+If nine still prints, check that the assignment comes before `printf`. The output check cannot tell an update from a hard-coded answer, so check that your right-hand expression reads `clamps_out`.
