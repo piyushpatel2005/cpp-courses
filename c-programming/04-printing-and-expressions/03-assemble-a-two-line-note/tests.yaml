@@ -1,3 +1,5 @@
 blocks:
   - index: 0
-    expected_output: "Lantern: \"ready\"\nShelf \\ pickup"
+    expected_output: |-
+      Radio: "ready"
+      Folder: C:\repairs

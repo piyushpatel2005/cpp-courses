@@ -3,6 +3,6 @@
 int main(void) {
     printf("Clock: ");
     printf("\"ready\"\n");
-    printf("Desk \\ pickup\n");
+    printf("Folder: C:\\pickup\n");
     return 0;
 }
