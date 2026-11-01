@@ -1,0 +1,481 @@
+[
+  {
+    "path": "04-loops/01-what-is-a-loop",
+    "title": "What Is a Loop?",
+    "summary": "Trace repeated work through a starting value, a condition, and a change.",
+    "body": "Imagine labeling three tables for a community lunch. You could write three separate output statements. That works, but the program would need another statement whenever the number of tables changed.\n\nA **loop** describes a piece of work once and repeats it. One trip through that work is called an **iteration**. The computer does not guess how many repetitions you intended: your program must provide a rule for continuing and a way to reach the end.\n\n## Three questions before writing code\n\nFor the table labels, the plan is:\n\n- **Where do we start?** Set the current table number to 1.\n- **When should we continue?** Continue while the table number is at most 3.\n- **What changes each time?** Display the current number, then increase it by 1.\n\nThe changing number is the loop's **state**. A condition examines that state before each repetition.\n\n| Number before the check | At most 3? | Work performed |\n| --- | --- | --- |\n| 1 | Yes | Display table 1; change number to 2 |\n| 2 | Yes | Display table 2; change number to 3 |\n| 3 | Yes | Display table 3; change number to 4 |\n| 4 | No | Leave the loop |\n\nNotice the final check. The number reaches 4, but table 4 is not displayed. A checked-before loop can also perform no work at all if its first condition is false.\n\n## Make the stopping point reachable\n\nIf the number never changed, the same true condition would be checked again and again. That is an **infinite loop**. Before running a loop, identify the statement that moves its state toward stopping.\n\nA loop is different from an `if`: an `if` chooses whether to run its body once, while a loop can return to its condition and run its body again. Next, you will translate this repeat-and-check plan into C++ syntax.",
+    "starter": null,
+    "changes": [],
+    "tasks": [],
+    "expected": [],
+    "hints": []
+  },
+  {
+    "path": "04-loops/02-repeat-with-while",
+    "title": "Repeat with While",
+    "summary": "Write a bounded while loop that labels numbered tables.",
+    "body": "A `while` loop is useful when the condition for continuing is the clearest part of your plan. It checks a condition, runs a block if that condition is true, then checks again. The block between braces is called the **body**.\n\nHere is a countdown for two remaining deliveries:\n\n```cpp\n#include <iostream>\n\nint main() {\n    int remaining = 2;\n    while (remaining > 0) {\n        std::cout << \"Delivery \" << remaining << '\\n';\n        remaining = remaining - 1;\n    }\n    std::cout << \"Finished\\n\";\n    return 0;\n}\n```\n\nThe parentheses hold a true-or-false condition, just as they do after `if`. Unlike `if`, `while` returns to that condition after reaching the closing brace. There is no semicolon between the condition and its opening brace.\n\nThe example displays `Delivery 2`, then `Delivery 1`, then `Finished`. When `remaining` becomes 0, the condition is false and execution continues after the loop. The update belongs inside the body so it happens on every iteration. An update after the loop would be too late to help it stop.\n\nYour starter has a table number but no repetition yet. Keep the initial number at 1. Write the loop beneath the comment, using `table <= 4` as the condition. Inside, display the current table and then increase `table` by 1. The last increase reaches 5; the next check stops before displaying it.",
+    "starter": "#include <iostream>\n\nint main() {\n    int table = 1;\n    // Add the bounded labeling loop here.\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    // Add the bounded labeling loop here.",
+        "    while (table <= 4) {\n        std::cout << \"Table \" << table << '\\n';\n        table = table + 1;\n    }"
+      ]
+    ],
+    "tasks": [
+      "Write a `while` loop that prints `Table 1` through `Table 4`, one per line, updating `table` after each printed label."
+    ],
+    "expected": [
+      "Table 1\nTable 2\nTable 3\nTable 4"
+    ],
+    "hints": []
+  },
+  {
+    "path": "04-loops/03-count-with-for",
+    "title": "Count with For",
+    "summary": "Keep a counted loop\u2019s start, condition, and update together.",
+    "body": "Numbered tickets need the same small action for each number. A `for` loop puts the three parts of a counting plan on one line: starting state, continuing condition, and update.\n\n```cpp\n#include <iostream>\n\nint main() {\n    for (int shelf = 2; shelf <= 4; shelf = shelf + 1) {\n        std::cout << \"Shelf \" << shelf << '\\n';\n    }\n    return 0;\n}\n```\n\nRead the header in pieces. `int shelf = 2` runs once, before the first check. `shelf <= 4` is checked before each body execution. `shelf = shelf + 1` runs after each body execution. The two semicolons separate those parts; the final part has no semicolon before `)`.\n\nThe order is therefore start \u2192 check \u2192 body \u2192 update \u2192 check again. The example prints shelf numbers 2, 3, and 4. The variable declared in the header belongs to the loop; do not try to use `shelf` after its closing brace.\n\nYou will often see `++shelf` as a shorter way to increase it by one. Both forms work here. Using the longer assignment while you learn makes the state change visible.\n\nA boundary deserves special attention: `number < 6` stops before 6, whereas `number <= 6` includes 6. Choose the comparison from the intended output rather than adjusting it by trial and error. Your ticket sequence begins at 3 and includes 6, so both endpoints should appear.",
+    "starter": "#include <iostream>\n\nint main() {\n    // Add the ticket-number loop here.\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    // Add the ticket-number loop here.",
+        "    for (int ticket = 3; ticket <= 6; ticket = ticket + 1) {\n        std::cout << \"Ticket \" << ticket << '\\n';\n    }"
+      ]
+    ],
+    "tasks": [
+      "Use a `for` loop to print `Ticket 3`, `Ticket 4`, `Ticket 5`, and `Ticket 6`, on separate lines."
+    ],
+    "expected": [
+      "Ticket 3\nTicket 4\nTicket 5\nTicket 6"
+    ],
+    "hints": []
+  },
+  {
+    "path": "04-loops/04-build-a-running-total",
+    "title": "Build a Running Total",
+    "summary": "Accumulate a result across several loop iterations.",
+    "body": "Some repeated work produces one final answer rather than a line each time. A **running total**, also called an accumulator, remembers how much has been collected so far.\n\nStart the total before the loop. Add the current contribution inside the loop. Display the finished total after the loop.\n\n```cpp\n#include <iostream>\n\nint main() {\n    int minutes = 0;\n    for (int session = 1; session <= 3; session = session + 1) {\n        minutes = minutes + 10;\n    }\n    std::cout << minutes << '\\n';\n    return 0;\n}\n```\n\nThe total moves from 0 to 10, then 20, then 30. The assignment reads the old value on the right before storing the new value on the left. `minutes += 10` is a shorter spelling of the same update, but the longer spelling is fine.\n\nDeclaring `minutes = 0` inside the loop would start a new total on every iteration. That would forget earlier contributions. Printing inside the body would show intermediate totals; printing after the closing brace shows only the final result.\n\nIn your program, volunteers prepare a growing number of packs: 1 on day 1, 2 on day 2, and so on through day 5. The day number is also that day's contribution. `totalPacks` and its output line are already supplied, so your only change is the accumulation loop. Keep its initial zero outside the loop.",
+    "starter": "#include <iostream>\n\nint main() {\n    int totalPacks = 0;\n    // Add each day's contribution here.\n    std::cout << \"Packs: \" << totalPacks << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    // Add each day's contribution here.",
+        "    for (int day = 1; day <= 5; day = day + 1) {\n        totalPacks = totalPacks + day;\n    }"
+      ]
+    ],
+    "tasks": [
+      "Use a `for` loop to add the day numbers 1 through 5 to `totalPacks`. The supplied output should become `Packs: 15`."
+    ],
+    "expected": [
+      "Packs: 15"
+    ],
+    "hints": []
+  },
+  {
+    "path": "04-loops/05-run-at-least-once",
+    "title": "Run at Least Once",
+    "summary": "Use do-while when the first action must happen before checking.",
+    "body": "A machine may need one inspection before the program can decide whether another inspection is needed. A `do-while` loop expresses that order: perform the body first, then test whether to repeat.\n\n```cpp\n#include <iostream>\n\nint main() {\n    int checks = 0;\n    do {\n        checks = checks + 1;\n    } while (checks < 2);\n    std::cout << \"Checks: \" << checks << '\\n';\n    return 0;\n}\n```\n\n`do` introduces the body. The condition comes after its closing brace, and this form requires a semicolon after `while (...)`. Here the first body execution changes `checks` to 1. The condition is true, so the body runs again. At 2, the condition is false and the loop ends.\n\nThe important difference is not the number of lines of syntax. It is **when the first check happens**. An ordinary `while` can run zero times. A `do-while` always runs its body at least once, even if the condition will be false immediately afterward.\n\nYour starter models a quick equipment inspection. The requested repeat count is 0, but the initial inspection must still happen. Add a `do-while` that increases `inspections` once per body execution and repeats while `inspections < requested`. The output statement is already present. With the supplied values, this should report one inspection, not zero.\n\nUse this structure only when that first action really is required. It is not a safer replacement for every `while`; both forms still need a state change that makes repetition stop.",
+    "starter": "#include <iostream>\n\nint main() {\n    int requested = 0;\n    int inspections = 0;\n    // Perform an inspection before checking whether to repeat.\n    std::cout << \"Inspections: \" << inspections << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    // Perform an inspection before checking whether to repeat.",
+        "    do {\n        inspections = inspections + 1;\n    } while (inspections < requested);"
+      ]
+    ],
+    "tasks": [
+      "Add a `do-while` loop that increases `inspections` by 1, then repeats while `inspections < requested`. The existing line should print `Inspections: 1`."
+    ],
+    "expected": [
+      "Inspections: 1"
+    ],
+    "hints": []
+  },
+  {
+    "path": "04-loops/06-stop-or-skip",
+    "title": "Stop or Skip",
+    "summary": "Distinguish leaving a loop from skipping one iteration.",
+    "body": "A loop's normal condition is not always the only reason to stop working. `break` leaves the nearest enclosing loop immediately. `continue` skips the rest of the current iteration but keeps the loop itself active.\n\nFor example, this inspection skips rack 2 and stops before rack 5:\n\n```cpp\n#include <iostream>\n\nint main() {\n    for (int rack = 1; rack <= 6; rack = rack + 1) {\n        if (rack == 5) {\n            break;\n        }\n        if (rack == 2) {\n            continue;\n        }\n        std::cout << rack << '\\n';\n    }\n    return 0;\n}\n```\n\nThe output is 1, 3, and 4 on separate lines. Rack 2 is skipped, but later racks can still be inspected. Reaching rack 5 ends the whole loop, so rack 6 is never reached.\n\nIn a `for` loop, `continue` goes to the update part and then the next condition check. In a `while` loop, it goes directly to the condition. Skipping a `while` loop's state update could therefore prevent progress; keep that risk in mind.\n\nYour editor has two independent counting loops, both safe to run unchanged. The first counts accepted entries until a stopping entry is reached. The second counts all numbered seats except one blocked seat. Insert each decision **before** its counter update. Doing so keeps an excluded item out of the count.",
+    "starter": "#include <iostream>\n\nint main() {\n    int accepted = 0;\n    for (int entry = 1; entry <= 7; entry = entry + 1) {\n        // Stop before counting entry 4.\n        accepted = accepted + 1;\n    }\n    std::cout << \"Accepted: \" << accepted << '\\n';\n\n    int available = 0;\n    for (int seat = 1; seat <= 5; seat = seat + 1) {\n        // Skip seat 3 before counting it.\n        available = available + 1;\n    }\n    std::cout << \"Available: \" << available << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "        // Stop before counting entry 4.",
+        "        if (entry == 4) {\n            break;\n        }"
+      ],
+      [
+        "        // Skip seat 3 before counting it.",
+        "        if (seat == 3) {\n            continue;\n        }"
+      ]
+    ],
+    "tasks": [
+      "In the first loop, use `break` when `entry == 4`, before updating `accepted`. The first line should be `Accepted: 3`.",
+      "In the second loop, use `continue` when `seat == 3`, before updating `available`. The second line should be `Available: 4`."
+    ],
+    "expected": [
+      "Accepted: 3",
+      "Available: 4"
+    ],
+    "hints": []
+  },
+  {
+    "path": "04-loops/07-rows-and-columns",
+    "title": "Rows and Columns",
+    "summary": "Follow an inner loop that restarts for each outer iteration.",
+    "body": "A seating label needs two numbers: a row and a seat within that row. A **nested loop** is a loop inside another loop. The outer loop selects a row; the inner loop visits every seat in that row.\n\n```cpp\n#include <iostream>\n\nint main() {\n    for (int row = 1; row <= 2; row = row + 1) {\n        for (int seat = 1; seat <= 3; seat = seat + 1) {\n            std::cout << row << ':' << seat << '\\n';\n        }\n    }\n    return 0;\n}\n```\n\nFor row 1, the inner loop runs with seats 1, 2, and 3. Only after that inner loop finishes does the outer loop change the row to 2. A new inner loop then starts with seat 1 again. The first labels are `1:1`, `1:2`, and `1:3`; the next row begins with `2:1`.\n\nThere are two pairs of loop braces. Indentation helps you see which body contains which statements, but the braces determine the actual grouping. The output statement is inside both loops, so it runs once for each row-and-seat combination.\n\nFor fixed positive bounds, the number of combinations is the number of rows multiplied by the seats per row. The example therefore prints six labels. Your program uses three rows and two seats per row instead. The outer row loop is supplied; add the inner loop where the comment sits. Its counter must start inside that outer body so every row begins with seat 1.",
+    "starter": "#include <iostream>\n\nint main() {\n    for (int row = 1; row <= 3; row = row + 1) {\n        // Add the two-seat loop for this row.\n    }\n    return 0;\n}\n",
+    "changes": [
+      [
+        "        // Add the two-seat loop for this row.",
+        "        for (int seat = 1; seat <= 2; seat = seat + 1) {\n            std::cout << \"Seat \" << row << '-' << seat << '\\n';\n        }"
+      ]
+    ],
+    "tasks": [
+      "Inside the supplied row loop, add a seat loop from 1 through 2 that prints `Seat row-seat`, using the current numbers. Print `Seat 1-1` through `Seat 3-2` in row order, one label per line."
+    ],
+    "expected": [
+      "Seat 1-1\nSeat 1-2\nSeat 2-1\nSeat 2-2\nSeat 3-1\nSeat 3-2"
+    ],
+    "hints": []
+  },
+  {
+    "path": "04-loops/08-plan-seating",
+    "title": "Plan Seating for a Workshop",
+    "summary": "Apply counting and accumulation to a small seating plan.",
+    "body": "A workshop has four rows. Row 1 holds 3 chairs, row 2 holds 4, row 3 holds 5, and row 4 holds 6. You will calculate the room capacity and separately count the rows reserved for an early-arrival group.\n\nThis is a small planning program, not a drawing of the room. There is no need to create every chair label. For a total, one contribution per row is enough. With `row` starting at 1, the expression `row + 2` gives that row's chair count.\n\nKeep the accumulator outside the loop so earlier contributions survive. Inside, add the current row's contribution rather than replacing the total with it. For comparison, a stand with three shelves holding 2, 4, and 6 boxes could add `shelf * 2` on each iteration. The same running-total pattern works even though the contribution formula differs.\n\nThe reserved-row calculation is independent: inspect row numbers 1 through 4 and count only those at most 2. Use a condition inside a loop to decide when to update `reservedRows`. Both output lines are supplied so you can focus on the calculations rather than formatting.\n\nCompleting one calculation does not require the other to be finished. Run after the first change to inspect its line, then continue with the second. When both checks pass, you have combined loop boundaries, persistent totals, and conditions in one useful plan.",
+    "starter": "#include <iostream>\n\nint main() {\n    int capacity = 0;\n    // Calculate capacity across four rows.\n    std::cout << \"Capacity: \" << capacity << '\\n';\n\n    int reservedRows = 0;\n    // Count rows 1 and 2 using a condition in a loop.\n    std::cout << \"Reserved rows: \" << reservedRows << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    // Calculate capacity across four rows.",
+        "    for (int row = 1; row <= 4; row = row + 1) {\n        capacity = capacity + row + 2;\n    }"
+      ],
+      [
+        "    // Count rows 1 and 2 using a condition in a loop.",
+        "    for (int row = 1; row <= 4; row = row + 1) {\n        if (row <= 2) {\n            reservedRows = reservedRows + 1;\n        }\n    }"
+      ]
+    ],
+    "tasks": [
+      "Use a loop over rows 1 through 4 to add `row + 2` to `capacity`. Expect `Capacity: 18`.",
+      "Use a separate loop over rows 1 through 4 and an `if` condition to count rows at most 2 in `reservedRows`. Expect `Reserved rows: 2`."
+    ],
+    "expected": [
+      "Capacity: 18",
+      "Reserved rows: 2"
+    ],
+    "hints": []
+  },
+  {
+    "path": "05-functions/01-return-a-result",
+    "title": "Return a Result",
+    "summary": "Define a named function and return an integer to its caller.",
+    "body": "A **function** is a named piece of work that a program can request. You have already used `main`: it is the function where this program begins. Now you will define another function and let `main` ask it for a result.\n\n```cpp\n#include <iostream>\n\nint daysInWeekend() {\n    return 2;\n}\n\nint main() {\n    int days = daysInWeekend();\n    std::cout << days << '\\n';\n    return 0;\n}\n```\n\nIn `int daysInWeekend()`, the first `int` says the function produces an integer. `daysInWeekend` is its name. The empty parentheses mean this function takes no input values. The braces contain the statements to perform when it is called.\n\n`daysInWeekend()` in `main` is a **call**. Execution enters that function. `return 2;` sends the integer back and immediately ends that call. The caller then stores the returned value in `days` and continues with its next statement.\n\nReturning and printing are different jobs. The helper returns a number; `std::cout` displays it. A returned number could instead be used in arithmetic or a condition. The helper does not run just because its definition appears above `main`\u2014the call requests the work.\n\nYour starter already defines and calls `standardCapacity`, but its return value is a safe placeholder. Replace that value inside the helper. Leave the call and the supplied output statement unchanged. For now, place helper definitions above `main` so the compiler knows their names before seeing calls to them.",
+    "starter": "#include <iostream>\n\nint standardCapacity() {\n    return 0;\n}\n\nint main() {\n    std::cout << \"Capacity: \" << standardCapacity() << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    return 0;\n}",
+        "    return 24;\n}"
+      ]
+    ],
+    "tasks": [
+      "Change `standardCapacity` to return the integer `24`. The existing call should print `Capacity: 24`."
+    ],
+    "expected": [
+      "Capacity: 24"
+    ],
+    "hints": []
+  },
+  {
+    "path": "05-functions/02-pass-arguments",
+    "title": "Pass Arguments",
+    "summary": "Use parameters to calculate different results with one function.",
+    "body": "A function becomes more useful when it can work with values chosen by its caller. A **parameter** names an input inside the function. An **argument** is the actual value supplied in a call.\n\n```cpp\n#include <iostream>\n\nint travelMinutes(int stops, int minutesPerStop) {\n    return stops * minutesPerStop;\n}\n\nint main() {\n    std::cout << travelMinutes(3, 8) << '\\n';\n    std::cout << travelMinutes(5, 8) << '\\n';\n    return 0;\n}\n```\n\n`stops` and `minutesPerStop` are parameters. Each needs its own type. The comma separates them. In the first call, 3 becomes the value of `stops` and 8 becomes the value of `minutesPerStop`. The function returns their product. The second call repeats the same rule with a different stop count.\n\nArguments match parameters by position, not by name. You can pass a literal such as `3`, a variable, or a calculated expression. These integer parameters receive copies of the supplied values. A later lesson will explore what that means for local changes.\n\nYour `totalCents` helper takes a quantity and a unit price measured in cents. Using integer cents keeps this small calculation exact without introducing decimal formatting. The supplied calls try two quantities, so write a rule using both parameters rather than one fixed answer.\n\nThe output probes belong in `main`. You only need to replace the helper's placeholder return expression. Both lines together demonstrate the same change, so they form one task rather than two unrelated printing tasks.",
+    "starter": "#include <iostream>\n\nint totalCents(int quantity, int unitCents) {\n    return 0;\n}\n\nint main() {\n    std::cout << \"Three: \" << totalCents(3, 125) << '\\n';\n    std::cout << \"Five: \" << totalCents(5, 125) << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    return 0;\n}",
+        "    return quantity * unitCents;\n}"
+      ]
+    ],
+    "tasks": [
+      "Make `totalCents` return `quantity * unitCents`. The supplied calls should print `Three: 375` and `Five: 625`."
+    ],
+    "expected": [
+      "Three: 375\nFive: 625"
+    ],
+    "hints": []
+  },
+  {
+    "path": "05-functions/03-perform-an-action",
+    "title": "Perform an Action",
+    "summary": "Write a void function whose job is to display a message.",
+    "body": "Not every function needs to produce a value. Some functions perform an action, such as displaying a heading. A return type of `void` means the function returns no value to its caller.\n\n```cpp\n#include <iostream>\n\nvoid printDivider() {\n    std::cout << \"---\\n\";\n}\n\nint main() {\n    printDivider();\n    std::cout << \"Schedule\\n\";\n    printDivider();\n    return 0;\n}\n```\n\nThe two calls display the same divider without duplicating its output statement in `main`. A `void` function may simply reach its closing brace. It can also use `return;` to end early, but it must not return an integer or another value.\n\nNotice that each call stands alone as a statement: `printDivider();`. Do not try to place this call after `std::cout <<` or assign it to an integer variable. There is no returned value to insert or store; the function itself performs the output action.\n\nAs with value-returning functions, a definition does nothing until called. A function can also accept parameters while returning `void`; its input and its return type answer different questions.\n\nYour starter calls `printWelcome` twice. Add one output statement inside that helper and let the existing calls repeat it. The blank body is valid C++, so the initial program runs silently. After your change, the Console should have two identical welcome lines. This keeps the reusable action in one place while leaving the decision about when to perform it with the caller.",
+    "starter": "#include <iostream>\n\nvoid printWelcome() {\n    // Display the welcome line here.\n}\n\nint main() {\n    printWelcome();\n    printWelcome();\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    // Display the welcome line here.",
+        "    std::cout << \"Welcome to the workshop\\n\";"
+      ]
+    ],
+    "tasks": [
+      "Add one statement to `printWelcome` that prints `Welcome to the workshop` followed by a newline. The two supplied calls should produce that line twice."
+    ],
+    "expected": [
+      "Welcome to the workshop\nWelcome to the workshop"
+    ],
+    "hints": []
+  },
+  {
+    "path": "05-functions/04-local-names",
+    "title": "Keep Names Local",
+    "summary": "Use a local variable and observe that a by-value parameter is a copy.",
+    "body": "A name is not automatically available everywhere in a program. Its **scope** is the region where code can use it. A variable declared inside a function belongs to that function's block; a parameter belongs to that function call.\n\n```cpp\n#include <iostream>\n\nint addBuffer(int minutes) {\n    int buffered = minutes + 5;\n    return buffered;\n}\n\nint main() {\n    int minutes = 20;\n    std::cout << addBuffer(minutes) << '\\n';\n    std::cout << minutes << '\\n';\n    return 0;\n}\n```\n\nThe output is 25 and then 20. The `minutes` parameter and the `minutes` variable in `main` are separate values, even though they share a name. The call copies the argument's value into its parameter. The local `buffered` variable exists only inside `addBuffer`; returning its value lets the caller receive the result without gaining access to that local name.\n\nChanges to an ordinary `int` parameter affect its copy, not the original argument. If a caller wants to keep a returned result, it must assign that result to a variable. Simply calling a function does not replace the caller's variable.\n\nYour starter's helper creates a local `adjusted` value and returns it. Change that local calculation to subtract 7 from the parameter. The supplied output shows both the returned result and the original argument. These two observations belong to one task: they show where the calculation happened and what stayed unchanged. There is no need for a global variable or a change to `main`.",
+    "starter": "#include <iostream>\n\nint afterReservation(int seats) {\n    int adjusted = seats;\n    return adjusted;\n}\n\nint main() {\n    int seats = 30;\n    std::cout << \"Remaining: \" << afterReservation(seats) << '\\n';\n    std::cout << \"Original: \" << seats << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    int adjusted = seats;",
+        "    int adjusted = seats - 7;"
+      ]
+    ],
+    "tasks": [
+      "Inside `afterReservation`, initialize the local `adjusted` value to `seats - 7`. Expect `Remaining: 23` followed by `Original: 30`."
+    ],
+    "expected": [
+      "Remaining: 23\nOriginal: 30"
+    ],
+    "hints": []
+  },
+  {
+    "path": "05-functions/05-declare-before-use",
+    "title": "Declare Before Use",
+    "summary": "Read a function declaration separately from its definition.",
+    "body": "So far, helper definitions have appeared above `main`. Another arrangement puts a short **declaration** above `main` and the full **definition** below it. The compiler needs to know a function's interface before a call, but it does not need the whole body there.\n\n```cpp\n#include <iostream>\n\nint doubleCount(int count);\n\nint main() {\n    std::cout << doubleCount(6) << '\\n';\n    return 0;\n}\n\nint doubleCount(int count) {\n    return count * 2;\n}\n```\n\nThe first `int doubleCount(int count);` announces the return type, name, and parameter type. It ends with a semicolon and has no body. This is sometimes called a function prototype. The later definition supplies the body that performs the work.\n\nBoth must agree on the function's return type and parameter types. The declaration tells the compiler how to check the call in `main`: one integer goes in, and an integer comes back. It is not a call, because it includes the return type and parameter declaration.\n\nYour starter already compiles: a declaration above `main` matches the safe placeholder definition below it. Keep that arrangement. Find the body below `main` and replace its return expression with the requested calculation. The two existing calls then exercise the same declared interface with different arguments.\n\nA declaration lets you organize the file without moving the program's entry point to the bottom. It does not replace a definition: a called function still needs its implementation. In this course, both remain in the same `main.cpp` file.",
+    "starter": "#include <iostream>\n\nint seatsForRows(int rows);\n\nint main() {\n    std::cout << \"Two rows: \" << seatsForRows(2) << '\\n';\n    std::cout << \"Four rows: \" << seatsForRows(4) << '\\n';\n    return 0;\n}\n\nint seatsForRows(int rows) {\n    return 0;\n}\n",
+    "changes": [
+      [
+        "int seatsForRows(int rows) {\n    return 0;",
+        "int seatsForRows(int rows) {\n    return rows * 6;"
+      ]
+    ],
+    "tasks": [
+      "Complete the `seatsForRows` definition below `main` so it returns `rows * 6`, keeping the matching declaration above `main`. Expect `Two rows: 12` and `Four rows: 24`."
+    ],
+    "expected": [
+      "Two rows: 12\nFour rows: 24"
+    ],
+    "hints": []
+  },
+  {
+    "path": "05-functions/06-default-arguments",
+    "title": "Supply a Default Argument",
+    "summary": "Give a trailing parameter a value to use when its argument is omitted.",
+    "body": "Many orders use the same packaging fee. A **default argument** lets a caller omit that commonly repeated value while still allowing an explicit replacement.\n\n```cpp\n#include <iostream>\n\nint packedCost(int itemCents, int packingCents = 40) {\n    return itemCents + packingCents;\n}\n\nint main() {\n    std::cout << packedCost(300) << '\\n';\n    std::cout << packedCost(300, 10) << '\\n';\n    return 0;\n}\n```\n\n`= 40` in the parameter list provides a default. The first call supplies only the item price, so the function receives 40 for `packingCents` and returns 340. The second call explicitly supplies 10, replacing the default for that call and producing 310.\n\nA default is not an instruction to overwrite every incoming argument. It is used only when an argument is missing. Defaults belong at the right-hand end of the parameter list: once a parameter has a default here, following parameters must also have defaults. A caller cannot leave a hole and then supply a later argument.\n\nWhen using a separate declaration, put the default in the declaration visible to callers and do not repeat it in the definition. Your program instead defines the function above `main`, so its one parameter list is the right place.\n\nThe editor already calculates an order total and includes both kinds of call. Change only the default fee from its placeholder zero. The explicitly supplied fee should continue to work unchanged; the output probes show that distinction.",
+    "starter": "#include <iostream>\n\nint orderCents(int itemsCents, int feeCents = 0) {\n    return itemsCents + feeCents;\n}\n\nint main() {\n    std::cout << \"Standard: \" << orderCents(500) << '\\n';\n    std::cout << \"Custom: \" << orderCents(500, 20) << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "int feeCents = 0",
+        "int feeCents = 75"
+      ]
+    ],
+    "tasks": [
+      "Give `feeCents` a default of `75`. Expect `Standard: 575` while the explicit-fee call still prints `Custom: 520`."
+    ],
+    "expected": [
+      "Standard: 575\nCustom: 520"
+    ],
+    "hints": []
+  },
+  {
+    "path": "05-functions/07-overload-a-function",
+    "title": "Overload a Function",
+    "summary": "Use the argument types to select between functions with the same name.",
+    "body": "Two related calculations can share a function name when their parameter lists differ. This is **function overloading**. The compiler selects a matching function from the arguments in the call.\n\n```cpp\n#include <iostream>\n\nint triple(int value) {\n    return value * 3;\n}\n\ndouble triple(double value) {\n    return value * 3;\n}\n\nint main() {\n    std::cout << triple(4) << '\\n';\n    std::cout << triple(1.5) << '\\n';\n    return 0;\n}\n```\n\n`4` is an `int`, so the integer version is an exact match. `1.5` is a `double`, so the decimal version is an exact match. The results are 12 and 4.5. Each definition has its own body and parameter.\n\nOverloads must differ in their parameter types, their number of parameters, or both. Changing only the return type is not enough: the call's arguments would not tell the compiler which version you intended. For now, use calls with clear exact type matches rather than relying on conversions between competing overloads.\n\nYour program has two overloads named `doubleAmount`. One handles a whole-number count; the other handles a decimal amount. Their safe placeholder bodies return zero. Complete them separately. The existing integer call uses `7`, and the existing decimal call uses `2.25`, so each probe selects one specific overload.\n\nThis is different from a default argument. A default fills an omitted argument for a function; overloading selects among distinct function definitions. Both can improve an interface, but simple, unambiguous calls are easiest to understand.",
+    "starter": "#include <iostream>\n\nint doubleAmount(int amount) {\n    return 0;\n}\n\ndouble doubleAmount(double amount) {\n    return 0.0;\n}\n\nint main() {\n    std::cout << \"Whole: \" << doubleAmount(7) << '\\n';\n    std::cout << \"Decimal: \" << doubleAmount(2.25) << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "int doubleAmount(int amount) {\n    return 0;",
+        "int doubleAmount(int amount) {\n    return amount * 2;"
+      ],
+      [
+        "double doubleAmount(double amount) {\n    return 0.0;",
+        "double doubleAmount(double amount) {\n    return amount * 2;"
+      ]
+    ],
+    "tasks": [
+      "Complete the `int` overload to return twice its parameter. Expect `Whole: 14`.",
+      "Complete the `double` overload to return twice its parameter. Expect `Decimal: 4.5`."
+    ],
+    "expected": [
+      "Whole: 14",
+      "Decimal: 4.5"
+    ],
+    "hints": []
+  },
+  {
+    "path": "05-functions/08-build-price-helpers",
+    "title": "Build Price Helpers",
+    "summary": "Separate subtotal arithmetic from a conditional delivery charge.",
+    "body": "A small order calculator is easier to read when each helper answers one question. One helper will calculate the items' subtotal. A second will decide the delivery charge from a supplied subtotal.\n\nAll amounts are integer cents. `itemsCents(quantity, unitCents)` should multiply its two parameters. `deliveryCents(subtotalCents)` should return 0 for a subtotal of at least 2000 cents and 150 otherwise. The boundary belongs to the free-delivery case, so use `>=`, not `>`.\n\nA function can contain an `if` just as `main` can. A matching branch may return immediately. For example, a helper deciding a small-group discount could return 50 when a group has at least 8 people and return 0 after the `if`. Once a `return` executes, that call is finished; execution does not continue to the next return statement.\n\nThe supplied calls keep the two tasks independent. The delivery helper receives literal subtotals rather than the unfinished result of `itemsCents`, so you can test its rule even if the first helper is still incomplete. In a larger caller, the subtotal result could be passed into the delivery helper.\n\nWork inside the two helper bodies, leaving the output probes in place. This section ends with a useful distinction: the helpers calculate and decide, while `main` chooses inputs and displays the results. That separation lets the same rules serve another caller without copying their implementations.",
+    "starter": "#include <iostream>\n\nint itemsCents(int quantity, int unitCents) {\n    return 0;\n}\n\nint deliveryCents(int subtotalCents) {\n    return -1;\n}\n\nint main() {\n    std::cout << \"Items: \" << itemsCents(4, 325) << '\\n';\n    std::cout << \"Delivery small: \" << deliveryCents(1300) << '\\n';\n    std::cout << \"Delivery boundary: \" << deliveryCents(2000) << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "int itemsCents(int quantity, int unitCents) {\n    return 0;",
+        "int itemsCents(int quantity, int unitCents) {\n    return quantity * unitCents;"
+      ],
+      [
+        "    return -1;",
+        "    if (subtotalCents >= 2000) {\n        return 0;\n    }\n    return 150;"
+      ]
+    ],
+    "tasks": [
+      "Make `itemsCents` return the quantity multiplied by the unit price. Expect `Items: 1300`.",
+      "Implement the delivery rule in `deliveryCents`: return 0 at or above 2000 cents, otherwise 150. Expect `Delivery small: 150` and `Delivery boundary: 0`."
+    ],
+    "expected": [
+      "Items: 1300",
+      "Delivery small: 150\nDelivery boundary: 0"
+    ],
+    "hints": []
+  },
+  {
+    "path": "06-strings/01-store-and-join-text",
+    "title": "Store and Join Text",
+    "summary": "Store text in std::string variables and join values with spaces.",
+    "body": "Until now, text has mostly appeared directly inside output statements. A `std::string` is a value that stores a sequence of characters, so you can name text, change it, pass it to functions, and build new text from it.\n\nInclude `<string>` to use this type. Double quotes mark a text literal, while single quotes mark one `char`.\n\n```cpp\n#include <iostream>\n#include <string>\n\nint main() {\n    std::string place = \"Riverside\";\n    std::string notice = place + \" market\";\n    std::cout << notice << '\\n';\n    return 0;\n}\n```\n\nThe `+` operator joins strings here instead of adding numbers. The space at the start of `\" market\"` is part of that literal. C++ does not insert spaces automatically, so omitting it would join the words directly.\n\nStart a joining expression with a `std::string` value, as the example does. Two bare quoted literals do not support this same `+` operation by themselves. You can join a string variable with another string or a literal, then join more pieces to that result.\n\nThe empty literal `\"\"` contains no characters. It is useful as a safe placeholder, unlike a string containing a space, which already has one character. Your starter has separate first and last names plus an empty display name. Replace that placeholder with a joined value, including exactly one space between the names. The existing output will display the result.\n\nThese lessons use plain English letters, digits, and punctuation. Later character-position operations will refer to these simple one-byte characters, not attempt to handle every writing system.",
+    "starter": "#include <iostream>\n#include <string>\n\nint main() {\n    std::string firstName = \"Mina\";\n    std::string lastName = \"Patel\";\n    std::string displayName = \"\";\n    std::cout << \"Member: \" << displayName << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    std::string displayName = \"\";",
+        "    std::string displayName = firstName + \" \" + lastName;"
+      ]
+    ],
+    "tasks": [
+      "Initialize `displayName` by joining `firstName`, one space, and `lastName`. Expect `Member: Mina Patel`."
+    ],
+    "expected": [
+      "Member: Mina Patel"
+    ],
+    "hints": []
+  },
+  {
+    "path": "06-strings/02-read-characters",
+    "title": "Read Characters Safely",
+    "summary": "Use zero-based positions and a string\u2019s size to visit characters.",
+    "body": "Each character in a string has a position called an **index**. Counting starts at 0. In `\"PARK\"`, index 0 holds `P`, index 1 holds `A`, index 2 holds `R`, and index 3 holds `K`.\n\nSquare brackets select one character: `word[0]` reads the first character. The dot in `word.size()` requests an operation belonging to that string; the parentheses call it. `size()` reports how many characters this plain-ASCII string contains.\n\n```cpp\n#include <iostream>\n#include <string>\n#include <cstddef>\n\nint main() {\n    std::string word = \"MAP\";\n    for (std::size_t index = 0; index < word.size(); index = index + 1) {\n        std::cout << word[index] << '\\n';\n    }\n    return 0;\n}\n```\n\n`std::size_t`, provided by `<cstddef>`, is an unsigned integer type used for sizes and positions. It cannot represent negative positions. Using it for the loop index matches the kind of value returned by `size()`.\n\nThe condition is strictly `<`, not `<=`: the last character's index is one less than the size. This loop also handles an empty string safely because its first check is false. Do not subtract 1 from an empty string's unsigned size or read a character without knowing that its position exists.\n\nYour fixture, `\"BOOK\"`, is known to be nonempty. First select its initial character. Then, independently, traverse the whole string with a bounded index loop. The newline after the loop is supplied; print each character inside the loop so the traversal spells the word on one line.",
+    "starter": "#include <iostream>\n#include <string>\n#include <cstddef>\n\nint main() {\n    std::string code = \"BOOK\";\n    char first = '?';\n    std::cout << \"First: \" << first << '\\n';\n    std::cout << \"Walk: \";\n    // Visit each valid index and print its character.\n    std::cout << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    char first = '?';",
+        "    char first = code[0];"
+      ],
+      [
+        "    // Visit each valid index and print its character.",
+        "    for (std::size_t index = 0; index < code.size(); index = index + 1) {\n        std::cout << code[index];\n    }"
+      ]
+    ],
+    "tasks": [
+      "Initialize `first` from index 0 of `code`. Expect `First: B`.",
+      "Use a `std::size_t` index loop from 0 while `index < code.size()` to print each character after the supplied `Walk: ` label. Expect `Walk: BOOK`."
+    ],
+    "expected": [
+      "First: B",
+      "Walk: BOOK"
+    ],
+    "hints": []
+  },
+  {
+    "path": "06-strings/03-find-and-slice",
+    "title": "Find and Slice Text",
+    "summary": "Check a search result before taking the text after a separator.",
+    "body": "A short record such as `\"room:west\"` contains two pieces separated by a colon. `find` locates text, and `substr` copies part of a string into a new string.\n\n```cpp\n#include <iostream>\n#include <string>\n#include <cstddef>\n\nint main() {\n    std::string record = \"room:west\";\n    std::size_t separator = record.find(':');\n    if (separator != std::string::npos) {\n        std::string side = record.substr(separator + 1);\n        std::cout << side << '\\n';\n    }\n    return 0;\n}\n```\n\n`find(':')` returns the index of the first colon. If no match exists, it returns `std::string::npos`, a special \u201cnot found\u201d value. Do not treat that value as an ordinary character position. Check it before using the position in arithmetic or a slice.\n\n`substr(start)` copies from `start` to the end. Here `separator + 1` starts just after the colon. A second argument can limit the number of characters: `record.substr(0, 4)` copies four characters starting at 0. It is a **count**, not an ending index. A start equal to the string's size gives empty text; keep starts within the valid range.\n\nYour starter searches `\"club:Garden\"`. First replace the not-found placeholder with a real search. Then implement the helper that extracts text after a known, valid separator. Its supplied test call uses position 4 directly, so you can complete that helper independently of the search task. The helper is for valid positions only; the checked example above shows how to guard a search before calling such code in a general program.",
+    "starter": "#include <iostream>\n#include <string>\n#include <cstddef>\n\nstd::string afterSeparator(std::string text, std::size_t position) {\n    return \"\";\n}\n\nint main() {\n    std::string record = \"club:Garden\";\n    std::size_t separator = std::string::npos;\n    if (separator != std::string::npos) {\n        std::cout << \"Separator: \" << separator << '\\n';\n    } else {\n        std::cout << \"Separator: missing\\n\";\n    }\n    std::cout << \"Name: \" << afterSeparator(record, 4) << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    std::size_t separator = std::string::npos;",
+        "    std::size_t separator = record.find(':');"
+      ],
+      [
+        "    return \"\";",
+        "    return text.substr(position + 1);"
+      ]
+    ],
+    "tasks": [
+      "Initialize `separator` using `record.find(':')`. Keep the supplied not-found check. Expect `Separator: 4`.",
+      "Make `afterSeparator` return the substring beginning one position after its valid `position` parameter. Expect `Name: Garden`."
+    ],
+    "expected": [
+      "Separator: 4",
+      "Name: Garden"
+    ],
+    "hints": []
+  },
+  {
+    "path": "06-strings/04-change-a-string",
+    "title": "Change a String",
+    "summary": "Replace a valid character and append a suffix to stored text.",
+    "body": "A `std::string` can change after it is created. You can replace one character using its index or add more text at the end.\n\n```cpp\n#include <iostream>\n#include <string>\n\nint main() {\n    std::string label = \"hall\";\n    label[0] = 'H';\n    label += \" B\";\n    std::cout << label << '\\n';\n    return 0;\n}\n```\n\nThe indexed assignment replaces the first character without changing the string's length. The right-hand side is `'H'`, a single `char`, not `\"H\"`, a string literal. This is safe because the supplied string has a character at index 0. For variable input, check that the index is less than `size()` before writing.\n\n`+=` appends text to the existing string. The old content remains, followed by the suffix, so the example produces `Hall B`. It is equivalent here to assigning `label = label + \" B\"`. The space belongs to the suffix; it is not added for you.\n\nString operations do not all have the same effect. `substr` creates a separate result, while indexed assignment and `+=` change the string they operate on. If you call `substr` without storing or displaying its result, the original string remains unchanged.\n\nYour program uses two independent strings. Correct the lowercase first letter of one, then append a status to the other. Output statements are supplied immediately after each editing area. Keep the changes in their marked places so the Console shows the finished values rather than an earlier version.",
+    "starter": "#include <iostream>\n#include <string>\n\nint main() {\n    std::string heading = \"garden club\";\n    // Capitalize the first character.\n    std::cout << \"Heading: \" << heading << '\\n';\n\n    std::string status = \"Booking\";\n    // Append the status suffix.\n    std::cout << \"Status: \" << status << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    // Capitalize the first character.",
+        "    heading[0] = 'G';"
+      ],
+      [
+        "    // Append the status suffix.",
+        "    status += \" confirmed\";"
+      ]
+    ],
+    "tasks": [
+      "Use indexed assignment to change `heading`'s first character to `'G'`. Expect `Heading: Garden club`.",
+      "Use `+=` to append `\" confirmed\"` to `status`. Expect `Status: Booking confirmed`."
+    ],
+    "expected": [
+      "Heading: Garden club",
+      "Status: Booking confirmed"
+    ],
+    "hints": []
+  },
+  {
+    "path": "06-strings/05-read-values-from-text",
+    "title": "Read Values from Text",
+    "summary": "Extract typed values from a prefilled in-memory input stream.",
+    "body": "Sometimes text contains values you want to calculate with. `std::istringstream` reads formatted values from a string already held in memory. Include `<sstream>` to use it. This program does not wait for keyboard input or read a file.\n\n```cpp\n#include <iostream>\n#include <sstream>\n#include <string>\n\nint main() {\n    std::istringstream source(\"Pens 6\");\n    std::string item = \"\";\n    int quantity = 0;\n    if (source >> item >> quantity) {\n        std::cout << item << \": \" << quantity << '\\n';\n    } else {\n        std::cout << \"Could not read the record\\n\";\n    }\n    return 0;\n}\n```\n\nThe declaration constructs `source` with the prefilled text. The extraction operator `>>` takes the next formatted value from that stream and stores it in the variable on its right. Extraction skips leading whitespace. Reading into a string this way takes one word; reading into an integer interprets numeric text as a number.\n\nThe chained expression reads in order. Used as an `if` condition, it succeeds when the requested extractions succeed. A missing or unsuitable value takes the `else` path instead. Initializing destination variables gives them safe starting values, but you should still check extraction before relying on a record.\n\nYour editor holds `\"Notebooks 8\"`, an empty item name, and a zero quantity. The success and failure branches are already supplied. Replace only the placeholder condition with the extraction chain. On success, the existing statement displays the word and the numeric quantity. This is not splitting an arbitrary sentence: the expected record format is exactly a one-word item followed by an integer.",
+    "starter": "#include <iostream>\n#include <sstream>\n#include <string>\n\nint main() {\n    std::istringstream record(\"Notebooks 8\");\n    std::string item = \"\";\n    int quantity = 0;\n    if (false) {\n        std::cout << \"Order: \" << item << ' ' << quantity << '\\n';\n    } else {\n        std::cout << \"Order not read\\n\";\n    }\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    if (false) {",
+        "    if (record >> item >> quantity) {"
+      ]
+    ],
+    "tasks": [
+      "Replace `false` with a stream extraction chain that reads `item` and then `quantity` from `record`. Expect `Order: Notebooks 8`."
+    ],
+    "expected": [
+      "Order: Notebooks 8"
+    ],
+    "hints": []
+  },
+  {
+    "path": "06-strings/06-write-a-text-report",
+    "title": "Write a Text Report",
+    "summary": "Read a full title line and build a reusable member label.",
+    "body": "A reading club needs a report with a full book title and a member label. This final text program combines safe in-memory input with a small string-returning helper.\n\nThe extraction operator `>>` reads a word into a string. For a title containing spaces, use `std::getline(stream, destination)`. It reads characters up to a newline, stores them in the destination string, and consumes the newline without adding it to the string. Like extraction, it can be used in an `if` condition to check whether reading succeeded.\n\n```cpp\n#include <iostream>\n#include <sstream>\n#include <string>\n\nint main() {\n    std::istringstream source(\"Evening Walks\\n\");\n    std::string title = \"\";\n    if (std::getline(source, title)) {\n        std::cout << \"Title: \" << title << '\\n';\n    }\n    return 0;\n}\n```\n\nThis fresh stream starts at the beginning of the title. When mixing `>>` and `getline` on the same stream, a newline left by formatted extraction needs separate handling. We avoid that complication here by giving `getline` its own prefilled stream.\n\nThe second part is a helper named `memberLabel`. A function can return `std::string` just as an earlier helper returned `int`. Its two string parameters hold copies of the supplied names. Join them with one space and return the new string; the existing caller handles output.\n\nThe two tasks are independent, so either can be completed without the other. Together they give the report a title that preserves spaces and a consistently formatted member name. You now have text values that can be stored, inspected, changed, read from memory, and returned by functions.",
+    "starter": "#include <iostream>\n#include <sstream>\n#include <string>\n\nstd::string memberLabel(std::string first, std::string last) {\n    return \"\";\n}\n\nint main() {\n    std::istringstream source(\"The Quiet Orchard\\n\");\n    std::string title = \"\";\n    if (false) {\n        std::cout << \"Book: \" << title << '\\n';\n    } else {\n        std::cout << \"Book not read\\n\";\n    }\n    std::cout << \"Member: \" << memberLabel(\"Lena\", \"Ortiz\") << '\\n';\n    return 0;\n}\n",
+    "changes": [
+      [
+        "    if (false) {",
+        "    if (std::getline(source, title)) {"
+      ],
+      [
+        "    return \"\";",
+        "    return first + \" \" + last;"
+      ]
+    ],
+    "tasks": [
+      "Replace `false` with `std::getline(source, title)` to read and check the full title. Expect `Book: The Quiet Orchard`.",
+      "Make `memberLabel` return its two parameters joined with one space. Expect `Member: Lena Ortiz`."
+    ],
+    "expected": [
+      "Book: The Quiet Orchard",
+      "Member: Lena Ortiz"
+    ],
+    "hints": []
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "path": "01-first-steps/04-read-a-program/lesson.md",
+    "before": "bbd0ad4c0af1d5d9e897f8e99da3ee117c742de445b964ec50dd2c928733018e",
+    "after": "db86dbf9067c204db9e6d0974fd97dd78f9d8bfb7cf00bdbe0fb4b5bda899021",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "03-decisions/04-choose-an-alternative/test.js",
+    "before": "7dc4af489f4e303e85e96eb42b2369d8282d5c1ee647709393696403a4656e2f",
+    "after": "76dd4a3791cf12616d3f4ced339dc18eb3392a9d8c0b834e3e9643ffdb99e8d3",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "03-decisions/05-choose-between-ranges/test.js",
+    "before": "da93c57f59f8edf574b7c666e2738e8e0a3fe63beefc6db5e0b1cd5959e61b65",
+    "after": "df1a02c06c9ff910b336d4c9425589af8ea5837dc1e28f1e18b84df0022a8c4a",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "04-loops/01-what-is-a-loop/lesson.md",
+    "before": "f5d1bab55e41b4f794bc2b5e3679980b75a86f4119637a9f2f47b282562f31d9",
+    "after": "a2251e3dede0a1b6038f951b548737226017acb429dcda01f9ef7d93c336deaa",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "07-collections/01-fixed-size-arrays/lesson.md",
+    "before": "aa0496e55425440f38d8e44500bb85a9ab46ecfdccbbf51842cab068780c09c1",
+    "after": "4a9324092dd268ef5547beb05bb9227cfc28623758b7106381bd06c0bac2844b",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "07-collections/02-grow-a-vector/lesson.md",
+    "before": "a787ea6b4508e5e6822195d6ce3b3e8ca28c534cb3734c09badf2cab35772e21",
+    "after": "372ea94a4e78f46f90cdf5000a6a2982fba8c5214af3a3c1b83b070b0057777a",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "07-collections/03-walk-through-values/lesson.md",
+    "before": "152e1f18305ee349695dc26342bc06c67ba3000c62ba2253110ea12b466070cd",
+    "after": "1501465a55f9cb6a3f17e12c512cf8247e13c19e7c97a184ea3592995225b40c",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "07-collections/04-change-and-remove-values/lesson.md",
+    "before": "00dc51e052a7c0abcb6192580fad2d58660f22424122cafea8be60b9eadafdab",
+    "after": "3b1271680e400002b6ef59707aa202ffdfcbea4c27a7da9922ff83f11888b2c4",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "07-collections/05-tables-of-values/lesson.md",
+    "before": "5626418e5432cf9b21fac0799d2dc264c6b4df350ce0423f4e1d1431accbb67b",
+    "after": "7f5444aa27b0ed95706c187f84cc876208b99dc6a0e2315991f32c9c70efe84e",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "07-collections/06-understand-raw-arrays/lesson.md",
+    "before": "30385b4e857e3ad78ad39ef6afc3d89a339336da7a58fba289770166c82e9942",
+    "after": "17f32fe3d18fc7126a9feaf814105073bdc2f80db765296db4a9a20a2da1be8a",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "07-collections/07-summarize-stock/lesson.md",
+    "before": "2383604ccf8e1b0eaace0331f618fb87f4a7877d8923a9734cefa801e65f0db9",
+    "after": "02327b8f25da03f931bfedaa46705b1a2ce82b8a78a3f0ebe60438105af13a21",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "08-references-and-pointers/01-another-name-for-a-value/lesson.md",
+    "before": "ac531b75e01050561c0ec5963d98d467bf21fd006534c94ad4b8c5b27d531042",
+    "after": "0473ca5426d46feba9e3d04475ce50307fc3df2c9906dc66f97600099355381a",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "08-references-and-pointers/02-pass-a-read-only-reference/lesson.md",
+    "before": "0e453b12dc3926b1f545af23a88882f7d9fe6ad79fbb54b9d77dac4f32400515",
+    "after": "274084ec6786ba81b56d50aacdb4669ef0bfa44bf44684756378e603cd41f912",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "08-references-and-pointers/03-change-through-a-reference/lesson.md",
+    "before": "454a36b21de7b0ec86328967076f458620ad82bbcf9d7def2794bb04640688a8",
+    "after": "341d33eda22b61f612253f3353aa29231f62e9662e67d40088d03c528b1350ba",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "08-references-and-pointers/04-point-to-an-object/lesson.md",
+    "before": "507d688b78ed04557bf544f178e311cc906df5d1e1a244bcf072cd0033f83b8c",
+    "after": "d38034a9369aa28a711901381bfe0b81d6c23e23caf5064c8fe04eeb230a6e66",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "08-references-and-pointers/05-check-for-null/lesson.md",
+    "before": "2c8f12e3f42c103004114e6d2f9623ef2475cec485ff8588fd2700643a7d3d12",
+    "after": "a5440ebd258557e6fd95bdadf0072170a4f18c2645924e1a7b9129209a46797c",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "08-references-and-pointers/06-const-and-pointers/lesson.md",
+    "before": "4b214619a82fd129efdc735843841db7b21a9aba0ebc43d327a1514eef4a67ff",
+    "after": "c39e109b3ca0def5daad106d38866301eb9b94287e1d17a9f51622bc8c48bc35",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+    "before": "8ed55a355b3eb0f13afa414c31eebe6ebab4079396210f0883a199653754686e",
+    "after": "32159076b969a455ff8704a69e37c23c78de9f58469469613f847f2d4f3a38b2",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "09-records/01-group-a-record/lesson.md",
+    "before": "1a3dcb285af7a63b73c5f4bf4ef4ba6e1b235047de2ef119b578f6da957e5382",
+    "after": "14e0b0c59a9d3313f03b74320f4ea9b3283685f52af5797caad98a26359d2786",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "09-records/02-pass-a-record/lesson.md",
+    "before": "8e4c6f1dd6296de67fc1c26e9f9a43c0bfd380b0efe8dac69e46f0eb2007ec3a",
+    "after": "3b975b7d97659cde8ebefcdbbe15e7d16aae5e4d8b1235ed0c71e0cdb812bb9b",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "09-records/03-name-a-state/lesson.md",
+    "before": "233779330535d28fc15e0b72c7fa7f8dd56ce28e7782380ce9d9733493a949f5",
+    "after": "b51aa55089f060e9f9b626e96cdad07f2e0198de7c35b449c9a06360a9268d4b",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "09-records/04-store-many-records/lesson.md",
+    "before": "1446ec2f3fc0a78ce039a6152553462664e3819e21895e47971976c3f484959d",
+    "after": "ae12973064049d5007a0723a1391079d3e4115c0cbbdf23604babe0a36be0882",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  },
+  {
+    "path": "09-records/05-build-a-stock-report/lesson.md",
+    "before": "4eda45137ca483efba30adfd3095eb18c8d2c2693168b15bb2d94196fc290994",
+    "after": "63af58e1371be76c5167b1173298e80328980d43b31cd2243b3bd96200f2bbb7",
+    "change": "Removed blank lines at EOF only; all preceding bytes identical."
+  }
+]

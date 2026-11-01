@@ -26,6 +26,6 @@ The donation count has to live somewhere while the program updates it. It helps 
 
 The **operating system** is the software that starts programs and manages shared resources. It arranges access to memory, files, and devices. A terminal is a text window where a program can display output; you do not need to know how the screen hardware works to print a message.
 
-When a program finishes, its working values are not automatically saved. If the workshop's total exists only in memory, running the program again does not recover that total. Saving to a file is a separate action, which we'll learn later.
+When a program finishes, its working values are not automatically saved. If the workshop's total exists only in memory, running the program again does not recover that total. Saving to a file is a separate action; printing the total alone does not save it for the next run.
 
 In the next lesson, we'll distinguish the C text you write from the executable file that the computer can run.

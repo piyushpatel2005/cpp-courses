@@ -1,0 +1,15 @@
+{
+  "lessons": 24,
+  "coding_lessons": 22,
+  "interactive_lessons": 1,
+  "informational_lessons": 1,
+  "quizzes": 3,
+  "questions": 12,
+  "task_checks": 35,
+  "native_coding_runs": 57,
+  "inline_and_quiz_runs": 32,
+  "starter_vectors_all_false": true,
+  "solution_vectors_all_true": true,
+  "every_cumulative_prefix_verified": true,
+  "scratch": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native"
+}

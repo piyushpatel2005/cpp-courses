@@ -3,9 +3,9 @@
 int main(void) {
     int desk = 3;
     switch (desk) {
-        /* Add the named cases before default. */
+        /* TODO (Task 1): Insert cases 1, 2, and 3 with messages and breaks here. */
         default:
-            /* Print the fallback message here. */
+            /* TODO (Task 1): Insert the fallback print before the supplied break. */
             break;
     }
     return 0;

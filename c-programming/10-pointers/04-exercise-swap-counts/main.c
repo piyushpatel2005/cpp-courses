@@ -3,7 +3,7 @@
 void swap_counts(int *left, int *right) {
     (void) left;
     (void) right;
-    /* Exchange the pointed-to integers here. */
+    /* TODO (Task 1): Insert the saved-value swap through both pointers here. */
 }
 
 int main(void) {

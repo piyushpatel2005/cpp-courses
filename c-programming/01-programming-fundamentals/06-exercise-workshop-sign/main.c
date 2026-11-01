@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main(void) {
-    /* Print the entrance sign here. */
+    /* TODO (Task 1): Insert the two sign-printing calls here. */
     return 0;
 }

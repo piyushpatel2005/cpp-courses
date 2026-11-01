@@ -1,0 +1,11 @@
+#include <iostream>
+int main() {
+    int smallBin = 3;
+    int largeBin = 12;
+    int* selected = &largeBin; // Task 1
+    std::cout << "Selected units: " << *selected << '\n';
+    int reserve = 4;
+    int* reservePointer = &reserve;
+    *reservePointer += 5;
+    std::cout << "Reserve: " << reserve << '\n';
+}

@@ -31,10 +31,11 @@ Edit `main.c`, use Run to inspect the output, then Submit to check your work.
 
 The starter prints a placeholder length of zero.
 
-## Your Tasks
+## Your Task
 
-1. Include `<string.h>` above `main` so the compiler can check a call to `strlen`.
-2. Replace `length = 0` with `length = strlen(label)`. The supplied `%zu` print should now show `Label length: 4`.
+1. Enable the length calculation: include `<string.h>` above `main`, then replace the zero initializer of `length` with `strlen(label)`. The supplied `%zu` print should now show `Label length: 4`.
+
+Add the header first, then change the initializer and Run. Submit checks the finished output as one result; it does not grade the header and calculation separately.
 
 Put the include above `main` so the compiler sees the `strlen` declaration before the call.
 

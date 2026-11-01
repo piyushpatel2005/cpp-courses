@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main(void) {
-    /* Record the pack's count, voltage, and grade. */
+    /* TODO (Task 1): Insert the three declarations and the battery-label print here. */
     return 0;
 }

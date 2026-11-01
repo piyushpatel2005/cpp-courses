@@ -4,11 +4,12 @@
 int main(void) {
     size_t stations = 3;
     (void)stations; /* Used in your allocation expression. */
-    int *visits = NULL; /* Replace NULL with calloc. */
+    /* TODO (Task 1): Replace NULL with calloc; keep the failure check. */
+    int *visits = NULL;
     if (visits == NULL) {
         return 1;
     }
-    /* Set the third counter here. */
+    /* TODO (Task 1): Insert the third-counter assignment here. */
     printf("Stations: %d, %d, %d\n", visits[0], visits[1], visits[2]);
     free(visits);
     return 0;

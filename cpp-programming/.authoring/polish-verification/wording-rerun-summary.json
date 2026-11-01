@@ -1,0 +1,23 @@
+{
+  "out": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/wording-rerun",
+  "selected": 3,
+  "recorded": 3,
+  "accepted": 3,
+  "failed": [],
+  "inventoryIssues": [],
+  "drift": [],
+  "parity": {
+    "available": true,
+    "issues": []
+  },
+  "partialSelection": true,
+  "runtimeOnly": [
+    "functions/return-a-result/example-0"
+  ],
+  "skipped": 2,
+  "scope": "Actual production cppRunner + full OUTPUT callback in real Chromium. Not application editor, navigation, rendered prose, or quiz UI acceptance.",
+  "fullOutputCoverage": false,
+  "acceptedAudit": true,
+  "completeCourseRuntimeAudit": false,
+  "completeCourseOutputAudit": false
+}

@@ -17,7 +17,10 @@ A carton of markers arrives after the donation count was recorded. `entry.boxes`
 
 ```c run
 #include <stdio.h>
-struct Donation { const char *item; int boxes; };
+struct Donation {
+    const char *item;
+    int boxes;
+};
 int main(void) {
     struct Donation entry = {"Markers", 2};
     entry.boxes += 1;

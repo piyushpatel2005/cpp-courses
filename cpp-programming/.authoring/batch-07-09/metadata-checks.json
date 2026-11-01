@@ -1,0 +1,116 @@
+[
+  {
+    "lesson": "07-collections/01-fixed-size-arrays",
+    "type": "coding",
+    "body_words": 333,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "07-collections/02-grow-a-vector",
+    "type": "coding",
+    "body_words": 312,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "07-collections/03-walk-through-values",
+    "type": "coding",
+    "body_words": 311,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "07-collections/04-change-and-remove-values",
+    "type": "coding",
+    "body_words": 292,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "07-collections/05-tables-of-values",
+    "type": "coding",
+    "body_words": 311,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "07-collections/06-understand-raw-arrays",
+    "type": "coding",
+    "body_words": 321,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "07-collections/07-summarize-stock",
+    "type": "coding",
+    "body_words": 312,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "08-references-and-pointers/01-another-name-for-a-value",
+    "type": "coding",
+    "body_words": 298,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "08-references-and-pointers/02-pass-a-read-only-reference",
+    "type": "coding",
+    "body_words": 322,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "08-references-and-pointers/03-change-through-a-reference",
+    "type": "coding",
+    "body_words": 289,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "08-references-and-pointers/04-point-to-an-object",
+    "type": "coding",
+    "body_words": 317,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "08-references-and-pointers/05-check-for-null",
+    "type": "coding",
+    "body_words": 300,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "08-references-and-pointers/06-const-and-pointers",
+    "type": "coding",
+    "body_words": 309,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "08-references-and-pointers/07-respect-object-lifetimes",
+    "type": "informational",
+    "body_words": 417,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "09-records/01-group-a-record",
+    "type": "coding",
+    "body_words": 316,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "09-records/02-pass-a-record",
+    "type": "coding",
+    "body_words": 309,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "09-records/03-name-a-state",
+    "type": "coding",
+    "body_words": 308,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "09-records/04-store-many-records",
+    "type": "coding",
+    "body_words": 303,
+    "metadata_valid": true
+  },
+  {
+    "lesson": "09-records/05-build-a-stock-report",
+    "type": "coding",
+    "body_words": 333,
+    "metadata_valid": true
+  }
+]

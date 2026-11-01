@@ -1,0 +1,283 @@
+[
+  {
+    "lesson": "03-decisions/03-choose-with-if",
+    "changes": [
+      [
+        "int chairs = 8;",
+        "int chairs = 10;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int chairs = 10;\n    std::string notice = \"Enough chairs\";\n    if (chairs < 10) {\n        notice = \"Bring more chairs\";\n    }\n    std::cout << notice << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Enough chairs\n",
+    "stdout": "Enough chairs\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/04-choose-an-alternative",
+    "changes": [
+      [
+        "int booked = 12;",
+        "int booked = 11;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int booked = 11;\n    int capacity = 12;\n    std::string status = \"Pending\";\n    if (booked < capacity) {\n        status = \"Places available\";\n    } else {\n        status = \"Fully booked\";\n    }\n    std::cout << status << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Places available\n",
+    "stdout": "Places available\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/04-choose-an-alternative",
+    "changes": [
+      [
+        "int booked = 12;",
+        "int booked = 13;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int booked = 13;\n    int capacity = 12;\n    std::string status = \"Pending\";\n    if (booked < capacity) {\n        status = \"Places available\";\n    } else {\n        status = \"Fully booked\";\n    }\n    std::cout << status << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Fully booked\n",
+    "stdout": "Fully booked\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "changes": [
+      [
+        "int age = 13;",
+        "int age = 0;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int age = 0;\n    std::string category = \"Pending\";\n    if (age < 13) {\n        category = \"Child\";\n    } else if (age < 18) {\n        category = \"Teen\";\n    } else {\n        category = \"Adult\";\n    }\n    std::cout << \"Category: \" << category << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Category: Child\n",
+    "stdout": "Category: Child\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "changes": [
+      [
+        "int age = 13;",
+        "int age = 12;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int age = 12;\n    std::string category = \"Pending\";\n    if (age < 13) {\n        category = \"Child\";\n    } else if (age < 18) {\n        category = \"Teen\";\n    } else {\n        category = \"Adult\";\n    }\n    std::cout << \"Category: \" << category << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Category: Child\n",
+    "stdout": "Category: Child\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "changes": [
+      [
+        "int age = 13;",
+        "int age = 13;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int age = 13;\n    std::string category = \"Pending\";\n    if (age < 13) {\n        category = \"Child\";\n    } else if (age < 18) {\n        category = \"Teen\";\n    } else {\n        category = \"Adult\";\n    }\n    std::cout << \"Category: \" << category << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Category: Teen\n",
+    "stdout": "Category: Teen\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "changes": [
+      [
+        "int age = 13;",
+        "int age = 17;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int age = 17;\n    std::string category = \"Pending\";\n    if (age < 13) {\n        category = \"Child\";\n    } else if (age < 18) {\n        category = \"Teen\";\n    } else {\n        category = \"Adult\";\n    }\n    std::cout << \"Category: \" << category << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Category: Teen\n",
+    "stdout": "Category: Teen\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "changes": [
+      [
+        "int age = 13;",
+        "int age = 18;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int age = 18;\n    std::string category = \"Pending\";\n    if (age < 13) {\n        category = \"Child\";\n    } else if (age < 18) {\n        category = \"Teen\";\n    } else {\n        category = \"Adult\";\n    }\n    std::cout << \"Category: \" << category << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Category: Adult\n",
+    "stdout": "Category: Adult\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "changes": [
+      [
+        "int age = 13;",
+        "int age = 30;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int age = 30;\n    std::string category = \"Pending\";\n    if (age < 13) {\n        category = \"Child\";\n    } else if (age < 18) {\n        category = \"Teen\";\n    } else {\n        category = \"Adult\";\n    }\n    std::cout << \"Category: \" << category << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Category: Adult\n",
+    "stdout": "Category: Adult\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/06-select-with-switch",
+    "changes": [
+      [
+        "int sessionCode = 2;",
+        "int sessionCode = 1;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int sessionCode = 1;\n    std::string session = \"Pending\";\n    switch (sessionCode) {\n        case 1:\n            session = \"Welcome desk\";\n            break;\n        case 2:\n            session = \"Craft table\";\n            break;\n        default:\n            session = \"Ask a volunteer\";\n            break;\n    }\n    std::cout << \"Session: \" << session << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Session: Welcome desk\n",
+    "stdout": "Session: Welcome desk\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/06-select-with-switch",
+    "changes": [
+      [
+        "int sessionCode = 2;",
+        "int sessionCode = 2;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int sessionCode = 2;\n    std::string session = \"Pending\";\n    switch (sessionCode) {\n        case 1:\n            session = \"Welcome desk\";\n            break;\n        case 2:\n            session = \"Craft table\";\n            break;\n        default:\n            session = \"Ask a volunteer\";\n            break;\n    }\n    std::cout << \"Session: \" << session << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Session: Craft table\n",
+    "stdout": "Session: Craft table\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/06-select-with-switch",
+    "changes": [
+      [
+        "int sessionCode = 2;",
+        "int sessionCode = 9;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int sessionCode = 9;\n    std::string session = \"Pending\";\n    switch (sessionCode) {\n        case 1:\n            session = \"Welcome desk\";\n            break;\n        case 2:\n            session = \"Craft table\";\n            break;\n        default:\n            session = \"Ask a volunteer\";\n            break;\n    }\n    std::cout << \"Session: \" << session << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Session: Ask a volunteer\n",
+    "stdout": "Session: Ask a volunteer\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/07-pick-a-short-result",
+    "changes": [
+      [
+        "bool hasBooking = false;",
+        "bool hasBooking = true;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    bool hasBooking = true;\n    std::string desk = hasBooking ? \"Check-in desk\" : \"Registration desk\";\n    std::cout << \"Go to: \" << desk << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Go to: Check-in desk\n",
+    "stdout": "Go to: Check-in desk\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/08-price-a-ticket",
+    "changes": [
+      [
+        "int age = 16;",
+        "int age = 17;"
+      ],
+      [
+        "bool member = true;",
+        "bool member = true;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int age = 17;\n    bool member = true;\n    int baseCents = 0;\n    if (age < 18) {\n        baseCents = 600;\n    } else {\n        baseCents = 1000;\n    }\n    int discountCents = member ? 100 : 0;\n    int finalCents = baseCents - discountCents;\n    std::cout << \"Base cents: \" << baseCents << \"\\n\";\n    std::cout << \"Discount cents: \" << discountCents << \"\\n\";\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Ticket: $\" << static_cast<double>(finalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Base cents: 600\nDiscount cents: 100\nTicket: $5.00\n",
+    "stdout": "Base cents: 600\nDiscount cents: 100\nTicket: $5.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/08-price-a-ticket",
+    "changes": [
+      [
+        "int age = 16;",
+        "int age = 17;"
+      ],
+      [
+        "bool member = true;",
+        "bool member = false;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int age = 17;\n    bool member = false;\n    int baseCents = 0;\n    if (age < 18) {\n        baseCents = 600;\n    } else {\n        baseCents = 1000;\n    }\n    int discountCents = member ? 100 : 0;\n    int finalCents = baseCents - discountCents;\n    std::cout << \"Base cents: \" << baseCents << \"\\n\";\n    std::cout << \"Discount cents: \" << discountCents << \"\\n\";\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Ticket: $\" << static_cast<double>(finalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Base cents: 600\nDiscount cents: 0\nTicket: $6.00\n",
+    "stdout": "Base cents: 600\nDiscount cents: 0\nTicket: $6.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/08-price-a-ticket",
+    "changes": [
+      [
+        "int age = 16;",
+        "int age = 18;"
+      ],
+      [
+        "bool member = true;",
+        "bool member = true;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int age = 18;\n    bool member = true;\n    int baseCents = 0;\n    if (age < 18) {\n        baseCents = 600;\n    } else {\n        baseCents = 1000;\n    }\n    int discountCents = member ? 100 : 0;\n    int finalCents = baseCents - discountCents;\n    std::cout << \"Base cents: \" << baseCents << \"\\n\";\n    std::cout << \"Discount cents: \" << discountCents << \"\\n\";\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Ticket: $\" << static_cast<double>(finalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Base cents: 1000\nDiscount cents: 100\nTicket: $9.00\n",
+    "stdout": "Base cents: 1000\nDiscount cents: 100\nTicket: $9.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/08-price-a-ticket",
+    "changes": [
+      [
+        "int age = 16;",
+        "int age = 18;"
+      ],
+      [
+        "bool member = true;",
+        "bool member = false;"
+      ]
+    ],
+    "code": "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int age = 18;\n    bool member = false;\n    int baseCents = 0;\n    if (age < 18) {\n        baseCents = 600;\n    } else {\n        baseCents = 1000;\n    }\n    int discountCents = member ? 100 : 0;\n    int finalCents = baseCents - discountCents;\n    std::cout << \"Base cents: \" << baseCents << \"\\n\";\n    std::cout << \"Discount cents: \" << discountCents << \"\\n\";\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Ticket: $\" << static_cast<double>(finalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+    "expected": "Base cents: 1000\nDiscount cents: 0\nTicket: $10.00\n",
+    "stdout": "Base cents: 1000\nDiscount cents: 0\nTicket: $10.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  },
+  {
+    "lesson": "03-decisions/quiz/q02.md",
+    "changes": [],
+    "code": "#include <iostream>\nint main() {\n bool registered = true;\n bool hasBadge = false;\n std::cout << std::boolalpha << (registered && hasBadge) << \"\\n\" << (!registered) << \"\\n\" << (registered || hasBadge) << \"\\n\";\n return 0;\n}\n",
+    "expected": "false\nfalse\ntrue\n",
+    "stdout": "false\nfalse\ntrue\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "passed": true
+  }
+]

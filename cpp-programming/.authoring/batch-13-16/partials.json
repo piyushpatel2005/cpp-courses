@@ -1,0 +1,142 @@
+[
+  {
+    "path": "13-reusable-code/01-organize-with-namespaces",
+    "partial": "#include <iostream>\nnamespace morning {\n    int places() { return 18; }\n}\nnamespace evening {\n    int places() { return 24; }\n}\nint main() {\n    int morningPlaces = morning::places();\n    int eveningPlaces = 0;\n    std::cout << \"Morning: \" << morningPlaces << '\\n';\n    std::cout << \"Evening: \" << eveningPlaces << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "13-reusable-code/02-name-a-type",
+    "partial": "#include <iostream>\n#include <string>\n#include <vector>\nusing ReadingList = std::vector<std::string>;\nReadingList makeList() {\n    return {\"River\", \"Garden\", \"Trail\"};\n}\nstd::string firstTitle(const ReadingList& titles) {\n    return \"unfinished\";\n}\nint main() {\n    ReadingList titles = makeList();\n    std::cout << \"Count: \" << titles.size() << '\\n';\n    ReadingList sample = {\"Harbor\", \"Orchard\"};\n    std::cout << \"First: \" << firstTitle(sample) << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "13-reusable-code/03-compute-with-constexpr",
+    "partial": "#include <array>\n#include <iostream>\nconstexpr int capacity(int shelves) {\n    return shelves * 4;\n}\nint main() {\n    constexpr int firstCapacity = capacity(3);\n    constexpr int secondShelves = 0;\n    std::array<int, firstCapacity> first = {};\n    std::array<int, secondShelves * 4> second = {};\n    std::cout << \"First capacity: \" << first.size() << '\\n';\n    std::cout << \"Second capacity: \" << second.size() << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "13-reusable-code/04-check-an-assumption",
+    "partial": "#include <cassert>\n#include <iostream>\nconstexpr int shelfCount = 4;\nstatic_assert(shelfCount > 0, \"Shelf count must be positive\");\nint freePlaces(int capacity, int used) {\n    assert(used >= 0 && used <= capacity);\n    return 0;\n}\nint main() {\n    std::cout << \"Configured shelves: \" << shelfCount << '\\n';\n    std::cout << \"Free places: \" << freePlaces(20, 7) << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "13-reusable-code/05-write-a-function-template",
+    "partial": "#include <iostream>\ntemplate <typename T>\nT larger(T a, T b) {\n    return a < b ? b : a;\n}\nint main() {\n    std::cout << \"Integer: \" << larger(3, 9) << '\\n';\n    std::cout << \"Decimal: \" << larger(1.5, 2.5) << '\\n';\n}\n",
+    "tasks": 1
+  },
+  {
+    "path": "13-reusable-code/06-write-a-class-template",
+    "partial": "#include <iostream>\n#include <string>\ntemplate <typename T>\nclass Holder {\n    T value;\npublic:\n    Holder(T initial) : value(initial) {}\n    T get() const { return value; }\n    void set(T replacement) { /* replace the stored value */ }\n    T inspect() const { return value; }\n};\nint main() {\n    Holder<int> count(8);\n    std::cout << \"Stored: \" << count.get() << '\\n';\n    Holder<std::string> title(\"Old\");\n    title.set(\"New\");\n    std::cout << \"Changed: \" << title.inspect() << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "13-reusable-code/07-overload-an-operator",
+    "partial": "#include <iostream>\nstruct PageCount {\n    int pages;\n};\nPageCount operator+(const PageCount& a, const PageCount& b) {\n    return PageCount{a.pages + b.pages};\n}\nint main() {\n    PageCount first{120};\n    PageCount second{80};\n    PageCount combined = first + second;\n    std::cout << \"Combined: \" << combined.pages << '\\n';\n    std::cout << \"Originals: \" << first.pages << ' ' << second.pages << '\\n';\n}\n",
+    "tasks": 1
+  },
+  {
+    "path": "13-reusable-code/09-follow-recursion",
+    "partial": "#include <iostream>\nint boxesFor(int links) {\n    if (links <= 0) return 0;\n    return 1 + boxesFor(links - 1);\n}\nint main() {\n    std::cout << \"Boxes: \" << boxesFor(4) << '\\n';\n    std::cout << \"Empty chain: \" << boxesFor(0) << '\\n';\n}\n",
+    "tasks": 1
+  },
+  {
+    "path": "13-reusable-code/08-pass-a-function",
+    "partial": "#include <iostream>\nint addThree(int value) { return value + 3; }\nint doubleValue(int value) { return value * 2; }\nusing Transform = int (*)(int);\nint apply(int value, Transform operation) {\n    if (operation == nullptr) return value;\n    return operation(value);\n}\nint main() {\n    std::cout << \"Applied: \" << apply(4, addThree) << '\\n';\n    Transform selected = addThree;\n    std::cout << \"Selected: \" << selected(6) << '\\n';\n    std::cout << \"No callback: \" << apply(4, nullptr) << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "14-inheritance/01-extend-a-class",
+    "partial": "#include <iostream>\n#include <string>\nclass Member {\n    std::string name;\npublic:\n    Member(std::string memberName) : name(memberName) {}\n    std::string getName() const { return name; }\n};\nclass Volunteer : public Member {\n    int shift;\npublic:\n    Volunteer(std::string memberName, int assignedShift)\n        : Member(memberName), shift(0) {}\n    int getShift() const { return shift; }\n};\nint main() {\n    Volunteer helper(\"Mina\", 2);\n    std::cout << \"Member: \" << helper.getName() << '\\n';\n    std::cout << \"Shift: \" << helper.getShift() << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "14-inheritance/02-override-a-virtual-function",
+    "partial": "#include <iostream>\n#include <string>\nclass Delivery {\npublic:\n    virtual std::string label() const { return \"Delivery\"; }\n    virtual ~Delivery() = default;\n};\nclass Pickup : public Delivery {\npublic:\n    std::string label() const override { return \"Collect at desk\"; }\n};\nclass Courier : public Delivery {\npublic:\n    std::string label() const override { return \"unfinished courier\"; }\n};\nint main() {\n    Pickup pickup;\n    Courier courier;\n    const Delivery& first = pickup;\n    const Delivery& second = courier;\n    std::cout << \"First: \" << first.label() << '\\n';\n    std::cout << \"Second: \" << second.label() << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "14-inheritance/03-use-an-abstract-base",
+    "partial": "#include <iostream>\nclass FeePolicy {\npublic:\n    virtual int cents(int days) const = 0;\n    virtual ~FeePolicy() = default;\n};\nclass DailyFee : public FeePolicy {\npublic:\n    int cents(int days) const override { return days * 25; }\n};\nclass FreeLoan : public FeePolicy {\npublic:\n    int cents(int days) const override { return 1; }\n};\nint main() {\n    DailyFee daily;\n    FreeLoan free;\n    const FeePolicy& paidView = daily;\n    const FeePolicy& freeView = free;\n    std::cout << \"Daily cents: \" << paidView.cents(3) << '\\n';\n    std::cout << \"Free cents: \" << freeView.cents(3) << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "14-inheritance/04-avoid-object-slicing",
+    "partial": "#include <iostream>\n#include <string>\nclass Card {\npublic:\n    virtual std::string kind() const { return \"basic\"; }\n    virtual ~Card() = default;\n};\nclass FamilyCard : public Card {\npublic:\n    std::string kind() const override { return \"family\"; }\n};\nstd::string inspect(const Card& card) {\n    return card.kind();\n}\nint main() {\n    FamilyCard card;\n    std::cout << \"Inspected: \" << inspect(card) << '\\n';\n    std::cout << \"Original: \" << card.kind() << '\\n';\n}\n",
+    "tasks": 1
+  },
+  {
+    "path": "14-inheritance/05-destroy-through-a-base",
+    "partial": "#include <iostream>\n#include <memory>\nclass Session {\npublic:\n    virtual ~Session() { std::cout << \"Base cleanup\\n\"; }\n};\nclass ReadingSession : public Session {\npublic:\n    ~ReadingSession() override { std::cout << \"Reading cleanup\\n\"; }\n};\nint main() {\n    std::cout << \"Begin\\n\";\n    {\n        std::unique_ptr<Session> session = std::make_unique<ReadingSession>();\n    }\n    std::cout << \"End\\n\";\n}\n",
+    "tasks": 1
+  },
+  {
+    "path": "14-inheritance/06-check-a-derived-type",
+    "partial": "#include <iostream>\nclass Publication {\npublic:\n    virtual ~Publication() = default;\n};\nclass Magazine : public Publication {\npublic:\n    int issue() const { return 7; }\n};\nint issueOrZero(const Publication* publication) {\n    const Magazine* magazine = dynamic_cast<const Magazine*>(publication);\n    if (magazine == nullptr) return 0;\n    return magazine->issue();\n}\nint main() {\n    Magazine magazine;\n    Publication ordinary;\n    std::cout << \"Magazine issue: \" << issueOrZero(&magazine) << '\\n';\n    std::cout << \"Ordinary issue: \" << issueOrZero(&ordinary) << '\\n';\n    std::cout << \"Missing issue: \" << issueOrZero(nullptr) << '\\n';\n}\n",
+    "tasks": 1
+  },
+  {
+    "path": "14-inheritance/07-choose-composition",
+    "partial": "#include <iostream>\nclass LoanCounter {\n    int count = 0;\npublic:\n    void record() { ++count; }\n    int total() const { return count; }\n};\nclass LibraryDesk {\n    LoanCounter loans;\npublic:\n    void lend() { loans.record(); }\n    int total() const { return -1; }\n    int inspect() const { return loans.total(); }\n};\nint main() {\n    LibraryDesk desk;\n    desk.lend();\n    desk.lend();\n    std::cout << \"Recorded: \" << desk.inspect() << '\\n';\n    LibraryDesk emptyDesk;\n    std::cout << \"Empty total: \" << emptyDesk.total() << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "15-reliable-programs/01-read-binary-flags",
+    "partial": "#include <iostream>\nconstexpr unsigned int borrow = 0b001u;\nconstexpr unsigned int edit = 0b010u;\nint main() {\n    unsigned int permissions = 0b101u;\n    bool canBorrow = (permissions & borrow) != 0;\n    bool canEdit = true;\n    std::cout << std::boolalpha;\n    std::cout << \"Borrow: \" << canBorrow << '\\n';\n    std::cout << \"Edit: \" << canEdit << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "15-reliable-programs/02-combine-bit-masks",
+    "partial": "#include <iostream>\nconstexpr unsigned int edit = 0b010u;\nint main() {\n    unsigned int granted = 0b001u;\n    granted |= edit;\n    unsigned int restricted = 0b111u;\n    // Clear the edit bit in restricted.\n    std::cout << \"Granted: \" << granted << '\\n';\n    std::cout << \"Restricted: \" << restricted << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "15-reliable-programs/03-respect-numeric-limits",
+    "partial": "#include <iostream>\n#include <limits>\nbool canAdd(int a, int b) {\n    if (a < 0 || b < 0) return false;\n    return a <= std::numeric_limits<int>::max() - b;\n}\nbool addChecked(int a, int b, int& result) {\n    if (!canAdd(a, b)) return false;\n    return false; // successful path\n}\nint main() {\n    std::cout << std::boolalpha;\n    std::cout << \"Small fits: \" << canAdd(12, 8) << '\\n';\n    std::cout << \"Too large fits: \" << canAdd(std::numeric_limits<int>::max(), 1) << '\\n';\n    int result = -1;\n    bool added = addChecked(12, 8, result);\n    std::cout << \"Added: \" << added << ' ' << result << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "15-reliable-programs/04-return-a-status",
+    "partial": "#include <iostream>\n#include <string>\nbool splitEvenly(int items, int people, int& each) {\n    if (items < 0 || people <= 0) return false;\n    if (items % people != 0) return false;\n    each = items / people;\n    return true;\n}\nstd::string statusText(bool success) {\n    return \"unfinished\";\n}\nint main() {\n    int each = -1;\n    bool success = splitEvenly(18, 3, each);\n    std::cout << std::boolalpha;\n    std::cout << \"Split: \" << success << ' ' << each << '\\n';\n    int preserved = 99;\n    bool rejected = splitEvenly(18, 0, preserved);\n    std::cout << \"Rejected: \" << rejected << ' ' << preserved << '\\n';\n    std::cout << \"Status: \" << statusText(false) << ' ' << statusText(true) << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "15-reliable-programs/05-repeat-a-random-sequence",
+    "partial": "#include <iostream>\n#include <random>\nint main() {\n    std::mt19937 first(41);\n    std::mt19937 second(41);\n    std::uniform_int_distribution<int> left(1, 1000000);\n    std::uniform_int_distribution<int> right(1, 1000000);\n    bool same = first == second;\n    for (int i = 0; i < 6; ++i) {\n        int a = left(first);\n        int b = right(second);\n        if (a != b) same = false;\n    }\n    std::mt19937 sampleEngine(19);\n    std::uniform_int_distribution<int> sample(0, 0);\n    int value = sample(sampleEngine);\n    bool inRange = value >= 3 && value <= 8;\n    std::cout << std::boolalpha;\n    std::cout << \"Repeatable: \" << same << '\\n';\n    std::cout << \"In range: \" << inRange << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "15-reliable-programs/06-use-math-functions",
+    "partial": "#include <cmath>\n#include <iostream>\nint main() {\n    double area = 81.0;\n    double change = -4.5;\n    double estimate = 6.6;\n    double side = std::sqrt(area);\n    double magnitude = 0.0;\n    double rounded = 0.0;\n    std::cout << \"Side: \" << side << '\\n';\n    std::cout << \"Magnitude: \" << magnitude << '\\n';\n    std::cout << \"Rounded: \" << rounded << '\\n';\n}\n",
+    "tasks": 3
+  },
+  {
+    "path": "15-reliable-programs/07-diagnose-a-wrong-result",
+    "partial": "#include <iostream>\n#include <vector>\nint positiveTotal(const std::vector<int>& values) {\n    int total = 0;\n    for (int value : values) {\n        if (value > 0) total += value;\n    }\n    return total;\n}\nint main() {\n    std::cout << \"Mixed: \" << positiveTotal({8, -3, 0, 5}) << '\\n';\n    std::cout << \"No positives: \" << positiveTotal({-4, 0}) << '\\n';\n    std::cout << \"Empty: \" << positiveTotal({}) << '\\n';\n}\n",
+    "tasks": 1
+  },
+  {
+    "path": "16-reading-club-project/01-create-the-catalog",
+    "partial": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {0, \"unfinished second\", 0, false},\n        {0, \"unfinished third\", 0, false}\n    };\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n}\n",
+    "tasks": 3
+  },
+  {
+    "path": "16-reading-club-project/02-find-a-book",
+    "partial": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {102, \"City Gardens\", 240, true},\n        {103, \"Night Sky\", 120, false}\n    };\n}\nBook* findBook(std::vector<Book>& books, int id) {\n    for (Book& book : books) {\n        if (book.id == id) return &book;\n    }\n    return nullptr;\n}\nstd::string labelFor(const Book* book) {\n    return \"unfinished label\";\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n    Book* found = findBook(catalog, 102);\n    std::cout << \"Found id: \" << (found == nullptr ? -1 : found->id) << '\\n';\n    std::cout << \"Missing id: \" << (findBook(catalog, 999) == nullptr) << '\\n';\n    std::cout << \"Label: \" << labelFor(&catalog[0]) << '\\n';\n    std::cout << \"Missing label: \" << labelFor(nullptr) << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "16-reading-club-project/03-lend-and-return",
+    "partial": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {102, \"City Gardens\", 240, true},\n        {103, \"Night Sky\", 120, false}\n    };\n}\nBook* findBook(std::vector<Book>& books, int id) {\n    for (Book& book : books) {\n        if (book.id == id) return &book;\n    }\n    return nullptr;\n}\nstd::string labelFor(const Book* book) {\n    if (book == nullptr) return \"missing\";\n    return book->title;\n}\nbool lendBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || book->onLoan) return false;\n    book->onLoan = true;\n    return true;\n}\nbool returnBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || !book->onLoan) return false;\n    return false; // successful return\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n    Book* found = findBook(catalog, 102);\n    std::cout << \"Found id: \" << (found == nullptr ? -1 : found->id) << '\\n';\n    std::cout << \"Missing id: \" << (findBook(catalog, 999) == nullptr) << '\\n';\n    std::cout << \"Label: \" << labelFor(&catalog[0]) << '\\n';\n    std::cout << \"Missing label: \" << labelFor(nullptr) << '\\n';\n    std::vector<Book> lendingTrial = catalog;\n    bool lent = lendBook(lendingTrial, 101);\n    bool lentAgain = lendBook(lendingTrial, 101);\n    bool lentMissing = lendBook(lendingTrial, 999);\n    std::cout << \"Lending: \" << lent << ' ' << lentAgain << ' ' << lentMissing\n              << \" | on loan: \" << lendingTrial[0].onLoan << '\\n';\n    std::vector<Book> returnTrial = catalog;\n    bool returned = returnBook(returnTrial, 102);\n    bool returnedAgain = returnBook(returnTrial, 102);\n    bool returnedMissing = returnBook(returnTrial, 999);\n    std::cout << \"Returning: \" << returned << ' ' << returnedAgain << ' ' << returnedMissing\n              << \" | on loan: \" << returnTrial[1].onLoan << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "16-reading-club-project/04-summarize-the-shelves",
+    "partial": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {102, \"City Gardens\", 240, true},\n        {103, \"Night Sky\", 120, false}\n    };\n}\nBook* findBook(std::vector<Book>& books, int id) {\n    for (Book& book : books) {\n        if (book.id == id) return &book;\n    }\n    return nullptr;\n}\nstd::string labelFor(const Book* book) {\n    if (book == nullptr) return \"missing\";\n    return book->title;\n}\nbool lendBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || book->onLoan) return false;\n    book->onLoan = true;\n    return true;\n}\nbool returnBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || !book->onLoan) return false;\n    book->onLoan = false;\n    return true;\n}\nint availableCount(const std::vector<Book>& books) {\n    int count = 0;\n    for (const Book& book : books) {\n        if (!book.onLoan) ++count;\n    }\n    return count;\n}\nint pageTotal(const std::vector<Book>& books) {\n    int total = 0;\n    // Add page counts.\n    return total;\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n    Book* found = findBook(catalog, 102);\n    std::cout << \"Found id: \" << (found == nullptr ? -1 : found->id) << '\\n';\n    std::cout << \"Missing id: \" << (findBook(catalog, 999) == nullptr) << '\\n';\n    std::cout << \"Label: \" << labelFor(&catalog[0]) << '\\n';\n    std::cout << \"Missing label: \" << labelFor(nullptr) << '\\n';\n    std::vector<Book> lendingTrial = catalog;\n    bool lent = lendBook(lendingTrial, 101);\n    bool lentAgain = lendBook(lendingTrial, 101);\n    bool lentMissing = lendBook(lendingTrial, 999);\n    std::cout << \"Lending: \" << lent << ' ' << lentAgain << ' ' << lentMissing\n              << \" | on loan: \" << lendingTrial[0].onLoan << '\\n';\n    std::vector<Book> returnTrial = catalog;\n    bool returned = returnBook(returnTrial, 102);\n    bool returnedAgain = returnBook(returnTrial, 102);\n    bool returnedMissing = returnBook(returnTrial, 999);\n    std::cout << \"Returning: \" << returned << ' ' << returnedAgain << ' ' << returnedMissing\n              << \" | on loan: \" << returnTrial[1].onLoan << '\\n';\n    std::cout << \"Available: \" << availableCount(catalog) << '\\n';\n    std::cout << \"Empty available: \" << availableCount({}) << '\\n';\n    std::cout << \"Pages: \" << pageTotal(catalog) << '\\n';\n    std::cout << \"Empty pages: \" << pageTotal({}) << '\\n';\n}\n",
+    "tasks": 2
+  },
+  {
+    "path": "16-reading-club-project/05-print-the-library-report",
+    "partial": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {102, \"City Gardens\", 240, true},\n        {103, \"Night Sky\", 120, false}\n    };\n}\nBook* findBook(std::vector<Book>& books, int id) {\n    for (Book& book : books) {\n        if (book.id == id) return &book;\n    }\n    return nullptr;\n}\nstd::string labelFor(const Book* book) {\n    if (book == nullptr) return \"missing\";\n    return book->title;\n}\nbool lendBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || book->onLoan) return false;\n    book->onLoan = true;\n    return true;\n}\nbool returnBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || !book->onLoan) return false;\n    book->onLoan = false;\n    return true;\n}\nint availableCount(const std::vector<Book>& books) {\n    int count = 0;\n    for (const Book& book : books) {\n        if (!book.onLoan) ++count;\n    }\n    return count;\n}\nint pageTotal(const std::vector<Book>& books) {\n    int total = 0;\n    for (const Book& book : books) {\n        total += book.pages;\n    }\n    return total;\n}\nstd::string loanText(bool onLoan) {\n    return onLoan ? \"on loan\" : \"available\";\n}\nstd::string bookLine(const Book& book) {\n    std::ostringstream text;\n    // Build one book row.\n    return text.str();\n}\nstd::string summaryLine(const std::vector<Book>& books) {\n    std::ostringstream text;\n    // Build the summary.\n    return text.str();\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n    Book* found = findBook(catalog, 102);\n    std::cout << \"Found id: \" << (found == nullptr ? -1 : found->id) << '\\n';\n    std::cout << \"Missing id: \" << (findBook(catalog, 999) == nullptr) << '\\n';\n    std::cout << \"Label: \" << labelFor(&catalog[0]) << '\\n';\n    std::cout << \"Missing label: \" << labelFor(nullptr) << '\\n';\n    std::vector<Book> lendingTrial = catalog;\n    bool lent = lendBook(lendingTrial, 101);\n    bool lentAgain = lendBook(lendingTrial, 101);\n    bool lentMissing = lendBook(lendingTrial, 999);\n    std::cout << \"Lending: \" << lent << ' ' << lentAgain << ' ' << lentMissing\n              << \" | on loan: \" << lendingTrial[0].onLoan << '\\n';\n    std::vector<Book> returnTrial = catalog;\n    bool returned = returnBook(returnTrial, 102);\n    bool returnedAgain = returnBook(returnTrial, 102);\n    bool returnedMissing = returnBook(returnTrial, 999);\n    std::cout << \"Returning: \" << returned << ' ' << returnedAgain << ' ' << returnedMissing\n              << \" | on loan: \" << returnTrial[1].onLoan << '\\n';\n    std::cout << \"Available: \" << availableCount(catalog) << '\\n';\n    std::cout << \"Empty available: \" << availableCount({}) << '\\n';\n    std::cout << \"Pages: \" << pageTotal(catalog) << '\\n';\n    std::cout << \"Empty pages: \" << pageTotal({}) << '\\n';\n    std::cout << \"Statuses: \" << loanText(false) << ' ' << loanText(true) << '\\n';\n    std::cout << \"Row: \" << bookLine(catalog[0]) << '\\n';\n    std::cout << \"Overview: \" << summaryLine(catalog) << '\\n';\n    std::cout << \"Reading club library\\n\";\n    for (const Book& book : catalog) {\n        std::cout << bookLine(book) << '\\n';\n    }\n    std::cout << summaryLine(catalog) << '\\n';\n}\n",
+    "tasks": 3
+  }
+]

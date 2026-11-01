@@ -1,0 +1,22 @@
+[
+  {
+    "from": "create-the-catalog",
+    "to": "find-a-book",
+    "all_completed_definitions_and_main_prefix_retained": true
+  },
+  {
+    "from": "find-a-book",
+    "to": "lend-and-return",
+    "all_completed_definitions_and_main_prefix_retained": true
+  },
+  {
+    "from": "lend-and-return",
+    "to": "summarize-the-shelves",
+    "all_completed_definitions_and_main_prefix_retained": true
+  },
+  {
+    "from": "summarize-the-shelves",
+    "to": "print-the-library-report",
+    "all_completed_definitions_and_main_prefix_retained": true
+  }
+]

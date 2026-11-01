@@ -1,0 +1,248 @@
+[
+  {
+    "lesson": "01-first-steps/02-change-a-message",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    std::cout << \"Room closed\" << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    std::cout << \"Community room open\" << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Community room open"
+    ]
+  },
+  {
+    "lesson": "01-first-steps/03-write-two-lines",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    // Add the heading here.\n    // Add the location here.\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    std::cout << \"Book swap\" << \"\\n\";\n    // Add the location here.\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    std::cout << \"Book swap\" << \"\\n\";\n    std::cout << \"Room 4\" << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Book swap",
+      "Room 4"
+    ]
+  },
+  {
+    "lesson": "01-first-steps/05-comments-and-spacing",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    // Display the instruction below at the entrance.\n    // std::cout << \"Collect name tags\" << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    // Display the instruction below at the entrance.\n    std::cout << \"Collect name tags\" << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Collect name tags"
+    ]
+  },
+  {
+    "lesson": "01-first-steps/06-name-a-value",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    int chairs = 0;\n    std::cout << \"Chairs: \" << chairs << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int chairs = 18;\n    std::cout << \"Chairs: \" << chairs << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Chairs: 18"
+    ]
+  },
+  {
+    "lesson": "01-first-steps/07-update-a-value",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    int chairs = 12;\n    // Record the updated count here.\n    std::cout << \"Available chairs: \" << chairs << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int chairs = 12;\n    chairs = 20;\n    std::cout << \"Available chairs: \" << chairs << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Available chairs: 20"
+    ]
+  },
+  {
+    "lesson": "01-first-steps/08-announcement-card",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    int places = 0;\n    // Add the heading here.\n    std::cout << \"Places: \" << places << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int places = 0;\n    std::cout << \"Community workshop\" << \"\\n\";\n    std::cout << \"Places: \" << places << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int places = 24;\n    std::cout << \"Community workshop\" << \"\\n\";\n    std::cout << \"Places: \" << places << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Community workshop",
+      "Places: 24"
+    ]
+  },
+  {
+    "lesson": "02-values-and-calculations/01-choose-a-type",
+    "prefixes": [
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int guests = 0;\n    double hours = 0.0;\n    std::string room = \"Pending\";\n    std::cout << \"Guests: \" << guests << \"\\n\";\n    std::cout << \"Hours: \" << hours << \"\\n\";\n    std::cout << \"Room: \" << room << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int guests = 14;\n    double hours = 0.0;\n    std::string room = \"Pending\";\n    std::cout << \"Guests: \" << guests << \"\\n\";\n    std::cout << \"Hours: \" << hours << \"\\n\";\n    std::cout << \"Room: \" << room << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int guests = 14;\n    double hours = 2.5;\n    std::string room = \"Pending\";\n    std::cout << \"Guests: \" << guests << \"\\n\";\n    std::cout << \"Hours: \" << hours << \"\\n\";\n    std::cout << \"Room: \" << room << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int guests = 14;\n    double hours = 2.5;\n    std::string room = \"Oak Hall\";\n    std::cout << \"Guests: \" << guests << \"\\n\";\n    std::cout << \"Hours: \" << hours << \"\\n\";\n    std::cout << \"Room: \" << room << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Guests: 14",
+      "Hours: 2.5",
+      "Room: Oak Hall"
+    ]
+  },
+  {
+    "lesson": "02-values-and-calculations/02-characters-and-booleans",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    char zone = '?';\n    bool open = false;\n    std::cout << \"Zone: \" << zone << \"\\n\";\n    std::cout << std::boolalpha;\n    std::cout << \"Open: \" << open << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    char zone = 'A';\n    bool open = false;\n    std::cout << \"Zone: \" << zone << \"\\n\";\n    std::cout << std::boolalpha;\n    std::cout << \"Open: \" << open << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    char zone = 'A';\n    bool open = true;\n    std::cout << \"Zone: \" << zone << \"\\n\";\n    std::cout << std::boolalpha;\n    std::cout << \"Open: \" << open << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Zone: A",
+      "Open: true"
+    ]
+  },
+  {
+    "lesson": "02-values-and-calculations/03-keep-a-constant",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    const int capacity = 0;\n    std::cout << \"Capacity: \" << capacity << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    const int capacity = 30;\n    std::cout << \"Capacity: \" << capacity << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Capacity: 30"
+    ]
+  },
+  {
+    "lesson": "02-values-and-calculations/04-arithmetic-and-precedence",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    int packs = 3;\n    int cupsPerPack = 6;\n    int spareCups = 4;\n    int tables = 2;\n    int mainChairs = 5;\n    int extraChairs = 2;\n    int cups = 0;\n    int chairs = 0;\n    std::cout << \"Cups: \" << cups << \"\\n\";\n    std::cout << \"Chairs: \" << chairs << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int packs = 3;\n    int cupsPerPack = 6;\n    int spareCups = 4;\n    int tables = 2;\n    int mainChairs = 5;\n    int extraChairs = 2;\n    int cups = packs * cupsPerPack + spareCups;\n    int chairs = 0;\n    std::cout << \"Cups: \" << cups << \"\\n\";\n    std::cout << \"Chairs: \" << chairs << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int packs = 3;\n    int cupsPerPack = 6;\n    int spareCups = 4;\n    int tables = 2;\n    int mainChairs = 5;\n    int extraChairs = 2;\n    int cups = packs * cupsPerPack + spareCups;\n    int chairs = tables * (mainChairs + extraChairs);\n    std::cout << \"Cups: \" << cups << \"\\n\";\n    std::cout << \"Chairs: \" << chairs << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Cups: 22",
+      "Chairs: 14"
+    ]
+  },
+  {
+    "lesson": "02-values-and-calculations/05-division-and-remainders",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    int tags = 29;\n    int perBundle = 6;\n    int bundles = 0;\n    int loose = 0;\n    std::cout << \"Bundles: \" << bundles << \"\\n\";\n    std::cout << \"Loose tags: \" << loose << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int tags = 29;\n    int perBundle = 6;\n    int bundles = tags / perBundle;\n    int loose = 0;\n    std::cout << \"Bundles: \" << bundles << \"\\n\";\n    std::cout << \"Loose tags: \" << loose << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int tags = 29;\n    int perBundle = 6;\n    int bundles = tags / perBundle;\n    int loose = tags % perBundle;\n    std::cout << \"Bundles: \" << bundles << \"\\n\";\n    std::cout << \"Loose tags: \" << loose << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Bundles: 4",
+      "Loose tags: 5"
+    ]
+  },
+  {
+    "lesson": "02-values-and-calculations/06-convert-a-number",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    int meters = 9;\n    int displays = 2;\n    double perDisplay = 0.0;\n    std::cout << \"Meters per display: \" << perDisplay << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int meters = 9;\n    int displays = 2;\n    double perDisplay = static_cast<double>(meters) / displays;\n    std::cout << \"Meters per display: \" << perDisplay << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Meters per display: 4.5"
+    ]
+  },
+  {
+    "lesson": "02-values-and-calculations/07-format-a-price",
+    "prefixes": [
+      "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int cents = 450;\n    double dollars = static_cast<double>(cents) / 100;\n    // Configure price formatting here.\n    std::cout << \"Price: $\" << dollars << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int cents = 450;\n    double dollars = static_cast<double>(cents) / 100;\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Price: $\" << dollars << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Price: $4.50"
+    ]
+  },
+  {
+    "lesson": "02-values-and-calculations/08-calculate-a-receipt",
+    "prefixes": [
+      "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int quantity = 3;\n    int unitCents = 275;\n    int deliveryCents = 125;\n    int subtotalCents = 0;\n    int totalCents = 0;\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Subtotal: $\" << static_cast<double>(subtotalCents) / 100 << \"\\n\";\n    std::cout << \"Amount due: $\" << static_cast<double>(totalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int quantity = 3;\n    int unitCents = 275;\n    int deliveryCents = 125;\n    int subtotalCents = quantity * unitCents;\n    int totalCents = 0;\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Subtotal: $\" << static_cast<double>(subtotalCents) / 100 << \"\\n\";\n    std::cout << \"Amount due: $\" << static_cast<double>(totalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int quantity = 3;\n    int unitCents = 275;\n    int deliveryCents = 125;\n    int subtotalCents = quantity * unitCents;\n    int totalCents = subtotalCents + deliveryCents;\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Subtotal: $\" << static_cast<double>(subtotalCents) / 100 << \"\\n\";\n    std::cout << \"Amount due: $\" << static_cast<double>(totalCents) / 100 << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Subtotal: $8.25",
+      "Amount due: $9.50"
+    ]
+  },
+  {
+    "lesson": "03-decisions/01-compare-values",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    int bookings = 18;\n    int capacity = 20;\n    bool hasSpace = false;\n    bool full = true;\n    std::cout << std::boolalpha;\n    std::cout << \"Has space: \" << hasSpace << \"\\n\";\n    std::cout << \"Full: \" << full << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int bookings = 18;\n    int capacity = 20;\n    bool hasSpace = bookings < capacity;\n    bool full = true;\n    std::cout << std::boolalpha;\n    std::cout << \"Has space: \" << hasSpace << \"\\n\";\n    std::cout << \"Full: \" << full << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    int bookings = 18;\n    int capacity = 20;\n    bool hasSpace = bookings < capacity;\n    bool full = bookings == capacity;\n    std::cout << std::boolalpha;\n    std::cout << \"Has space: \" << hasSpace << \"\\n\";\n    std::cout << \"Full: \" << full << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Has space: true",
+      "Full: false"
+    ]
+  },
+  {
+    "lesson": "03-decisions/02-combine-conditions",
+    "prefixes": [
+      "#include <iostream>\n\nint main() {\n    bool registered = true;\n    bool hasBadge = true;\n    bool walkIn = false;\n    bool ready = false;\n    bool eligible = false;\n    bool needsRegistration = true;\n    std::cout << std::boolalpha;\n    std::cout << \"Ready: \" << ready << \"\\n\";\n    std::cout << \"Eligible: \" << eligible << \"\\n\";\n    std::cout << \"Needs registration: \" << needsRegistration << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    bool registered = true;\n    bool hasBadge = true;\n    bool walkIn = false;\n    bool ready = registered && hasBadge;\n    bool eligible = false;\n    bool needsRegistration = true;\n    std::cout << std::boolalpha;\n    std::cout << \"Ready: \" << ready << \"\\n\";\n    std::cout << \"Eligible: \" << eligible << \"\\n\";\n    std::cout << \"Needs registration: \" << needsRegistration << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    bool registered = true;\n    bool hasBadge = true;\n    bool walkIn = false;\n    bool ready = registered && hasBadge;\n    bool eligible = registered || walkIn;\n    bool needsRegistration = true;\n    std::cout << std::boolalpha;\n    std::cout << \"Ready: \" << ready << \"\\n\";\n    std::cout << \"Eligible: \" << eligible << \"\\n\";\n    std::cout << \"Needs registration: \" << needsRegistration << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n\nint main() {\n    bool registered = true;\n    bool hasBadge = true;\n    bool walkIn = false;\n    bool ready = registered && hasBadge;\n    bool eligible = registered || walkIn;\n    bool needsRegistration = !registered;\n    std::cout << std::boolalpha;\n    std::cout << \"Ready: \" << ready << \"\\n\";\n    std::cout << \"Eligible: \" << eligible << \"\\n\";\n    std::cout << \"Needs registration: \" << needsRegistration << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Ready: true",
+      "Eligible: true",
+      "Needs registration: false"
+    ]
+  },
+  {
+    "lesson": "03-decisions/03-choose-with-if",
+    "prefixes": [
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int chairs = 8;\n    std::string notice = \"Enough chairs\";\n    // Add the conditional update here.\n    std::cout << notice << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int chairs = 8;\n    std::string notice = \"Enough chairs\";\n    if (chairs < 10) {\n        notice = \"Bring more chairs\";\n    }\n    std::cout << notice << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Bring more chairs"
+    ]
+  },
+  {
+    "lesson": "03-decisions/04-choose-an-alternative",
+    "prefixes": [
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int booked = 12;\n    int capacity = 12;\n    std::string status = \"Pending\";\n    // Choose the booking status here.\n    std::cout << status << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int booked = 12;\n    int capacity = 12;\n    std::string status = \"Pending\";\n    if (booked < capacity) {\n        status = \"Places available\";\n    } else {\n        status = \"Fully booked\";\n    }\n    std::cout << status << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Fully booked"
+    ]
+  },
+  {
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "prefixes": [
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int age = 13;\n    std::string category = \"Pending\";\n    // Select the age category here.\n    std::cout << \"Category: \" << category << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int age = 13;\n    std::string category = \"Pending\";\n    if (age < 13) {\n        category = \"Child\";\n    } else if (age < 18) {\n        category = \"Teen\";\n    } else {\n        category = \"Adult\";\n    }\n    std::cout << \"Category: \" << category << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Category: Teen"
+    ]
+  },
+  {
+    "lesson": "03-decisions/06-select-with-switch",
+    "prefixes": [
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int sessionCode = 2;\n    std::string session = \"Pending\";\n    switch (sessionCode) {\n        case 1:\n            session = \"Welcome desk\";\n            break;\n        // Add case 2 here.\n        default:\n            session = \"Ask a volunteer\";\n            break;\n    }\n    std::cout << \"Session: \" << session << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <string>\n\nint main() {\n    int sessionCode = 2;\n    std::string session = \"Pending\";\n    switch (sessionCode) {\n        case 1:\n            session = \"Welcome desk\";\n            break;\n        case 2:\n            session = \"Craft table\";\n            break;\n        default:\n            session = \"Ask a volunteer\";\n            break;\n    }\n    std::cout << \"Session: \" << session << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Session: Craft table"
+    ]
+  },
+  {
+    "lesson": "03-decisions/07-pick-a-short-result",
+    "prefixes": [
+      "#include <iostream>\n#include <string>\n\nint main() {\n    bool hasBooking = false;\n    std::string desk = \"Pending\";\n    std::cout << \"Go to: \" << desk << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <string>\n\nint main() {\n    bool hasBooking = false;\n    std::string desk = hasBooking ? \"Check-in desk\" : \"Registration desk\";\n    std::cout << \"Go to: \" << desk << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Go to: Registration desk"
+    ]
+  },
+  {
+    "lesson": "03-decisions/08-price-a-ticket",
+    "prefixes": [
+      "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int age = 16;\n    bool member = true;\n    int baseCents = 0;\n    // Choose the base price here.\n    int discountCents = 0;\n    int finalCents = 0;\n    std::cout << \"Base cents: \" << baseCents << \"\\n\";\n    std::cout << \"Discount cents: \" << discountCents << \"\\n\";\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Ticket: $\" << static_cast<double>(finalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int age = 16;\n    bool member = true;\n    int baseCents = 0;\n    if (age < 18) {\n        baseCents = 600;\n    } else {\n        baseCents = 1000;\n    }\n    int discountCents = 0;\n    int finalCents = 0;\n    std::cout << \"Base cents: \" << baseCents << \"\\n\";\n    std::cout << \"Discount cents: \" << discountCents << \"\\n\";\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Ticket: $\" << static_cast<double>(finalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int age = 16;\n    bool member = true;\n    int baseCents = 0;\n    if (age < 18) {\n        baseCents = 600;\n    } else {\n        baseCents = 1000;\n    }\n    int discountCents = member ? 100 : 0;\n    int finalCents = 0;\n    std::cout << \"Base cents: \" << baseCents << \"\\n\";\n    std::cout << \"Discount cents: \" << discountCents << \"\\n\";\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Ticket: $\" << static_cast<double>(finalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+      "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int age = 16;\n    bool member = true;\n    int baseCents = 0;\n    if (age < 18) {\n        baseCents = 600;\n    } else {\n        baseCents = 1000;\n    }\n    int discountCents = member ? 100 : 0;\n    int finalCents = baseCents - discountCents;\n    std::cout << \"Base cents: \" << baseCents << \"\\n\";\n    std::cout << \"Discount cents: \" << discountCents << \"\\n\";\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Ticket: $\" << static_cast<double>(finalCents) / 100 << \"\\n\";\n    return 0;\n}\n"
+    ],
+    "outputs": [
+      "Base cents: 600",
+      "Discount cents: 100",
+      "Ticket: $5.00"
+    ]
+  }
+]

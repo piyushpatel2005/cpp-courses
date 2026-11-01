@@ -1,0 +1,856 @@
+[
+  {
+    "slug": "first-steps",
+    "title": "First Steps",
+    "order": 1,
+    "directory": "01-first-steps",
+    "lessons": [
+      {
+        "slug": "welcome-to-cpp",
+        "order": 1,
+        "directory": "01-welcome-to-cpp",
+        "type": "interactive"
+      },
+      {
+        "slug": "change-a-message",
+        "order": 2,
+        "directory": "02-change-a-message",
+        "type": "coding"
+      },
+      {
+        "slug": "write-two-lines",
+        "order": 3,
+        "directory": "03-write-two-lines",
+        "type": "coding"
+      },
+      {
+        "slug": "read-a-program",
+        "order": 4,
+        "directory": "04-read-a-program",
+        "type": "informational"
+      },
+      {
+        "slug": "comments-and-spacing",
+        "order": 5,
+        "directory": "05-comments-and-spacing",
+        "type": "coding"
+      },
+      {
+        "slug": "name-a-value",
+        "order": 6,
+        "directory": "06-name-a-value",
+        "type": "coding"
+      },
+      {
+        "slug": "update-a-value",
+        "order": 7,
+        "directory": "07-update-a-value",
+        "type": "coding"
+      },
+      {
+        "slug": "announcement-card",
+        "order": 8,
+        "directory": "08-announcement-card",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "values-and-calculations",
+    "title": "Values and Calculations",
+    "order": 2,
+    "directory": "02-values-and-calculations",
+    "lessons": [
+      {
+        "slug": "choose-a-type",
+        "order": 1,
+        "directory": "01-choose-a-type",
+        "type": "coding"
+      },
+      {
+        "slug": "characters-and-booleans",
+        "order": 2,
+        "directory": "02-characters-and-booleans",
+        "type": "coding"
+      },
+      {
+        "slug": "keep-a-constant",
+        "order": 3,
+        "directory": "03-keep-a-constant",
+        "type": "coding"
+      },
+      {
+        "slug": "arithmetic-and-precedence",
+        "order": 4,
+        "directory": "04-arithmetic-and-precedence",
+        "type": "coding"
+      },
+      {
+        "slug": "division-and-remainders",
+        "order": 5,
+        "directory": "05-division-and-remainders",
+        "type": "coding"
+      },
+      {
+        "slug": "convert-a-number",
+        "order": 6,
+        "directory": "06-convert-a-number",
+        "type": "coding"
+      },
+      {
+        "slug": "format-a-price",
+        "order": 7,
+        "directory": "07-format-a-price",
+        "type": "coding"
+      },
+      {
+        "slug": "calculate-a-receipt",
+        "order": 8,
+        "directory": "08-calculate-a-receipt",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "decisions",
+    "title": "Making Decisions",
+    "order": 3,
+    "directory": "03-decisions",
+    "lessons": [
+      {
+        "slug": "compare-values",
+        "order": 1,
+        "directory": "01-compare-values",
+        "type": "coding"
+      },
+      {
+        "slug": "combine-conditions",
+        "order": 2,
+        "directory": "02-combine-conditions",
+        "type": "coding"
+      },
+      {
+        "slug": "choose-with-if",
+        "order": 3,
+        "directory": "03-choose-with-if",
+        "type": "coding"
+      },
+      {
+        "slug": "choose-an-alternative",
+        "order": 4,
+        "directory": "04-choose-an-alternative",
+        "type": "coding"
+      },
+      {
+        "slug": "choose-between-ranges",
+        "order": 5,
+        "directory": "05-choose-between-ranges",
+        "type": "coding"
+      },
+      {
+        "slug": "select-with-switch",
+        "order": 6,
+        "directory": "06-select-with-switch",
+        "type": "coding"
+      },
+      {
+        "slug": "pick-a-short-result",
+        "order": 7,
+        "directory": "07-pick-a-short-result",
+        "type": "coding"
+      },
+      {
+        "slug": "price-a-ticket",
+        "order": 8,
+        "directory": "08-price-a-ticket",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "loops",
+    "title": "Repeating Work",
+    "order": 4,
+    "directory": "04-loops",
+    "lessons": [
+      {
+        "slug": "what-is-a-loop",
+        "order": 1,
+        "directory": "01-what-is-a-loop",
+        "type": "informational"
+      },
+      {
+        "slug": "repeat-with-while",
+        "order": 2,
+        "directory": "02-repeat-with-while",
+        "type": "coding"
+      },
+      {
+        "slug": "count-with-for",
+        "order": 3,
+        "directory": "03-count-with-for",
+        "type": "coding"
+      },
+      {
+        "slug": "build-a-running-total",
+        "order": 4,
+        "directory": "04-build-a-running-total",
+        "type": "coding"
+      },
+      {
+        "slug": "run-at-least-once",
+        "order": 5,
+        "directory": "05-run-at-least-once",
+        "type": "coding"
+      },
+      {
+        "slug": "stop-or-skip",
+        "order": 6,
+        "directory": "06-stop-or-skip",
+        "type": "coding"
+      },
+      {
+        "slug": "rows-and-columns",
+        "order": 7,
+        "directory": "07-rows-and-columns",
+        "type": "coding"
+      },
+      {
+        "slug": "plan-seating",
+        "order": 8,
+        "directory": "08-plan-seating",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "functions",
+    "title": "Functions and Scope",
+    "order": 5,
+    "directory": "05-functions",
+    "lessons": [
+      {
+        "slug": "return-a-result",
+        "order": 1,
+        "directory": "01-return-a-result",
+        "type": "coding"
+      },
+      {
+        "slug": "pass-arguments",
+        "order": 2,
+        "directory": "02-pass-arguments",
+        "type": "coding"
+      },
+      {
+        "slug": "perform-an-action",
+        "order": 3,
+        "directory": "03-perform-an-action",
+        "type": "coding"
+      },
+      {
+        "slug": "local-names",
+        "order": 4,
+        "directory": "04-local-names",
+        "type": "coding"
+      },
+      {
+        "slug": "declare-before-use",
+        "order": 5,
+        "directory": "05-declare-before-use",
+        "type": "coding"
+      },
+      {
+        "slug": "default-arguments",
+        "order": 6,
+        "directory": "06-default-arguments",
+        "type": "coding"
+      },
+      {
+        "slug": "overload-a-function",
+        "order": 7,
+        "directory": "07-overload-a-function",
+        "type": "coding"
+      },
+      {
+        "slug": "build-price-helpers",
+        "order": 8,
+        "directory": "08-build-price-helpers",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "strings",
+    "title": "Working with Text",
+    "order": 6,
+    "directory": "06-strings",
+    "lessons": [
+      {
+        "slug": "store-and-join-text",
+        "order": 1,
+        "directory": "01-store-and-join-text",
+        "type": "coding"
+      },
+      {
+        "slug": "read-characters",
+        "order": 2,
+        "directory": "02-read-characters",
+        "type": "coding"
+      },
+      {
+        "slug": "find-and-slice",
+        "order": 3,
+        "directory": "03-find-and-slice",
+        "type": "coding"
+      },
+      {
+        "slug": "change-a-string",
+        "order": 4,
+        "directory": "04-change-a-string",
+        "type": "coding"
+      },
+      {
+        "slug": "read-values-from-text",
+        "order": 5,
+        "directory": "05-read-values-from-text",
+        "type": "coding"
+      },
+      {
+        "slug": "write-a-text-report",
+        "order": 6,
+        "directory": "06-write-a-text-report",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "collections",
+    "title": "Arrays and Vectors",
+    "order": 7,
+    "directory": "07-collections",
+    "lessons": [
+      {
+        "slug": "fixed-size-arrays",
+        "order": 1,
+        "directory": "01-fixed-size-arrays",
+        "type": "coding"
+      },
+      {
+        "slug": "grow-a-vector",
+        "order": 2,
+        "directory": "02-grow-a-vector",
+        "type": "coding"
+      },
+      {
+        "slug": "walk-through-values",
+        "order": 3,
+        "directory": "03-walk-through-values",
+        "type": "coding"
+      },
+      {
+        "slug": "change-and-remove-values",
+        "order": 4,
+        "directory": "04-change-and-remove-values",
+        "type": "coding"
+      },
+      {
+        "slug": "tables-of-values",
+        "order": 5,
+        "directory": "05-tables-of-values",
+        "type": "coding"
+      },
+      {
+        "slug": "understand-raw-arrays",
+        "order": 6,
+        "directory": "06-understand-raw-arrays",
+        "type": "coding"
+      },
+      {
+        "slug": "summarize-stock",
+        "order": 7,
+        "directory": "07-summarize-stock",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "references-and-pointers",
+    "title": "References and Pointers",
+    "order": 8,
+    "directory": "08-references-and-pointers",
+    "lessons": [
+      {
+        "slug": "another-name-for-a-value",
+        "order": 1,
+        "directory": "01-another-name-for-a-value",
+        "type": "coding"
+      },
+      {
+        "slug": "pass-a-read-only-reference",
+        "order": 2,
+        "directory": "02-pass-a-read-only-reference",
+        "type": "coding"
+      },
+      {
+        "slug": "change-through-a-reference",
+        "order": 3,
+        "directory": "03-change-through-a-reference",
+        "type": "coding"
+      },
+      {
+        "slug": "point-to-an-object",
+        "order": 4,
+        "directory": "04-point-to-an-object",
+        "type": "coding"
+      },
+      {
+        "slug": "check-for-null",
+        "order": 5,
+        "directory": "05-check-for-null",
+        "type": "coding"
+      },
+      {
+        "slug": "const-and-pointers",
+        "order": 6,
+        "directory": "06-const-and-pointers",
+        "type": "coding"
+      },
+      {
+        "slug": "respect-object-lifetimes",
+        "order": 7,
+        "directory": "07-respect-object-lifetimes",
+        "type": "informational"
+      }
+    ]
+  },
+  {
+    "slug": "records",
+    "title": "Structs and Enumerations",
+    "order": 9,
+    "directory": "09-records",
+    "lessons": [
+      {
+        "slug": "group-a-record",
+        "order": 1,
+        "directory": "01-group-a-record",
+        "type": "coding"
+      },
+      {
+        "slug": "pass-a-record",
+        "order": 2,
+        "directory": "02-pass-a-record",
+        "type": "coding"
+      },
+      {
+        "slug": "name-a-state",
+        "order": 3,
+        "directory": "03-name-a-state",
+        "type": "coding"
+      },
+      {
+        "slug": "store-many-records",
+        "order": 4,
+        "directory": "04-store-many-records",
+        "type": "coding"
+      },
+      {
+        "slug": "build-a-stock-report",
+        "order": 5,
+        "directory": "05-build-a-stock-report",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "classes",
+    "title": "Classes and Objects",
+    "order": 10,
+    "directory": "10-classes",
+    "lessons": [
+      {
+        "slug": "introduce-a-class",
+        "order": 1,
+        "directory": "01-introduce-a-class",
+        "type": "coding"
+      },
+      {
+        "slug": "initialize-with-a-constructor",
+        "order": 2,
+        "directory": "02-initialize-with-a-constructor",
+        "type": "coding"
+      },
+      {
+        "slug": "protect-an-invariant",
+        "order": 3,
+        "directory": "03-protect-an-invariant",
+        "type": "coding"
+      },
+      {
+        "slug": "read-a-const-object",
+        "order": 4,
+        "directory": "04-read-a-const-object",
+        "type": "coding"
+      },
+      {
+        "slug": "compose-small-objects",
+        "order": 5,
+        "directory": "05-compose-small-objects",
+        "type": "coding"
+      },
+      {
+        "slug": "share-a-class-constant",
+        "order": 6,
+        "directory": "06-share-a-class-constant",
+        "type": "coding"
+      },
+      {
+        "slug": "copy-an-object",
+        "order": 7,
+        "directory": "07-copy-an-object",
+        "type": "coding"
+      },
+      {
+        "slug": "grant-a-friend-access",
+        "type": "coding",
+        "order": 8,
+        "directory": "08-grant-a-friend-access"
+      },
+      {
+        "slug": "build-a-basket",
+        "order": 9,
+        "directory": "09-build-a-basket",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "ownership",
+    "title": "Lifetime and Ownership",
+    "order": 11,
+    "directory": "11-ownership",
+    "lessons": [
+      {
+        "slug": "follow-a-scope",
+        "order": 1,
+        "directory": "01-follow-a-scope",
+        "type": "coding"
+      },
+      {
+        "slug": "observe-a-destructor",
+        "order": 2,
+        "directory": "02-observe-a-destructor",
+        "type": "coding"
+      },
+      {
+        "slug": "allocate-and-release",
+        "order": 3,
+        "directory": "03-allocate-and-release",
+        "type": "coding"
+      },
+      {
+        "slug": "own-with-unique-ptr",
+        "order": 4,
+        "directory": "04-own-with-unique-ptr",
+        "type": "coding"
+      },
+      {
+        "slug": "transfer-ownership",
+        "order": 5,
+        "directory": "05-transfer-ownership",
+        "type": "coding"
+      },
+      {
+        "slug": "prefer-the-rule-of-zero",
+        "order": 6,
+        "directory": "06-prefer-the-rule-of-zero",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "algorithms-and-containers",
+    "title": "Algorithms and Containers",
+    "order": 12,
+    "directory": "12-algorithms-and-containers",
+    "lessons": [
+      {
+        "slug": "understand-iterators",
+        "order": 1,
+        "directory": "01-understand-iterators",
+        "type": "coding"
+      },
+      {
+        "slug": "sort-a-range",
+        "order": 2,
+        "directory": "02-sort-a-range",
+        "type": "coding"
+      },
+      {
+        "slug": "find-and-count",
+        "order": 3,
+        "directory": "03-find-and-count",
+        "type": "coding"
+      },
+      {
+        "slug": "write-a-lambda",
+        "order": 4,
+        "directory": "04-write-a-lambda",
+        "type": "coding"
+      },
+      {
+        "slug": "capture-a-value",
+        "order": 5,
+        "directory": "05-capture-a-value",
+        "type": "coding"
+      },
+      {
+        "slug": "accumulate-a-total",
+        "order": 6,
+        "directory": "06-accumulate-a-total",
+        "type": "coding"
+      },
+      {
+        "slug": "look-up-with-map",
+        "order": 7,
+        "directory": "07-look-up-with-map",
+        "type": "coding"
+      },
+      {
+        "slug": "keep-unique-values",
+        "order": 8,
+        "directory": "08-keep-unique-values",
+        "type": "coding"
+      },
+      {
+        "slug": "stack-and-queue",
+        "order": 9,
+        "directory": "09-stack-and-queue",
+        "type": "coding"
+      },
+      {
+        "slug": "work-at-both-ends",
+        "type": "coding",
+        "order": 10,
+        "directory": "10-work-at-both-ends"
+      },
+      {
+        "slug": "insert-in-a-list",
+        "type": "coding",
+        "order": 11,
+        "directory": "11-insert-in-a-list"
+      },
+      {
+        "slug": "organize-a-packing-list",
+        "order": 12,
+        "directory": "12-organize-a-packing-list",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "reusable-code",
+    "title": "Reusable Code",
+    "order": 13,
+    "directory": "13-reusable-code",
+    "lessons": [
+      {
+        "slug": "organize-with-namespaces",
+        "order": 1,
+        "directory": "01-organize-with-namespaces",
+        "type": "coding"
+      },
+      {
+        "slug": "name-a-type",
+        "order": 2,
+        "directory": "02-name-a-type",
+        "type": "coding"
+      },
+      {
+        "slug": "compute-with-constexpr",
+        "order": 3,
+        "directory": "03-compute-with-constexpr",
+        "type": "coding"
+      },
+      {
+        "slug": "check-an-assumption",
+        "order": 4,
+        "directory": "04-check-an-assumption",
+        "type": "coding"
+      },
+      {
+        "slug": "write-a-function-template",
+        "order": 5,
+        "directory": "05-write-a-function-template",
+        "type": "coding"
+      },
+      {
+        "slug": "write-a-class-template",
+        "order": 6,
+        "directory": "06-write-a-class-template",
+        "type": "coding"
+      },
+      {
+        "slug": "overload-an-operator",
+        "order": 7,
+        "directory": "07-overload-an-operator",
+        "type": "coding"
+      },
+      {
+        "slug": "pass-a-function",
+        "type": "coding",
+        "order": 8,
+        "directory": "08-pass-a-function"
+      },
+      {
+        "slug": "follow-recursion",
+        "order": 9,
+        "directory": "09-follow-recursion",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "inheritance",
+    "title": "Inheritance and Polymorphism",
+    "order": 14,
+    "directory": "14-inheritance",
+    "lessons": [
+      {
+        "slug": "extend-a-class",
+        "order": 1,
+        "directory": "01-extend-a-class",
+        "type": "coding"
+      },
+      {
+        "slug": "override-a-virtual-function",
+        "order": 2,
+        "directory": "02-override-a-virtual-function",
+        "type": "coding"
+      },
+      {
+        "slug": "use-an-abstract-base",
+        "order": 3,
+        "directory": "03-use-an-abstract-base",
+        "type": "coding"
+      },
+      {
+        "slug": "avoid-object-slicing",
+        "order": 4,
+        "directory": "04-avoid-object-slicing",
+        "type": "coding"
+      },
+      {
+        "slug": "destroy-through-a-base",
+        "order": 5,
+        "directory": "05-destroy-through-a-base",
+        "type": "coding"
+      },
+      {
+        "slug": "check-a-derived-type",
+        "type": "coding",
+        "order": 6,
+        "directory": "06-check-a-derived-type"
+      },
+      {
+        "slug": "choose-composition",
+        "order": 7,
+        "directory": "07-choose-composition",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "reliable-programs",
+    "title": "Reliable Small Programs",
+    "order": 15,
+    "directory": "15-reliable-programs",
+    "lessons": [
+      {
+        "slug": "read-binary-flags",
+        "order": 1,
+        "directory": "01-read-binary-flags",
+        "type": "coding"
+      },
+      {
+        "slug": "combine-bit-masks",
+        "order": 2,
+        "directory": "02-combine-bit-masks",
+        "type": "coding"
+      },
+      {
+        "slug": "respect-numeric-limits",
+        "order": 3,
+        "directory": "03-respect-numeric-limits",
+        "type": "coding"
+      },
+      {
+        "slug": "return-a-status",
+        "order": 4,
+        "directory": "04-return-a-status",
+        "type": "coding"
+      },
+      {
+        "slug": "repeat-a-random-sequence",
+        "order": 5,
+        "directory": "05-repeat-a-random-sequence",
+        "type": "coding"
+      },
+      {
+        "slug": "use-math-functions",
+        "type": "coding",
+        "order": 6,
+        "directory": "06-use-math-functions"
+      },
+      {
+        "slug": "diagnose-a-wrong-result",
+        "order": 7,
+        "directory": "07-diagnose-a-wrong-result",
+        "type": "coding"
+      }
+    ]
+  },
+  {
+    "slug": "reading-club-project",
+    "title": "Project: Reading Club Library",
+    "order": 16,
+    "directory": "16-reading-club-project",
+    "lessons": [
+      {
+        "slug": "create-the-catalog",
+        "order": 1,
+        "directory": "01-create-the-catalog",
+        "type": "coding"
+      },
+      {
+        "slug": "find-a-book",
+        "order": 2,
+        "directory": "02-find-a-book",
+        "type": "coding"
+      },
+      {
+        "slug": "lend-and-return",
+        "order": 3,
+        "directory": "03-lend-and-return",
+        "type": "coding"
+      },
+      {
+        "slug": "summarize-the-shelves",
+        "order": 4,
+        "directory": "04-summarize-the-shelves",
+        "type": "coding"
+      },
+      {
+        "slug": "print-the-library-report",
+        "order": 5,
+        "directory": "05-print-the-library-report",
+        "type": "coding"
+      },
+      {
+        "slug": "where-to-go-next",
+        "order": 6,
+        "directory": "06-where-to-go-next",
+        "type": "informational"
+      }
+    ]
+  }
+]

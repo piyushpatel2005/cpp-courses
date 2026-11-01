@@ -1,0 +1,1672 @@
+[
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/01-welcome-to-cpp/lesson.md",
+    "sha256": "e86eeff61b708047e7a89059c80f01c960f0cb234ed5f0877ff5ea977522ee34",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/01-welcome-to-cpp/tests.yaml",
+    "sha256": "0ecbfd7cab80dda6ac6438aa6f8b239e33b529e81d1985c98fd343e93cd1ee27",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/02-change-a-message/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/02-change-a-message/lesson.md",
+    "sha256": "40c04ced7725964f94db9b3d3b2ed42bc10a9d7ae9b5bceb91cfc5f956d65018",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/02-change-a-message/main.cpp",
+    "sha256": "a6fb7efd0571087ab03448e8bb0cc79085fb76e4db84eb9eb5fa448868d3cff7",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/02-change-a-message/solution/main.cpp",
+    "sha256": "39d8c260460e091e7d012fc0fb383fe745cba2adb988a47235dedd433bd5074f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/02-change-a-message/test.js",
+    "sha256": "4bc785b28af8eab3900a398861af0e6875bf69bad7c0e7f1b846898261bfdd20",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/03-write-two-lines/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/03-write-two-lines/lesson.md",
+    "sha256": "ecc18771af573419c48aa9e66c81a4d046e8c5c076485ced2023f2bcd3450924",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/03-write-two-lines/main.cpp",
+    "sha256": "e090e5ecde1422019f57e29c376cbea1fe19cf0b6bdba5910536aa11c71bfa7e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/03-write-two-lines/solution/main.cpp",
+    "sha256": "2aa1a826188eac378b94970505ea9a39adeef4dd125c189cb9048bbe46b34352",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/03-write-two-lines/test.js",
+    "sha256": "f224093a439e387d30172461e5595d8950e0f95521b12ee8fed5b264a2905950",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/04-read-a-program/lesson.md",
+    "sha256": "bbd0ad4c0af1d5d9e897f8e99da3ee117c742de445b964ec50dd2c928733018e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/04-read-a-program/read-a-program-example.svg",
+    "sha256": "ec13f2ae2a53a6d69eb6dd634c366a61fe6f65c128a98d90c4a118f0997a9b69",
+    "review": "caption/diagram-label consistency (SVG text)"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/05-comments-and-spacing/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/05-comments-and-spacing/lesson.md",
+    "sha256": "93fd89ab25f70b2fbf7d78a14e25f55a096b4ecccab77db773008ba83efaee9b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/05-comments-and-spacing/main.cpp",
+    "sha256": "e1a9c65b375562c5b64df8ab3018a1bb86db98ad1a7f790b2a0d47912da32157",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/05-comments-and-spacing/solution/main.cpp",
+    "sha256": "03c9b2afc31ec8bad519aafce8d663d06c7671071221a4a56801180804db6a86",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/05-comments-and-spacing/test.js",
+    "sha256": "67980d481bd6b28d297b8f6cebf9548b0ad3f4dea076a2245bac4dde520272c5",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/06-name-a-value/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/06-name-a-value/lesson.md",
+    "sha256": "13a952926651c7051fdf9839652f0cd047f4777dff2dad4ab010341c6dc058dd",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/06-name-a-value/main.cpp",
+    "sha256": "f0c2f9ebc03de611c9ce1c5b5a250e96403f6e967cd1b3dab693c65a3a896028",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/06-name-a-value/solution/main.cpp",
+    "sha256": "d2b11838ec077955d1882c4f7ee8a074d1df46da3f5eeca2540dd76ff07d84dd",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/06-name-a-value/test.js",
+    "sha256": "7b908ce4db81c5e851573fb8f7c88a71050338880e4a540516d9f98a994e97c2",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/07-update-a-value/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/07-update-a-value/lesson.md",
+    "sha256": "44426d08675cb850c09757cc15324ae458198c564618f7a7490f4dddebb0875f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/07-update-a-value/main.cpp",
+    "sha256": "0b1e4a926848b133f39006a127a3dd9df4b9d959101804342b440644c3d570eb",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/07-update-a-value/solution/main.cpp",
+    "sha256": "f490593b2a5976f8dc28c255bc10929bacbccf4d3bdc99312c90ecd298ae3b66",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/07-update-a-value/test.js",
+    "sha256": "d6ca809f9944f0256ace74fd33d64162b966656ae8be3728502682249fd28151",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/08-announcement-card/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/08-announcement-card/lesson.md",
+    "sha256": "c62e26f9613635ac5ea668d8170b4cbd391b21cc986fee23f53ba2a716003a5e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/08-announcement-card/main.cpp",
+    "sha256": "fc274902c98772ed1a2f232aac37aa504790a43409860f6f4516305bab63607e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/08-announcement-card/solution/main.cpp",
+    "sha256": "a40f0feedeb4b42097d0ac21d3c5191ff3419d65f60c8fd77f1bd93d2ba06c50",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/08-announcement-card/test.js",
+    "sha256": "2c817134c6bd5e00aaaa510d9113478f69487d6346161aa7f3baf44e869ab0db",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/quiz/index.yaml",
+    "sha256": "15a60466e23edff4934a2500f28e8411bfdd4cd00a45aa9498a3a40bd00c06b1",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/quiz/q01.md",
+    "sha256": "43400e99dbea522f0b1321a592018132713e488e5fee4ad0555654dfb30693b8",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/quiz/q02.md",
+    "sha256": "5d5dd9f76f7da49a3da43a969fe4c923885cdf22cf2e362f545339d46dd4412c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/quiz/q03.md",
+    "sha256": "2aa1053795fea5099807b6451fe0f9d7ae6564bc480d6ffae2caa3412c56ac40",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/quiz/q04.md",
+    "sha256": "9b8653b0e672adc9fc32c67726557a7d3d50b98afac15726987bd62c4ae8c94d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/01-choose-a-type/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/01-choose-a-type/lesson.md",
+    "sha256": "8f3394ec3bb45206174e7783b06405067d8f017e728689bf4f7940855e862443",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/01-choose-a-type/main.cpp",
+    "sha256": "09d0078097c013dab4e4963aa28da5f454253dfa9480985ec60eed4f36c5d58a",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/01-choose-a-type/solution/main.cpp",
+    "sha256": "a33ceab1065215e5a2e5cdef7ea6aba78fd92d56bdd1b837ce86b255983ed7df",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/01-choose-a-type/test.js",
+    "sha256": "a2fea01086bde9f8d2ab39f07a6c7290613e0776235cb58dbe80fe7360200fb7",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/02-characters-and-booleans/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/02-characters-and-booleans/lesson.md",
+    "sha256": "1a89efead61f376dc4a0016c2883623c977344481e8e834e1ec46baa0070150f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/02-characters-and-booleans/main.cpp",
+    "sha256": "89c171d8bb9769b64b5a3bd5a510b6539ad6ad0375afb19b363351e3e7e54ccc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/02-characters-and-booleans/solution/main.cpp",
+    "sha256": "785d86621cf2ff7766429ab9caaffc0e9bbccbe7d9aa398c0149d6645d2e0a7a",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/02-characters-and-booleans/test.js",
+    "sha256": "fd428cbb2ce379a929ccce56903db02f8b8004cd31bc89066d4ef750b0573c55",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/03-keep-a-constant/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/03-keep-a-constant/lesson.md",
+    "sha256": "bd2de051c0188ba3906ebfa220b1c1967233447a17172c7280a8e55def6262c6",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/03-keep-a-constant/main.cpp",
+    "sha256": "5dc77bf62f81f761896a4c35952e6d51cff20fa675f3df93ead4904b42ac811c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/03-keep-a-constant/solution/main.cpp",
+    "sha256": "2b91a67bd13e3de63bb67ce9923f2270091460df09feedf8e8264274cdd10b6b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/03-keep-a-constant/test.js",
+    "sha256": "0c6ca8b9633c9c4498cae8ecd6b8a2ec9029ab0d7ae1a505315a4ec3f37f847b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/04-arithmetic-and-precedence/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/04-arithmetic-and-precedence/lesson.md",
+    "sha256": "ac70b31f2000beb17c977cfc4c51e176b4f3c49d3d726bbaa74c6524b6528f00",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/04-arithmetic-and-precedence/main.cpp",
+    "sha256": "6895592d11e1ec3172cb52edee62ceccbb8d3a249b1b82e3fdd138c07cfc16ae",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/04-arithmetic-and-precedence/solution/main.cpp",
+    "sha256": "bddb2128e65c1bab3e8fd787148942340d8bfc6c7ae4b530f436a150e3939547",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/04-arithmetic-and-precedence/test.js",
+    "sha256": "3c100d35b02b840a79e81f17859851b5d80ef5057347b1afc8a6b11352ad2f58",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/05-division-and-remainders/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/05-division-and-remainders/lesson.md",
+    "sha256": "0cddd9ee69cb329df6330643450c281e2595333e984c21577b40fac37f0063f3",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/05-division-and-remainders/main.cpp",
+    "sha256": "f4101a2db966c408a9fe7dbba3f4691b7be989216ae9101d8947215af531cc5e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/05-division-and-remainders/solution/main.cpp",
+    "sha256": "ef4dc35a70c77e24f2038213855b603f390baf193e61307255be211c24f5aa49",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/05-division-and-remainders/test.js",
+    "sha256": "8dccf620f3d4759cbaea8315a2e34df165383990294dd238e2727c29bb15a8d4",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/06-convert-a-number/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/06-convert-a-number/lesson.md",
+    "sha256": "7e75774af44ff7557bc70fac8129131d7b367b1f637f2169de834cbdb6c892d7",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/06-convert-a-number/main.cpp",
+    "sha256": "e1794ba49618fe99810281fd76edd462f64f0bc568697e74dacf96e1e58ca4cc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/06-convert-a-number/solution/main.cpp",
+    "sha256": "811f705656eb869df941b2b1d4375addc7462dc6187c4dfc71c2760507eec82c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/06-convert-a-number/test.js",
+    "sha256": "0e08709914f23d619cd89ee85d2a769e9ee85c8b51016593ae35ad6741f92976",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/07-format-a-price/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/07-format-a-price/lesson.md",
+    "sha256": "7f3b1f7eb1df3bec2df887dce4f776c18684e9bfc4bca799d5667391a90960e2",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/07-format-a-price/main.cpp",
+    "sha256": "ed13f68922fa3832db97e1a9ca2fe898420ee118b731123e34cd12167c8fabf9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/07-format-a-price/solution/main.cpp",
+    "sha256": "a3635d3508f760659818657b513aae3fd90712f8e4196d1f7273d7104455e40b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/07-format-a-price/test.js",
+    "sha256": "566cdfc08db4695ed8cd12afde6b1f677d82b739c6647c6fda4728432789801f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/08-calculate-a-receipt/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/08-calculate-a-receipt/lesson.md",
+    "sha256": "4988535c06972fbc64827f6e5072110b9a21e8ee03480435fbdc60464ffb6ffc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/08-calculate-a-receipt/main.cpp",
+    "sha256": "e2b540e92032b92cb56ed3879e517f51e1a457692332c10ffec9299c0446566e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/08-calculate-a-receipt/solution/main.cpp",
+    "sha256": "78b46aba97e0336d93a1b3cfb52b85e48ee47a62fedd60029205283e3a7cca72",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/08-calculate-a-receipt/test.js",
+    "sha256": "a2c51551ee0416c80ffbb1551af0620c258fab4b1b1d4c580b66b5be5f9425e4",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/quiz/index.yaml",
+    "sha256": "16ffdf2d6f10e3b14e678bf6decdb7885859a697ee8d8c84cac157632c920522",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/quiz/q01.md",
+    "sha256": "5c24dee2c9691ca1b239156ed20b3dcd5b5d6d63b76add63f553312648140006",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/quiz/q02.md",
+    "sha256": "fa43fec13d17ce92008f14b1ba218739082604d567689628dc35620af19d3789",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/quiz/q03.md",
+    "sha256": "ff2eca5bc90c7d504752f7975e70ad6043ab2d3726d0fb3ed418154c53b600e4",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/02-values-and-calculations/quiz/q04.md",
+    "sha256": "c87886adcdbaa7ecf09f1f9dbd8db45e2f36d809dced16f09cce0c9f26adc7c2",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/01-compare-values/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/01-compare-values/lesson.md",
+    "sha256": "9742b538a39a75860db9e79ef23159ebe6ba197f880b85b34651d2008492763e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/01-compare-values/main.cpp",
+    "sha256": "e1461271a055cb5f90260b73b4c85a21ba09b06fe5fcb78072bb1e1b5f97a49d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/01-compare-values/solution/main.cpp",
+    "sha256": "5e330b773738b2caf9e6be939c4633b29908e2491db6a6eefe8a9bf03c399f3e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/01-compare-values/test.js",
+    "sha256": "cec4193789d0dfcad932029e16915d30306b8279e7f1b2810f9c64af975256a7",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/02-combine-conditions/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/02-combine-conditions/lesson.md",
+    "sha256": "971d8622742bef423c477bd0df733ecd8d97c1f893c7549fa24e0634815bca90",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/02-combine-conditions/main.cpp",
+    "sha256": "42ea9a42eddc170851b071eabbc561008339e54b86e3926fde5427319e3aaae8",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/02-combine-conditions/solution/main.cpp",
+    "sha256": "22ad1052d00c91aadd68b0c98b6b4b353f150348aba83d570067723dfdd0157e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/02-combine-conditions/test.js",
+    "sha256": "e07e9644fbecc44755991c699e24d50c1ceec66042f92482b2b945addd0f3187",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/03-choose-with-if/choose-with-if-example.svg",
+    "sha256": "467dba09fd66b9984820e0d2a2decf2a56dafc28ca1af8539ee369adea14c39e",
+    "review": "caption/diagram-label consistency (SVG text)"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/03-choose-with-if/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/03-choose-with-if/lesson.md",
+    "sha256": "3dfc0dadf6e9708a9853232d244dca061a005f515dc20ee2b561e5882b958616",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/03-choose-with-if/main.cpp",
+    "sha256": "2428863bead8a6c889faf0b8efd8c2da85229a75518371ea43e7eccd2379d9a4",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/03-choose-with-if/solution/main.cpp",
+    "sha256": "f79bb7b54dc9049590c7d84c0d24ba5f2edfe79eb5cdd305b27c4c2314fcaf92",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/03-choose-with-if/test.js",
+    "sha256": "b0d306c1f7460e8adf34ae8ef515e7c7663e55d9a21a1561d1b31a50c3810713",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/04-choose-an-alternative/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/04-choose-an-alternative/lesson.md",
+    "sha256": "9a9d99df178906c090747a3b33fb51ff8a8a8e1c52c4636773f37bf9e4de1252",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/04-choose-an-alternative/main.cpp",
+    "sha256": "a2af16045184f851dcb1f7e5456b942e9ada69105d1f36a30af65f89e34ca01e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/04-choose-an-alternative/solution/main.cpp",
+    "sha256": "f1f5a6a9aede3573d6a37b0deaf0c3cac7c16c19954d71ae4146acb572de54f3",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/04-choose-an-alternative/test.js",
+    "sha256": "64b7f3b6b7442cacd448f86fcfd797cdb7a7c657c765b6d6eb7af22e698aaf83",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/05-choose-between-ranges/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/05-choose-between-ranges/lesson.md",
+    "sha256": "48b25c8a04eaeee3bb992e8e58726f4e8ea37d509a2281a1b418496e15e0d0f1",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/05-choose-between-ranges/main.cpp",
+    "sha256": "690f2969c2fea7e3dc27a547777fb169348b146ffd9f8d8c516d559fa6b4124a",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/05-choose-between-ranges/solution/main.cpp",
+    "sha256": "250b4ea809bf520ed24aa54e98e830e7194374d2d73761f13d9eef12cfe2c22c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/05-choose-between-ranges/test.js",
+    "sha256": "a41ed220cc9569aac67ab8e3ef2759c57f6680ff854a410826d1a7e8cbbaf5de",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/06-select-with-switch/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/06-select-with-switch/lesson.md",
+    "sha256": "2070e7a1f3a5764273116402a096b1cc54697ec5cf311fb120f555b001396293",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/06-select-with-switch/main.cpp",
+    "sha256": "ffefd9e896e3582939df347ce7b6e54b7fc2e952df7534b648dc25a9b4e485d0",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/06-select-with-switch/solution/main.cpp",
+    "sha256": "bab4d37feaa0e68cb8b1ee9e2f93c86a05f19e8f0bab21989a0a629cb0cbfe35",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/06-select-with-switch/test.js",
+    "sha256": "19e117b2b03cb08d31b31902ca6f168df82a3f4688aeb3d55013edf3e1fa5c3f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/07-pick-a-short-result/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/07-pick-a-short-result/lesson.md",
+    "sha256": "66aeeb63f909cd4435c0f091c1ccbe6fc140ef6d35efab11c790e67ff03c1edc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/07-pick-a-short-result/main.cpp",
+    "sha256": "593f0c5629cb2f0127370f98bd1302de72495d40f1112ef90d7ff87580ab0818",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/07-pick-a-short-result/solution/main.cpp",
+    "sha256": "c6cc6e47f9508f31e8bcc4a8cff7ccb37818d5c256a1a6179f6faef4fd6aa26c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/07-pick-a-short-result/test.js",
+    "sha256": "abef01455810a259cc2c04af0602a5b5a297b98259d2622c3bc53e81576b8919",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/08-price-a-ticket/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/08-price-a-ticket/lesson.md",
+    "sha256": "81cfbe768b15a19d4c2fc4eebbd777634d1155d044cac378ff8bc9053e652a7b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/08-price-a-ticket/main.cpp",
+    "sha256": "252adfebcf2ce6e3ac0c5844f622103e5f1264f441063868f8f8a5091d9d696b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/08-price-a-ticket/solution/main.cpp",
+    "sha256": "915acc040237b197c1ae16d2b10728c5fd5dbcfa893ce1509f0759138af73696",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/08-price-a-ticket/test.js",
+    "sha256": "607f0dee5322a177f69879565d76aa198e6361d57bcd928ff8785d6b24024696",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/quiz/index.yaml",
+    "sha256": "767d357e0a6642e9e2307af5f8a562ceef8e1c734aa02c1d55ee34a2254bedf6",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/quiz/q01.md",
+    "sha256": "b6f775883b9b0f709d18df1ebfbb2086fe5527829dc9358e4a5bf4d077cb8d28",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/quiz/q02.md",
+    "sha256": "c059e78c79d41249dd394eda539e5bf4da218861f7376185515dcaeeec98709b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/quiz/q03.md",
+    "sha256": "93443a4db704c9b7affe80f405c48a412128aff3664a93fec58413880be96a77",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/quiz/q04.md",
+    "sha256": "082ecf31f8bb1a34cf58dfee1947f9254b81c7d0b7562302de37a8f79cdd01f0",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/01-what-is-a-loop/lesson.md",
+    "sha256": "f5d1bab55e41b4f794bc2b5e3679980b75a86f4119637a9f2f47b282562f31d9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/01-what-is-a-loop/what-is-a-loop-example.svg",
+    "sha256": "76bfd82eb37a2189849bf1c89db5d1c37bdecd8c3daa3bfcc95a340d18c6e0e7",
+    "review": "caption/diagram-label consistency (SVG text)"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/02-repeat-with-while/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/02-repeat-with-while/lesson.md",
+    "sha256": "8ae989f0400bb035d5cc19ed006696e6ebd630c63bc9532b70c4d2f4df777c03",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/02-repeat-with-while/main.cpp",
+    "sha256": "5c691497b9487cb62d24dd99e85fac685160c02feb18d9a6bcb4b4ebec9d60b5",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/02-repeat-with-while/solution/main.cpp",
+    "sha256": "e92e457c5d88fc4beea2ecb147651398c21328ee7820bd90386223c2076e9f60",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/02-repeat-with-while/test.js",
+    "sha256": "58dfd301f0b601b2619947763ff92788ac690d532c211ccfd772f3b4854e83b5",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/03-count-with-for/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/03-count-with-for/lesson.md",
+    "sha256": "86ec99d462ae470b88dbba850e90c7dcf6004fd3119bb3b3179098b01aba8393",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/03-count-with-for/main.cpp",
+    "sha256": "2717fb28e1893a7d58d8e469853458ad6e6f705b05f064987eb8a5ffd4d976e9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/03-count-with-for/solution/main.cpp",
+    "sha256": "cf1e56b9fc39e4f5a8dcd95081e6104ac277762380af217f893d6da130da99ea",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/03-count-with-for/test.js",
+    "sha256": "038e4c8ca424769c47819e48f0ec56a5f800acffc6be01e7eea0d34fe31b053d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/04-build-a-running-total/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/04-build-a-running-total/lesson.md",
+    "sha256": "1900277fd8daaeb119ed4a9a2a8017c5da8855bf289367fbf9adb05f06091c61",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/04-build-a-running-total/main.cpp",
+    "sha256": "6062c62f83c75ce1ee7ca4b45fcb05bdab4a5bb7050d295610e0d1f8dcdac1ae",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/04-build-a-running-total/solution/main.cpp",
+    "sha256": "8bb3eaf326be06bec14671066c0ca8f2e46ba5135b0232bf195dd305307bfe78",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/04-build-a-running-total/test.js",
+    "sha256": "28b323e175ba8ca8fb4f61bd13adf509491658f2d9fe0dc50f5dd9fb8f405f97",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/05-run-at-least-once/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/05-run-at-least-once/lesson.md",
+    "sha256": "71181803f4c0cc86673df75b7a5f972a280a1e49cb27df0b6a315ce6c83caec1",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/05-run-at-least-once/main.cpp",
+    "sha256": "173086ccd6cf4e399690c41140993bdadae3d9aa7b2bdbb8efa016cae0749bb7",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/05-run-at-least-once/solution/main.cpp",
+    "sha256": "7618e6ce66982ecc8d887edbbf550400cf140d7a8f56063b9069a0369451b554",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/05-run-at-least-once/test.js",
+    "sha256": "f4219c070eff86563cafb0d31ea26db2f77ed609f5d6a3ee9bf6a5e9af9a03a9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/06-stop-or-skip/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/06-stop-or-skip/lesson.md",
+    "sha256": "e85a7ff17efa23950dc9ef9e54a0f1b3cbd335455ff1e2029741e03a9048a9a6",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/06-stop-or-skip/main.cpp",
+    "sha256": "cfe3196617cb9de9bce769163999ea322f4e2f95dccfdd693a58093273897036",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/06-stop-or-skip/solution/main.cpp",
+    "sha256": "af3123046ad1ee4b1fae0a9eee24cf53e482d68a292983c034db7856a6a409c0",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/06-stop-or-skip/test.js",
+    "sha256": "ef0eafe08353dbb4b20649cc8c9c334d2683541c114af8476226cc4c1ac828a5",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/07-rows-and-columns/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/07-rows-and-columns/lesson.md",
+    "sha256": "f9cef90b799403909c09bad10bf16a382f4334acfafa4ed66eae4e8e05b7347f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/07-rows-and-columns/main.cpp",
+    "sha256": "89697385053d119e30a1778eb54eb33e9c7b4314e83b805a3839f9d6b212cd1e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/07-rows-and-columns/solution/main.cpp",
+    "sha256": "5555286ec0d6fd575faa4cc20e24f2d37e698b28efce5aacd6b0e3d88e7ac3fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/07-rows-and-columns/test.js",
+    "sha256": "79e710d7715b8defa7703f5fad0c5a7eeeebcd6aa7527e276716cb4c1ab9548a",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/08-plan-seating/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/08-plan-seating/lesson.md",
+    "sha256": "ed3195a75cbb1a38dc6c7e9e0bca71d95c51fdb6d6048f6d7c3b73fb266eae67",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/08-plan-seating/main.cpp",
+    "sha256": "5f68cf73d4faeaf20c026951a301d95d422d540176722b77d8b1b0166ec67a01",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/08-plan-seating/solution/main.cpp",
+    "sha256": "c7c88820a2f565731c8944e58e06d22ba433c8477e3038a2a9cc6aa3f7778b77",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/08-plan-seating/test.js",
+    "sha256": "cf686c0827154d753d11cb2228384f032efde952f40674f7e7774db771a794d2",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/quiz/index.yaml",
+    "sha256": "ec8bb07964a080f9e456154e5740035b478ca33cfbc3ef5e022349de739f7192",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/quiz/q01.md",
+    "sha256": "911372f6b128317427b4b68f6255df9261dfc22ccf4717417b99a215c29fcc06",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/quiz/q02.md",
+    "sha256": "ea4c409d2bbe05c998e91a0337833c69938b0259a7aad4a9ac841a512f424e12",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/quiz/q03.md",
+    "sha256": "9989d92c0a05121a174eca5a04d354f8536ca386bfd814a2df031943c437fa2d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/quiz/q04.md",
+    "sha256": "fc77b97e7ca23ee04a14b122e4ebc51eda6e439e28238035d09707f30c924681",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/01-return-a-result/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/01-return-a-result/lesson.md",
+    "sha256": "bafcf45dca27bfc040c0af79b2870e6b38e24fcc60fd01082f346a5b9864cdf6",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/01-return-a-result/main.cpp",
+    "sha256": "974d7af1574cf131f7665d9d88b2a6432068be9ecc6e7ce9d9a2717d952d6003",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/01-return-a-result/solution/main.cpp",
+    "sha256": "43de98a043659bde71918fcfaaa9661fc8b0a2014418afbfa91595a07a03341b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/01-return-a-result/test.js",
+    "sha256": "cf4ea3d81faa925299d5dd29627793c6514cc10d7fbf05be63247ff35ac0094b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/02-pass-arguments/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/02-pass-arguments/lesson.md",
+    "sha256": "acbeedff0b874f12820feb801d8e06821b5d35111d8c5a0c681cac2eb385d6f9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/02-pass-arguments/main.cpp",
+    "sha256": "e91b7553bf9ecfd85d43ada75d42b086190de3d5e09641e45043345985647d92",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/02-pass-arguments/pass-arguments-example.svg",
+    "sha256": "bd7568f67ba0a3e806f0669465fe28559300692a55660167e155475244de0968",
+    "review": "caption/diagram-label consistency (SVG text)"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/02-pass-arguments/solution/main.cpp",
+    "sha256": "4451b821190ff0280580c3cd1ce3c4d63c9ef5ed3d0c232eef5def87db57202b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/02-pass-arguments/test.js",
+    "sha256": "b3a2ed292ce35927e02939eea28ee0eff8372875be21e1e671867eacfcb6e45b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/03-perform-an-action/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/03-perform-an-action/lesson.md",
+    "sha256": "3d8bc78112b18ad5cae7d2e4ba95870228b79849f748f3d4cfef4a3aac21dd9f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/03-perform-an-action/main.cpp",
+    "sha256": "07e2732b5030f246ba1d9fd31255c40cd84c81020ecea04912516eebb3b30342",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/03-perform-an-action/solution/main.cpp",
+    "sha256": "fbca4d89e7f55f6367b4be49d5c12fbcb79b78d92369e8f2d396236b8d147ad9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/03-perform-an-action/test.js",
+    "sha256": "6f657c0385fc558716ad19e31756196bb5bf3c70701dff09864dd8cca950b454",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/04-local-names/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/04-local-names/lesson.md",
+    "sha256": "435685593622d4cbdc7cae71899f252e3989a069b2ed14a55cde4edf644c32fd",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/04-local-names/main.cpp",
+    "sha256": "e987ea459091ee05ee55ee2db53bd34a10344ebc26c214d85facafa3ee6fec3e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/04-local-names/solution/main.cpp",
+    "sha256": "758c11d2b8302b82cbdf68c5da3a8b851057e3971ce2530caee85132ae71f299",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/04-local-names/test.js",
+    "sha256": "390fe50380ec866513544e031534b8cd329d292dec0e81d4282de2a7e0636483",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/05-declare-before-use/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/05-declare-before-use/lesson.md",
+    "sha256": "89da2519f7fb7db1746bc6a03b272e69b99194a6ac0dd1823346d4d8b9dff639",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/05-declare-before-use/main.cpp",
+    "sha256": "f870cc73345f3a82f1f7249d2109efd3138167c529ae4cf94edca41f6771380d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/05-declare-before-use/solution/main.cpp",
+    "sha256": "f3fadcf0dcb9541a7de8abc540e01fe34b0b6ecff5aca7ba364cf8b2375c015b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/05-declare-before-use/test.js",
+    "sha256": "9c1315310b0fbb11379e233f3ec767a098d45f3a945eaabdda10ceb7a482c87a",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/06-default-arguments/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/06-default-arguments/lesson.md",
+    "sha256": "12599e8d6d25c2d63ae78f49b8bd2085439dab1a8c6dbb4814f9bbd406a54c41",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/06-default-arguments/main.cpp",
+    "sha256": "66dea7c98d7365d93466a1491961c97a06bd1c3dd01c2ac9eae8be437791815f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/06-default-arguments/solution/main.cpp",
+    "sha256": "28cdd355ec7045c5580053d66554e8fdfe353be284f2b5cac293e33f7dd44bb2",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/06-default-arguments/test.js",
+    "sha256": "c8d490caef4cc0fb4565a8b7332b354fa9dad1a09286ccf5b75bc3c53c32a8ed",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/07-overload-a-function/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/07-overload-a-function/lesson.md",
+    "sha256": "ba48c80ddefb329e9ad53f7543fd68ae5eacc65097290486cc5676d6b082673e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/07-overload-a-function/main.cpp",
+    "sha256": "51c194837f62878aaf546450f63de326631101db48373ce6b4aba3f4fa67a929",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/07-overload-a-function/solution/main.cpp",
+    "sha256": "05a5d9bd0aaeae61af2b59f83adaf90d7e30cecaf733bab8862c58851642f342",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/07-overload-a-function/test.js",
+    "sha256": "f01667516c78bd7b0a5d0852b1286a30ccd4ff099ed03a4dda4caec99dd4bf9e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/08-build-price-helpers/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/08-build-price-helpers/lesson.md",
+    "sha256": "5abad46ccef52c2645fc8f31ac30eaea196fdd2391da5505baf0bc6ca62588cd",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/08-build-price-helpers/main.cpp",
+    "sha256": "b9f245fd1eec30ebbfe4de4620a7514f0f7e715cf9ea82c205d6682eff652137",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/08-build-price-helpers/solution/main.cpp",
+    "sha256": "564b14adef4d2b0f606a420f4fc57a08cb5e1b8ef619f392e9c0f5b9c88979dd",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/08-build-price-helpers/test.js",
+    "sha256": "08b515101e7ad9bc4e79ce92e1c228bc6b29476a2235f98985392db35400bf7d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/quiz/index.yaml",
+    "sha256": "fe4494eeac1cd03fa95d3b20f581bc8c2e6154086285388edebd682ffcf2d9f8",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/quiz/q01.md",
+    "sha256": "b61cc8795e449a484175bf007a0c6d4f1aa6784eae1b4c56efa376a4d64ad482",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/quiz/q02.md",
+    "sha256": "4d47551a823b54f0cd72e36420fd44500d090abea8168d2d334b3ba2f7a3e15a",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/quiz/q03.md",
+    "sha256": "01ee6f5a17b0e8ba53293811a7c1fcd793b5f243735d7c2200c44f1eeef64c06",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/quiz/q04.md",
+    "sha256": "cb4d7872327cecb6d108803c044f017da0f9a7c5a059a67940920e119ce70ec8",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/01-store-and-join-text/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/01-store-and-join-text/lesson.md",
+    "sha256": "70b6ac516a7e1795f180af015b064903cab17f7b6e1454912ba9f5d769ef1101",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/01-store-and-join-text/main.cpp",
+    "sha256": "8ef0b351d918737825ff2dba67876754bc5c3164ac4093151327961d7c24fbaa",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/01-store-and-join-text/solution/main.cpp",
+    "sha256": "9d88716d2c69f32feacc75c25dd308845b349f157bdf751d5da58f063c1a57b7",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/01-store-and-join-text/test.js",
+    "sha256": "56a3a1c8ade034924d7e0de29627a487873decbab45fde28bb1b4e076fd5ec1a",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/02-read-characters/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/02-read-characters/lesson.md",
+    "sha256": "bd8e53cf9afc92c23c2a77883b05b1843e668ac7a9fec52914a94b276a82571c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/02-read-characters/main.cpp",
+    "sha256": "67dadee252b25e8e64d67bec441e313f8cd4d6e4e92b4bc068cbcd15f2573717",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/02-read-characters/solution/main.cpp",
+    "sha256": "6f567495676c3a7b433dfd1a856650d16c565fd9b54893e47afe392acb66ea8e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/02-read-characters/test.js",
+    "sha256": "a91dfc98aea487de04951411686ef67bed22312aff90a5cca959a71777a88f97",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/03-find-and-slice/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/03-find-and-slice/lesson.md",
+    "sha256": "265225d618f724ca1442233d72d7719676042999bee7cbac3a92614ca52fd590",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/03-find-and-slice/main.cpp",
+    "sha256": "93b5977aea42c9ace2d77fc17056798540744d0f71f8551621036a7bf068cc24",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/03-find-and-slice/solution/main.cpp",
+    "sha256": "4e6db10e4dc02d60fbed4b28195f81f9891c2e23681188776bb675b63fa6b71e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/03-find-and-slice/test.js",
+    "sha256": "db21c620f8d794d078b3fed8f860c28bcc681ac0cd11c77f6d0d23b2beb4381b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/04-change-a-string/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/04-change-a-string/lesson.md",
+    "sha256": "d542f732383fd71710a0cff512062920446af1633d0c57a437cafe4ee6d2f017",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/04-change-a-string/main.cpp",
+    "sha256": "a0ebd5f6cd2cf748475dad0c7a53d981b288169e77121cd70fb2e61f1a182ff6",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/04-change-a-string/solution/main.cpp",
+    "sha256": "7224b9811087a53786e8c2b852ba715fdf9919a51dd75e30a029f1eed28e8c5c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/04-change-a-string/test.js",
+    "sha256": "a27bac0d6acb1e0111d1ff3de9737411df1c110e1962da6afa6c131ba51df569",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/05-read-values-from-text/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/05-read-values-from-text/lesson.md",
+    "sha256": "7068079059b802577158f6a8051fb9cff04fa3b8bc44ddff15b3ff2048fae081",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/05-read-values-from-text/main.cpp",
+    "sha256": "277974c24c654c49756cf9986c8573005ada369176d7ee5927a7e929259f97d6",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/05-read-values-from-text/solution/main.cpp",
+    "sha256": "479eaeea77660e5d128498704e0b7282f746672729989244f8919cc9e8351864",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/05-read-values-from-text/test.js",
+    "sha256": "ecd6ea6d3675890c2587ec3f7d095497676a64231d3192ab0efffebab91c7505",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/06-write-a-text-report/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/06-write-a-text-report/lesson.md",
+    "sha256": "b5327461591d5347165adc78b884444a0652a9fa84ae7ee549396012df8031bf",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/06-write-a-text-report/main.cpp",
+    "sha256": "66a36ac3d38ec7343f302ecdc2d00d957645983bc509ce6b3251fb72c2e95829",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/06-write-a-text-report/solution/main.cpp",
+    "sha256": "3e7d30a96b4a8f2adc5185a48d368831da00f57b81f6b41d13e440d84de36825",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/06-write-a-text-report/test.js",
+    "sha256": "afd598c54694b29869d13dbc2dd335c4dfad1abce438bb0d7244061339e1b3a8",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/quiz/index.yaml",
+    "sha256": "bb2be2ff678cecfd59eaa64767108015226fb4fd7f42901171b4f96011032f04",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/quiz/q01.md",
+    "sha256": "06413fbc98e9471d441221983eb8d88b7fe0b821501e0ab1ed1701af9cdb8d3c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/quiz/q02.md",
+    "sha256": "b5fdb288b3300dbfa27b22c9bb2d56c8a20f79731c556171512014a1a606e046",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/quiz/q03.md",
+    "sha256": "52cbf1297bdc66e9844e5d6803a3667346653f3a069222ae3d8ae285629c594a",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/06-strings/quiz/q04.md",
+    "sha256": "6f225a4e9c2975184bb4960e65ae1b26fea7c31564077c9ad426e6289acff7c1",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/01-fixed-size-arrays/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/01-fixed-size-arrays/fixed-size-arrays-example.svg",
+    "sha256": "4e51c343630433507e216b7741d4cbe7fd3a36e1bf66232b368a2b60f221f90c",
+    "review": "caption/diagram-label consistency (SVG text)"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/01-fixed-size-arrays/lesson.md",
+    "sha256": "aa0496e55425440f38d8e44500bb85a9ab46ecfdccbbf51842cab068780c09c1",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/01-fixed-size-arrays/main.cpp",
+    "sha256": "79d0e7b87ee2a105e92dbf5e4e21e9db86e638e66d0bd394af8e299698c44e04",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/01-fixed-size-arrays/solution/main.cpp",
+    "sha256": "e58584aedc0571f17c9c15f6831b153ce2f53119d0774fb6b3819d1639fecc7d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/01-fixed-size-arrays/test.js",
+    "sha256": "6d4a1bb58a95bb64c44606be5ce1d54e456b2eaa2cd96b3c419dce48a3ef4981",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/02-grow-a-vector/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/02-grow-a-vector/lesson.md",
+    "sha256": "ef46bef68866db617da8216c4ef71d3ed8ed0d31d6d9f7dff81ccab1f33f8151",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/02-grow-a-vector/main.cpp",
+    "sha256": "6245e0750d40de37e139f639354dceca29089e221f733d5f40ef3392c55878f6",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/02-grow-a-vector/solution/main.cpp",
+    "sha256": "1d6d5d34d5aae143696a6b87ae5498f8bbbb0485ce81aa205389c51f732d06f7",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/02-grow-a-vector/test.js",
+    "sha256": "757d4a0a98e923abbeb41c888c25bddf5c3bd3be94a87f5cb597dc0e9ca4f578",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/03-walk-through-values/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/03-walk-through-values/lesson.md",
+    "sha256": "152e1f18305ee349695dc26342bc06c67ba3000c62ba2253110ea12b466070cd",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/03-walk-through-values/main.cpp",
+    "sha256": "07a92c0e4d99440fa6c1d7d8abbbdd4487e4f446047251f32226dc0de8d6bb6d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/03-walk-through-values/solution/main.cpp",
+    "sha256": "3311464ae4e01d1d39154d65f8932de55f444291976242efcdfd5cefbac5a03e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/03-walk-through-values/test.js",
+    "sha256": "65843fb197eade29a88dcba51a01b2482a2a08501d077d8de387bbff4c74dbb0",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/04-change-and-remove-values/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/04-change-and-remove-values/lesson.md",
+    "sha256": "00dc51e052a7c0abcb6192580fad2d58660f22424122cafea8be60b9eadafdab",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/04-change-and-remove-values/main.cpp",
+    "sha256": "0199987b2aa97c001afa9132c7fbaac073cfaefc3fb84a13d9f3a242e915ca7d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/04-change-and-remove-values/solution/main.cpp",
+    "sha256": "3fdfaf9814779213ff8f612f799c39e18bb8deb0cd165fd94fcdb82493f6fbae",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/04-change-and-remove-values/test.js",
+    "sha256": "5516544a3f7075006af0c51bc825bf386a2432525d8ddcfe633080dcf9d64beb",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/05-tables-of-values/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/05-tables-of-values/lesson.md",
+    "sha256": "5626418e5432cf9b21fac0799d2dc264c6b4df350ce0423f4e1d1431accbb67b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/05-tables-of-values/main.cpp",
+    "sha256": "122f6ae4c089dbd186010f3686585ac5247f5cf544da3d5a3ff1e9e4a29d8054",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/05-tables-of-values/solution/main.cpp",
+    "sha256": "b41c2bbe2235968cfe7de1f0d67642a2d32025df821ea36f02392d35afbe0d32",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/05-tables-of-values/tables-of-values-example.svg",
+    "sha256": "5b4109dde8e8c7f7fb220ceecbdca5cdbdadb49d45d7ca34dec297678c11a401",
+    "review": "caption/diagram-label consistency (SVG text)"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/05-tables-of-values/test.js",
+    "sha256": "a130b0eedad0516cff10fd65dc0d5a4b27ffbe932dcead31b6d4304cb5e7127c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/06-understand-raw-arrays/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/06-understand-raw-arrays/lesson.md",
+    "sha256": "30385b4e857e3ad78ad39ef6afc3d89a339336da7a58fba289770166c82e9942",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/06-understand-raw-arrays/main.cpp",
+    "sha256": "563d2294deb49de25b9c2ba0328f65660f6bb87ae3138022e36b3ba12bd89577",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/06-understand-raw-arrays/solution/main.cpp",
+    "sha256": "653e6a3619e2f48e87b8c691e55f0584aa6ca342a4f3ac689e82e693063d7481",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/06-understand-raw-arrays/test.js",
+    "sha256": "7cc8272639c229d448189b19efe514525e6be63e044b68e23871474032007dd1",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/07-summarize-stock/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/07-summarize-stock/lesson.md",
+    "sha256": "2383604ccf8e1b0eaace0331f618fb87f4a7877d8923a9734cefa801e65f0db9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/07-summarize-stock/main.cpp",
+    "sha256": "79e5636fef1aa74065522971c275796bb2835a5d8807ec2aab6a902adf908c08",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/07-summarize-stock/solution/main.cpp",
+    "sha256": "5c1049ab14880f477682dbe92f5b481433840dfd61fb00ce5637f74544f7670f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/07-summarize-stock/test.js",
+    "sha256": "0f71ed0d59e788a1227f7417dcb1e0c37fd79c44945bc49bb7f4415f5fd226fb",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/quiz/index.yaml",
+    "sha256": "896313deeff0ad8251dd464ea6943d8c8c6660a4979ffb06a1c7ec2de4185022",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/quiz/q01.md",
+    "sha256": "4ded28b0e989ea274ea47c680ef90415112112d649d43fcedd3f2168a22ca8c9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/quiz/q02.md",
+    "sha256": "ce28da2e7652c4d64ed1a8e6681289d2bc26385a2a464972f6502bbe4dbc1ce2",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/quiz/q03.md",
+    "sha256": "a5f58e0bf4cd5817fbc76a1e6b774ce5d0c395d00828cc498646765f5faf3763",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/quiz/q04.md",
+    "sha256": "808dc32d03968e5a98937b0af8d4cc6ffce13d6a54ddefbeef599b6e7bdafb61",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/01-another-name-for-a-value/another-name-for-a-value-example.svg",
+    "sha256": "73de967e41ee4b2ed4b98dab18d88f9f4c2a4e2d199057bbab4f20bfb00e23da",
+    "review": "caption/diagram-label consistency (SVG text)"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/01-another-name-for-a-value/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/01-another-name-for-a-value/lesson.md",
+    "sha256": "ac531b75e01050561c0ec5963d98d467bf21fd006534c94ad4b8c5b27d531042",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/01-another-name-for-a-value/main.cpp",
+    "sha256": "cca9ce6cd4f5ad847cfe79db1731cb3771dc5eec1793fb06bb4bc4903bed0f07",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/01-another-name-for-a-value/solution/main.cpp",
+    "sha256": "8594a19b1c3f334b702bcbf023fad95ff6b9b950bafeb144533acde0c91cb5a4",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/01-another-name-for-a-value/test.js",
+    "sha256": "ef2c81f34b291e5f53327e4662508f6dffe6ff45c464e382a3ca79368618a9e9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/02-pass-a-read-only-reference/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/02-pass-a-read-only-reference/lesson.md",
+    "sha256": "0e453b12dc3926b1f545af23a88882f7d9fe6ad79fbb54b9d77dac4f32400515",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/02-pass-a-read-only-reference/main.cpp",
+    "sha256": "52d990b11e4aa0ac4c11fa1e2ea577a9097923fff95892db5de76bbb168c0fad",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/02-pass-a-read-only-reference/solution/main.cpp",
+    "sha256": "9c1e21386f6c42c8b818e6f57b5ac31a763935466affa6d2a592eeab30bbd64b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/02-pass-a-read-only-reference/test.js",
+    "sha256": "2309a3802b96960ee690d350d73d9527055c3fae0eb7965fabcabf04872b996d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/03-change-through-a-reference/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/03-change-through-a-reference/lesson.md",
+    "sha256": "454a36b21de7b0ec86328967076f458620ad82bbcf9d7def2794bb04640688a8",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/03-change-through-a-reference/main.cpp",
+    "sha256": "8b0e2cd1b5f7ef9ea93eefb0c62226d42df372022adbef44ed61a0607a39c23f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/03-change-through-a-reference/solution/main.cpp",
+    "sha256": "d3cec1887273e860578e6b4535d64a86c7941705738b9bf9ce301f48c8a1211e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/03-change-through-a-reference/test.js",
+    "sha256": "d21edd79b6f7f5282a9cd4bd3f26b13ef481feb18ef94ea52cd9ceacfcd4d41f",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/04-point-to-an-object/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/04-point-to-an-object/lesson.md",
+    "sha256": "507d688b78ed04557bf544f178e311cc906df5d1e1a244bcf072cd0033f83b8c",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/04-point-to-an-object/main.cpp",
+    "sha256": "05b54574191f260e95da2e92f3ab1deb8ba71046ca661f8aceb3b9201128ecde",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/04-point-to-an-object/point-to-an-object-example.svg",
+    "sha256": "d5e886615fda97e2f60c772ebfedc91c3cd0b6f8a1f4717bb21de9afe6ad6a4d",
+    "review": "caption/diagram-label consistency (SVG text)"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/04-point-to-an-object/solution/main.cpp",
+    "sha256": "c3055944330a710513ddaae499c130ed505ca84c737ebab778ff40ce24532cb9",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/04-point-to-an-object/test.js",
+    "sha256": "b41f692dcabc91ca3d3dfd26a3d68645bffe488cd89b5b1137aa6f0b2abd7acf",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/05-check-for-null/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/05-check-for-null/lesson.md",
+    "sha256": "2c8f12e3f42c103004114e6d2f9623ef2475cec485ff8588fd2700643a7d3d12",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/05-check-for-null/main.cpp",
+    "sha256": "011b91423d7a1126c29426acc3a6442d3b76a8ada4a36b46bc08691414325bb7",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/05-check-for-null/solution/main.cpp",
+    "sha256": "2b6dc33253d5c67b31d8f6d5cf4a902bbd7f35a0c9dd3de45ff197e99f172248",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/05-check-for-null/test.js",
+    "sha256": "ae2c880f678af18f06576ae89e6ccc68c25b5389e2f564aecde1cb7446f8b1c7",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/06-const-and-pointers/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/06-const-and-pointers/lesson.md",
+    "sha256": "4b214619a82fd129efdc735843841db7b21a9aba0ebc43d327a1514eef4a67ff",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/06-const-and-pointers/main.cpp",
+    "sha256": "9865a6bf4e22c6d99c9b842af8a277d037881a0c066eb115e6fae37dcceaf6a6",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/06-const-and-pointers/solution/main.cpp",
+    "sha256": "da8554f10ef4ec017d23c04f0188b4acf337f8c0ad8dcef3838fbe83a002170d",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/06-const-and-pointers/test.js",
+    "sha256": "627728767f5468c8049927ef8cec39922a6577b8bff6e589b2767a90fcb20ee8",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+    "sha256": "8ed55a355b3eb0f13afa414c31eebe6ebab4079396210f0883a199653754686e",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/07-respect-object-lifetimes/respect-object-lifetimes-example.svg",
+    "sha256": "14fe2ca14c419f417489960f6ca28ea7348922cc7e390957c5b8ac2750016d30",
+    "review": "caption/diagram-label consistency (SVG text)"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/quiz/index.yaml",
+    "sha256": "b0bdf52c7bac7b477e219d79e3876b5f55630d397d38f20a389cf768c7cb959b",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/quiz/q01.md",
+    "sha256": "0f35674c47f5970b6ca4a15ae24b6db410363e07ea8c8079a4b85f82b27ed0a0",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/quiz/q02.md",
+    "sha256": "9b5a4d2a7a52264efc60e0a19d0cc87f3e1494bf95563f40ee8c842ff5be9b73",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/quiz/q03.md",
+    "sha256": "f6a221b680e651cd23edc3046f524c9f61bd77d782fa0f9e41cbe6311c8b6cad",
+    "review": "read in ordered module review"
+  },
+  {
+    "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/quiz/q04.md",
+    "sha256": "2788ad50b3ce4870eb5ffeddd9672a771c3cf8144f8412757a083323d88ead9a",
+    "review": "read in ordered module review"
+  }
+]

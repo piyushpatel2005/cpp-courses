@@ -4,6 +4,6 @@ int main(void) {
     int places = 5;
     (void)activity; /* Used by your printf call. */
     (void)places;
-    /* Format and print activity and places. */
+    /* TODO (Task 1): Insert the formatted activity/places print here. */
     return 0;
 }

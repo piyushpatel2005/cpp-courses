@@ -22,7 +22,9 @@ Here `main` owns the allocation from start to finish. If a helper returned this 
 ```c run
 #include <stdio.h>
 #include <stdlib.h>
-struct Count { int units; };
+struct Count {
+    int units;
+};
 int main(void) {
     size_t n = 2;
     struct Count *items = malloc(n * sizeof *items);

@@ -1,0 +1,1108 @@
+[
+  {
+    "lesson": "07-collections/01-fixed-size-arrays",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Middle: 0\nCompartments: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "79d0e7b87ee2a105e92dbf5e4e21e9db86e638e66d0bd394af8e299698c44e04",
+        "checks": [
+          {
+            "name": "Task 1: Middle",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Compartments",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Middle: 5\nCompartments: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "d1bd355b772ddf833d9c7101b343007d05f2900eacfb6db37310d4a8d1e2a4c7",
+        "checks": [
+          {
+            "name": "Task 1: Middle",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Compartments",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Middle: 5\nCompartments: 3\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "e58584aedc0571f17c9c15f6831b153ce2f53119d0774fb6b3819d1639fecc7d",
+        "checks": [
+          {
+            "name": "Task 1: Middle",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Compartments",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "07-collections/02-grow-a-vector",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Morning count: 2\nAfternoon total: 8\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "6245e0750d40de37e139f639354dceca29089e221f733d5f40ef3392c55878f6",
+        "checks": [
+          {
+            "name": "Task 1: Morning count",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Afternoon total",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Morning count: 3\nAfternoon total: 8\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "63f20dc67fca50db2d039e1b2569ec14b8a482bed03d499053d405b5dbe74037",
+        "checks": [
+          {
+            "name": "Task 1: Morning count",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Afternoon total",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Morning count: 3\nAfternoon total: 8 + 4\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "1d6d5d34d5aae143696a6b87ae5498f8bbbb0485ce81aa205389c51f732d06f7",
+        "checks": [
+          {
+            "name": "Task 1: Morning count",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Afternoon total",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "07-collections/03-walk-through-values",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Units: 0\nLarge bins: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "07a92c0e4d99440fa6c1d7d8abbbdd4487e4f446047251f32226dc0de8d6bb6d",
+        "checks": [
+          {
+            "name": "Task 1: Units",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Large bins",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Units: 22\nLarge bins: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "58b342b86281f4d0635bb8792cfe7d3d904dca85ef7067ae910140264440a99d",
+        "checks": [
+          {
+            "name": "Task 1: Units",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Large bins",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Units: 22\nLarge bins: 2\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "3311464ae4e01d1d39154d65f8932de55f444291976242efcdfd5cefbac5a03e",
+        "checks": [
+          {
+            "name": "Task 1: Units",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Large bins",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "07-collections/04-change-and-remove-values",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Corrected: 2\nRemaining: 3\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "0199987b2aa97c001afa9132c7fbaac073cfaefc3fb84a13d9f3a242e915ca7d",
+        "checks": [
+          {
+            "name": "Task 1: Corrected",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Remaining",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Corrected: 11\nRemaining: 3\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "3a235c0db318be319549d745604938aebd2523c7b61dfd6fda7883796095af93",
+        "checks": [
+          {
+            "name": "Task 1: Corrected",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Remaining",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Corrected: 11\nRemaining: 2\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "3fdfaf9814779213ff8f612f799c39e18bb8deb0cd165fd94fcdb82493f6fbae",
+        "checks": [
+          {
+            "name": "Task 1: Corrected",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Remaining",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "07-collections/05-tables-of-values",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Selected: 0\nTable total: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "122f6ae4c089dbd186010f3686585ac5247f5cf544da3d5a3ff1e9e4a29d8054",
+        "checks": [
+          {
+            "name": "Task 1: Selected",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Table total",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Selected: 6\nTable total: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "a587e6dc01f34dcef3998c3962ca3c742e58bd9213f3eeb3fc1062e12a4a2e37",
+        "checks": [
+          {
+            "name": "Task 1: Selected",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Table total",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Selected: 6\nTable total: 27\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "b41c2bbe2235968cfe7de1f0d67642a2d32025df821ea36f02392d35afbe0d32",
+        "checks": [
+          {
+            "name": "Task 1: Selected",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Table total",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "07-collections/06-understand-raw-arrays",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "First: 0\nRaw total: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "563d2294deb49de25b9c2ba0328f65660f6bb87ae3138022e36b3ba12bd89577",
+        "checks": [
+          {
+            "name": "Task 1: First",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Raw total",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "First: 6\nRaw total: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "55f875b6e5e341d8061c9e3230b426118c42dead28fefee6d0ab34fa2d692eb8",
+        "checks": [
+          {
+            "name": "Task 1: First",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Raw total",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "First: 6\nRaw total: 15\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "653e6a3619e2f48e87b8c691e55f0584aa6ca342a4f3ac689e82e693063d7481",
+        "checks": [
+          {
+            "name": "Task 1: First",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Raw total",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "07-collections/07-summarize-stock",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Stock units: 0\nLow bins: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "79e5636fef1aa74065522971c275796bb2835a5d8807ec2aab6a902adf908c08",
+        "checks": [
+          {
+            "name": "Task 1: Stock units",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Low bins",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Stock units: 14\nLow bins: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "adb623b5a024688d02ed41a489c865d34554ce7df52c4c5698db3f43829ccf0c",
+        "checks": [
+          {
+            "name": "Task 1: Stock units",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Low bins",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Stock units: 14\nLow bins: 2\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "5c1049ab14880f477682dbe92f5b481433840dfd61fb00ce5637f74544f7670f",
+        "checks": [
+          {
+            "name": "Task 1: Stock units",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Low bins",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "08-references-and-pointers/01-another-name-for-a-value",
+    "tasks": 1,
+    "versions": {
+      "starter": {
+        "stdout": "Units after restock: 9\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "cca9ce6cd4f5ad847cfe79db1731cb3771dc5eec1793fb06bb4bc4903bed0f07",
+        "checks": [
+          {
+            "name": "Task 1: Units after restock",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Units after restock: 13\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "8594a19b1c3f334b702bcbf023fad95ff6b9b950bafeb144533acde0c91cb5a4",
+        "checks": [
+          {
+            "name": "Task 1: Units after restock",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Units after restock: 13\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "8594a19b1c3f334b702bcbf023fad95ff6b9b950bafeb144533acde0c91cb5a4",
+        "checks": [
+          {
+            "name": "Task 1: Units after restock",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "08-references-and-pointers/02-pass-a-read-only-reference",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Empty total: -1\nStock total: -1\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "52d990b11e4aa0ac4c11fa1e2ea577a9097923fff95892db5de76bbb168c0fad",
+        "checks": [
+          {
+            "name": "Task 1: Empty total",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Stock total",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Empty total: 0\nStock total: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "090c0bcc8cfb5c1cc229f504dae7489d91c59c2263fff9fcbe43762a2eb65192",
+        "checks": [
+          {
+            "name": "Task 1: Empty total",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Stock total",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Empty total: 0\nStock total: 15\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "9c1e21386f6c42c8b818e6f57b5ac31a763935466affa6d2a592eeab30bbd64b",
+        "checks": [
+          {
+            "name": "Task 1: Empty total",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Stock total",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "08-references-and-pointers/03-change-through-a-reference",
+    "tasks": 1,
+    "versions": {
+      "starter": {
+        "stdout": "Pens: 5\nPads: 2\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "8b0e2cd1b5f7ef9ea93eefb0c62226d42df372022adbef44ed61a0607a39c23f",
+        "checks": [
+          {
+            "name": "Task 1: Pens",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Pens: 9\nPads: 8\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "d3cec1887273e860578e6b4535d64a86c7941705738b9bf9ce301f48c8a1211e",
+        "checks": [
+          {
+            "name": "Task 1: Pens",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Pens: 9\nPads: 8\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "d3cec1887273e860578e6b4535d64a86c7941705738b9bf9ce301f48c8a1211e",
+        "checks": [
+          {
+            "name": "Task 1: Pens",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "08-references-and-pointers/04-point-to-an-object",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Selected units: 3\nReserve: 4\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "05b54574191f260e95da2e92f3ab1deb8ba71046ca661f8aceb3b9201128ecde",
+        "checks": [
+          {
+            "name": "Task 1: Selected units",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Reserve",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Selected units: 12\nReserve: 4\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "25c99ff5ddf6f9cefff8fc552031d8a48429330de9db6bc1d3b15552823f7baf",
+        "checks": [
+          {
+            "name": "Task 1: Selected units",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Reserve",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Selected units: 12\nReserve: 9\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "c3055944330a710513ddaae499c130ed505ca84c737ebab778ff40ce24532cb9",
+        "checks": [
+          {
+            "name": "Task 1: Selected units",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Reserve",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "08-references-and-pointers/05-check-for-null",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Missing: -99\nPresent: -99\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "011b91423d7a1126c29426acc3a6442d3b76a8ada4a36b46bc08691414325bb7",
+        "checks": [
+          {
+            "name": "Task 1: Missing",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Present",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Missing: -1\nPresent: -99\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "bcdc0fcdb42647cf402dc6078a3dbc68a76320878dbffd53c0d68874e29adc6e",
+        "checks": [
+          {
+            "name": "Task 1: Missing",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Present",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Missing: -1\nPresent: 8\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "2b6dc33253d5c67b31d8f6d5cf4a902bbd7f35a0c9dd3de45ff197e99f172248",
+        "checks": [
+          {
+            "name": "Task 1: Missing",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Present",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "08-references-and-pointers/06-const-and-pointers",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Viewed: 4\nLinked: 7\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "9865a6bf4e22c6d99c9b842af8a277d037881a0c066eb115e6fae37dcceaf6a6",
+        "checks": [
+          {
+            "name": "Task 1: Viewed",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Linked",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Viewed: 10\nLinked: 7\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "cb708e8903489fec3379e4a6d23dc82f9deaa7cfed01b1ef7b5ae36beeb49909",
+        "checks": [
+          {
+            "name": "Task 1: Viewed",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Linked",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Viewed: 10\nLinked: 9\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "da8554f10ef4ec017d23c04f0188b4acf337f8c0ad8dcef3838fbe83a002170d",
+        "checks": [
+          {
+            "name": "Task 1: Viewed",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Linked",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "09-records/01-group-a-record",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Item: Pending\nUnits: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "b9b5b06c543beab98573b5cdf11bb0c68c55187d46b468481f7adebf2d8e692b",
+        "checks": [
+          {
+            "name": "Task 1: Item",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Units",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Item: Notebooks\nUnits: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "d385dd4e60aaaeddc5f5f8d4b9b8c5b573b7a3ebc7b377b8c9fb44122904e910",
+        "checks": [
+          {
+            "name": "Task 1: Item",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Units",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Item: Notebooks\nUnits: 14\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "8d4ae49b40390b1f7ed7219b7dc86ab98685e66453db4d670dce6a4b8e555d94",
+        "checks": [
+          {
+            "name": "Task 1: Item",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Units",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "09-records/02-pass-a-record",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Available: 0\nUpdated units: 2\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "fd9bec73d576cdbda475f4fff2361d1b601317b127c4f3156aecfbc2e69dd956",
+        "checks": [
+          {
+            "name": "Task 1: Available",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Updated units",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Available: 1\nUpdated units: 2\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "7733d0017ffbc83da725b5a236455632194bd2ae94c5169330b8397d06e5d1d6",
+        "checks": [
+          {
+            "name": "Task 1: Available",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Updated units",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Available: 1\nUpdated units: 7\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "6f84867a58342bb8a1f41b5888203af2c14397b8d63d81f163f77ecee4736e2d",
+        "checks": [
+          {
+            "name": "Task 1: Available",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Updated units",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "09-records/03-name-a-state",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Ready label: Pending\nOrder label: Pending\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "0215e1c623c2a575b0aab77f0fb3a38bd84530b7d81b877a5e035fdf33f870b7",
+        "checks": [
+          {
+            "name": "Task 1: Ready label",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Order label",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Ready label: In stock\nOrder label: Pending\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "95d4944cdc85e7ff635c139a8528ac3a0b9f86fd33080f2bff4da6e681d5d5b5",
+        "checks": [
+          {
+            "name": "Task 1: Ready label",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Order label",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Ready label: In stock\nOrder label: On order\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "e7fc5fdaeb62f20d5dea2a071c282a814ef7b2a3b705792e27df1462bf284eea",
+        "checks": [
+          {
+            "name": "Task 1: Ready label",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Order label",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "09-records/04-store-many-records",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Arrivals: 1\nCatalog units: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "b524c7c124d2e63b5b591eb20af56529655a5b4856eae093d403bb3978631add",
+        "checks": [
+          {
+            "name": "Task 1: Arrivals",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Catalog units",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Arrivals: 2 Folders 6\nCatalog units: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "416516cf9f9dfc63242b0c10f47ea745a5cd9fb2d0d3c489c04c9f0a3ec4ddba",
+        "checks": [
+          {
+            "name": "Task 1: Arrivals",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Catalog units",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Arrivals: 2 Folders 6\nCatalog units: 14\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "8cdf4549e1bdd2f4f8be7acba5aaee89c650fcc3fbf341aa0be2d388f879f3ab",
+        "checks": [
+          {
+            "name": "Task 1: Arrivals",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Catalog units",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  },
+  {
+    "lesson": "09-records/05-build-a-stock-report",
+    "tasks": 2,
+    "versions": {
+      "starter": {
+        "stdout": "Ready units: 0\nOrdered items: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "f028e14f365481ab227d725b93ea0a746cb3eef1d27a3622f1bc2b1ffac2dc6c",
+        "checks": [
+          {
+            "name": "Task 1: Ready units",
+            "pass": false,
+            "error": "Expected true but got false"
+          },
+          {
+            "name": "Task 2: Ordered items",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "first-task": {
+        "stdout": "Ready units: 13\nOrdered items: 0\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "b2b0b22afd65fec3ca7f7280cfcf5557abdd349eccebac790d2928f8d7367556",
+        "checks": [
+          {
+            "name": "Task 1: Ready units",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Ordered items",
+            "pass": false,
+            "error": "Expected true but got false"
+          }
+        ],
+        "vector_verified": true
+      },
+      "solution": {
+        "stdout": "Ready units: 13\nOrdered items: 1\n",
+        "stderr": "",
+        "compiler_stderr": "",
+        "exit": 0,
+        "source_sha256": "c8bd358e0d850dfa8cc79dddfc74e61cce7d1e0d36569e29312c57a59a7d6a53",
+        "checks": [
+          {
+            "name": "Task 1: Ready units",
+            "pass": true
+          },
+          {
+            "name": "Task 2: Ordered items",
+            "pass": true
+          }
+        ],
+        "vector_verified": true
+      }
+    }
+  }
+]

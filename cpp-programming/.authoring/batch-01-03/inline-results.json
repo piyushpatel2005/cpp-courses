@@ -1,0 +1,259 @@
+[
+  {
+    "id": "01-first-steps__01-welcome-to-cpp__fence-0",
+    "stdout": "Hello, neighbor!\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "ba11286a880cb1dc928649e873b74f1565d0bcb35fe4a7b4e32d3483d241e5e4",
+    "expected_output": "Hello, neighbor!"
+  },
+  {
+    "id": "01-first-steps__02-change-a-message__fence-0",
+    "stdout": "Library open\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "f9a103bf850450b7401f4c427b0aabbcbe191aea1c3454f30121396342f0f0e9"
+  },
+  {
+    "id": "01-first-steps__03-write-two-lines__fence-0",
+    "stdout": "Repair cafe\nWorkshop 2\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "b8519b93ecf3e75025183bf5395ecd74a83a6ca532a1acdaafe5755affd14797"
+  },
+  {
+    "id": "01-first-steps__04-read-a-program__fence-0",
+    "stdout": "Doors open\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "ca3373d76e564eadf5042a71dfeec08d2b07709a29584cfb2784a80ce761dfc1"
+  },
+  {
+    "id": "01-first-steps__05-comments-and-spacing__fence-0",
+    "stdout": "Please sign in\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "0d86c2c3681d26d0e4df3c1de9ca24d42fc5dbf7f7c3502917738e4f84a2f8da"
+  },
+  {
+    "id": "01-first-steps__06-name-a-value__fence-0",
+    "stdout": "Tables: 6\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "2892b9d33cfad240be493d3e9669012ad5256ca2a334c91333fe0cd82d2c8f40"
+  },
+  {
+    "id": "01-first-steps__07-update-a-value__fence-0",
+    "stdout": "Trays: 7\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "d81fdd3389f8707e89e1c566ceab92bdcf03155067f5d0361de351755c23dde8"
+  },
+  {
+    "id": "01-first-steps__08-announcement-card__fence-0",
+    "stdout": "Poetry circle\nSeats: 8\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "f42d5bdab8155f7ac61243574011976fd985c14be405116410b03790a16d2806"
+  },
+  {
+    "id": "01-first-steps__quiz__q01.md__fence-0",
+    "stdout": "Welcome\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "4b1f6087ce6064fd6d0b1d08da3dcd4d208d0cab8e8f63f94379fb152ccfffff"
+  },
+  {
+    "id": "01-first-steps__quiz__q03.md__fence-0",
+    "stdout": "9\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "5675905f8be4bdebe4877c6985bab3f01196bb644aaeace435a3c188b40ac8c4"
+  },
+  {
+    "id": "01-first-steps__quiz__q04.md__fence-0",
+    "stdout": "Open\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "9bcf9e4648d1cfcf68af5dfac098662641c5e85d8a8d6ed8493eb698a248f7f6"
+  },
+  {
+    "id": "02-values-and-calculations__01-choose-a-type__fence-0",
+    "stdout": "9\n1.5\nWest room\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "8220bbbbea8032cc5d17fec692734f14723c534676a23d864f38174ba3cb94fd"
+  },
+  {
+    "id": "02-values-and-calculations__02-characters-and-booleans__fence-0",
+    "stdout": "Shelf: C\nReserved: false\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "74de952eb6ea0f08719d740dfcce5eba5a57f09dccf4d3d7d431be3aad1bb41f"
+  },
+  {
+    "id": "02-values-and-calculations__03-keep-a-constant__fence-0",
+    "stdout": "Tables per room: 5\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "7104d6fa64da29d5538d36cc86a041830e55df1bfb22ab28087d73da35e16d9b"
+  },
+  {
+    "id": "02-values-and-calculations__04-arithmetic-and-precedence__fence-0",
+    "stdout": "10\n14\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "201273aa72296f43fe1ce8051c2e2be6cde8a7d7bef0446783a44866241226ba"
+  },
+  {
+    "id": "02-values-and-calculations__05-division-and-remainders__fence-0",
+    "stdout": "Full packs: 3\nLeft over: 2\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "bc7930bd767ff16227c92ae392db675496f86802e80c139aa814ed9c4fd1dff0"
+  },
+  {
+    "id": "02-values-and-calculations__06-convert-a-number__fence-0",
+    "stdout": "3\n3.5\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "9f2c3fecbde920436bcae654fb898b1649d54e0e70c1e68926b20f0928d4ecab"
+  },
+  {
+    "id": "02-values-and-calculations__07-format-a-price__fence-0",
+    "stdout": "Price: $7.25\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "2c4bb30454374b5ffd5c438a3f88651c9cd669fafc68eb94765ee762ebd8f4ae"
+  },
+  {
+    "id": "02-values-and-calculations__quiz__q02.md__fence-0",
+    "stdout": "4\n3\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "c0f326a247b33ca7047a8cc8a96e5c0cc7178e08f47908a6d214f29b43929071"
+  },
+  {
+    "id": "02-values-and-calculations__quiz__q03.md__fence-0",
+    "stdout": "3.5\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "ba6acc733dda80a30f2f1027ba3ef7d39d61c2bd1eea120f49ad36bc3c11b752"
+  },
+  {
+    "id": "02-values-and-calculations__quiz__q04.md__fence-0",
+    "stdout": "3.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "36620ffbcf6237d138bb4982c1407b1f78a41be4e05fcfcb6253bdf8e868023d"
+  },
+  {
+    "id": "03-decisions__01-compare-values__fence-0",
+    "stdout": "false\ntrue\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "b953f5649d4d51a4e538843d271c3dd2fcdb826e3da89f3b1804a049d8a8f17a"
+  },
+  {
+    "id": "03-decisions__02-combine-conditions__fence-0",
+    "stdout": "false\ntrue\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "4071abe5babd9cda2ace584f2dc23465ade7b80bf0f041d7c9ab0e8a915fdc24"
+  },
+  {
+    "id": "03-decisions__03-choose-with-if__fence-0",
+    "stdout": "Booking available\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "2c43355c905d83e78da9205b09d15cc0a870fcbe824e060a2e17153045aa8ffa"
+  },
+  {
+    "id": "03-decisions__04-choose-an-alternative__fence-0",
+    "stdout": "Available\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "abde36ac61c41e9bfd8c0520f587b2c5cd0f07bfd85ff9d660465a50af091888"
+  },
+  {
+    "id": "03-decisions__05-choose-between-ranges__fence-0",
+    "stdout": "Standard\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "97387b6757e492d76ede041c297151d98dc3ad8e340136468ebeebe4c29cfa67"
+  },
+  {
+    "id": "03-decisions__06-select-with-switch__fence-0",
+    "stdout": "Studio\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "0511de828f3941cefc8d5a4e985b366b657a48479955266887edf9563a77abc0"
+  },
+  {
+    "id": "03-decisions__07-pick-a-short-result__fence-0",
+    "stdout": "Quiet room\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "fa98ca7b617b3eab473b32c61bd3ffad905fefe8934896b676c373aeefd10960"
+  },
+  {
+    "id": "03-decisions__quiz__q01.md__fence-0",
+    "stdout": "false\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "012be7913d45817c41aef3625cafc6ec134568cf8617e356cef157cb6099349e"
+  },
+  {
+    "id": "03-decisions__quiz__q02.md__fence-0",
+    "stdout": "",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__quiz__q02.md__fence-0/main.cpp:3:6: warning: unused variable 'registered' [-Wunused-variable]\n    3 | bool registered = true;\n      |      ^~~~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__quiz__q02.md__fence-0/main.cpp:4:6: warning: unused variable 'hasBadge' [-Wunused-variable]\n    4 | bool hasBadge = false;\n      |      ^~~~~~~~\n2 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "08d7a2f540b07ee64655bbc2640d97ece2bffe77797e7335c8ca93d34b4aada6"
+  },
+  {
+    "id": "03-decisions__quiz__q03.md__fence-0",
+    "stdout": "Standard\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "556c5b9b273c8b4d02068bd1b546e4cb145ce0915395828cb40f1a05bb56228b"
+  },
+  {
+    "id": "03-decisions__quiz__q04.md__fence-0",
+    "stdout": "Desk\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "8e00e2617ade996764ad9b5955f56c31e6e775dddc0ada948dd984493b6e0d2a"
+  }
+]

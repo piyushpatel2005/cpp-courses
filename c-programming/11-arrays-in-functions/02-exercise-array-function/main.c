@@ -3,7 +3,8 @@
 int sum_boxes(const int boxes[], size_t count) {
     (void) boxes;
     (void) count;
-    return 0; /* Replace this placeholder with the calculated sum. */
+    /* TODO (Task 1): Replace this return with a local total, loop, and return. */
+    return 0;
 }
 
 int main(void) {

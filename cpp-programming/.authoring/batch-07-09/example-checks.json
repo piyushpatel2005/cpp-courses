@@ -1,0 +1,263 @@
+[
+  {
+    "path": "07-collections/01-fixed-size-arrays/lesson.md",
+    "block": 0,
+    "stdout": "6\n3\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "f883a93a5d2e49da7273e419a144301b5a7a1c73e7cd8f322da03317bc20166a"
+  },
+  {
+    "path": "07-collections/02-grow-a-vector/lesson.md",
+    "block": 0,
+    "stdout": "3\n2\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "35a5a55cb6dc697c46145c54ede852d0bd9cc9b4ad5db2696b1917eececc3414"
+  },
+  {
+    "path": "07-collections/03-walk-through-values/lesson.md",
+    "block": 0,
+    "stdout": "30\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "0872a6a68b56d0af2fdef92446262d996d3c68fa1f9a52110a7150415e3a07fb"
+  },
+  {
+    "path": "07-collections/03-walk-through-values/lesson.md",
+    "block": 1,
+    "stdout": "0: 2\n1: 4\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "e4c1278f2592a1ef6ec675a8ec34b33e1517251d0d0c9cee6b663f2cefb75ba4"
+  },
+  {
+    "path": "07-collections/04-change-and-remove-values/lesson.md",
+    "block": 0,
+    "stdout": "6\n2\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "18d5cd0cbd7c24c46352053b594c3ffa76caba02c7bb3a919d87102c2e13618c"
+  },
+  {
+    "path": "07-collections/05-tables-of-values/lesson.md",
+    "block": 0,
+    "stdout": "4\n15\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "5d3642e1af6e7aec79e67cf597cba8347e2619abd199726f9aec918f3ffb0b2a"
+  },
+  {
+    "path": "07-collections/06-understand-raw-arrays/lesson.md",
+    "block": 0,
+    "stdout": "14\n37\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "509d55d64538bf8ee20eb2bcdf1aa85f5363eeb270f457055f59d3095373f428"
+  },
+  {
+    "path": "07-collections/07-summarize-stock/lesson.md",
+    "block": 0,
+    "stdout": "2\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "097405e7ee920552eaedb4247c389957215d741e8884899ca3158fe713f30aa7"
+  },
+  {
+    "path": "07-collections/quiz/q01.md",
+    "block": 0,
+    "stdout": "",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "bede9d8165f99e10d527289561e7b51988e8db39b46258a8c9d18a6edba21cfa"
+  },
+  {
+    "path": "07-collections/quiz/q02.md",
+    "block": 0,
+    "stdout": "2",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "393437bf2e17b252126ee66ea171c301c1fa4195bc34cf9d1185b8794bf0a85c"
+  },
+  {
+    "path": "07-collections/quiz/q03.md",
+    "block": 0,
+    "stdout": "3",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "ebeabaed3cbfb066c5b3375173df75b35503539005db996e35b6fdb9e41d5257"
+  },
+  {
+    "path": "08-references-and-pointers/01-another-name-for-a-value/lesson.md",
+    "block": 0,
+    "stdout": "10\n8\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "8da1fdcee9a371b19ac991844812108e2fcd10a69429d87a723c1795afbca326"
+  },
+  {
+    "path": "08-references-and-pointers/02-pass-a-read-only-reference/lesson.md",
+    "block": 0,
+    "stdout": "15\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "fb17f90777d5a750857069a166f39da939a6c572b721996ff24d0e7217abd48f"
+  },
+  {
+    "path": "08-references-and-pointers/03-change-through-a-reference/lesson.md",
+    "block": 0,
+    "stdout": "7\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "712f46f2d4f5ed52da9e73454d07f8e935c16eb720091adfe3601c3b6cd40d6b"
+  },
+  {
+    "path": "08-references-and-pointers/04-point-to-an-object/lesson.md",
+    "block": 0,
+    "stdout": "7\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "2ff3049855405b527be8579054ca6ebde80f1181546fad16d16caea2d18064fd"
+  },
+  {
+    "path": "08-references-and-pointers/05-check-for-null/lesson.md",
+    "block": 0,
+    "stdout": "11\n0\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "d166324cf4ff86fb8726aa4f0457c7df778878ead00643543e0599f6f8f47582"
+  },
+  {
+    "path": "08-references-and-pointers/06-const-and-pointers/lesson.md",
+    "block": 0,
+    "stdout": "6\n5\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "8d8fde1157a989749abd2b971e3998cc90f6262dc8fdbc86297b4aa5ee78fd94"
+  },
+  {
+    "path": "08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+    "block": 0,
+    "stdout": "6\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "021d4f9341f0e90ad0607f280ebf819005493fac298db7087060317d6b4d6f1a"
+  },
+  {
+    "path": "08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+    "block": 1,
+    "stdout": "3\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "bfd203b3adf63b5e30ddbf05d8f75a103686cbba0529c8239e7d8ae9723141c0"
+  },
+  {
+    "path": "08-references-and-pointers/quiz/q01.md",
+    "block": 0,
+    "stdout": "9",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "cee113f2c82c6c11da1841b021f309c6045a8d7ef4ba1526ba1c9dce69148d61"
+  },
+  {
+    "path": "08-references-and-pointers/quiz/q03.md",
+    "block": 0,
+    "stdout": "Missing",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "fe93e0eb742907ccad7b6b3c2e102a2874567e8453c9cf7002d52bfaa9dfdcdd"
+  },
+  {
+    "path": "09-records/01-group-a-record/lesson.md",
+    "block": 0,
+    "stdout": "Drawing\n12\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "15edb72de271bfdd6156c120920984ae811a78bfddcee62cd582588e38b9efdb"
+  },
+  {
+    "path": "09-records/02-pass-a-record/lesson.md",
+    "block": 0,
+    "stdout": "1\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "4b8a38358391cdde2bbc1dfcd856e2d7388a830a127b8c2c4b17616e279c1f35"
+  },
+  {
+    "path": "09-records/03-name-a-state/lesson.md",
+    "block": 0,
+    "stdout": "Enter\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "e169f4124d3b3a51c0205ef5490ca21e6c64eb38d8343b29c01dda66799014eb"
+  },
+  {
+    "path": "09-records/04-store-many-records/lesson.md",
+    "block": 0,
+    "stdout": "Art\nMusic\nDrama\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "6ae1c0c8217a2fdfacb6c4bdd9e2e34e0fc93c27f4cef7444f1b1ae7ae2ed38f"
+  },
+  {
+    "path": "09-records/05-build-a-stock-report/lesson.md",
+    "block": 0,
+    "stdout": "6\n",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "bac45ed90725da03ac5c1151533f707e79f89526ff679cc5e9cbf9dde493c942"
+  },
+  {
+    "path": "09-records/quiz/q01.md",
+    "block": 0,
+    "stdout": "4",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "67bc5c4334626cecb501de1d573d7a3324572ecddc0696fa6aa84117913e70b9"
+  },
+  {
+    "path": "09-records/quiz/q03.md",
+    "block": 0,
+    "stdout": "",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "ded2598175b6a1084cab451bfae04457df09ce85281bd06c8eca5b9f237b9ed0"
+  },
+  {
+    "path": "09-records/quiz/q04.md",
+    "block": 0,
+    "stdout": "8",
+    "stderr": "",
+    "compiler_stderr": "",
+    "exit": 0,
+    "source_sha256": "863157ccc1dfc32ef12c2556f5d04edadb0f0067692b2ba7834198feacbc127f"
+  }
+]

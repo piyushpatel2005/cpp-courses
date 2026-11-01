@@ -4,13 +4,16 @@
 int main(void) {
     size_t n = 3;
     (void)n; /* Used in your allocation expression. */
-    int *counts = NULL; /* Replace NULL with the allocation. */
+    /* TODO (Task 1): Replace NULL with the allocation; keep the failure check. */
+    int *counts = NULL;
     if (counts == NULL) {
         return 1;
     }
-    /* Safe initial values while you work; replace with 2, 5, 7. */
+    /* TODO (Task 1): Replace this safe zero with the first repair count. */
     counts[0] = 0;
+    /* TODO (Task 1): Replace this safe zero with the second repair count. */
     counts[1] = 0;
+    /* TODO (Task 1): Replace this safe zero with the third repair count. */
     counts[2] = 0;
     printf("Repairs: %d\n", counts[0] + counts[1] + counts[2]);
     free(counts);

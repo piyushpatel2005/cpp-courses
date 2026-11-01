@@ -1,0 +1,437 @@
+{
+  "scope": "Actual production MarkdownRenderer and inline Run, preview CSS; not full application layout or coding workspace",
+  "records": [
+    {
+      "slug": "welcome-to-cpp",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Welcome to C++",
+          "Read just the message line first"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Hello, neighbor!\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [],
+        "inlineRun": "Hello, neighbor!"
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/welcome-to-cpp-1000.png"
+    },
+    {
+      "slug": "point-to-an-object",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Point to an Existing Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int apples = 6;\n    int* chosen = &apples;\n    *chosen += 1;\n    std::cout << apples << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/point-to-an-object-1000.png"
+    },
+    {
+      "slug": "transfer-ownership",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Transfer Ownership",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <memory>\n#include <utility>\nint main() {\n    std::unique_ptr<int> incoming = std::make_unique<int>(11);\n    std::unique_ptr<int> active = std::move(incoming);\n    std::cout << (incoming == nullptr) << '\\n';\n    if (active) { std::cout << *active << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/transfer-ownership-1000.png"
+    },
+    {
+      "slug": "follow-recursion",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Follow Recursion",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint sumDown(int n) {\n    if (n <= 0) return 0;\n    return n + sumDown(n - 1);\n}\nint main() {\n    std::cout << sumDown(3) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/follow-recursion-1000.png"
+    },
+    {
+      "slug": "print-the-library-report",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Print the Library Report",
+          "Build text before printing it",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/print-the-library-report-1000.png"
+    },
+    {
+      "slug": "combine-conditions",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Combine Conditions",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    bool booked = true;\n    bool hasBadge = false;\n    bool admitted = booked && hasBadge;\n    bool needsBadge = !hasBadge;\n    std::cout << std::boolalpha;\n    std::cout << admitted << \"\\n\";\n    std::cout << needsBadge << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/combine-conditions-1000.png"
+    },
+    {
+      "slug": "choose-an-alternative",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Choose an Alternative",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int visitors = 6;\n    int limit = 9;\n    std::string status = \"Pending\";\n    if (visitors < limit) {\n        status = \"Available\";\n    } else {\n        status = \"Full\";\n    }\n    std::cout << status << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/choose-an-alternative-1000.png"
+    },
+    {
+      "slug": "choose-between-ranges",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Choose Between Ranges",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int minutes = 50;\n    std::string length = \"Pending\";\n    if (minutes < 30) {\n        length = \"Short\";\n    } else if (minutes < 90) {\n        length = \"Standard\";\n    } else {\n        length = \"Extended\";\n    }\n    std::cout << length << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/choose-between-ranges-1000.png"
+    },
+    {
+      "slug": "grow-a-vector",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Add Values to a Vector",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> deliveries{4, 7};\n    deliveries.push_back(2);\n    std::cout << deliveries.size() << '\\n';\n    std::cout << deliveries[2] << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/grow-a-vector-1000.png"
+    },
+    {
+      "slug": "name-a-type",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Name a Type",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n#include <vector>\nusing Route = std::vector<std::string>;\nint main() {\n    Route stops = {\"Park\", \"Museum\"};\n    std::cout << stops.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/name-a-type-1000.png"
+    },
+    {
+      "slug": "write-a-function-template",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Write a Function Template",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\ntemplate <typename T>\nT doubled(T value) {\n    return value + value;\n}\nint main() {\n    std::cout << doubled(6) << '\\n';\n    std::cout << doubled(1.25) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/write-a-function-template-1000.png"
+    },
+    {
+      "slug": "sort-a-range",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Sort a Range",
+          "Your Task"
+        ],
+        "code": [
+          "#include <algorithm>\n#include <iostream>\n#include <vector>\n\nbool shorterFirst(int left, int right) {\n    return left < right;\n}\n\nint main() {\n    std::vector<int> heights{14, 8, 11};\n    std::sort(heights.begin(), heights.end(), shorterFirst);\n    for (int height : heights) { std::cout << height << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/sort-a-range-1000.png"
+    },
+    {
+      "slug": "organize-a-packing-list",
+      "width": 1000,
+      "observed": {
+        "headings": [
+          "Organize a Packing List",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <set>\n#include <string>\n#include <vector>\nstd::set<std::string> uniqueRooms(const std::vector<std::string>& names) {\n    std::set<std::string> rooms;\n    for (std::string name : names) { rooms.insert(name); }\n    return rooms;\n}\nint main() {\n    for (std::string room : uniqueRooms({\"Studio\", \"Office\", \"Studio\"})) {\n        std::cout << room << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/organize-a-packing-list-1000.png"
+    },
+    {
+      "slug": "welcome-to-cpp",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Welcome to C++",
+          "Read just the message line first"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Hello, neighbor!\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [],
+        "inlineRun": "Hello, neighbor!"
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/welcome-to-cpp-390.png"
+    },
+    {
+      "slug": "point-to-an-object",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Point to an Existing Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int apples = 6;\n    int* chosen = &apples;\n    *chosen += 1;\n    std::cout << apples << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/point-to-an-object-390.png"
+    },
+    {
+      "slug": "transfer-ownership",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Transfer Ownership",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <memory>\n#include <utility>\nint main() {\n    std::unique_ptr<int> incoming = std::make_unique<int>(11);\n    std::unique_ptr<int> active = std::move(incoming);\n    std::cout << (incoming == nullptr) << '\\n';\n    if (active) { std::cout << *active << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/transfer-ownership-390.png"
+    },
+    {
+      "slug": "follow-recursion",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Follow Recursion",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint sumDown(int n) {\n    if (n <= 0) return 0;\n    return n + sumDown(n - 1);\n}\nint main() {\n    std::cout << sumDown(3) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/follow-recursion-390.png"
+    },
+    {
+      "slug": "print-the-library-report",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Print the Library Report",
+          "Build text before printing it",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/print-the-library-report-390.png"
+    },
+    {
+      "slug": "combine-conditions",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Combine Conditions",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    bool booked = true;\n    bool hasBadge = false;\n    bool admitted = booked && hasBadge;\n    bool needsBadge = !hasBadge;\n    std::cout << std::boolalpha;\n    std::cout << admitted << \"\\n\";\n    std::cout << needsBadge << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/combine-conditions-390.png"
+    },
+    {
+      "slug": "choose-an-alternative",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Choose an Alternative",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int visitors = 6;\n    int limit = 9;\n    std::string status = \"Pending\";\n    if (visitors < limit) {\n        status = \"Available\";\n    } else {\n        status = \"Full\";\n    }\n    std::cout << status << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/choose-an-alternative-390.png"
+    },
+    {
+      "slug": "choose-between-ranges",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Choose Between Ranges",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int minutes = 50;\n    std::string length = \"Pending\";\n    if (minutes < 30) {\n        length = \"Short\";\n    } else if (minutes < 90) {\n        length = \"Standard\";\n    } else {\n        length = \"Extended\";\n    }\n    std::cout << length << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/choose-between-ranges-390.png"
+    },
+    {
+      "slug": "grow-a-vector",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Add Values to a Vector",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> deliveries{4, 7};\n    deliveries.push_back(2);\n    std::cout << deliveries.size() << '\\n';\n    std::cout << deliveries[2] << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/grow-a-vector-390.png"
+    },
+    {
+      "slug": "name-a-type",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Name a Type",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n#include <vector>\nusing Route = std::vector<std::string>;\nint main() {\n    Route stops = {\"Park\", \"Museum\"};\n    std::cout << stops.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/name-a-type-390.png"
+    },
+    {
+      "slug": "write-a-function-template",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Write a Function Template",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\ntemplate <typename T>\nT doubled(T value) {\n    return value + value;\n}\nint main() {\n    std::cout << doubled(6) << '\\n';\n    std::cout << doubled(1.25) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/write-a-function-template-390.png"
+    },
+    {
+      "slug": "sort-a-range",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Sort a Range",
+          "Your Task"
+        ],
+        "code": [
+          "#include <algorithm>\n#include <iostream>\n#include <vector>\n\nbool shorterFirst(int left, int right) {\n    return left < right;\n}\n\nint main() {\n    std::vector<int> heights{14, 8, 11};\n    std::sort(heights.begin(), heights.end(), shorterFirst);\n    for (int height : heights) { std::cout << height << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/sort-a-range-390.png"
+    },
+    {
+      "slug": "organize-a-packing-list",
+      "width": 390,
+      "observed": {
+        "headings": [
+          "Organize a Packing List",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <set>\n#include <string>\n#include <vector>\nstd::set<std::string> uniqueRooms(const std::vector<std::string>& names) {\n    std::set<std::string> rooms;\n    for (std::string name : names) { rooms.insert(name); }\n    return rooms;\n}\nint main() {\n    for (std::string room : uniqueRooms({\"Studio\", \"Office\", \"Studio\"})) {\n        std::cout << room << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/renderer/organize-a-packing-list-390.png"
+    }
+  ]
+}

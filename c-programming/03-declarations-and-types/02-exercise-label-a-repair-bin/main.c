@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main(void) {
-    /* Declare the two counts and print the bin label here. */
+    /* TODO (Task 1): Insert the two declarations and the bin-label print here. */
     return 0;
 }

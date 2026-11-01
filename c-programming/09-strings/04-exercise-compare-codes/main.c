@@ -6,7 +6,7 @@ int main(void) {
     char issued[] = "R42";
     (void) entered;
     (void) issued;
-    /* Replace this fallback with the comparison and its two branches. */
+    /* TODO (Task 1): Replace the fallback print with the comparison and branches. */
     printf("Ask for code\n");
     return 0;
 }

@@ -1,0 +1,144 @@
+[
+  {
+    "lesson": "01-first-steps/01-welcome-to-cpp",
+    "type": "interactive",
+    "body_words": 272
+  },
+  {
+    "lesson": "01-first-steps/02-change-a-message",
+    "type": "coding",
+    "body_words": 218,
+    "tasks": 1
+  },
+  {
+    "lesson": "01-first-steps/03-write-two-lines",
+    "type": "coding",
+    "body_words": 235,
+    "tasks": 2
+  },
+  {
+    "lesson": "01-first-steps/04-read-a-program",
+    "type": "informational",
+    "body_words": 301
+  },
+  {
+    "lesson": "01-first-steps/05-comments-and-spacing",
+    "type": "coding",
+    "body_words": 269,
+    "tasks": 1
+  },
+  {
+    "lesson": "01-first-steps/06-name-a-value",
+    "type": "coding",
+    "body_words": 273,
+    "tasks": 1
+  },
+  {
+    "lesson": "01-first-steps/07-update-a-value",
+    "type": "coding",
+    "body_words": 274,
+    "tasks": 1
+  },
+  {
+    "lesson": "01-first-steps/08-announcement-card",
+    "type": "coding",
+    "body_words": 268,
+    "tasks": 2
+  },
+  {
+    "lesson": "02-values-and-calculations/01-choose-a-type",
+    "type": "coding",
+    "body_words": 296,
+    "tasks": 3
+  },
+  {
+    "lesson": "02-values-and-calculations/02-characters-and-booleans",
+    "type": "coding",
+    "body_words": 266,
+    "tasks": 2
+  },
+  {
+    "lesson": "02-values-and-calculations/03-keep-a-constant",
+    "type": "coding",
+    "body_words": 272,
+    "tasks": 1
+  },
+  {
+    "lesson": "02-values-and-calculations/04-arithmetic-and-precedence",
+    "type": "coding",
+    "body_words": 311,
+    "tasks": 2
+  },
+  {
+    "lesson": "02-values-and-calculations/05-division-and-remainders",
+    "type": "coding",
+    "body_words": 296,
+    "tasks": 2
+  },
+  {
+    "lesson": "02-values-and-calculations/06-convert-a-number",
+    "type": "coding",
+    "body_words": 263,
+    "tasks": 1
+  },
+  {
+    "lesson": "02-values-and-calculations/07-format-a-price",
+    "type": "coding",
+    "body_words": 262,
+    "tasks": 1
+  },
+  {
+    "lesson": "02-values-and-calculations/08-calculate-a-receipt",
+    "type": "coding",
+    "body_words": 284,
+    "tasks": 2
+  },
+  {
+    "lesson": "03-decisions/01-compare-values",
+    "type": "coding",
+    "body_words": 303,
+    "tasks": 2
+  },
+  {
+    "lesson": "03-decisions/02-combine-conditions",
+    "type": "coding",
+    "body_words": 324,
+    "tasks": 3
+  },
+  {
+    "lesson": "03-decisions/03-choose-with-if",
+    "type": "coding",
+    "body_words": 277,
+    "tasks": 1
+  },
+  {
+    "lesson": "03-decisions/04-choose-an-alternative",
+    "type": "coding",
+    "body_words": 265,
+    "tasks": 1
+  },
+  {
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "type": "coding",
+    "body_words": 290,
+    "tasks": 1
+  },
+  {
+    "lesson": "03-decisions/06-select-with-switch",
+    "type": "coding",
+    "body_words": 278,
+    "tasks": 1
+  },
+  {
+    "lesson": "03-decisions/07-pick-a-short-result",
+    "type": "coding",
+    "body_words": 280,
+    "tasks": 1
+  },
+  {
+    "lesson": "03-decisions/08-price-a-ticket",
+    "type": "coding",
+    "body_words": 303,
+    "tasks": 3
+  }
+]

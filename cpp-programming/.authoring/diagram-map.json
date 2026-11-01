@@ -1,0 +1,162 @@
+[
+  {
+    "lesson": "01-first-steps/04-read-a-program/lesson.md",
+    "svg": "read-a-program-example.svg",
+    "excalidraw": "read-a-program-example.excalidraw",
+    "alt": "From Source to Output. Illustrative example, separate from the lesson task: a complete program prints Ready.",
+    "caption": "Illustrative example, separate from the lesson task: a complete program prints Ready.",
+    "width": 480.0,
+    "height": 590.0,
+    "slug": "read-a-program"
+  },
+  {
+    "lesson": "03-decisions/03-choose-with-if/lesson.md",
+    "svg": "choose-with-if-example.svg",
+    "excalidraw": "choose-with-if-example.excalidraw",
+    "alt": "One Condition, Two Paths. Illustrative example, separate from the lesson task: with seats = 3, seats > 0 is true; a false check skips the if body.",
+    "caption": "Illustrative example, separate from the lesson task: with seats = 3, seats > 0 is true; a false check skips the if body.",
+    "width": 480.0,
+    "height": 570.0,
+    "slug": "choose-with-if"
+  },
+  {
+    "lesson": "04-loops/01-what-is-a-loop/lesson.md",
+    "svg": "what-is-a-loop-example.svg",
+    "excalidraw": "what-is-a-loop-example.excalidraw",
+    "alt": "Check, Work, Repeat. Illustrative example, separate from the lesson task: i starts at 0; while (i < 2) prints i and increments it. Output is 0 then 1.",
+    "caption": "Illustrative example, separate from the lesson task: i starts at 0; while (i < 2) prints i and increments it. Output is 0 then 1.",
+    "width": 480.0,
+    "height": 700.0,
+    "slug": "what-is-a-loop"
+  },
+  {
+    "lesson": "05-functions/02-pass-arguments/lesson.md",
+    "svg": "pass-arguments-example.svg",
+    "excalidraw": "pass-arguments-example.excalidraw",
+    "alt": "Values Go In, a Result Comes Out. Illustrative example, separate from the lesson task: add(4, 7) copies two int arguments into parameters and returns 11.",
+    "caption": "Illustrative example, separate from the lesson task: add(4, 7) copies two int arguments into parameters and returns 11.",
+    "width": 480.0,
+    "height": 640.0,
+    "slug": "pass-arguments"
+  },
+  {
+    "lesson": "07-collections/01-fixed-size-arrays/lesson.md",
+    "svg": "fixed-size-arrays-example.svg",
+    "excalidraw": "fixed-size-arrays-example.excalidraw",
+    "alt": "Four Elements, Zero-Based Indexes. Illustrative example, separate from the lesson task: std::array<int, 4> values{6, 9, 2, 8} has valid indexes 0 through 3.",
+    "caption": "Illustrative example, separate from the lesson task: std::array<int, 4> values{6, 9, 2, 8} has valid indexes 0 through 3.",
+    "width": 480.0,
+    "height": 450.0,
+    "slug": "fixed-size-arrays"
+  },
+  {
+    "lesson": "07-collections/05-tables-of-values/lesson.md",
+    "svg": "tables-of-values-example.svg",
+    "excalidraw": "tables-of-values-example.excalidraw",
+    "alt": "Choose a Row, Then a Column. Illustrative example, separate from the lesson task: a two-row, three-column table contains {{2,4,6},{8,10,12}}; table[1][2] is 12.",
+    "caption": "Illustrative example, separate from the lesson task: a two-row, three-column table contains {{2,4,6},{8,10,12}}; table[1][2] is 12.",
+    "width": 480.0,
+    "height": 480.0,
+    "slug": "tables-of-values"
+  },
+  {
+    "lesson": "08-references-and-pointers/01-another-name-for-a-value/lesson.md",
+    "svg": "another-name-for-a-value-example.svg",
+    "excalidraw": "another-name-for-a-value-example.excalidraw",
+    "alt": "Two Names, One Object. Illustrative example, separate from the lesson task: int& alias = count binds alias to count; assigning through alias changes count.",
+    "caption": "Illustrative example, separate from the lesson task: int& alias = count binds alias to count; assigning through alias changes count.",
+    "width": 480.0,
+    "height": 590.0,
+    "slug": "another-name-for-a-value"
+  },
+  {
+    "lesson": "08-references-and-pointers/04-point-to-an-object/lesson.md",
+    "svg": "point-to-an-object-example.svg",
+    "excalidraw": "point-to-an-object-example.excalidraw",
+    "alt": "A Pointer Is a Separate Object. Illustrative example, separate from the lesson task: int* p = &score stores the address of score; *p accesses that int.",
+    "caption": "Illustrative example, separate from the lesson task: int* p = &score stores the address of score; *p accesses that int.",
+    "width": 480.0,
+    "height": 570.0,
+    "slug": "point-to-an-object"
+  },
+  {
+    "lesson": "08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+    "svg": "respect-object-lifetimes-example.svg",
+    "excalidraw": "respect-object-lifetimes-example.excalidraw",
+    "alt": "An Address Does Not Extend Lifetime. Illustrative example, separate from the lesson task: p is outside an inner block; the block creates value, assigns p = &value, then ends. Never dereference p afterward.",
+    "caption": "Illustrative example, separate from the lesson task: p is outside an inner block; the block creates value, assigns p = &value, then ends. Never dereference p afterward.",
+    "width": 480.0,
+    "height": 650.0,
+    "slug": "respect-object-lifetimes"
+  },
+  {
+    "lesson": "10-classes/03-protect-an-invariant/lesson.md",
+    "svg": "protect-an-invariant-example.svg",
+    "excalidraw": "protect-an-invariant-example.excalidraw",
+    "alt": "Keep State Behind Operations. Illustrative example, separate from the lesson task: a Counter starts at zero; add(n) accepts 0 <= n <= 100 - count, preserving 0 <= count <= 100.",
+    "caption": "Illustrative example, separate from the lesson task: a Counter starts at zero; add(n) accepts 0 <= n <= 100 - count, preserving 0 <= count <= 100.",
+    "width": 480.0,
+    "height": 610.0,
+    "slug": "protect-an-invariant"
+  },
+  {
+    "lesson": "11-ownership/05-transfer-ownership/lesson.md",
+    "svg": "transfer-ownership-example.svg",
+    "excalidraw": "transfer-ownership-example.excalidraw",
+    "alt": "Move the Owner, Not the Object. Illustrative example, separate from the lesson task: auto a = std::make_unique<int>(7); auto b = std::move(a); leaves a empty and b owning the same int.",
+    "caption": "Illustrative example, separate from the lesson task: auto a = std::make_unique<int>(7); auto b = std::move(a); leaves a empty and b owning the same int.",
+    "width": 480.0,
+    "height": 660.0,
+    "slug": "transfer-ownership"
+  },
+  {
+    "lesson": "12-algorithms-and-containers/01-understand-iterators/lesson.md",
+    "svg": "understand-iterators-example.svg",
+    "excalidraw": "understand-iterators-example.excalidraw",
+    "alt": "A Range Stops Before end(). Illustrative example, separate from the lesson task: for values {4, 7, 9}, begin() identifies 4 and end() is the boundary after 9.",
+    "caption": "Illustrative example, separate from the lesson task: for values {4, 7, 9}, begin() identifies 4 and end() is the boundary after 9.",
+    "width": 480.0,
+    "height": 510.0,
+    "slug": "understand-iterators"
+  },
+  {
+    "lesson": "12-algorithms-and-containers/05-capture-a-value/lesson.md",
+    "svg": "capture-a-value-example.svg",
+    "excalidraw": "capture-a-value-example.excalidraw",
+    "alt": "A Capture Keeps Its Own Copy. Illustrative example, separate from the lesson task: a lambda made when limit is 3 still returns 3 after the outside limit changes to 8.",
+    "caption": "Illustrative example, separate from the lesson task: a lambda made when limit is 3 still returns 3 after the outside limit changes to 8.",
+    "width": 480.0,
+    "height": 650.0,
+    "slug": "capture-a-value"
+  },
+  {
+    "lesson": "13-reusable-code/05-write-a-function-template/lesson.md",
+    "svg": "write-a-function-template-example.svg",
+    "excalidraw": "write-a-function-template-example.excalidraw",
+    "alt": "One Recipe, Two Types. Illustrative example, separate from the lesson task: twice(T value) returns value + value; calls with 3 and 2.5 instantiate int and double versions.",
+    "caption": "Illustrative example, separate from the lesson task: twice(T value) returns value + value; calls with 3 and 2.5 instantiate int and double versions.",
+    "width": 480.0,
+    "height": 600.0,
+    "slug": "write-a-function-template"
+  },
+  {
+    "lesson": "13-reusable-code/09-follow-recursion/lesson.md",
+    "svg": "follow-recursion-example.svg",
+    "excalidraw": "follow-recursion-example.excalidraw",
+    "alt": "Calls Go Down, Results Come Back. Illustrative example, separate from the lesson task: sum(n) returns 0 when n == 0, otherwise n + sum(n - 1); this trace uses n = 2 only.",
+    "caption": "Illustrative example, separate from the lesson task: sum(n) returns 0 when n == 0, otherwise n + sum(n - 1); this trace uses n = 2 only.",
+    "width": 480.0,
+    "height": 680.0,
+    "slug": "follow-recursion"
+  },
+  {
+    "lesson": "14-inheritance/02-override-a-virtual-function/lesson.md",
+    "svg": "override-a-virtual-function-example.svg",
+    "excalidraw": "override-a-virtual-function-example.excalidraw",
+    "alt": "The Actual Object Chooses the Call. Illustrative example, separate from the lesson task: Dog overrides virtual Animal::sound(); an Animal& referring to a Dog calls Dog::sound(). This is a call-flow picture, not UML.",
+    "caption": "Illustrative example, separate from the lesson task: Dog overrides virtual Animal::sound(); an Animal& referring to a Dog calls Dog::sound(). This is a call-flow picture, not UML.",
+    "width": 480.0,
+    "height": 650.0,
+    "slug": "override-a-virtual-function"
+  }
+]

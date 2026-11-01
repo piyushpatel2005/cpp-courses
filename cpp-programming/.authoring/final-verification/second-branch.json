@@ -1,0 +1,11 @@
+{
+  "decisions/choose-between-ranges/solution": {
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    // Supplied probe: repeat the same decision for nearby values.\n    for (int age = 12; age <= 18; ++age) {\n        std::string category = \"Pending\";\n        if (age < 13) {\n            category = \"Child\";\n        } else if (age < 18) {\n            category = \"Teen\";\n        } else {\n            // Task 3 remains unfinished.\n        }\n        std::cout << \"Age \" << age << \": \" << category << \"\\n\";\n    }\n    return 0;\n}\n",
+    "kind": "two-task-prefix",
+    "expected_vector": [
+      true,
+      true,
+      false
+    ]
+  }
+}

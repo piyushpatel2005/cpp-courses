@@ -22,7 +22,10 @@ Here a `struct` holds both the tag and the union, so the program checks whether 
 ```c run
 #include <stdio.h>
 
-enum Kind { TOOL_COUNT, QUALITY_GRADE };
+enum Kind {
+    TOOL_COUNT,
+    QUALITY_GRADE
+};
 
 struct Ticket {
     enum Kind kind;

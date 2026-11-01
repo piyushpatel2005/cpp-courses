@@ -1,5 +1,8 @@
 #include <stdio.h>
-struct Badge { const char *name; int number; };
+struct Badge {
+    const char *name;
+    int number;
+};
 void print_badge(struct Badge badge) {
     printf("Badge %d: %s\n", badge.number, badge.name);
 }

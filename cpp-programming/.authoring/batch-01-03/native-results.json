@@ -1,0 +1,1361 @@
+[
+  {
+    "id": "01-first-steps__02-change-a-message__prefix-0",
+    "stdout": "Room closed\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "a6fb7efd0571087ab03448e8bb0cc79085fb76e4db84eb9eb5fa448868d3cff7",
+    "tests": [
+      {
+        "name": "Task 1: Community room open",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "01-first-steps/02-change-a-message",
+    "prefix": 0
+  },
+  {
+    "id": "01-first-steps__02-change-a-message__prefix-1",
+    "stdout": "Community room open\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "39d8c260460e091e7d012fc0fb383fe745cba2adb988a47235dedd433bd5074f",
+    "tests": [
+      {
+        "name": "Task 1: Community room open",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "01-first-steps/02-change-a-message",
+    "prefix": 1
+  },
+  {
+    "id": "01-first-steps__03-write-two-lines__prefix-0",
+    "stdout": "",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "e090e5ecde1422019f57e29c376cbea1fe19cf0b6bdba5910536aa11c71bfa7e",
+    "tests": [
+      {
+        "name": "Task 1: Book swap",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Room 4",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false
+    ],
+    "lesson": "01-first-steps/03-write-two-lines",
+    "prefix": 0
+  },
+  {
+    "id": "01-first-steps__03-write-two-lines__prefix-1",
+    "stdout": "Book swap\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "7c772909250dd286ec095369f018291a135a306212fcb21043b45e0bb9f4093f",
+    "tests": [
+      {
+        "name": "Task 1: Book swap",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Room 4",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false
+    ],
+    "lesson": "01-first-steps/03-write-two-lines",
+    "prefix": 1
+  },
+  {
+    "id": "01-first-steps__03-write-two-lines__prefix-2",
+    "stdout": "Book swap\nRoom 4\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "2aa1a826188eac378b94970505ea9a39adeef4dd125c189cb9048bbe46b34352",
+    "tests": [
+      {
+        "name": "Task 1: Book swap",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Room 4",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true
+    ],
+    "lesson": "01-first-steps/03-write-two-lines",
+    "prefix": 2
+  },
+  {
+    "id": "01-first-steps__05-comments-and-spacing__prefix-0",
+    "stdout": "",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "e1a9c65b375562c5b64df8ab3018a1bb86db98ad1a7f790b2a0d47912da32157",
+    "tests": [
+      {
+        "name": "Task 1: Collect name tags",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "01-first-steps/05-comments-and-spacing",
+    "prefix": 0
+  },
+  {
+    "id": "01-first-steps__05-comments-and-spacing__prefix-1",
+    "stdout": "Collect name tags\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "03c9b2afc31ec8bad519aafce8d663d06c7671071221a4a56801180804db6a86",
+    "tests": [
+      {
+        "name": "Task 1: Collect name tags",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "01-first-steps/05-comments-and-spacing",
+    "prefix": 1
+  },
+  {
+    "id": "01-first-steps__06-name-a-value__prefix-0",
+    "stdout": "Chairs: 0\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "f0c2f9ebc03de611c9ce1c5b5a250e96403f6e967cd1b3dab693c65a3a896028",
+    "tests": [
+      {
+        "name": "Task 1: Chairs: 18",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "01-first-steps/06-name-a-value",
+    "prefix": 0
+  },
+  {
+    "id": "01-first-steps__06-name-a-value__prefix-1",
+    "stdout": "Chairs: 18\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "d2b11838ec077955d1882c4f7ee8a074d1df46da3f5eeca2540dd76ff07d84dd",
+    "tests": [
+      {
+        "name": "Task 1: Chairs: 18",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "01-first-steps/06-name-a-value",
+    "prefix": 1
+  },
+  {
+    "id": "01-first-steps__07-update-a-value__prefix-0",
+    "stdout": "Available chairs: 12\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "0b1e4a926848b133f39006a127a3dd9df4b9d959101804342b440644c3d570eb",
+    "tests": [
+      {
+        "name": "Task 1: Available chairs: 20",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "01-first-steps/07-update-a-value",
+    "prefix": 0
+  },
+  {
+    "id": "01-first-steps__07-update-a-value__prefix-1",
+    "stdout": "Available chairs: 20\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "f490593b2a5976f8dc28c255bc10929bacbccf4d3bdc99312c90ecd298ae3b66",
+    "tests": [
+      {
+        "name": "Task 1: Available chairs: 20",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "01-first-steps/07-update-a-value",
+    "prefix": 1
+  },
+  {
+    "id": "01-first-steps__08-announcement-card__prefix-0",
+    "stdout": "Places: 0\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "fc274902c98772ed1a2f232aac37aa504790a43409860f6f4516305bab63607e",
+    "tests": [
+      {
+        "name": "Task 1: Community workshop",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Places: 24",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false
+    ],
+    "lesson": "01-first-steps/08-announcement-card",
+    "prefix": 0
+  },
+  {
+    "id": "01-first-steps__08-announcement-card__prefix-1",
+    "stdout": "Community workshop\nPlaces: 0\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "69894a5062967c70250723308fae521cb2c0a192ca317a231b27e54a3567603f",
+    "tests": [
+      {
+        "name": "Task 1: Community workshop",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Places: 24",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false
+    ],
+    "lesson": "01-first-steps/08-announcement-card",
+    "prefix": 1
+  },
+  {
+    "id": "01-first-steps__08-announcement-card__prefix-2",
+    "stdout": "Community workshop\nPlaces: 24\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "a40f0feedeb4b42097d0ac21d3c5191ff3419d65f60c8fd77f1bd93d2ba06c50",
+    "tests": [
+      {
+        "name": "Task 1: Community workshop",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Places: 24",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true
+    ],
+    "lesson": "01-first-steps/08-announcement-card",
+    "prefix": 2
+  },
+  {
+    "id": "02-values-and-calculations__01-choose-a-type__prefix-0",
+    "stdout": "Guests: 0\nHours: 0\nRoom: Pending\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "09d0078097c013dab4e4963aa28da5f454253dfa9480985ec60eed4f36c5d58a",
+    "tests": [
+      {
+        "name": "Task 1: Guests: 14",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Hours: 2.5",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 3: Room: Oak Hall",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false,
+      false
+    ],
+    "lesson": "02-values-and-calculations/01-choose-a-type",
+    "prefix": 0
+  },
+  {
+    "id": "02-values-and-calculations__01-choose-a-type__prefix-1",
+    "stdout": "Guests: 14\nHours: 0\nRoom: Pending\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "ca46c1ad9203c9dd69448ef947ea5ee5cdd63c5a1fc8541b11d0340e3ffb58e9",
+    "tests": [
+      {
+        "name": "Task 1: Guests: 14",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Hours: 2.5",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 3: Room: Oak Hall",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false,
+      false
+    ],
+    "lesson": "02-values-and-calculations/01-choose-a-type",
+    "prefix": 1
+  },
+  {
+    "id": "02-values-and-calculations__01-choose-a-type__prefix-2",
+    "stdout": "Guests: 14\nHours: 2.5\nRoom: Pending\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "83a2316be723c3bede2575d4cb6f32307a976a6342cd897bd26c0c72b9be4008",
+    "tests": [
+      {
+        "name": "Task 1: Guests: 14",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Hours: 2.5",
+        "passed": true
+      },
+      {
+        "name": "Task 3: Room: Oak Hall",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      true,
+      false
+    ],
+    "lesson": "02-values-and-calculations/01-choose-a-type",
+    "prefix": 2
+  },
+  {
+    "id": "02-values-and-calculations__01-choose-a-type__prefix-3",
+    "stdout": "Guests: 14\nHours: 2.5\nRoom: Oak Hall\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "a33ceab1065215e5a2e5cdef7ea6aba78fd92d56bdd1b837ce86b255983ed7df",
+    "tests": [
+      {
+        "name": "Task 1: Guests: 14",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Hours: 2.5",
+        "passed": true
+      },
+      {
+        "name": "Task 3: Room: Oak Hall",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true,
+      true
+    ],
+    "lesson": "02-values-and-calculations/01-choose-a-type",
+    "prefix": 3
+  },
+  {
+    "id": "02-values-and-calculations__02-characters-and-booleans__prefix-0",
+    "stdout": "Zone: ?\nOpen: false\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "89c171d8bb9769b64b5a3bd5a510b6539ad6ad0375afb19b363351e3e7e54ccc",
+    "tests": [
+      {
+        "name": "Task 1: Zone: A",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Open: true",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false
+    ],
+    "lesson": "02-values-and-calculations/02-characters-and-booleans",
+    "prefix": 0
+  },
+  {
+    "id": "02-values-and-calculations__02-characters-and-booleans__prefix-1",
+    "stdout": "Zone: A\nOpen: false\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "dba093381622ab8cf9ee46f7ba2440c80e012975172705c409b1998fbe61494b",
+    "tests": [
+      {
+        "name": "Task 1: Zone: A",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Open: true",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false
+    ],
+    "lesson": "02-values-and-calculations/02-characters-and-booleans",
+    "prefix": 1
+  },
+  {
+    "id": "02-values-and-calculations__02-characters-and-booleans__prefix-2",
+    "stdout": "Zone: A\nOpen: true\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "785d86621cf2ff7766429ab9caaffc0e9bbccbe7d9aa398c0149d6645d2e0a7a",
+    "tests": [
+      {
+        "name": "Task 1: Zone: A",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Open: true",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true
+    ],
+    "lesson": "02-values-and-calculations/02-characters-and-booleans",
+    "prefix": 2
+  },
+  {
+    "id": "02-values-and-calculations__03-keep-a-constant__prefix-0",
+    "stdout": "Capacity: 0\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "5dc77bf62f81f761896a4c35952e6d51cff20fa675f3df93ead4904b42ac811c",
+    "tests": [
+      {
+        "name": "Task 1: Capacity: 30",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "02-values-and-calculations/03-keep-a-constant",
+    "prefix": 0
+  },
+  {
+    "id": "02-values-and-calculations__03-keep-a-constant__prefix-1",
+    "stdout": "Capacity: 30\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "2b91a67bd13e3de63bb67ce9923f2270091460df09feedf8e8264274cdd10b6b",
+    "tests": [
+      {
+        "name": "Task 1: Capacity: 30",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "02-values-and-calculations/03-keep-a-constant",
+    "prefix": 1
+  },
+  {
+    "id": "02-values-and-calculations__04-arithmetic-and-precedence__prefix-0",
+    "stdout": "Cups: 0\nChairs: 0\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__04-arithmetic-and-precedence__prefix-0/main.cpp:4:9: warning: unused variable 'packs' [-Wunused-variable]\n    4 |     int packs = 3;\n      |         ^~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__04-arithmetic-and-precedence__prefix-0/main.cpp:5:9: warning: unused variable 'cupsPerPack' [-Wunused-variable]\n    5 |     int cupsPerPack = 6;\n      |         ^~~~~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__04-arithmetic-and-precedence__prefix-0/main.cpp:6:9: warning: unused variable 'spareCups' [-Wunused-variable]\n    6 |     int spareCups = 4;\n      |         ^~~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__04-arithmetic-and-precedence__prefix-0/main.cpp:7:9: warning: unused variable 'tables' [-Wunused-variable]\n    7 |     int tables = 2;\n      |         ^~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__04-arithmetic-and-precedence__prefix-0/main.cpp:8:9: warning: unused variable 'mainChairs' [-Wunused-variable]\n    8 |     int mainChairs = 5;\n      |         ^~~~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__04-arithmetic-and-precedence__prefix-0/main.cpp:9:9: warning: unused variable 'extraChairs' [-Wunused-variable]\n    9 |     int extraChairs = 2;\n      |         ^~~~~~~~~~~\n6 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "6895592d11e1ec3172cb52edee62ceccbb8d3a249b1b82e3fdd138c07cfc16ae",
+    "tests": [
+      {
+        "name": "Task 1: Cups: 22",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Chairs: 14",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false
+    ],
+    "lesson": "02-values-and-calculations/04-arithmetic-and-precedence",
+    "prefix": 0
+  },
+  {
+    "id": "02-values-and-calculations__04-arithmetic-and-precedence__prefix-1",
+    "stdout": "Cups: 22\nChairs: 0\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__04-arithmetic-and-precedence__prefix-1/main.cpp:7:9: warning: unused variable 'tables' [-Wunused-variable]\n    7 |     int tables = 2;\n      |         ^~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__04-arithmetic-and-precedence__prefix-1/main.cpp:8:9: warning: unused variable 'mainChairs' [-Wunused-variable]\n    8 |     int mainChairs = 5;\n      |         ^~~~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__04-arithmetic-and-precedence__prefix-1/main.cpp:9:9: warning: unused variable 'extraChairs' [-Wunused-variable]\n    9 |     int extraChairs = 2;\n      |         ^~~~~~~~~~~\n3 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "8ca1120eb698d550d7a9be5ffb58c7b60a529591770ee1fc4f2e2820468cb386",
+    "tests": [
+      {
+        "name": "Task 1: Cups: 22",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Chairs: 14",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false
+    ],
+    "lesson": "02-values-and-calculations/04-arithmetic-and-precedence",
+    "prefix": 1
+  },
+  {
+    "id": "02-values-and-calculations__04-arithmetic-and-precedence__prefix-2",
+    "stdout": "Cups: 22\nChairs: 14\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "bddb2128e65c1bab3e8fd787148942340d8bfc6c7ae4b530f436a150e3939547",
+    "tests": [
+      {
+        "name": "Task 1: Cups: 22",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Chairs: 14",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true
+    ],
+    "lesson": "02-values-and-calculations/04-arithmetic-and-precedence",
+    "prefix": 2
+  },
+  {
+    "id": "02-values-and-calculations__05-division-and-remainders__prefix-0",
+    "stdout": "Bundles: 0\nLoose tags: 0\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__05-division-and-remainders__prefix-0/main.cpp:4:9: warning: unused variable 'tags' [-Wunused-variable]\n    4 |     int tags = 29;\n      |         ^~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__05-division-and-remainders__prefix-0/main.cpp:5:9: warning: unused variable 'perBundle' [-Wunused-variable]\n    5 |     int perBundle = 6;\n      |         ^~~~~~~~~\n2 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "f4101a2db966c408a9fe7dbba3f4691b7be989216ae9101d8947215af531cc5e",
+    "tests": [
+      {
+        "name": "Task 1: Bundles: 4",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Loose tags: 5",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false
+    ],
+    "lesson": "02-values-and-calculations/05-division-and-remainders",
+    "prefix": 0
+  },
+  {
+    "id": "02-values-and-calculations__05-division-and-remainders__prefix-1",
+    "stdout": "Bundles: 4\nLoose tags: 0\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "b7c520523fad7486ef2f044f61bb23da17c84f5172eae141bcc54c9c5eb72e22",
+    "tests": [
+      {
+        "name": "Task 1: Bundles: 4",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Loose tags: 5",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false
+    ],
+    "lesson": "02-values-and-calculations/05-division-and-remainders",
+    "prefix": 1
+  },
+  {
+    "id": "02-values-and-calculations__05-division-and-remainders__prefix-2",
+    "stdout": "Bundles: 4\nLoose tags: 5\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "ef4dc35a70c77e24f2038213855b603f390baf193e61307255be211c24f5aa49",
+    "tests": [
+      {
+        "name": "Task 1: Bundles: 4",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Loose tags: 5",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true
+    ],
+    "lesson": "02-values-and-calculations/05-division-and-remainders",
+    "prefix": 2
+  },
+  {
+    "id": "02-values-and-calculations__06-convert-a-number__prefix-0",
+    "stdout": "Meters per display: 0\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__06-convert-a-number__prefix-0/main.cpp:4:9: warning: unused variable 'meters' [-Wunused-variable]\n    4 |     int meters = 9;\n      |         ^~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__06-convert-a-number__prefix-0/main.cpp:5:9: warning: unused variable 'displays' [-Wunused-variable]\n    5 |     int displays = 2;\n      |         ^~~~~~~~\n2 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "e1794ba49618fe99810281fd76edd462f64f0bc568697e74dacf96e1e58ca4cc",
+    "tests": [
+      {
+        "name": "Task 1: Meters per display: 4.5",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "02-values-and-calculations/06-convert-a-number",
+    "prefix": 0
+  },
+  {
+    "id": "02-values-and-calculations__06-convert-a-number__prefix-1",
+    "stdout": "Meters per display: 4.5\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "811f705656eb869df941b2b1d4375addc7462dc6187c4dfc71c2760507eec82c",
+    "tests": [
+      {
+        "name": "Task 1: Meters per display: 4.5",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "02-values-and-calculations/06-convert-a-number",
+    "prefix": 1
+  },
+  {
+    "id": "02-values-and-calculations__07-format-a-price__prefix-0",
+    "stdout": "Price: $4.5\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "ed13f68922fa3832db97e1a9ca2fe898420ee118b731123e34cd12167c8fabf9",
+    "tests": [
+      {
+        "name": "Task 1: Price: $4.50",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "02-values-and-calculations/07-format-a-price",
+    "prefix": 0
+  },
+  {
+    "id": "02-values-and-calculations__07-format-a-price__prefix-1",
+    "stdout": "Price: $4.50\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "a3635d3508f760659818657b513aae3fd90712f8e4196d1f7273d7104455e40b",
+    "tests": [
+      {
+        "name": "Task 1: Price: $4.50",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "02-values-and-calculations/07-format-a-price",
+    "prefix": 1
+  },
+  {
+    "id": "02-values-and-calculations__08-calculate-a-receipt__prefix-0",
+    "stdout": "Subtotal: $0.00\nAmount due: $0.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__08-calculate-a-receipt__prefix-0/main.cpp:5:9: warning: unused variable 'quantity' [-Wunused-variable]\n    5 |     int quantity = 3;\n      |         ^~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__08-calculate-a-receipt__prefix-0/main.cpp:6:9: warning: unused variable 'unitCents' [-Wunused-variable]\n    6 |     int unitCents = 275;\n      |         ^~~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__08-calculate-a-receipt__prefix-0/main.cpp:7:9: warning: unused variable 'deliveryCents' [-Wunused-variable]\n    7 |     int deliveryCents = 125;\n      |         ^~~~~~~~~~~~~\n3 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "e2b540e92032b92cb56ed3879e517f51e1a457692332c10ffec9299c0446566e",
+    "tests": [
+      {
+        "name": "Task 1: Subtotal: $8.25",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Amount due: $9.50",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false
+    ],
+    "lesson": "02-values-and-calculations/08-calculate-a-receipt",
+    "prefix": 0
+  },
+  {
+    "id": "02-values-and-calculations__08-calculate-a-receipt__prefix-1",
+    "stdout": "Subtotal: $8.25\nAmount due: $0.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/02-values-and-calculations__08-calculate-a-receipt__prefix-1/main.cpp:7:9: warning: unused variable 'deliveryCents' [-Wunused-variable]\n    7 |     int deliveryCents = 125;\n      |         ^~~~~~~~~~~~~\n1 warning generated.\n",
+    "exit_code": 0,
+    "sha256": "5f82c608ef7a82b65a3688d18a91adfa483133b1c3312b428dde67f49a858242",
+    "tests": [
+      {
+        "name": "Task 1: Subtotal: $8.25",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Amount due: $9.50",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false
+    ],
+    "lesson": "02-values-and-calculations/08-calculate-a-receipt",
+    "prefix": 1
+  },
+  {
+    "id": "02-values-and-calculations__08-calculate-a-receipt__prefix-2",
+    "stdout": "Subtotal: $8.25\nAmount due: $9.50\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "78b46aba97e0336d93a1b3cfb52b85e48ee47a62fedd60029205283e3a7cca72",
+    "tests": [
+      {
+        "name": "Task 1: Subtotal: $8.25",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Amount due: $9.50",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true
+    ],
+    "lesson": "02-values-and-calculations/08-calculate-a-receipt",
+    "prefix": 2
+  },
+  {
+    "id": "03-decisions__01-compare-values__prefix-0",
+    "stdout": "Has space: false\nFull: true\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__01-compare-values__prefix-0/main.cpp:4:9: warning: unused variable 'bookings' [-Wunused-variable]\n    4 |     int bookings = 18;\n      |         ^~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__01-compare-values__prefix-0/main.cpp:5:9: warning: unused variable 'capacity' [-Wunused-variable]\n    5 |     int capacity = 20;\n      |         ^~~~~~~~\n2 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "e1461271a055cb5f90260b73b4c85a21ba09b06fe5fcb78072bb1e1b5f97a49d",
+    "tests": [
+      {
+        "name": "Task 1: Has space: true",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Full: false",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false
+    ],
+    "lesson": "03-decisions/01-compare-values",
+    "prefix": 0
+  },
+  {
+    "id": "03-decisions__01-compare-values__prefix-1",
+    "stdout": "Has space: true\nFull: true\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "54d5cb3afa308fe5c831067f8ac5a718ba9c03b7565caaab189fb5d1684f5744",
+    "tests": [
+      {
+        "name": "Task 1: Has space: true",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Full: false",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false
+    ],
+    "lesson": "03-decisions/01-compare-values",
+    "prefix": 1
+  },
+  {
+    "id": "03-decisions__01-compare-values__prefix-2",
+    "stdout": "Has space: true\nFull: false\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "5e330b773738b2caf9e6be939c4633b29908e2491db6a6eefe8a9bf03c399f3e",
+    "tests": [
+      {
+        "name": "Task 1: Has space: true",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Full: false",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true
+    ],
+    "lesson": "03-decisions/01-compare-values",
+    "prefix": 2
+  },
+  {
+    "id": "03-decisions__02-combine-conditions__prefix-0",
+    "stdout": "Ready: false\nEligible: false\nNeeds registration: true\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__02-combine-conditions__prefix-0/main.cpp:4:10: warning: unused variable 'registered' [-Wunused-variable]\n    4 |     bool registered = true;\n      |          ^~~~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__02-combine-conditions__prefix-0/main.cpp:5:10: warning: unused variable 'hasBadge' [-Wunused-variable]\n    5 |     bool hasBadge = true;\n      |          ^~~~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__02-combine-conditions__prefix-0/main.cpp:6:10: warning: unused variable 'walkIn' [-Wunused-variable]\n    6 |     bool walkIn = false;\n      |          ^~~~~~\n3 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "42ea9a42eddc170851b071eabbc561008339e54b86e3926fde5427319e3aaae8",
+    "tests": [
+      {
+        "name": "Task 1: Ready: true",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Eligible: true",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 3: Needs registration: false",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false,
+      false
+    ],
+    "lesson": "03-decisions/02-combine-conditions",
+    "prefix": 0
+  },
+  {
+    "id": "03-decisions__02-combine-conditions__prefix-1",
+    "stdout": "Ready: true\nEligible: false\nNeeds registration: true\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__02-combine-conditions__prefix-1/main.cpp:6:10: warning: unused variable 'walkIn' [-Wunused-variable]\n    6 |     bool walkIn = false;\n      |          ^~~~~~\n1 warning generated.\n",
+    "exit_code": 0,
+    "sha256": "b0d6da5872f6b03b9934e558a1b30a02b151a0d0c439f04ad8856e0a7a9f93a3",
+    "tests": [
+      {
+        "name": "Task 1: Ready: true",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Eligible: true",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 3: Needs registration: false",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false,
+      false
+    ],
+    "lesson": "03-decisions/02-combine-conditions",
+    "prefix": 1
+  },
+  {
+    "id": "03-decisions__02-combine-conditions__prefix-2",
+    "stdout": "Ready: true\nEligible: true\nNeeds registration: true\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "e4a2d4200aae6ce0fd6e782efea13f49ea00b2e5b00ec17482335e8f60c6c48d",
+    "tests": [
+      {
+        "name": "Task 1: Ready: true",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Eligible: true",
+        "passed": true
+      },
+      {
+        "name": "Task 3: Needs registration: false",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      true,
+      false
+    ],
+    "lesson": "03-decisions/02-combine-conditions",
+    "prefix": 2
+  },
+  {
+    "id": "03-decisions__02-combine-conditions__prefix-3",
+    "stdout": "Ready: true\nEligible: true\nNeeds registration: false\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "22ad1052d00c91aadd68b0c98b6b4b353f150348aba83d570067723dfdd0157e",
+    "tests": [
+      {
+        "name": "Task 1: Ready: true",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Eligible: true",
+        "passed": true
+      },
+      {
+        "name": "Task 3: Needs registration: false",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true,
+      true
+    ],
+    "lesson": "03-decisions/02-combine-conditions",
+    "prefix": 3
+  },
+  {
+    "id": "03-decisions__03-choose-with-if__prefix-0",
+    "stdout": "Enough chairs\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__03-choose-with-if__prefix-0/main.cpp:5:9: warning: unused variable 'chairs' [-Wunused-variable]\n    5 |     int chairs = 8;\n      |         ^~~~~~\n1 warning generated.\n",
+    "exit_code": 0,
+    "sha256": "2428863bead8a6c889faf0b8efd8c2da85229a75518371ea43e7eccd2379d9a4",
+    "tests": [
+      {
+        "name": "Task 1: Bring more chairs",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "03-decisions/03-choose-with-if",
+    "prefix": 0
+  },
+  {
+    "id": "03-decisions__03-choose-with-if__prefix-1",
+    "stdout": "Bring more chairs\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "f79bb7b54dc9049590c7d84c0d24ba5f2edfe79eb5cdd305b27c4c2314fcaf92",
+    "tests": [
+      {
+        "name": "Task 1: Bring more chairs",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "03-decisions/03-choose-with-if",
+    "prefix": 1
+  },
+  {
+    "id": "03-decisions__04-choose-an-alternative__prefix-0",
+    "stdout": "Pending\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__04-choose-an-alternative__prefix-0/main.cpp:5:9: warning: unused variable 'booked' [-Wunused-variable]\n    5 |     int booked = 12;\n      |         ^~~~~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__04-choose-an-alternative__prefix-0/main.cpp:6:9: warning: unused variable 'capacity' [-Wunused-variable]\n    6 |     int capacity = 12;\n      |         ^~~~~~~~\n2 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "a2af16045184f851dcb1f7e5456b942e9ada69105d1f36a30af65f89e34ca01e",
+    "tests": [
+      {
+        "name": "Task 1: Fully booked",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "03-decisions/04-choose-an-alternative",
+    "prefix": 0
+  },
+  {
+    "id": "03-decisions__04-choose-an-alternative__prefix-1",
+    "stdout": "Fully booked\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "f1f5a6a9aede3573d6a37b0deaf0c3cac7c16c19954d71ae4146acb572de54f3",
+    "tests": [
+      {
+        "name": "Task 1: Fully booked",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "03-decisions/04-choose-an-alternative",
+    "prefix": 1
+  },
+  {
+    "id": "03-decisions__05-choose-between-ranges__prefix-0",
+    "stdout": "Category: Pending\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__05-choose-between-ranges__prefix-0/main.cpp:5:9: warning: unused variable 'age' [-Wunused-variable]\n    5 |     int age = 13;\n      |         ^~~\n1 warning generated.\n",
+    "exit_code": 0,
+    "sha256": "690f2969c2fea7e3dc27a547777fb169348b146ffd9f8d8c516d559fa6b4124a",
+    "tests": [
+      {
+        "name": "Task 1: Category: Teen",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "prefix": 0
+  },
+  {
+    "id": "03-decisions__05-choose-between-ranges__prefix-1",
+    "stdout": "Category: Teen\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "250b4ea809bf520ed24aa54e98e830e7194374d2d73761f13d9eef12cfe2c22c",
+    "tests": [
+      {
+        "name": "Task 1: Category: Teen",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "03-decisions/05-choose-between-ranges",
+    "prefix": 1
+  },
+  {
+    "id": "03-decisions__06-select-with-switch__prefix-0",
+    "stdout": "Session: Ask a volunteer\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "ffefd9e896e3582939df347ce7b6e54b7fc2e952df7534b648dc25a9b4e485d0",
+    "tests": [
+      {
+        "name": "Task 1: Session: Craft table",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "03-decisions/06-select-with-switch",
+    "prefix": 0
+  },
+  {
+    "id": "03-decisions__06-select-with-switch__prefix-1",
+    "stdout": "Session: Craft table\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "bab4d37feaa0e68cb8b1ee9e2f93c86a05f19e8f0bab21989a0a629cb0cbfe35",
+    "tests": [
+      {
+        "name": "Task 1: Session: Craft table",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "03-decisions/06-select-with-switch",
+    "prefix": 1
+  },
+  {
+    "id": "03-decisions__07-pick-a-short-result__prefix-0",
+    "stdout": "Go to: Pending\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__07-pick-a-short-result__prefix-0/main.cpp:5:10: warning: unused variable 'hasBooking' [-Wunused-variable]\n    5 |     bool hasBooking = false;\n      |          ^~~~~~~~~~\n1 warning generated.\n",
+    "exit_code": 0,
+    "sha256": "593f0c5629cb2f0127370f98bd1302de72495d40f1112ef90d7ff87580ab0818",
+    "tests": [
+      {
+        "name": "Task 1: Go to: Registration desk",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false
+    ],
+    "lesson": "03-decisions/07-pick-a-short-result",
+    "prefix": 0
+  },
+  {
+    "id": "03-decisions__07-pick-a-short-result__prefix-1",
+    "stdout": "Go to: Registration desk\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "c6cc6e47f9508f31e8bcc4a8cff7ccb37818d5c256a1a6179f6faef4fd6aa26c",
+    "tests": [
+      {
+        "name": "Task 1: Go to: Registration desk",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true
+    ],
+    "lesson": "03-decisions/07-pick-a-short-result",
+    "prefix": 1
+  },
+  {
+    "id": "03-decisions__08-price-a-ticket__prefix-0",
+    "stdout": "Base cents: 0\nDiscount cents: 0\nTicket: $0.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__08-price-a-ticket__prefix-0/main.cpp:5:9: warning: unused variable 'age' [-Wunused-variable]\n    5 |     int age = 16;\n      |         ^~~\n/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__08-price-a-ticket__prefix-0/main.cpp:6:10: warning: unused variable 'member' [-Wunused-variable]\n    6 |     bool member = true;\n      |          ^~~~~~\n2 warnings generated.\n",
+    "exit_code": 0,
+    "sha256": "252adfebcf2ce6e3ac0c5844f622103e5f1264f441063868f8f8a5091d9d696b",
+    "tests": [
+      {
+        "name": "Task 1: Base cents: 600",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 2: Discount cents: 100",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 3: Ticket: $5.00",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      false,
+      false,
+      false
+    ],
+    "lesson": "03-decisions/08-price-a-ticket",
+    "prefix": 0
+  },
+  {
+    "id": "03-decisions__08-price-a-ticket__prefix-1",
+    "stdout": "Base cents: 600\nDiscount cents: 0\nTicket: $0.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-batch-01-03-native/03-decisions__08-price-a-ticket__prefix-1/main.cpp:6:10: warning: unused variable 'member' [-Wunused-variable]\n    6 |     bool member = true;\n      |          ^~~~~~\n1 warning generated.\n",
+    "exit_code": 0,
+    "sha256": "0face3c2c8c269ba1b8b25b9fc0b41e50da14b630494c8108f00ae096a375b22",
+    "tests": [
+      {
+        "name": "Task 1: Base cents: 600",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Discount cents: 100",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      },
+      {
+        "name": "Task 3: Ticket: $5.00",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      false,
+      false
+    ],
+    "lesson": "03-decisions/08-price-a-ticket",
+    "prefix": 1
+  },
+  {
+    "id": "03-decisions__08-price-a-ticket__prefix-2",
+    "stdout": "Base cents: 600\nDiscount cents: 100\nTicket: $0.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "8399da58eb580c7d8a020921de11321fdc5aea262c25d7eda8107ae9897b77fd",
+    "tests": [
+      {
+        "name": "Task 1: Base cents: 600",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Discount cents: 100",
+        "passed": true
+      },
+      {
+        "name": "Task 3: Ticket: $5.00",
+        "passed": false,
+        "message": "Expected 1 but got 0"
+      }
+    ],
+    "expected_vector": [
+      true,
+      true,
+      false
+    ],
+    "lesson": "03-decisions/08-price-a-ticket",
+    "prefix": 2
+  },
+  {
+    "id": "03-decisions__08-price-a-ticket__prefix-3",
+    "stdout": "Base cents: 600\nDiscount cents: 100\nTicket: $5.00\n",
+    "stderr": "",
+    "compiler_diagnostics": "",
+    "exit_code": 0,
+    "sha256": "915acc040237b197c1ae16d2b10728c5fd5dbcfa893ce1509f0759138af73696",
+    "tests": [
+      {
+        "name": "Task 1: Base cents: 600",
+        "passed": true
+      },
+      {
+        "name": "Task 2: Discount cents: 100",
+        "passed": true
+      },
+      {
+        "name": "Task 3: Ticket: $5.00",
+        "passed": true
+      }
+    ],
+    "expected_vector": [
+      true,
+      true,
+      true
+    ],
+    "lesson": "03-decisions/08-price-a-ticket",
+    "prefix": 3
+  }
+]

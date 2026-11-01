@@ -26,7 +26,7 @@ validation_rules:
 
 The front desk's example printed one line. The entrance needs two. Open `main.c`: the include and `main` are already there. The text between `/*` and `*/` is a **comment** for you to read; C does not execute it.
 
-Add your calls inside `main`, before `return 0;`. An apostrophe in `Makers'` can go directly inside a double-quoted string.
+Add your calls inside `main`, before `return 0;`. The `TODO (Task 1)` comment marks the insertion point for the numbered task; replace that comment with your calls. Later TODOs will say whether to insert code or replace a temporary value. An apostrophe in `Makers'` can go directly inside a double-quoted string.
 
 ## Your Task
 

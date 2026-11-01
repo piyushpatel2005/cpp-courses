@@ -1,0 +1,2642 @@
+{
+  "lessons": 121,
+  "lessons_changed": 121,
+  "coding_lessons": 116,
+  "tasks": 190,
+  "todo_markers": 190,
+  "changes": [
+    "01-first-steps/01-welcome-to-cpp/lesson.md",
+    "01-first-steps/02-change-a-message/lesson.md",
+    "01-first-steps/02-change-a-message/main.cpp",
+    "01-first-steps/03-write-two-lines/lesson.md",
+    "01-first-steps/03-write-two-lines/main.cpp",
+    "01-first-steps/04-read-a-program/lesson.md",
+    "01-first-steps/04-read-a-program/read-a-program-example.excalidraw",
+    "01-first-steps/04-read-a-program/read-a-program-example.svg",
+    "01-first-steps/05-comments-and-spacing/lesson.md",
+    "01-first-steps/05-comments-and-spacing/main.cpp",
+    "01-first-steps/06-name-a-value/lesson.md",
+    "01-first-steps/06-name-a-value/main.cpp",
+    "01-first-steps/07-update-a-value/lesson.md",
+    "01-first-steps/07-update-a-value/main.cpp",
+    "01-first-steps/08-announcement-card/lesson.md",
+    "01-first-steps/08-announcement-card/main.cpp",
+    "02-values-and-calculations/01-choose-a-type/lesson.md",
+    "02-values-and-calculations/01-choose-a-type/main.cpp",
+    "02-values-and-calculations/02-characters-and-booleans/lesson.md",
+    "02-values-and-calculations/02-characters-and-booleans/main.cpp",
+    "02-values-and-calculations/03-keep-a-constant/lesson.md",
+    "02-values-and-calculations/03-keep-a-constant/main.cpp",
+    "02-values-and-calculations/04-arithmetic-and-precedence/lesson.md",
+    "02-values-and-calculations/04-arithmetic-and-precedence/main.cpp",
+    "02-values-and-calculations/05-division-and-remainders/lesson.md",
+    "02-values-and-calculations/05-division-and-remainders/main.cpp",
+    "02-values-and-calculations/06-convert-a-number/lesson.md",
+    "02-values-and-calculations/06-convert-a-number/main.cpp",
+    "02-values-and-calculations/07-format-a-price/lesson.md",
+    "02-values-and-calculations/07-format-a-price/main.cpp",
+    "02-values-and-calculations/08-calculate-a-receipt/lesson.md",
+    "02-values-and-calculations/08-calculate-a-receipt/main.cpp",
+    "03-decisions/01-compare-values/lesson.md",
+    "03-decisions/01-compare-values/main.cpp",
+    "03-decisions/02-combine-conditions/lesson.md",
+    "03-decisions/02-combine-conditions/main.cpp",
+    "03-decisions/03-choose-with-if/lesson.md",
+    "03-decisions/03-choose-with-if/main.cpp",
+    "03-decisions/04-choose-an-alternative/lesson.md",
+    "03-decisions/04-choose-an-alternative/main.cpp",
+    "03-decisions/05-choose-between-ranges/lesson.md",
+    "03-decisions/05-choose-between-ranges/main.cpp",
+    "03-decisions/06-select-with-switch/lesson.md",
+    "03-decisions/06-select-with-switch/main.cpp",
+    "03-decisions/07-pick-a-short-result/lesson.md",
+    "03-decisions/07-pick-a-short-result/main.cpp",
+    "03-decisions/08-price-a-ticket/lesson.md",
+    "03-decisions/08-price-a-ticket/main.cpp",
+    "04-loops/01-what-is-a-loop/lesson.md",
+    "04-loops/02-repeat-with-while/lesson.md",
+    "04-loops/02-repeat-with-while/main.cpp",
+    "04-loops/03-count-with-for/lesson.md",
+    "04-loops/03-count-with-for/main.cpp",
+    "04-loops/04-build-a-running-total/lesson.md",
+    "04-loops/04-build-a-running-total/main.cpp",
+    "04-loops/05-run-at-least-once/lesson.md",
+    "04-loops/05-run-at-least-once/main.cpp",
+    "04-loops/06-stop-or-skip/lesson.md",
+    "04-loops/06-stop-or-skip/main.cpp",
+    "04-loops/07-rows-and-columns/lesson.md",
+    "04-loops/07-rows-and-columns/main.cpp",
+    "04-loops/08-plan-seating/lesson.md",
+    "04-loops/08-plan-seating/main.cpp",
+    "05-functions/01-return-a-result/lesson.md",
+    "05-functions/01-return-a-result/main.cpp",
+    "05-functions/02-pass-arguments/lesson.md",
+    "05-functions/02-pass-arguments/main.cpp",
+    "05-functions/02-pass-arguments/pass-arguments-example.excalidraw",
+    "05-functions/02-pass-arguments/pass-arguments-example.svg",
+    "05-functions/03-perform-an-action/lesson.md",
+    "05-functions/03-perform-an-action/main.cpp",
+    "05-functions/04-local-names/lesson.md",
+    "05-functions/04-local-names/main.cpp",
+    "05-functions/05-declare-before-use/lesson.md",
+    "05-functions/05-declare-before-use/main.cpp",
+    "05-functions/06-default-arguments/lesson.md",
+    "05-functions/06-default-arguments/main.cpp",
+    "05-functions/07-overload-a-function/lesson.md",
+    "05-functions/07-overload-a-function/main.cpp",
+    "05-functions/08-build-price-helpers/lesson.md",
+    "05-functions/08-build-price-helpers/main.cpp",
+    "06-strings/01-store-and-join-text/lesson.md",
+    "06-strings/01-store-and-join-text/main.cpp",
+    "06-strings/02-read-characters/lesson.md",
+    "06-strings/02-read-characters/main.cpp",
+    "06-strings/03-find-and-slice/lesson.md",
+    "06-strings/03-find-and-slice/main.cpp",
+    "06-strings/04-change-a-string/lesson.md",
+    "06-strings/04-change-a-string/main.cpp",
+    "06-strings/05-read-values-from-text/lesson.md",
+    "06-strings/05-read-values-from-text/main.cpp",
+    "06-strings/06-write-a-text-report/lesson.md",
+    "06-strings/06-write-a-text-report/main.cpp",
+    "07-collections/01-fixed-size-arrays/fixed-size-arrays-example.excalidraw",
+    "07-collections/01-fixed-size-arrays/fixed-size-arrays-example.svg",
+    "07-collections/01-fixed-size-arrays/lesson.md",
+    "07-collections/01-fixed-size-arrays/main.cpp",
+    "07-collections/02-grow-a-vector/lesson.md",
+    "07-collections/02-grow-a-vector/main.cpp",
+    "07-collections/03-walk-through-values/lesson.md",
+    "07-collections/03-walk-through-values/main.cpp",
+    "07-collections/04-change-and-remove-values/lesson.md",
+    "07-collections/04-change-and-remove-values/main.cpp",
+    "07-collections/05-tables-of-values/lesson.md",
+    "07-collections/05-tables-of-values/main.cpp",
+    "07-collections/06-understand-raw-arrays/lesson.md",
+    "07-collections/06-understand-raw-arrays/main.cpp",
+    "07-collections/07-summarize-stock/lesson.md",
+    "07-collections/07-summarize-stock/main.cpp",
+    "08-references-and-pointers/01-another-name-for-a-value/another-name-for-a-value-example.excalidraw",
+    "08-references-and-pointers/01-another-name-for-a-value/another-name-for-a-value-example.svg",
+    "08-references-and-pointers/01-another-name-for-a-value/lesson.md",
+    "08-references-and-pointers/01-another-name-for-a-value/main.cpp",
+    "08-references-and-pointers/02-pass-a-read-only-reference/lesson.md",
+    "08-references-and-pointers/02-pass-a-read-only-reference/main.cpp",
+    "08-references-and-pointers/03-change-through-a-reference/lesson.md",
+    "08-references-and-pointers/03-change-through-a-reference/main.cpp",
+    "08-references-and-pointers/04-point-to-an-object/lesson.md",
+    "08-references-and-pointers/04-point-to-an-object/main.cpp",
+    "08-references-and-pointers/04-point-to-an-object/point-to-an-object-example.excalidraw",
+    "08-references-and-pointers/04-point-to-an-object/point-to-an-object-example.svg",
+    "08-references-and-pointers/05-check-for-null/lesson.md",
+    "08-references-and-pointers/05-check-for-null/main.cpp",
+    "08-references-and-pointers/06-const-and-pointers/lesson.md",
+    "08-references-and-pointers/06-const-and-pointers/main.cpp",
+    "08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+    "08-references-and-pointers/07-respect-object-lifetimes/respect-object-lifetimes-example.excalidraw",
+    "08-references-and-pointers/07-respect-object-lifetimes/respect-object-lifetimes-example.svg",
+    "09-records/01-group-a-record/lesson.md",
+    "09-records/01-group-a-record/main.cpp",
+    "09-records/02-pass-a-record/lesson.md",
+    "09-records/02-pass-a-record/main.cpp",
+    "09-records/03-name-a-state/lesson.md",
+    "09-records/03-name-a-state/main.cpp",
+    "09-records/04-store-many-records/lesson.md",
+    "09-records/04-store-many-records/main.cpp",
+    "09-records/05-build-a-stock-report/lesson.md",
+    "09-records/05-build-a-stock-report/main.cpp",
+    "10-classes/01-introduce-a-class/lesson.md",
+    "10-classes/01-introduce-a-class/main.cpp",
+    "10-classes/02-initialize-with-a-constructor/lesson.md",
+    "10-classes/02-initialize-with-a-constructor/main.cpp",
+    "10-classes/03-protect-an-invariant/lesson.md",
+    "10-classes/03-protect-an-invariant/main.cpp",
+    "10-classes/04-read-a-const-object/lesson.md",
+    "10-classes/04-read-a-const-object/main.cpp",
+    "10-classes/05-compose-small-objects/lesson.md",
+    "10-classes/05-compose-small-objects/main.cpp",
+    "10-classes/06-share-a-class-constant/lesson.md",
+    "10-classes/06-share-a-class-constant/main.cpp",
+    "10-classes/07-copy-an-object/lesson.md",
+    "10-classes/07-copy-an-object/main.cpp",
+    "10-classes/08-grant-a-friend-access/lesson.md",
+    "10-classes/08-grant-a-friend-access/main.cpp",
+    "10-classes/09-build-a-basket/lesson.md",
+    "10-classes/09-build-a-basket/main.cpp",
+    "11-ownership/01-follow-a-scope/lesson.md",
+    "11-ownership/01-follow-a-scope/main.cpp",
+    "11-ownership/02-observe-a-destructor/lesson.md",
+    "11-ownership/02-observe-a-destructor/main.cpp",
+    "11-ownership/03-allocate-and-release/lesson.md",
+    "11-ownership/03-allocate-and-release/main.cpp",
+    "11-ownership/04-own-with-unique-ptr/lesson.md",
+    "11-ownership/04-own-with-unique-ptr/main.cpp",
+    "11-ownership/05-transfer-ownership/lesson.md",
+    "11-ownership/05-transfer-ownership/main.cpp",
+    "11-ownership/05-transfer-ownership/transfer-ownership-example.excalidraw",
+    "11-ownership/05-transfer-ownership/transfer-ownership-example.svg",
+    "11-ownership/06-prefer-the-rule-of-zero/lesson.md",
+    "11-ownership/06-prefer-the-rule-of-zero/main.cpp",
+    "12-algorithms-and-containers/01-understand-iterators/lesson.md",
+    "12-algorithms-and-containers/01-understand-iterators/main.cpp",
+    "12-algorithms-and-containers/02-sort-a-range/lesson.md",
+    "12-algorithms-and-containers/02-sort-a-range/main.cpp",
+    "12-algorithms-and-containers/03-find-and-count/lesson.md",
+    "12-algorithms-and-containers/03-find-and-count/main.cpp",
+    "12-algorithms-and-containers/04-write-a-lambda/lesson.md",
+    "12-algorithms-and-containers/04-write-a-lambda/main.cpp",
+    "12-algorithms-and-containers/05-capture-a-value/capture-a-value-example.excalidraw",
+    "12-algorithms-and-containers/05-capture-a-value/capture-a-value-example.svg",
+    "12-algorithms-and-containers/05-capture-a-value/lesson.md",
+    "12-algorithms-and-containers/05-capture-a-value/main.cpp",
+    "12-algorithms-and-containers/06-accumulate-a-total/lesson.md",
+    "12-algorithms-and-containers/06-accumulate-a-total/main.cpp",
+    "12-algorithms-and-containers/07-look-up-with-map/lesson.md",
+    "12-algorithms-and-containers/07-look-up-with-map/main.cpp",
+    "12-algorithms-and-containers/08-keep-unique-values/lesson.md",
+    "12-algorithms-and-containers/08-keep-unique-values/main.cpp",
+    "12-algorithms-and-containers/09-stack-and-queue/lesson.md",
+    "12-algorithms-and-containers/09-stack-and-queue/main.cpp",
+    "12-algorithms-and-containers/10-work-at-both-ends/lesson.md",
+    "12-algorithms-and-containers/10-work-at-both-ends/main.cpp",
+    "12-algorithms-and-containers/11-insert-in-a-list/lesson.md",
+    "12-algorithms-and-containers/11-insert-in-a-list/main.cpp",
+    "12-algorithms-and-containers/12-organize-a-packing-list/lesson.md",
+    "12-algorithms-and-containers/12-organize-a-packing-list/main.cpp",
+    "13-reusable-code/01-organize-with-namespaces/lesson.md",
+    "13-reusable-code/01-organize-with-namespaces/main.cpp",
+    "13-reusable-code/02-name-a-type/lesson.md",
+    "13-reusable-code/02-name-a-type/main.cpp",
+    "13-reusable-code/03-compute-with-constexpr/lesson.md",
+    "13-reusable-code/03-compute-with-constexpr/main.cpp",
+    "13-reusable-code/04-check-an-assumption/lesson.md",
+    "13-reusable-code/04-check-an-assumption/main.cpp",
+    "13-reusable-code/05-write-a-function-template/lesson.md",
+    "13-reusable-code/05-write-a-function-template/main.cpp",
+    "13-reusable-code/05-write-a-function-template/write-a-function-template-example.excalidraw",
+    "13-reusable-code/05-write-a-function-template/write-a-function-template-example.svg",
+    "13-reusable-code/06-write-a-class-template/lesson.md",
+    "13-reusable-code/06-write-a-class-template/main.cpp",
+    "13-reusable-code/07-overload-an-operator/lesson.md",
+    "13-reusable-code/07-overload-an-operator/main.cpp",
+    "13-reusable-code/08-pass-a-function/lesson.md",
+    "13-reusable-code/08-pass-a-function/main.cpp",
+    "13-reusable-code/09-follow-recursion/lesson.md",
+    "13-reusable-code/09-follow-recursion/main.cpp",
+    "14-inheritance/01-extend-a-class/lesson.md",
+    "14-inheritance/01-extend-a-class/main.cpp",
+    "14-inheritance/02-override-a-virtual-function/lesson.md",
+    "14-inheritance/02-override-a-virtual-function/main.cpp",
+    "14-inheritance/02-override-a-virtual-function/override-a-virtual-function-example.excalidraw",
+    "14-inheritance/02-override-a-virtual-function/override-a-virtual-function-example.svg",
+    "14-inheritance/03-use-an-abstract-base/lesson.md",
+    "14-inheritance/03-use-an-abstract-base/main.cpp",
+    "14-inheritance/04-avoid-object-slicing/lesson.md",
+    "14-inheritance/04-avoid-object-slicing/main.cpp",
+    "14-inheritance/05-destroy-through-a-base/lesson.md",
+    "14-inheritance/05-destroy-through-a-base/main.cpp",
+    "14-inheritance/06-check-a-derived-type/lesson.md",
+    "14-inheritance/06-check-a-derived-type/main.cpp",
+    "14-inheritance/07-choose-composition/lesson.md",
+    "14-inheritance/07-choose-composition/main.cpp",
+    "15-reliable-programs/01-read-binary-flags/lesson.md",
+    "15-reliable-programs/01-read-binary-flags/main.cpp",
+    "15-reliable-programs/02-combine-bit-masks/lesson.md",
+    "15-reliable-programs/02-combine-bit-masks/main.cpp",
+    "15-reliable-programs/03-respect-numeric-limits/lesson.md",
+    "15-reliable-programs/03-respect-numeric-limits/main.cpp",
+    "15-reliable-programs/04-return-a-status/lesson.md",
+    "15-reliable-programs/04-return-a-status/main.cpp",
+    "15-reliable-programs/05-repeat-a-random-sequence/lesson.md",
+    "15-reliable-programs/05-repeat-a-random-sequence/main.cpp",
+    "15-reliable-programs/06-use-math-functions/lesson.md",
+    "15-reliable-programs/06-use-math-functions/main.cpp",
+    "15-reliable-programs/07-diagnose-a-wrong-result/lesson.md",
+    "15-reliable-programs/07-diagnose-a-wrong-result/main.cpp",
+    "16-reading-club-project/01-create-the-catalog/lesson.md",
+    "16-reading-club-project/01-create-the-catalog/main.cpp",
+    "16-reading-club-project/02-find-a-book/lesson.md",
+    "16-reading-club-project/02-find-a-book/main.cpp",
+    "16-reading-club-project/03-lend-and-return/lesson.md",
+    "16-reading-club-project/03-lend-and-return/main.cpp",
+    "16-reading-club-project/04-summarize-the-shelves/lesson.md",
+    "16-reading-club-project/04-summarize-the-shelves/main.cpp",
+    "16-reading-club-project/05-print-the-library-report/lesson.md",
+    "16-reading-club-project/05-print-the-library-report/main.cpp",
+    "16-reading-club-project/06-where-to-go-next/lesson.md",
+    "course.md"
+  ],
+  "errors": [],
+  "records": [
+    {
+      "lesson": "01-first-steps/01-welcome-to-cpp/lesson.md",
+      "prose_changed": true,
+      "before": "e86eeff61b708047e7a89059c80f01c960f0cb234ed5f0877ff5ea977522ee34",
+      "after": "8da060a3352b0f3e38642e18dc7cfe019e7f20f0a401440468cc724ec8523c50"
+    },
+    {
+      "lesson": "01-first-steps/02-change-a-message/lesson.md",
+      "prose_changed": true,
+      "before": "40c04ced7725964f94db9b3d3b2ed42bc10a9d7ae9b5bceb91cfc5f956d65018",
+      "after": "812114f48d6f7ce7d9a451be4c20d45a47e04d4df70cdb470b70b96cd13ae529",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary message inside these quotes."
+        }
+      ],
+      "starter_before": "a6fb7efd0571087ab03448e8bb0cc79085fb76e4db84eb9eb5fa448868d3cff7",
+      "starter_after": "8c1592a4a5e393004c942e0dc9d0db9e0033c11a1497291c54832f43c39ba115",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "01-first-steps/03-write-two-lines/lesson.md",
+      "prose_changed": true,
+      "before": "ecc18771af573419c48aa9e66c81a4d046e8c5c076485ced2023f2bcd3450924",
+      "after": "59416f8c45662bb9685263c6f564d6b2d937a9051c59adf7c18042d9f286f3ba",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Write the heading output statement here, ending with a newline."
+        },
+        {
+          "task": 2,
+          "line": 5,
+          "text": "Write the location output statement here, ending with a newline."
+        }
+      ],
+      "starter_before": "e090e5ecde1422019f57e29c376cbea1fe19cf0b6bdba5910536aa11c71bfa7e",
+      "starter_after": "9acc362f67f46821559637510b985c87bf688778dfe521379bb22e81a3a02183",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "01-first-steps/04-read-a-program/lesson.md",
+      "prose_changed": true,
+      "before": "db86dbf9067c204db9e6d0974fd97dd78f9d8bfb7cf00bdbe0fb4b5bda899021",
+      "after": "f06785f0eb743676be06ccfe840e0875efa9a825f950a21918a780a6ffaf0602"
+    },
+    {
+      "lesson": "01-first-steps/05-comments-and-spacing/lesson.md",
+      "prose_changed": true,
+      "before": "93fd89ab25f70b2fbf7d78a14e25f55a096b4ecccab77db773008ba83efaee9b",
+      "after": "ac9389a828b176a90b85508d3d6be4560e6d6a628d3ba131274c3653e9011655",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Remove // from the output statement below; keep the notes as comments."
+        }
+      ],
+      "starter_before": "e1a9c65b375562c5b64df8ab3018a1bb86db98ad1a7f790b2a0d47912da32157",
+      "starter_after": "98b983ff5f0a7cdf2c3d729e9fc7b7b3daf8c08ecd34529c3c6cf0ee41053774",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "01-first-steps/06-name-a-value/lesson.md",
+      "prose_changed": true,
+      "before": "13a952926651c7051fdf9839652f0cd047f4777dff2dad4ab010341c6dc058dd",
+      "after": "a2f0f5941402b6337e04bae7f6b1ba6e0350be1e2a482792d9c2a025f58c8ffe",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary initial chair count."
+        }
+      ],
+      "starter_before": "f0c2f9ebc03de611c9ce1c5b5a250e96403f6e967cd1b3dab693c65a3a896028",
+      "starter_after": "4f8f1ab9ab6c7411111342b8dd504e86fe2152b7c166eea7319d100c0ba23dfa",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "01-first-steps/07-update-a-value/lesson.md",
+      "prose_changed": true,
+      "before": "44426d08675cb850c09757cc15324ae458198c564618f7a7490f4dddebb0875f",
+      "after": "b900a18165a32448dec9a37e420d483d1b83edfe6bb2c22a07845d5eaf80e59f",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Assign the updated count to chairs here, without declaring it again."
+        }
+      ],
+      "starter_before": "0b1e4a926848b133f39006a127a3dd9df4b9d959101804342b440644c3d570eb",
+      "starter_after": "c5d3ac083dd72c9ffd7593703822813b36e3c666068ac84d415de798bee6e024",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "01-first-steps/08-announcement-card/lesson.md",
+      "prose_changed": true,
+      "before": "c62e26f9613635ac5ea668d8170b4cbd391b21cc986fee23f53ba2a716003a5e",
+      "after": "4ca030baaaabba07fa72b9351eb7a02460609e43393e90db75698a9885262123",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 2,
+          "line": 4,
+          "text": "Replace the temporary value of places with the workshop capacity."
+        },
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Print the workshop heading here, followed by a newline."
+        }
+      ],
+      "starter_before": "fc274902c98772ed1a2f232aac37aa504790a43409860f6f4516305bab63607e",
+      "starter_after": "a1ceacd3c10e09d300d1d312e79ce2e2df11fb004d69871cf8ea1fac44926eeb",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "02-values-and-calculations/01-choose-a-type/lesson.md",
+      "prose_changed": true,
+      "before": "8f3394ec3bb45206174e7783b06405067d8f017e728689bf4f7940855e862443",
+      "after": "0abd101089e8b500a45eb32455412fe04533e5e9aa06190430ec1d822811df9b",
+      "tasks": 3,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Replace the temporary guest count with the requested integer."
+        },
+        {
+          "task": 2,
+          "line": 7,
+          "text": "Replace the temporary duration with the requested number of hours."
+        },
+        {
+          "task": 3,
+          "line": 9,
+          "text": "Replace the temporary room name with the requested text."
+        }
+      ],
+      "starter_before": "09d0078097c013dab4e4963aa28da5f454253dfa9480985ec60eed4f36c5d58a",
+      "starter_after": "eabeee2f6cebc267e6e6445f0ec7fc3c11c5a286cccc70cd02881e679ec96387",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "02-values-and-calculations/02-characters-and-booleans/lesson.md",
+      "prose_changed": true,
+      "before": "1a89efead61f376dc4a0016c2883623c977344481e8e834e1ec46baa0070150f",
+      "after": "2fab399a6b7d8a7c3540a8ecd3f6343cdf864fa5e7a751cd9dd9d465ebb2cebe",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary zone code with the requested character."
+        },
+        {
+          "task": 2,
+          "line": 6,
+          "text": "Replace the temporary open status with the requested boolean value."
+        }
+      ],
+      "starter_before": "89c171d8bb9769b64b5a3bd5a510b6539ad6ad0375afb19b363351e3e7e54ccc",
+      "starter_after": "ceade7c3aa48435bd8b57ec5abdc20365eb465f20049d9a6dd890e96d2428d30",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "02-values-and-calculations/03-keep-a-constant/lesson.md",
+      "prose_changed": true,
+      "before": "bd2de051c0188ba3906ebfa220b1c1967233447a17172c7280a8e55def6262c6",
+      "after": "6d75eb46429a9b8cbeea56bebcb9bb04f8b268641cc27b14c7f2bcdbb001bc05",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary capacity value, keeping const int."
+        }
+      ],
+      "starter_before": "5dc77bf62f81f761896a4c35952e6d51cff20fa675f3df93ead4904b42ac811c",
+      "starter_after": "5b12dfba600344c7f162e7a9dd5b4b09e564637a5a987746438ec88693a1ec49",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "02-values-and-calculations/04-arithmetic-and-precedence/lesson.md",
+      "prose_changed": true,
+      "before": "ac70b31f2000beb17c977cfc4c51e176b4f3c49d3d726bbaa74c6524b6528f00",
+      "after": "b611fcca527a95ead8a5f434df8e8ef5e770d3e1d279b4a5e9cd089a502dd068",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 10,
+          "text": "Replace the temporary value with the packed-cup and spare-cup calculation."
+        },
+        {
+          "task": 2,
+          "line": 12,
+          "text": "Replace the temporary value with the table count times the grouped chair counts."
+        }
+      ],
+      "starter_before": "6895592d11e1ec3172cb52edee62ceccbb8d3a249b1b82e3fdd138c07cfc16ae",
+      "starter_after": "d9cd9fd9e07b301813d3961dc4bbf668d4cb263c788f03c593ad0dc8fb2defc0",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "02-values-and-calculations/05-division-and-remainders/lesson.md",
+      "prose_changed": true,
+      "before": "0cddd9ee69cb329df6330643450c281e2595333e984c21577b40fac37f0063f3",
+      "after": "802f3b63df954830a3704a23603b7d83f570cf875b34bedbcf4ef50c7684dd1f",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Replace the temporary value with the full-bundle calculation."
+        },
+        {
+          "task": 2,
+          "line": 8,
+          "text": "Replace the temporary value with the leftover-tag calculation."
+        }
+      ],
+      "starter_before": "f4101a2db966c408a9fe7dbba3f4691b7be989216ae9101d8947215af531cc5e",
+      "starter_after": "08b7558de95975a9f8ca553c2633be19bca175c2a3e1fa926970cd9a82b9d1d6",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "02-values-and-calculations/06-convert-a-number/lesson.md",
+      "prose_changed": true,
+      "before": "7e75774af44ff7557bc70fac8129131d7b367b1f637f2169de834cbdb6c892d7",
+      "after": "7b1abd76ec87e678ad7ea6b1462bd7b4974e8a4b3b41e8ab59661fb402a88b1f",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Replace the temporary value with division that converts meters to double first."
+        }
+      ],
+      "starter_before": "e1794ba49618fe99810281fd76edd462f64f0bc568697e74dacf96e1e58ca4cc",
+      "starter_after": "b700a42f82b9be68a4190eaff711e173b925a84f613f540bfb159dfc37fbd23b",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "02-values-and-calculations/07-format-a-price/lesson.md",
+      "prose_changed": true,
+      "before": "7f3b1f7eb1df3bec2df887dce4f776c18684e9bfc4bca799d5667391a90960e2",
+      "after": "a3420ebb2a2f6bda24315705b0532d68bee497e5222ed10a5ee767b6130bacfa",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Set fixed two-decimal formatting here before the price is printed."
+        }
+      ],
+      "starter_before": "ed13f68922fa3832db97e1a9ca2fe898420ee118b731123e34cd12167c8fabf9",
+      "starter_after": "8b2f788bf5a3be5ccb2b2363c676234c66c8d1e0374abfec87d5ade643d7ccfc",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "02-values-and-calculations/08-calculate-a-receipt/lesson.md",
+      "prose_changed": true,
+      "before": "4988535c06972fbc64827f6e5072110b9a21e8ee03480435fbdc60464ffb6ffc",
+      "after": "688635d347b2dea373dc6f2ecc0ad539ed9531961310902b6ce1b7d082df53ab",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 8,
+          "text": "Replace the temporary subtotal with the notebook-cost calculation."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "text": "Replace the temporary total with the subtotal plus delivery."
+        }
+      ],
+      "starter_before": "e2b540e92032b92cb56ed3879e517f51e1a457692332c10ffec9299c0446566e",
+      "starter_after": "b2c488358eceadd5f9156eb39574014e0eed18ba0ee5fce2b811c7b4b6b11ad5",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "03-decisions/01-compare-values/lesson.md",
+      "prose_changed": true,
+      "before": "9742b538a39a75860db9e79ef23159ebe6ba197f880b85b34651d2008492763e",
+      "after": "b6f11557b4e9e416d4e97701a72867c9e19fab9d6938957e10330d42f299b2bb",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Replace the temporary value with the less-than capacity comparison."
+        },
+        {
+          "task": 2,
+          "line": 8,
+          "text": "Replace the temporary value with an equality comparison of bookings and capacity."
+        }
+      ],
+      "starter_before": "e1461271a055cb5f90260b73b4c85a21ba09b06fe5fcb78072bb1e1b5f97a49d",
+      "starter_after": "6ae81c6332733ac89ef09eda44ad39ec8d29aa89739bcc19b859858860adec45",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "03-decisions/02-combine-conditions/lesson.md",
+      "prose_changed": true,
+      "before": "ebc69b8ce143042d58478e06191dba0d93031ff953476f0d99e1398960865b12",
+      "after": "5f357e25c549a26011cc505631ecc4cf642913110313c5d233484911aaf49fbb",
+      "tasks": 3,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Replace the temporary value by combining registration and badge status with AND."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Replace the temporary value by combining registration and walk-in status with OR."
+        },
+        {
+          "task": 3,
+          "line": 11,
+          "text": "Replace the temporary value with NOT applied to registered."
+        }
+      ],
+      "starter_before": "42ea9a42eddc170851b071eabbc561008339e54b86e3926fde5427319e3aaae8",
+      "starter_after": "6da1c5872166580b510ea263ab064f79e04d6c9f7e331af593e0bd73225c2580",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "03-decisions/03-choose-with-if/lesson.md",
+      "prose_changed": true,
+      "before": "3dfc0dadf6e9708a9853232d244dca061a005f515dc20ee2b561e5882b958616",
+      "after": "0b844c8532b9f335f4c4380c24ce13cf12474bebe3f416505c65e9ed40a5c866",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Add an if block here to update notice when there are too few chairs."
+        }
+      ],
+      "starter_before": "2428863bead8a6c889faf0b8efd8c2da85229a75518371ea43e7eccd2379d9a4",
+      "starter_after": "cfa3e0840378c04b2a8e49236cac924707a418de9e68955e347d8bb409c42faf",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "03-decisions/04-choose-an-alternative/lesson.md",
+      "prose_changed": true,
+      "before": "c7b0f7dbb4f36c31877db1ce05efa5ca7bd9610ded3e1c3713099324bc4e366e",
+      "after": "d0a2f58281b5a1ddc380c4c347e144491a139409500855663ef2bd0c76d9739f",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 10,
+          "text": "Assign the available-places message to status in this branch."
+        },
+        {
+          "task": 2,
+          "line": 12,
+          "text": "Assign the fully-booked message to status in this branch."
+        }
+      ],
+      "starter_before": "f9c9d6231bf3f9cdcaad33f352ea85884b1aadf3e28aab5b635a5e5e5eaabf80",
+      "starter_after": "44715bbcb8fc6f1c31d177e740f5ce8d53a3d325e796440bd0e13d34256023bc",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "03-decisions/05-choose-between-ranges/lesson.md",
+      "prose_changed": true,
+      "before": "766d2e154aa97f1966f50c9c9d5655ac118741330f75da8a0f99e7f0c0ff6010",
+      "after": "750143d4585a2ac78482d9715679f5f854997df984efdf9389ed840602fa7099",
+      "tasks": 3,
+      "todos": [
+        {
+          "task": 1,
+          "line": 9,
+          "text": "Assign the child label to category in this branch."
+        },
+        {
+          "task": 2,
+          "line": 11,
+          "text": "Assign the teen label to category in this branch."
+        },
+        {
+          "task": 3,
+          "line": 13,
+          "text": "Assign the adult label to category in this branch."
+        }
+      ],
+      "starter_before": "fe9175b8d8b75aa2ca405bec5796a5db51185e472ed11bed6816209376b660f4",
+      "starter_after": "d42a0e8fff111591cf2a50ee72afe8ad67d21dec8a73c79d40035d6dc7f32eb6",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "03-decisions/06-select-with-switch/lesson.md",
+      "prose_changed": true,
+      "before": "2070e7a1f3a5764273116402a096b1cc54697ec5cf311fb120f555b001396293",
+      "after": "f0d72a1565f92a89d009451241e885c64f1fb5edc402b2cceb341f443cf8c7c6",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 11,
+          "text": "Add case 2 here, assigning the craft session and ending with break."
+        }
+      ],
+      "starter_before": "ffefd9e896e3582939df347ce7b6e54b7fc2e952df7534b648dc25a9b4e485d0",
+      "starter_after": "8cb1c48921a39feec10b4be7091d282085be1553c757c1f81f84efc1c4fdd43e",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "03-decisions/07-pick-a-short-result/lesson.md",
+      "prose_changed": true,
+      "before": "66aeeb63f909cd4435c0f091c1ccbe6fc140ef6d35efab11c790e67ff03c1edc",
+      "after": "e4865b71cb75f403550856aad01a3170923eb39cd41b93c253886b8051ddb4d1",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Replace the temporary label with a conditional expression using hasBooking."
+        }
+      ],
+      "starter_before": "593f0c5629cb2f0127370f98bd1302de72495d40f1112ef90d7ff87580ab0818",
+      "starter_after": "e51e67f6b5c84a5044eeb15e6717da2b35a91ec5139443a12247b14f7e162e1a",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "03-decisions/08-price-a-ticket/lesson.md",
+      "prose_changed": true,
+      "before": "81cfbe768b15a19d4c2fc4eebbd777634d1155d044cac378ff8bc9053e652a7b",
+      "after": "ed43bc9d988f14bd7c84b2a31fb0f91b96eb89d73f45b4a76cfa4fe38741985f",
+      "tasks": 3,
+      "todos": [
+        {
+          "task": 1,
+          "line": 8,
+          "text": "Add the age-based if/else here to assign baseCents."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Replace the temporary discount with the membership conditional expression."
+        },
+        {
+          "task": 3,
+          "line": 11,
+          "text": "Replace the temporary final price with base cents minus discount cents."
+        }
+      ],
+      "starter_before": "252adfebcf2ce6e3ac0c5844f622103e5f1264f441063868f8f8a5091d9d696b",
+      "starter_after": "792ee4e561043a7f00c5dbd96bcda069566ca5cde78744a00e6f729ec959100b",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "04-loops/01-what-is-a-loop/lesson.md",
+      "prose_changed": true,
+      "before": "a2251e3dede0a1b6038f951b548737226017acb429dcda01f9ef7d93c336deaa",
+      "after": "9f1734d182f25f17ddddf1e3a64f60a6f96f0ca423603054e5e3125ffff08a7b"
+    },
+    {
+      "lesson": "04-loops/02-repeat-with-while/lesson.md",
+      "prose_changed": true,
+      "before": "8ae989f0400bb035d5cc19ed006696e6ebd630c63bc9532b70c4d2f4df777c03",
+      "after": "65477acf153fe4ce98fb0d50e3030a445f165dad03ba0481cb46bd9e320f9a73",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Write the while loop here to label tables and advance table after each label."
+        }
+      ],
+      "starter_before": "5c691497b9487cb62d24dd99e85fac685160c02feb18d9a6bcb4b4ebec9d60b5",
+      "starter_after": "0c79678e657d4ae4fb9c45ab8bb5489cc2ff746899a55c1b5398140103ef3095",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "04-loops/03-count-with-for/lesson.md",
+      "prose_changed": true,
+      "before": "86ec99d462ae470b88dbba850e90c7dcf6004fd3119bb3b3179098b01aba8393",
+      "after": "a7a4b7c4e9f13cb75254f7e339a4497252c5a5e75597c92e6a51999ba0dd3ed2",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Write a for loop here to print the requested ticket numbers in order."
+        }
+      ],
+      "starter_before": "2717fb28e1893a7d58d8e469853458ad6e6f705b05f064987eb8a5ffd4d976e9",
+      "starter_after": "4c3e8f5ec71044424991374a77cbcf85c53743ee22b85be1b81a2e2c5d1b61a2",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "04-loops/04-build-a-running-total/lesson.md",
+      "prose_changed": true,
+      "before": "1900277fd8daaeb119ed4a9a2a8017c5da8855bf289367fbf9adb05f06091c61",
+      "after": "595ac8c12cccb7bf9dafba33f25edba1d101cac76204139e869f837357be4721",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Write a for loop here to add each day number to totalPacks."
+        }
+      ],
+      "starter_before": "6062c62f83c75ce1ee7ca4b45fcb05bdab4a5bb7050d295610e0d1f8dcdac1ae",
+      "starter_after": "ffd8b8ed5ace21765d4eeab5fa12dc3cdf806f8f7701f479e948c8131aa19fef",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "04-loops/05-run-at-least-once/lesson.md",
+      "prose_changed": true,
+      "before": "71181803f4c0cc86673df75b7a5f972a280a1e49cb27df0b6a315ce6c83caec1",
+      "after": "a557fbc1f92461e7426c95a19c4b1f1cb47459230058c4ca6afdc60f5b193581",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Add a do-while loop here to increment inspections before testing whether to repeat."
+        }
+      ],
+      "starter_before": "173086ccd6cf4e399690c41140993bdadae3d9aa7b2bdbb8efa016cae0749bb7",
+      "starter_after": "8fafb5ca5756c7a88fa96840419b6b17191f6eb4c8a17c570142b0d84cf71958",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "04-loops/06-stop-or-skip/lesson.md",
+      "prose_changed": true,
+      "before": "e85a7ff17efa23950dc9ef9e54a0f1b3cbd335455ff1e2029741e03a9048a9a6",
+      "after": "03b11df7968bc8997bb3c8206af806281fbd73a3d54499e2359b6cb9b9e380b3",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Add an if here that breaks at entry 4, before accepted increases."
+        },
+        {
+          "task": 2,
+          "line": 13,
+          "text": "Add an if here that continues at seat 3, before available increases."
+        }
+      ],
+      "starter_before": "cfe3196617cb9de9bce769163999ea322f4e2f95dccfdd693a58093273897036",
+      "starter_after": "972d42641f6fef47e3c9b83e721e8c710e1b8d7af1fdd99526133e38ae361778",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "04-loops/07-rows-and-columns/lesson.md",
+      "prose_changed": true,
+      "before": "f9cef90b799403909c09bad10bf16a382f4334acfafa4ed66eae4e8e05b7347f",
+      "after": "643b564a5326afa9c8ec894b42eb89969f50e31ee1a96f00d6a6d191dac69571",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Add the inner seat loop here and print each row-seat label inside it."
+        }
+      ],
+      "starter_before": "89697385053d119e30a1778eb54eb33e9c7b4314e83b805a3839f9d6b212cd1e",
+      "starter_after": "b8b6b2c2034bde130e6f8a1c79234dc948382756e6c8da23f04d9b0f65dfcf0e",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "04-loops/08-plan-seating/lesson.md",
+      "prose_changed": true,
+      "before": "ed3195a75cbb1a38dc6c7e9e0bca71d95c51fdb6d6048f6d7c3b73fb266eae67",
+      "after": "e7cbccc6df5cedbcb7eaa9d85591e6e3258c77d90415a9e2dde4e624e6427613",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Add a loop here that accumulates the chair count for each row in capacity."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Add a separate loop here that increments reservedRows only for qualifying rows."
+        }
+      ],
+      "starter_before": "5f68cf73d4faeaf20c026951a301d95d422d540176722b77d8b1b0166ec67a01",
+      "starter_after": "c6557ede0052447e26412d0c8dbf012a52bd5ed992f269a8ded1fd32fb598802",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "05-functions/01-return-a-result/lesson.md",
+      "prose_changed": true,
+      "before": "bafcf45dca27bfc040c0af79b2870e6b38e24fcc60fd01082f346a5b9864cdf6",
+      "after": "6bfe540d69b1642ef5f7406a5d5560dcfb6773582d20a820c33dd8966d0c8ba6",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary return value with the standard capacity."
+        }
+      ],
+      "starter_before": "974d7af1574cf131f7665d9d88b2a6432068be9ecc6e7ce9d9a2717d952d6003",
+      "starter_after": "7e01f1bc94f9b5463c9bf2c8d4a24f2b878abf58ebd3af397d375034a34cee88",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "05-functions/02-pass-arguments/lesson.md",
+      "prose_changed": true,
+      "before": "acbeedff0b874f12820feb801d8e06821b5d35111d8c5a0c681cac2eb385d6f9",
+      "after": "f4aa3d0a80920f33b4478914395914f83a2697ac9e6f3930d4180cf58e6cc09d",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary return value with the total for quantity and unitCents."
+        }
+      ],
+      "starter_before": "e91b7553bf9ecfd85d43ada75d42b086190de3d5e09641e45043345985647d92",
+      "starter_after": "435bb253230d8f2564ee90bd3a7cb7edfce28cb7e9ed50fae7170222dee4fdd9",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "05-functions/03-perform-an-action/lesson.md",
+      "prose_changed": true,
+      "before": "3d8bc78112b18ad5cae7d2e4ba95870228b79849f748f3d4cfef4a3aac21dd9f",
+      "after": "c1b4c3c354bc7122d0874665d37bddf3861227adb59c1d4fd64979fc4159c0bc",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Print the welcome message and a newline here."
+        }
+      ],
+      "starter_before": "07e2732b5030f246ba1d9fd31255c40cd84c81020ecea04912516eebb3b30342",
+      "starter_after": "8e1386b7e97a3c3cfae045f4696d0fd9dfb169f98787e8b1690549016f868dc3",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "05-functions/04-local-names/lesson.md",
+      "prose_changed": true,
+      "before": "435685593622d4cbdc7cae71899f252e3989a069b2ed14a55cde4edf644c32fd",
+      "after": "5014454b042d48135a6b9b5b61c6d8ae466a506f6178bf39b8443dc146a9f30e",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary initializer with the seats remaining after reservation."
+        }
+      ],
+      "starter_before": "e987ea459091ee05ee55ee2db53bd34a10344ebc26c214d85facafa3ee6fec3e",
+      "starter_after": "0da67b0eecb388295abea6aa41899d819ccd492a9b77c6caa7726bd375859ed9",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "05-functions/05-declare-before-use/lesson.md",
+      "prose_changed": true,
+      "before": "89da2519f7fb7db1746bc6a03b272e69b99194a6ac0dd1823346d4d8b9dff639",
+      "after": "8cff318bc06c3f966e27a3200b596f8ea1d0314e4b62e5880a20d9918335c333",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 12,
+          "text": "Replace the temporary return value with the capacity for rows."
+        }
+      ],
+      "starter_before": "f870cc73345f3a82f1f7249d2109efd3138167c529ae4cf94edca41f6771380d",
+      "starter_after": "0663a6d280d9bb634258b6d061549ad05834e5f4b7db29c2d0d4b55dba792c10",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "05-functions/06-default-arguments/lesson.md",
+      "prose_changed": true,
+      "before": "12599e8d6d25c2d63ae78f49b8bd2085439dab1a8c6dbb4814f9bbd406a54c41",
+      "after": "eb9b1cef799e9e40ba0419d4246f44e20e9c86d067e11dc7d0a78fa3ddddd385",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 3,
+          "text": "Replace the temporary default for feeCents in this parameter list."
+        }
+      ],
+      "starter_before": "66dea7c98d7365d93466a1491961c97a06bd1c3dd01c2ac9eae8be437791815f",
+      "starter_after": "99923f0edaa9bc9d5b91aeaf0b771179cbfb79bb87e88a9e44b571ca280a0d84",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "05-functions/07-overload-a-function/lesson.md",
+      "prose_changed": true,
+      "before": "ba48c80ddefb329e9ad53f7543fd68ae5eacc65097290486cc5676d6b082673e",
+      "after": "5eabe1027b70369ff6972996ee3f0ddaa0d0e14682833ff30f881a46b0802fa1",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary return value with twice the integer amount."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Replace the temporary return value with twice the decimal amount."
+        }
+      ],
+      "starter_before": "51c194837f62878aaf546450f63de326631101db48373ce6b4aba3f4fa67a929",
+      "starter_after": "aa72964f6c09b7006bde097ca3ef09cfdeb596c59038fda4e1ce69baff07d225",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "05-functions/08-build-price-helpers/lesson.md",
+      "prose_changed": true,
+      "before": "5abad46ccef52c2645fc8f31ac30eaea196fdd2391da5505baf0bc6ca62588cd",
+      "after": "029284adcb5d7c690406b7529103acb8f8ef17b34a8b2a29d33f4affd9a17a84",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary return value with the items subtotal."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Replace this temporary return with the free-delivery or fee decision."
+        }
+      ],
+      "starter_before": "b9f245fd1eec30ebbfe4de4620a7514f0f7e715cf9ea82c205d6682eff652137",
+      "starter_after": "96ff8d5d851ea636f322a962fd8e8422800eba6edee903d85991abfe78b9babd",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "06-strings/01-store-and-join-text/lesson.md",
+      "prose_changed": true,
+      "before": "70b6ac516a7e1795f180af015b064903cab17f7b6e1454912ba9f5d769ef1101",
+      "after": "8fe2cc6e1b06d4b3491b9765b2b283aac8c2bbfe8523dc1729f0c122fba5cf47",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Replace the temporary empty value with the joined first and last names."
+        }
+      ],
+      "starter_before": "8ef0b351d918737825ff2dba67876754bc5c3164ac4093151327961d7c24fbaa",
+      "starter_after": "4da2abb7fa1649c425b914dc9367ae8970142b8b729020198bc37a5cd71253da",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "06-strings/02-read-characters/lesson.md",
+      "prose_changed": true,
+      "before": "bd8e53cf9afc92c23c2a77883b05b1843e668ac7a9fec52914a94b276a82571c",
+      "after": "31a7ded486e01a2d197079d33989d65d80611b9da68d63f321f137d7518816c4",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Replace the temporary character with the first character of code."
+        },
+        {
+          "task": 2,
+          "line": 11,
+          "text": "Insert an index loop that prints each character of code before the newline."
+        }
+      ],
+      "starter_before": "67dadee252b25e8e64d67bec441e313f8cd4d6e4e92b4bc068cbcd15f2573717",
+      "starter_after": "8270fda69fce436190ee3904021f8318557b1fcb8a8e62e3c219f611fcf1ecd3",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "06-strings/03-find-and-slice/lesson.md",
+      "prose_changed": true,
+      "before": "265225d618f724ca1442233d72d7719676042999bee7cbac3a92614ca52fd590",
+      "after": "008e28dea958c53aba746b18f368c9348c6b58bfaf1ebcde28d10327e0ebacc7",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 2,
+          "line": 6,
+          "text": "Replace the temporary return value with the text after position."
+        },
+        {
+          "task": 1,
+          "line": 12,
+          "text": "Replace the temporary not-found value with a search for the colon."
+        }
+      ],
+      "starter_before": "93b5977aea42c9ace2d77fc17056798540744d0f71f8551621036a7bf068cc24",
+      "starter_after": "87a05993fa8a8ccdfbef24e2a44a46a81bc11d4fec5c3cbe8bfbeb9cb9a2272e",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "06-strings/04-change-a-string/lesson.md",
+      "prose_changed": true,
+      "before": "d542f732383fd71710a0cff512062920446af1633d0c57a437cafe4ee6d2f017",
+      "after": "bae114272be910d29b5aa16e1565f2273c92d10fe1f458348f75e5398f4ecb16",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Assign the uppercase first character through an index of heading."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "text": "Append the confirmed suffix, including its leading space, to status."
+        }
+      ],
+      "starter_before": "a0ebd5f6cd2cf748475dad0c7a53d981b288169e77121cd70fb2e61f1a182ff6",
+      "starter_after": "761e80ac32583414f092e5dd2f03f40c2d7090509b91e119b594627e9ee0259e",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "06-strings/05-read-values-from-text/lesson.md",
+      "prose_changed": true,
+      "before": "7068079059b802577158f6a8051fb9cff04fa3b8bc44ddff15b3ff2048fae081",
+      "after": "86141869702216e9d539761beae642177e3f8d99b692b3ff6b7034b8ae5f5721",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 9,
+          "text": "Replace the temporary false condition by extracting item and quantity from record."
+        }
+      ],
+      "starter_before": "277974c24c654c49756cf9986c8573005ada369176d7ee5927a7e929259f97d6",
+      "starter_after": "7a963fab78b129ebf990ce9202133228409a989af6df1a0985dbf45accec3bd7",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "06-strings/06-write-a-text-report/lesson.md",
+      "prose_changed": true,
+      "before": "b5327461591d5347165adc78b884444a0652a9fa84ae7ee549396012df8031bf",
+      "after": "d580e51e135af69ea485e436be4a2fd93bc2af4e11b326cdd93a9632b2054e65",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 2,
+          "line": 6,
+          "text": "Replace the temporary return value with first and last joined by one space."
+        },
+        {
+          "task": 1,
+          "line": 13,
+          "text": "Replace the temporary false condition with a checked full-line read into title."
+        }
+      ],
+      "starter_before": "66a36ac3d38ec7343f302ecdc2d00d957645983bc509ce6b3251fb72c2e95829",
+      "starter_after": "433bd7ff0719baf217372433aea4fd45394304fa8d4f35e14712f5cd5744bce3",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "07-collections/01-fixed-size-arrays/lesson.md",
+      "prose_changed": true,
+      "before": "4a9324092dd268ef5547beb05bb9227cfc28623758b7106381bd06c0bac2844b",
+      "after": "ab39d56e55d5d97fd100f98b8c4f0b1c092c75dc01150721a25440d672955ba4",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Replace the temporary value with the second element of stock."
+        },
+        {
+          "task": 2,
+          "line": 8,
+          "text": "Replace the temporary value with the size of stock."
+        }
+      ],
+      "starter_before": "79d0e7b87ee2a105e92dbf5e4e21e9db86e638e66d0bd394af8e299698c44e04",
+      "starter_after": "86c49fded2289dd9fa3d7dd8069b73d6d7911c02eebd9bd4a5ef52e433b5ae6b",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "07-collections/02-grow-a-vector/lesson.md",
+      "prose_changed": true,
+      "before": "372ea94a4e78f46f90cdf5000a6a2982fba8c5214af3a3c1b83b070b0057777a",
+      "after": "af4cdcbac3ed8cbf8b5306271be31768d75a992a1c027e0eafcf8d5222611268",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Append the new delivery to morning before its size is printed."
+        },
+        {
+          "task": 2,
+          "line": 11,
+          "text": "Append the new delivery to afternoon before its elements are printed."
+        }
+      ],
+      "starter_before": "95819d7ab7d90f769bfd4e3577d63089760af0d2b47b769c60959ac821acca51",
+      "starter_after": "44566d67d3f8f4a025ae2e7a474b74e4ea7531ee7eb5329255a7786ce74a852a",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "07-collections/03-walk-through-values/lesson.md",
+      "prose_changed": true,
+      "before": "1501465a55f9cb6a3f17e12c512cf8247e13c19e7c97a184ea3592995225b40c",
+      "after": "de14d83680489ed901a931f97ec0dcea7165f146b787756ca6c52e7380de1e84",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 8,
+          "text": "Add the current units value to total here."
+        },
+        {
+          "task": 2,
+          "line": 13,
+          "text": "Increment largeBins here only when stock[i] is greater than five."
+        }
+      ],
+      "starter_before": "07a92c0e4d99440fa6c1d7d8abbbdd4487e4f446047251f32226dc0de8d6bb6d",
+      "starter_after": "6f93555b392df8849fa4537d81c8a001a08d0663ff62119854bb9d7e60d23580",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "07-collections/04-change-and-remove-values/lesson.md",
+      "prose_changed": true,
+      "before": "3b1271680e400002b6ef59707aa202ffdfcbea4c27a7da9922ff83f11888b2c4",
+      "after": "7638d7d3a93ce30261040f651c0b85efa138a06d3aecd8e94672e64334ec553e",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Assign the corrected count to the first element of corrected here."
+        },
+        {
+          "task": 2,
+          "line": 11,
+          "text": "Remove the last element of canceled inside this nonempty guard."
+        }
+      ],
+      "starter_before": "0199987b2aa97c001afa9132c7fbaac073cfaefc3fb84a13d9f3a242e915ca7d",
+      "starter_after": "570d43fb66300374798571b6891e30856b255770fc1c072fcfb3e949cd67687a",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "07-collections/05-tables-of-values/lesson.md",
+      "prose_changed": true,
+      "before": "7f5444aa27b0ed95706c187f84cc876208b99dc6a0e2315991f32c9c70efe84e",
+      "after": "9c372e8911ca7959a60834fde0f4c764bab46183323b4ed25c8ed437514f6a0e",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Replace the temporary value with row 1, column 2 of shelves."
+        },
+        {
+          "task": 2,
+          "line": 11,
+          "text": "Add the current bin units to total inside this inner loop."
+        }
+      ],
+      "starter_before": "122f6ae4c089dbd186010f3686585ac5247f5cf544da3d5a3ff1e9e4a29d8054",
+      "starter_after": "293a4f3d3ecfa7e5841f41de3ce7cdc9af313194807725e856d8a01255740545",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "07-collections/06-understand-raw-arrays/lesson.md",
+      "prose_changed": true,
+      "before": "17f32fe3d18fc7126a9feaf814105073bdc2f80db765296db4a9a20a2da1be8a",
+      "after": "40f5d346eed25a02961164e573e3ef158b3a48404a53aa5c96aa521242f9a40d",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary value with the first element of counts."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Add the current count to total here."
+        }
+      ],
+      "starter_before": "563d2294deb49de25b9c2ba0328f65660f6bb87ae3138022e36b3ba12bd89577",
+      "starter_after": "c07853265ce3873060bde2c4a1ba287a1c91296923d7883e0aa37d7e81f24390",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "07-collections/07-summarize-stock/lesson.md",
+      "prose_changed": true,
+      "before": "02327b8f25da03f931bfedaa46705b1a2ce82b8a78a3f0ebe60438105af13a21",
+      "after": "c566da1c1652971694bbffb4e89afab4f9a3bc84b50dff859f8ea7ecf9f161f0",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Add every units value to total here."
+        },
+        {
+          "task": 2,
+          "line": 12,
+          "text": "Increment low here only for a bin with fewer than three units."
+        }
+      ],
+      "starter_before": "79e5636fef1aa74065522971c275796bb2835a5d8807ec2aab6a902adf908c08",
+      "starter_after": "0f4ad4d0ed69044946b31dad2a7bb60e6996714d1a43b15381ef53517cb28d33",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "08-references-and-pointers/01-another-name-for-a-value/lesson.md",
+      "prose_changed": true,
+      "before": "0473ca5426d46feba9e3d04475ce50307fc3df2c9906dc66f97600099355381a",
+      "after": "9fca2aaafc84524224302343df3ce7941605a80357ee64ce8dc939d97a0df47b",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Change the type of restock from a copy to a reference to units."
+        }
+      ],
+      "starter_before": "cca9ce6cd4f5ad847cfe79db1731cb3771dc5eec1793fb06bb4bc4903bed0f07",
+      "starter_after": "5a9aa7681be97e0f71985b9ad69dde464d46a69dd16d920eda5c1ddb3a2766c0",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "08-references-and-pointers/02-pass-a-read-only-reference/lesson.md",
+      "prose_changed": true,
+      "before": "274084ec6786ba81b56d50aacdb4669ef0bfa44bf44684756378e603cd41f912",
+      "after": "c40f589d397e8a1a6af76ea6c403156c902c957f0127d05482dd2e157e8e2346",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary starting value with the initial value for a sum."
+        },
+        {
+          "task": 2,
+          "line": 7,
+          "text": "Add the current value to total here."
+        }
+      ],
+      "starter_before": "52d990b11e4aa0ac4c11fa1e2ea577a9097923fff95892db5de76bbb168c0fad",
+      "starter_after": "92af6b812fcf5dca38b47436c891258b7982f4ef6efd389503240066e444f304",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "08-references-and-pointers/03-change-through-a-reference/lesson.md",
+      "prose_changed": true,
+      "before": "341d33eda22b61f612253f3353aa29231f62e9662e67d40088d03c528b1350ba",
+      "after": "799be8100ae07bb2395ac778dec1884256a85b8c81717be4103d0bc6501f3aea",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 3,
+          "text": "Add delivered to the referenced units here."
+        }
+      ],
+      "starter_before": "8b0e2cd1b5f7ef9ea93eefb0c62226d42df372022adbef44ed61a0607a39c23f",
+      "starter_after": "994f8ee9e8be7a1e6dcdccb2e8fd47ea5f04afb9542c832f7e8e204081617b0d",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "08-references-and-pointers/04-point-to-an-object/lesson.md",
+      "prose_changed": true,
+      "before": "d38034a9369aa28a711901381bfe0b81d6c23e23caf5064c8fe04eeb230a6e66",
+      "after": "e82399c91a1916d531bb06e01ac47bb363dcac7a062eb9d828ca8e57d8810c54",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Replace the temporary target address with the address of largeBin."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "text": "Add five to the integer reached through reservePointer here."
+        }
+      ],
+      "starter_before": "05b54574191f260e95da2e92f3ab1deb8ba71046ca661f8aceb3b9201128ecde",
+      "starter_after": "e6e7610516197cb93fd9c8ce84cd0bc4ebde8606ac4b25e06ac52778109dc913",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "08-references-and-pointers/05-check-for-null/lesson.md",
+      "prose_changed": true,
+      "before": "a5440ebd258557e6fd95bdadf0072170a4f18c2645924e1a7b9129209a46797c",
+      "after": "95c04b6c4b2d93225d25bd0c145b83a2f6ff292c723609bb3e72bb417ef82a28",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary return value with the missing-target marker."
+        },
+        {
+          "task": 2,
+          "line": 7,
+          "text": "Replace the temporary return value by reading through the live units pointer."
+        }
+      ],
+      "starter_before": "011b91423d7a1126c29426acc3a6442d3b76a8ada4a36b46bc08691414325bb7",
+      "starter_after": "beaa2634e83f5bd0716a9573e808e951f816d916ae1d859d06928b37394d4a00",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "08-references-and-pointers/06-const-and-pointers/lesson.md",
+      "prose_changed": true,
+      "before": "c39e109b3ca0def5daad106d38866301eb9b94287e1d17a9f51622bc8c48bc35",
+      "after": "2b025cf7076b7371f7871ad808af36d6d86a8c3f9df9b4b251b4dbdbe226499e",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Assign the address of second to view here."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "text": "Add two to the integer reached through link here."
+        }
+      ],
+      "starter_before": "9865a6bf4e22c6d99c9b842af8a277d037881a0c066eb115e6fae37dcceaf6a6",
+      "starter_after": "11e8fe1348ba70d806b4055d89a64abc27615a36ad76b55815263a2005070cb5",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+      "prose_changed": true,
+      "before": "32159076b969a455ff8704a69e37c23c78de9f58469469613f847f2d4f3a38b2",
+      "after": "3ba904008bc48e821eda6dff8ae2d92a0234b12fa6ccbab82b4f4c9a782e1d87"
+    },
+    {
+      "lesson": "09-records/01-group-a-record/lesson.md",
+      "prose_changed": true,
+      "before": "14e0b0c59a9d3313f03b74320f4ea9b3283685f52af5797caad98a26359d2786",
+      "after": "e4a4e384190bf2db91b3f0fc835bb316c4aed9fdfe87c804e22de94708c00de4",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 9,
+          "text": "Replace the temporary name initializer."
+        },
+        {
+          "task": 2,
+          "line": 11,
+          "text": "Replace the temporary units initializer."
+        }
+      ],
+      "starter_before": "b9b5b06c543beab98573b5cdf11bb0c68c55187d46b468481f7adebf2d8e692b",
+      "starter_after": "9faf253fec01292ded1c5a854dd78bb5a88fd59af071c10876573c91d4a5169b",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "09-records/02-pass-a-record/lesson.md",
+      "prose_changed": true,
+      "before": "3b975b7d97659cde8ebefcdbbe15e7d16aae5e4d8b1235ed0c71e0cdb812bb9b",
+      "after": "6a94a0f0f4db22d4d32b2a36d2239fdf3a9525f9a03452c730097abf0e1503c7",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 8,
+          "text": "Replace the temporary return with the positive-units check."
+        },
+        {
+          "task": 2,
+          "line": 12,
+          "text": "Add delivered to this item's units."
+        }
+      ],
+      "starter_before": "fd9bec73d576cdbda475f4fff2361d1b601317b127c4f3156aecfbc2e69dd956",
+      "starter_after": "9a3b6480bfe422097235f4e72191017ee2b261455fad6a7023b475565041d9af",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "09-records/03-name-a-state/lesson.md",
+      "prose_changed": true,
+      "before": "b51aa55089f060e9f9b626e96cdad07f2e0198de7c35b449c9a06360a9268d4b",
+      "after": "61d932dbf4054173e9fad97f82c9e626b3ed7b23da0a5c5470ae4de4c41f44c8",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Replace this temporary return with the ready-state label."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "text": "Replace this temporary return with the ordered-state label."
+        }
+      ],
+      "starter_before": "0215e1c623c2a575b0aab77f0fb3a38bd84530b7d81b877a5e035fdf33f870b7",
+      "starter_after": "eb168137300aff2b5085c408e838ca03928d8736fc2ea8d0f3d2c4e8ae80d588",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "09-records/04-store-many-records/lesson.md",
+      "prose_changed": true,
+      "before": "ae12973064049d5007a0723a1391079d3e4115c0cbbdf23604babe0a36be0882",
+      "after": "8491509b4264a14d8f5cf6333c39d270b8668508d8b382496e46d523462c9564",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 10,
+          "text": "Append the Folders record to arrivals here."
+        },
+        {
+          "task": 2,
+          "line": 19,
+          "text": "Add the current item's units to total."
+        }
+      ],
+      "starter_before": "b524c7c124d2e63b5b591eb20af56529655a5b4856eae093d403bb3978631add",
+      "starter_after": "5f62d2cf64d63e9784c279e413b08b861f42abd1995b0fba91b82477409d21bd",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "09-records/05-build-a-stock-report/lesson.md",
+      "prose_changed": true,
+      "before": "63af58e1371be76c5167b1173298e80328980d43b31cd2243b3bd96200f2bbb7",
+      "after": "919a6d3ba84ed9541f2ddff13814a413f50db6bd5b5c639e04717807e1b8e340",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 13,
+          "text": "Add this item's units to total only when its state is ready."
+        },
+        {
+          "task": 2,
+          "line": 20,
+          "text": "Increment count only when this item's state is ordered."
+        }
+      ],
+      "starter_before": "f028e14f365481ab227d725b93ea0a746cb3eef1d27a3622f1bc2b1ffac2dc6c",
+      "starter_after": "e0eb85ccbcaaaab8b7a2029190c4b5f8ba408cada284be6ca89ca647b7147efa",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "10-classes/01-introduce-a-class/lesson.md",
+      "prose_changed": true,
+      "before": "6129c8d30db3c14ea6f415cf971ecc1d33a9d7e683e666ec4897440919f9a579",
+      "after": "e4025824f5f0c71c0fa83163e433e05a68f5170ebf6a28c4ad5f47e73a846334",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 2,
+          "line": 7,
+          "text": "Increase this counter's visitors by one."
+        },
+        {
+          "task": 1,
+          "line": 10,
+          "text": "Replace the temporary return with the stored visitor count."
+        }
+      ],
+      "starter_before": "d099c4c3d22f19af1654b81a303b6dc0107eb91b778ffc363d028dd9bb24368e",
+      "starter_after": "68ef0fd7b57eec7e38b062c4f02b96460aa21ad2b78a21af19a48b26a8d9bafe",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "10-classes/02-initialize-with-a-constructor/lesson.md",
+      "prose_changed": true,
+      "before": "7b491f18e2975ffa6a128ee66dbee2bc6c5edb80866ac66e7dec9bb298d856e2",
+      "after": "1dfbdf86bf398f870e0e57b87a6b40acc8f0e6607d31b95b8c0a2ec9d707bd41",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 8,
+          "text": "Replace the temporary cents initializer with price."
+        }
+      ],
+      "starter_before": "e34b58a8c67d303c89cfafba562496f4bf116a366c3b3e296d8dcdcd617118f8",
+      "starter_after": "f08c3a14333cfe7ee25ca89ff2abbe3b589fdc7840854792ff9322147f8be74b",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "10-classes/03-protect-an-invariant/lesson.md",
+      "prose_changed": true,
+      "before": "e7d357f705d971d2c0d4bd014990fb4afcca920525071a581be756a5ee0e5e64",
+      "after": "3df89afd5b41ca5455f2bebc0fefe145fea96d15acf026c43cc68c9c1c924cdf",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 8,
+          "text": "Return false here for a negative amount or one above cents."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Subtract the accepted amount from cents here."
+        }
+      ],
+      "starter_before": "1b077b795dd3955c139a8a3119e447d4e42f22ddb1755533495623896099ff7f",
+      "starter_after": "9edbb8248138f3bbb7d4eb4e696a8e8fac4adc28a2e72442fe44704cb366f885",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "10-classes/04-read-a-const-object/lesson.md",
+      "prose_changed": true,
+      "before": "1caeb9222773dfd05296f872d914815923690021369538dcf6f68a19f33c25ca",
+      "after": "d3ead83f09d712336c25c7eccf52dcddc0ddc24751a68f9dd07418be14ed008f",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 8,
+          "text": "Replace the temporary return with the stored value."
+        }
+      ],
+      "starter_before": "6869be093cd6d69ba3df9469c60afed127333857080feb7458bd27193d9d3ea1",
+      "starter_after": "08a039d3bd0c96affbd89db2e13eed52d9ea4c5d9f314f75333ec1bb34f0d147",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "10-classes/05-compose-small-objects/lesson.md",
+      "prose_changed": true,
+      "before": "11f15bae48a6a7f72d49889bf527d1671ed4d45b84475a1c5f47af1833e3fc26",
+      "after": "288da0c1c247ff87dc703bc3c7dfb7b4fb3cb41abd507fa820316da11b7d28d7",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 15,
+          "text": "Replace the temporary weight initializer with kg."
+        },
+        {
+          "task": 2,
+          "line": 19,
+          "text": "Replace the temporary return with the weight-based charge."
+        }
+      ],
+      "starter_before": "9632987d35edc1a415a2a613e753587cdeaf2a47ad9bd2e6597f8fd84ae75bfa",
+      "starter_after": "68eb7ff5ce5774c0394f6307188b094d2a8365ff9ee9030415e192967cc41022",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "10-classes/06-share-a-class-constant/lesson.md",
+      "prose_changed": true,
+      "before": "0df821d263435595c5602badec433505363a48b6dfbf3b12486180e4bf680f90",
+      "after": "d86d5b0b009c345dc66823a7421ad31349d9cad4aed91e353171b9f09b57e283",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary capacity with the shared limit of 8."
+        },
+        {
+          "task": 2,
+          "line": 7,
+          "text": "Replace the temporary return with the inclusive bounds check."
+        }
+      ],
+      "starter_before": "b10e4d88983c15a968485915a388deea7749d3c0d9ce981b056b82cf69a36085",
+      "starter_after": "d14d8e21417aa9da9c6b65d4ffe53fd2577d7ee985bb8c55d58db2c267e6c436",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "10-classes/07-copy-an-object/lesson.md",
+      "prose_changed": true,
+      "before": "86b4a8024998cc6e66e4d593ea62c346247fed82438ce258bf4525c813138038",
+      "after": "5dea525204eb3bcc07bf022ad647998b9301beeeb00cc8a244779f8ce755a09d",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 9,
+          "text": "Assign text to this notebook's title here."
+        }
+      ],
+      "starter_before": "13143fb3c02fca2ec308c1b08c8b76e2e762618067b5b55643f7962152ecb91a",
+      "starter_after": "8a6f9fefd8fb10365f4344975a4800eac31b5b5818fe5d9c09797995316e9e5e",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "10-classes/08-grant-a-friend-access/lesson.md",
+      "prose_changed": true,
+      "before": "dae142cad215d445e08e1c94fa54c7eab0611669905acd5943fdda9b8d81538b",
+      "after": "43dcf307d1ace7a880b2f48eaabd3a7ece2eb69eae648005632f627c03a6a48c",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 11,
+          "text": "Replace the temporary return with the sum of the private counts."
+        }
+      ],
+      "starter_before": "f29f533a31c0118d74534311737922d7a1a565575563047d77576a3329d8b9a8",
+      "starter_after": "e4a280e15cc09f964cdd8ef353c6b6ad01ebb6615650f134cdb89e000851f695",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "10-classes/09-build-a-basket/lesson.md",
+      "prose_changed": true,
+      "before": "f6f5c426c0eb89167a548f0dde5bb66ee80ebf941e03e310d11860a40ce901d7",
+      "after": "7cbb8b2122785f809e6c9ec1574864e0fcb6505c6ce9bc5e8b4d9e7428f27de3",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 10,
+          "text": "Append the accepted cents value to prices here."
+        },
+        {
+          "task": 2,
+          "line": 14,
+          "text": "Replace the temporary return with a loop that sums prices."
+        }
+      ],
+      "starter_before": "37c59426836dfc93828cab66f245e538b5f8b823f0e2e4959941007111deb897",
+      "starter_after": "38da37890550069c7582f3fba5b1a5f33a154286b01853ef97f30789d0274f4b",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "11-ownership/01-follow-a-scope/lesson.md",
+      "prose_changed": true,
+      "before": "5dd24e3303295ae6429f063c55be643cf65d89289e210c716aa74d9f9d1c8d66",
+      "after": "4fce73c9f0f1629fd1f3cf7623625c50927b234812a3db695c57cc9cfb5c709e",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Add subtotal to collected before leaving this block."
+        }
+      ],
+      "starter_before": "5827cfabfe6fecd449f4eb7dbf76b81856f381555f8593d21f3303d117a44678",
+      "starter_after": "c156b6d630bd5dcf641cd54f419e7aff89bf000e2c00d8e2600e87cd6265f66e",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "11-ownership/02-observe-a-destructor/lesson.md",
+      "prose_changed": true,
+      "before": "fc05bb1cbd5f4e70e802790459d3018f24b0f42e86effeb1747ea8d970cb4e65",
+      "after": "fac875efe2c4f35ff8bf64aaea32bb2cbbb2de00387041f89dc5028d1c53458f",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Print Session closed and a newline from this destructor."
+        }
+      ],
+      "starter_before": "d74abc3ac7c56b84680fea0a6d0537580ea9e996d861518484b9bc00d052853e",
+      "starter_after": "127666450d8d0d04956d12e3f4949ca24bf6767e064dcc8bfd82ae5c944e0e5d",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "11-ownership/03-allocate-and-release/lesson.md",
+      "prose_changed": true,
+      "before": "dd505fe5239f3fe9a01b6a65485097b1fd1b09c29dbe0aef99e8afc32690c40b",
+      "after": "8330e6fcd4a51772b78ea16a1de049a9182b5f2a4e29a0545d0709fd1ba8c1a0",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 3,
+          "text": "Replace the temporary value in new int with 24."
+        }
+      ],
+      "starter_before": "b7807ae10a3411b2e3acc243606bd33b53c882fb5b4c135bf54c28a74ffed2b1",
+      "starter_after": "3772859fb1a1c23979408fdcc5d207093fb5b0fc87377353545610bfe8ec39ed",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "11-ownership/04-own-with-unique-ptr/lesson.md",
+      "prose_changed": true,
+      "before": "e213a776b7b19b9b8cdddf39fa12ec9795da3f3522069d824612e5c443800df1",
+      "after": "b87d4fedca6708fd21eff5dd7eb2f6d1e5ed14b8dd1142ac01f52f6a4f76dd62",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Add a make_unique initializer for an owned integer of 32."
+        }
+      ],
+      "starter_before": "117c828772f3985b845410cc7c16c66e78719a60198ec57fb52cde314085b37f",
+      "starter_after": "a98532a0158a4b120dfd6cf174f17e00ca82aa0b75023b00476310aae309cb50",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "11-ownership/05-transfer-ownership/lesson.md",
+      "prose_changed": true,
+      "before": "86338b1c67e69f995e0c8de77bcee3a562e1ea7c04f6b5a8cb578eaba2c683b2",
+      "after": "7173744658b8f6754da23da9082e77bc30d8fd79728aaa8dedffa79dcfe59ae7",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Move prepared into the existing active owner here."
+        }
+      ],
+      "starter_before": "a24e303a4713e4109b6ab44654fa4c78218d1b08ad104035d3cd690ff513038a",
+      "starter_after": "3700fe82ee622911ec3cb917f2dda9ac82798673525312dd85787c1355758096",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "11-ownership/06-prefer-the-rule-of-zero/lesson.md",
+      "prose_changed": true,
+      "before": "43092256dc6c7368eba041f6cf442c8866fb10a9a1d05e3af7bd977372f555a7",
+      "after": "024cb555f3fe2d6c1d268774f5e51ebbf9e8d6d55627033a3bc6764211857890",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 12,
+          "text": "Append stop to this plan's stops vector."
+        }
+      ],
+      "starter_before": "3fb2c6cf63e710860dda111a19f6a5a12ace9571766d0d7d40d4364c99cd014b",
+      "starter_after": "a340f0661fba3ee89a68950d4f103e94cca950144ea4cb5a635da0c9ad567826",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/01-understand-iterators/lesson.md",
+      "prose_changed": true,
+      "before": "8226e5aad51e90c6ef3f8716376f640df8899e0ab581f9107d4018dcfff9cc77",
+      "after": "b57f90c782e38b936c2eb6d864df3f4ef47cbca28ff036f7062dd332877bce7e",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Add the value at position to total here."
+        }
+      ],
+      "starter_before": "0c7e73be5e5acdb77ddefa74e3fd234a0138edc1c4897782e3db73d65687cec4",
+      "starter_after": "7d5350173100233562ba1048899deaa31669b741c816cb852e11756e889b6185",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/02-sort-a-range/lesson.md",
+      "prose_changed": true,
+      "before": "e7cdec1f521323dda79de11c520a4c4aa423a2abbd497cb57d8366a718106aa9",
+      "after": "f945a4575953075ad1850959b7be7f7eb453da81134be46bacd295bbff828f02",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 12,
+          "text": "Sort the full prices range using smallerFirst as the third argument."
+        }
+      ],
+      "starter_before": "d033eb4654172e2a954f398a0ebfe7b66fd1c0f0100cbefa95e4417674eb2a52",
+      "starter_after": "e8ef9912599b64c9334097a2b5d3f83a1ec2226bf2ae61ca61bd579893247a17",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/03-find-and-count/lesson.md",
+      "prose_changed": true,
+      "before": "b136be3e7270b82ebd60b60ddbc1106ce2419517e01c818b4533df7121c28af3",
+      "after": "aa1b88049bdb4617ff9919e9bc1fe4bdec4ca6dd126c0cb382e5fc460cfa64f1",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Replace the temporary return with a find-and-end comparison."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Replace the temporary return with std::count converted to int."
+        }
+      ],
+      "starter_before": "b8df47157e9be7cebc044f02ccd782202a1693e0f85690f45ae3f70dbb4d1c15",
+      "starter_after": "73c70d36eb67c63059718ad585e72d843c34fa23e3c14c4c0003127d09c58c84",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/04-write-a-lambda/lesson.md",
+      "prose_changed": true,
+      "before": "5d2d478093b69701c0202e8d157e9bfdb648992be44f28cc93c73bbfa73e4e51",
+      "after": "c439e48a10fdd4f10a9fb1a717937eb9667bea6c86a851367dc1e94b925318f7",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 8,
+          "text": "Replace the temporary return with the page-threshold check."
+        }
+      ],
+      "starter_before": "c8d7eb1ab6e43830a4cc4a9bc10e282b197f7fdf3c10cac0f6753583c465039e",
+      "starter_after": "6675b64aacb558d0cb3145c6a14f3fb1738ccc89528d20037985a245d1fdc0a5",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/05-capture-a-value/lesson.md",
+      "prose_changed": true,
+      "before": "2ca00adec232a396ce683392b5fa50c959bf4d800d960715bb4955d5533f8b34",
+      "after": "bc8a7783acdb8f2d78501863d55a913a788231cc8ff55bdf71b6307c0a76a633",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Capture limit by value and replace the temporary return with the price check."
+        }
+      ],
+      "starter_before": "59892879fae36f655005171a61a9be441d80b4250cbf978144a41229930ab8da",
+      "starter_after": "8ba6eebe0632fdb3918443be057f084dfef1b385b556755b3229757f1230f929",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/06-accumulate-a-total/lesson.md",
+      "prose_changed": true,
+      "before": "c57a26c8eb1d34f585a4838369f3dbb2486975e28a0a8e0cff45268b6336e414",
+      "after": "5acc1d845fd2e190abb683970da46eaf473d1cd12afbe2513ac746885a82700f",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Replace the temporary return with accumulation starting at fee."
+        }
+      ],
+      "starter_before": "8560265b0282e1e1450b4d60ca87f287953cf9fd872c3ab6400d5be2ca39da34",
+      "starter_after": "7bb1ac67f5074753d362f964ead84ef4ebc81eb48b126dfc09f83d490bdd323c",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/07-look-up-with-map/lesson.md",
+      "prose_changed": true,
+      "before": "597eb0788266e3b4398bb3c749b8741171ac441820b982551fc3a810e69e129f",
+      "after": "6d5b1f7293b358fda9d1952835c42445fc6dda4e6628ac3ccbb68afedcf56d1e",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Replace the temporary return with the found entry's mapped value."
+        }
+      ],
+      "starter_before": "4a60353a2d8dc27c95e952ff836426e52c4f0bf9194c31d6d047e57350053fce",
+      "starter_after": "31f99f0e7dbd33a40499ea119144cbb4852314ca73b67daefbc0992c4b55e62f",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/08-keep-unique-values/lesson.md",
+      "prose_changed": true,
+      "before": "9486c2e157108d677dc3324bc19b35f5a7e016f5762ac9a3f31c78f0e0fb12a1",
+      "after": "370071b10b5f6a4723acfc5847de6965de51c0b38eb8b586ae66f74c149ae027",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 9,
+          "text": "Insert the current place into destinations here."
+        }
+      ],
+      "starter_before": "a274dcc5ae651350cb20add1a440d7c18048e13c849f4768ea71e88ad48c6177",
+      "starter_after": "77a2971a1e230103b55ca5811e446be3e4ca1afc0dad9b04f0d6e903143326f4",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/09-stack-and-queue/lesson.md",
+      "prose_changed": true,
+      "before": "01aac9a2244f4ad868b645226a51c5a6e814cd773bc93e288b70d1afeb87911c",
+      "after": "33b0410b76042e13b29f30cdd819ca7ff028e2e4bf605d72fb568916081957aa",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 8,
+          "text": "Pop the newest item from undo here."
+        },
+        {
+          "task": 2,
+          "line": 13,
+          "text": "Pop the oldest item from waiting here."
+        }
+      ],
+      "starter_before": "5d45bfce298f74afd2d35c9d407d80e267da827535a954feae37ff607ac2b1cf",
+      "starter_after": "41571a75bd35eac281ccbed4f4ba6874ec6e900ef2c6fb99d9553e1fc214365a",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/10-work-at-both-ends/lesson.md",
+      "prose_changed": true,
+      "before": "334cbf877a4addfe2b76f8ca8957e30e24fba707094c50f43d628bcd288015f2",
+      "after": "1c0acbc33e0dfc07d525e591405b166812a5dc2e0658aaf70a29fb747bcbabc8",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Insert Inspect at the front of jobs here."
+        },
+        {
+          "task": 2,
+          "line": 7,
+          "text": "Insert Label at the back of jobs here."
+        }
+      ],
+      "starter_before": "98699b63c500a685349732aa8389bfe9d91d9369c070069a09dce0cb414ece38",
+      "starter_after": "0a1f24683bc91c234bbf8eb5a4044aaa0fff8f9c2e826f50468f8dfa6aa485aa",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/11-insert-in-a-list/lesson.md",
+      "prose_changed": true,
+      "before": "2cde145b22355a463b9edf8494ebe0a8874e9deadf257c5e61d1f3682fe4ba75",
+      "after": "92d1022e5422d3571ac8e1a4c6a9f2888b7b8d622abd891b0d42c7636c6c5ff7",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 9,
+          "text": "Insert Cook into steps immediately before position."
+        }
+      ],
+      "starter_before": "2c35f254808066753643ce9fa189d7b10c6776bd24cae931cfbc8f9b9500fcc4",
+      "starter_after": "0d97278b739b6ccd92e2262773a8810b0fce7b6c5e620006f4bf6ee3eeb16ad0",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "12-algorithms-and-containers/12-organize-a-packing-list/lesson.md",
+      "prose_changed": true,
+      "before": "dc10a58070e02466f31906125189aee7c2d0a70bc11612093103524a522c6260",
+      "after": "cf1d1db3259f22d5581857ea128c9f7b17e618783731bcbb610667c5e2583162",
+      "tasks": 3,
+      "todos": [
+        {
+          "task": 1,
+          "line": 13,
+          "text": "Sort the weights copy using smallerFirst as the third argument."
+        },
+        {
+          "task": 2,
+          "line": 17,
+          "text": "Replace the temporary return with count_if for weights of at least 5 kg."
+        },
+        {
+          "task": 3,
+          "line": 23,
+          "text": "Insert the current name into result here."
+        }
+      ],
+      "starter_before": "a815787fcfac902844652a274b4e456a0545123c7262b0bcef8f67332e40cf1c",
+      "starter_after": "eff0a68f794626100410122a41d5993efeb2f1e303d4fc5b438a0b3ceabf1264",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "13-reusable-code/01-organize-with-namespaces/lesson.md",
+      "prose_changed": true,
+      "before": "b0f9b13a07c7d01e12ae7179716018f794c7a4a6ac680ae6d7d7d9c4441d44a2",
+      "after": "fc2fdbb1b91f85823241dcb1ee61851ce1f95bd53be74787d821a1f9934f10d2",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 9,
+          "text": "Replace the temporary zero with a call to the morning places function."
+        },
+        {
+          "task": 2,
+          "line": 11,
+          "text": "Replace the temporary zero with a call to the evening places function."
+        }
+      ],
+      "starter_before": "b228bcb3be0007d792438609bb373f2d7587299094f5c9a20b4b5d40b3eaaf8a",
+      "starter_after": "1da9f0122bebe496c8f0942149b80976b4c8f37351c7d0578d2863d0bc1b8fd9",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "13-reusable-code/02-name-a-type/lesson.md",
+      "prose_changed": true,
+      "before": "a59a79b39196fd10a54a97baf6e72794858a807b7f7f060d1ee05313df308bcc",
+      "after": "44e10982f244b20e618757819a86cbdf6ef283e8ce5cb47d5c3604b563af346f",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Replace the temporary empty list with the three requested titles."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "text": "Replace the temporary return with empty-list handling and the first title."
+        }
+      ],
+      "starter_before": "961900ed68dbe3698febbfaf728468cab1e787cda04c8d1223ace74da23b9241",
+      "starter_after": "2548621303cb269141c08f9803197ebd764fa190a5aa21adb84a19c914c5ab3b",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "13-reusable-code/03-compute-with-constexpr/lesson.md",
+      "prose_changed": true,
+      "before": "dfd487ef02f41e93ae2d8afb9346e3c1402ded0fea1c954bfee5cdf15c50c168",
+      "after": "c5d62625e2c8acd1f60d365febf16267069aa92aa22aad121dc9b0a41ac47454",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace the temporary return with the capacity for the given shelves."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Replace the temporary shelf count with the requested fixed count."
+        }
+      ],
+      "starter_before": "531fe7d8ff89b23b2395a0d53df44408fb3ba5dc8f2a91013112e06f0585d818",
+      "starter_after": "b40b49675d53bb8921f5a5847cad1b0dd153d5ea094513741bbe41c066f4de8a",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "13-reusable-code/04-check-an-assumption/lesson.md",
+      "prose_changed": true,
+      "before": "ff001ed33962dcdc5b6cb948248b807ed41d6c7bb97be7849e7f7d80b67a2b61",
+      "after": "35ca6e0df9b80d4c31767f5405e8d321d3deeab1095969e0a02007957c5f192a",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 3,
+          "text": "Replace the temporary shelf count; keep the positive-count assertion."
+        },
+        {
+          "task": 2,
+          "line": 8,
+          "text": "Replace the temporary return with unused places after the assertion."
+        }
+      ],
+      "starter_before": "e50d439164c7228e9b0a6966f609275a2524a83f5194b986059a704eee76adda",
+      "starter_after": "a9adf7f6f89a1e74e0e05d7e1198382962fe561d3d7efeb74c97c7ac0ae0d4a6",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "13-reusable-code/05-write-a-function-template/lesson.md",
+      "prose_changed": true,
+      "before": "cd04cae684d0a155d9c04392689adf46da5826572be276f6f93e657ca8e0f142",
+      "after": "7f57717943e8faa45d6d6b37e995e2cdab54ca999509db3362d2898d1ff386df",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace this temporary return with a comparison that selects the larger argument."
+        }
+      ],
+      "starter_before": "184a9ba235488bff099ad44f9cb74f2e0b6dbab4978eaf3dcd62c5632f79f886",
+      "starter_after": "f483da28d6a9c4583dad2ea8c44f7f6adbf1aea8b552357b5b60d6e0efde7494",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "13-reusable-code/06-write-a-class-template/lesson.md",
+      "prose_changed": true,
+      "before": "d71862cf13886f6ee09eb20022fd102d3e42a77866de7f270c495c464323d7cb",
+      "after": "70ccdc0a69088b706db80f2ff0a36da9b91bf9262eae52f95ffe1729a91c5bd6",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 9,
+          "text": "Replace the temporary T{} return with the stored value."
+        },
+        {
+          "task": 2,
+          "line": 13,
+          "text": "Assign replacement to the stored value here."
+        }
+      ],
+      "starter_before": "51f8112e7ddbd122c19327515535d98c84c78d47f640fb0eeaa29f3ac2596348",
+      "starter_after": "6961823d8225c2eecbfb9e6343734f7d897fcd9c0e8e29ee18bbe7969348e8f1",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "13-reusable-code/07-overload-an-operator/lesson.md",
+      "prose_changed": true,
+      "before": "095f45a6557bc7412e3876f7155e4e3354b5ec0474b65237d1b37e179882d73a",
+      "after": "a1305db41a1dbc43063380ea0bb59c61d65d0787c22d15b4ae6f927bbd4367e0",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Replace the temporary zero count with a new combined PageCount."
+        }
+      ],
+      "starter_before": "779a8a50fb28b3a672312fd2180fada0e8e08823421b314fd5107937b4f49822",
+      "starter_after": "00554d422e441dc35b67f4962f13b0405e8d510e5c942ad7bf4f08727a038b8c",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "13-reusable-code/08-pass-a-function/lesson.md",
+      "prose_changed": true,
+      "before": "66310b94e7e4cedddf41c8a1fd4490a65841e5f85bf815febc1d7d2b863d272b",
+      "after": "07dc256745475ab525d14590c32d87bbf41b8ea36f9902a71555669305cef4f5",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Replace this temporary return with the callback result; keep the null guard."
+        },
+        {
+          "task": 2,
+          "line": 12,
+          "text": "Replace the selected function name with doubleValue; do not call it here."
+        }
+      ],
+      "starter_before": "4e8269dac0c74a2fb0dedb6bab23a0c320daebf4f55740002b2da8a044277558",
+      "starter_after": "d20561b62d271ca959278f1b308acf59e1244d563373b69744aa81288d8a4e1c",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "13-reusable-code/09-follow-recursion/lesson.md",
+      "prose_changed": true,
+      "before": "03fe7706849a11047aefe5eabe078a4bafc48c1b9574aadc84baf4fe863b7ab1",
+      "after": "6391143b3116c085d4ee65568ba509e084c1f741874c8b5d512b5090e027df05",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 4,
+          "text": "Replace this temporary return with one box plus a call for one fewer link."
+        }
+      ],
+      "starter_before": "7dfbc27a2195c852ae11f66909d56f4aff0e849c411e2ec319aec657f44eecf7",
+      "starter_after": "0f1a0ca55fa0c6c09c1be1f6004fe5afc8390beac4b25a7774bbe6896fdbecb9",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "14-inheritance/01-extend-a-class/lesson.md",
+      "prose_changed": true,
+      "before": "8076b99fe193d2c9019103634a6b50efa1a7cee4451b4f301a6b7b2bf3e9cb61",
+      "after": "d10401755fd636a2833c57079ac007baa6d4f7bc142118b105d02ab39561f54a",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 13,
+          "text": "Replace the temporary base name with memberName."
+        },
+        {
+          "task": 2,
+          "line": 15,
+          "text": "Replace the temporary shift value with assignedShift."
+        }
+      ],
+      "starter_before": "565962930b62da52ca95a3d6b5a17b84318cdb34151294a178902b44c16c84aa",
+      "starter_after": "312565e2b42d6cfa3a10e573ea22e9ce4fac835cfd580489afc2bbea9f142d46",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "14-inheritance/02-override-a-virtual-function/lesson.md",
+      "prose_changed": true,
+      "before": "98776ae2ec051971087683d11d8a78ee6e5feb3fbe1f8b535a60aea6ed5347f6",
+      "after": "3acbaafa77d20bae7ba475f584154df6407669bb0da3e7ee6840c4fe50c63f6f",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 11,
+          "text": "Replace the temporary pickup label with the requested collection message."
+        },
+        {
+          "task": 2,
+          "line": 18,
+          "text": "Replace the temporary courier label with the requested delivery message."
+        }
+      ],
+      "starter_before": "6fc3f391b8d2c5415da1a8c6f05ce8cfeba37dd45d6da003cd5e5c4accf063f5",
+      "starter_after": "d2ccdea9679755a6c8893bc2da69dc1f59afb036ad14a93d3883ac8cfd44d665",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "14-inheritance/03-use-an-abstract-base/lesson.md",
+      "prose_changed": true,
+      "before": "5c8b62d05928464efc0937e933237e846266eba039c8af013d9b8c0b69140f94",
+      "after": "e82cc8e6af6d76abf1af3bc726f794cb2c09071c1e857cdced454c501114097f",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 10,
+          "text": "Replace the temporary return with the fee for the given day count."
+        },
+        {
+          "task": 2,
+          "line": 17,
+          "text": "Replace the temporary return with the free-loan charge."
+        }
+      ],
+      "starter_before": "cfba55f5743ea870eca7e491abca4f56c8d4d3f8dab856164df2b9a67e87c99e",
+      "starter_after": "054b0a7691c2d0d879c3ebbd139a8a65fdf93de6c5829348f175ae6bc4e98e5c",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "14-inheritance/04-avoid-object-slicing/lesson.md",
+      "prose_changed": true,
+      "before": "d51f30697245c350b725b3948db1231768f5a85f288faf8b28f132cdb5b49c3f",
+      "after": "4af7863c4088bb6cb0f4153ee593fbdf1a200a41cd66a84c6c3bb8d2cb7f2c3e",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 12,
+          "text": "Change this parameter to a read-only Card reference to avoid slicing."
+        }
+      ],
+      "starter_before": "c6a91a943c7fc327dff8bc51221bc8db5f1314c4787284c47d75f86c996b33ca",
+      "starter_after": "42735fa2c5faaf1a295b2c782bd7a41c12e1a95f239c6153baa53ab14ec62262",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "14-inheritance/05-destroy-through-a-base/lesson.md",
+      "prose_changed": true,
+      "before": "d339888aa83780be85e0bad77de7363208cd81a7708ef5e6ea58c593be6c6fe1",
+      "after": "137872723f6c158ab02806ff65ab13158659f54efb91b517ecffc9e1b399cc8a",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 14,
+          "text": "Replace the null initializer with ownership of a new ReadingSession."
+        }
+      ],
+      "starter_before": "71e7192d77d2e9d91ae90ba1c7d069c2579791dd73991e74c3f2d52b3663cbb0",
+      "starter_after": "abd5ba0af6f30f303e51e4de2ab06e549b3602e6e72018674d7158eeda8ca105",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "14-inheritance/06-check-a-derived-type/lesson.md",
+      "prose_changed": true,
+      "before": "375b20d00328e5487333ee1e0311e007be9aa7976f72ca697fb27404875b5901",
+      "after": "57708a187c93f1e60709793c57851d3561d29c474541a0aa2f5c7a2ca0b9276b",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 11,
+          "text": "Replace the null initializer with a checked cast of publication; keep the guard."
+        }
+      ],
+      "starter_before": "17711a1d61f185e456d00dda3325a0e34d3b0ccda8517a945655c8db88e24df0",
+      "starter_after": "3949a69280e8dbb2d08b83577d12751b15abf192b5bdf17c7268d42bc4eb7cc4",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "14-inheritance/07-choose-composition/lesson.md",
+      "prose_changed": true,
+      "before": "6338a3f81f20b543de58eb19a34eb98be679766529b858528c9ef8885a1e40e6",
+      "after": "269a9b3c9d2ec1c882c0a9cf6cba81e803b982d3a59d027eef21615e1e74fdd3",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 12,
+          "text": "Call record on this desk's loans member here."
+        },
+        {
+          "task": 2,
+          "line": 15,
+          "text": "Replace the temporary return with the loans member's total."
+        }
+      ],
+      "starter_before": "8041270e8e99c701c08e9826120e9a09d7a20d7c7f407e071252d602aa1ad75b",
+      "starter_after": "71dd781c13b09fc11e6d538f69e79385b3cf90a66ba91f66117ceec1013cad81",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "15-reliable-programs/01-read-binary-flags/lesson.md",
+      "prose_changed": true,
+      "before": "1e1fb45cce81e2ccc8f97f18f75a18f29d2a882343d76aa7759cd110390e9b24",
+      "after": "67c49534ac601c99adbbea4ccecb4a0abbc6379f38b47409e79af47f886204b2",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Replace the temporary false with a borrow-bit check on permissions."
+        },
+        {
+          "task": 2,
+          "line": 8,
+          "text": "Replace the temporary true with an edit-bit check on permissions."
+        }
+      ],
+      "starter_before": "dad835b31bcff7269d94330eb2a77a0bd8612ba6d973b553effca96e8a01fdcc",
+      "starter_after": "10bd12be646bc6e43f672b6d3314164faffee71c373e770a9bfa222ab7776bb2",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "15-reliable-programs/02-combine-bit-masks/lesson.md",
+      "prose_changed": true,
+      "before": "d5aefddab3e54cd4add4f314be76f281843b8cdc9a7f7fbb4ef00a4e26d54496",
+      "after": "0045a259f1886225ae520566afcc8ef9f90ba1c939714728439531307c762d46",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Set the edit bit in granted here using bitwise OR assignment."
+        },
+        {
+          "task": 2,
+          "line": 7,
+          "text": "Clear the edit bit in restricted here using an inverted mask."
+        }
+      ],
+      "starter_before": "8a1d08f41e7bd8c50f0314e2d7a6afe2bc3fb385f5febbfe354119ee84c7de69",
+      "starter_after": "8e8eaf6f7c33bdcea80b0894476b51e6b7ea46c4428dd0459db2d2af8c9340ad",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "15-reliable-programs/03-respect-numeric-limits/lesson.md",
+      "prose_changed": true,
+      "before": "f5e4eb64215fad9552034cd4d9fb0fe9af029f8ee5bfcb5e79069c1c714b7a33",
+      "after": "f7a881d12fb818ceb56661d012824a0c52f142c015bddbbbc0d739f3d4f4435f",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Replace the temporary return with a safe nonnegative-addition range check."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "text": "Replace this temporary return: store the safe sum in result, then report success."
+        }
+      ],
+      "starter_before": "ec1ab7f3622457a55decd6bc465ee6ef49e7969006e1cd35ba0f5081b28869a3",
+      "starter_after": "74bba3d44dde9f45bfc8ad772565b68fd22cd6fefd72ce3cab0ff25b62c8d997",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "15-reliable-programs/04-return-a-status/lesson.md",
+      "prose_changed": true,
+      "before": "a7c18da141d4d55c44af3050e367ee77cae37a2f667eef41e4f00093ede97c9a",
+      "after": "4232c5c71056d4d1f949fc8311a7f3b9072c5fb344b431b2a2ca7246d6ee9237",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Replace this temporary return: store the quotient in each, then report success."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "text": "Replace the temporary return with the message for the success status."
+        }
+      ],
+      "starter_before": "4c60ed96206a9cc5ac032c9cab638fcb56e35ae685a0d2171f1b1d6dac1b7ed7",
+      "starter_after": "2066e62788bd63d2345e3e3ad40ddc3af7af67c0c10da2bcca391c249ba9c041",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "15-reliable-programs/05-repeat-a-random-sequence/lesson.md",
+      "prose_changed": true,
+      "before": "690b336e86b4be7136c4e9a55e5fd6a42866744b28143629b949e1379b71cc07",
+      "after": "d4427cf97c767ec6773f4b0d2dd0e7077f47fa2560d177047d2e7859b09f1884",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 5,
+          "text": "Replace the temporary seed with the same seed used by first."
+        },
+        {
+          "task": 2,
+          "line": 16,
+          "text": "Replace the temporary bounds with the requested inclusive sample range."
+        }
+      ],
+      "starter_before": "278b510d28dcc99bffb8a58705c371a38619a080627ec81497018f3c5aedd9c0",
+      "starter_after": "8f80fcf6332dea225e206493d2ffe94cf4437a205f8705b11f4a8af9eb0583d0",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "15-reliable-programs/06-use-math-functions/lesson.md",
+      "prose_changed": true,
+      "before": "742381b36c0884aa7bd591d0ec22cc9630bdcc5018e4e37ad85c1f82fcc920da",
+      "after": "5e1122d7c6ce712c2dfced755f8eb2d241fb961856f83c079c7a80bf72ba4f9f",
+      "tasks": 3,
+      "todos": [
+        {
+          "task": 1,
+          "line": 7,
+          "text": "Replace the temporary zero with the square root of area."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "text": "Replace the temporary zero with the absolute value of change."
+        },
+        {
+          "task": 3,
+          "line": 11,
+          "text": "Replace the temporary zero with the rounded estimate."
+        }
+      ],
+      "starter_before": "75250d85a3b868cbb4152b2d47a1373e22e91a921c589bea0f130f376d8dffa1",
+      "starter_after": "afe90d1c10caf7e0fc579d73dc109ca2340b6c26f1ce24f2025f48e5dc4b4bfb",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "15-reliable-programs/07-diagnose-a-wrong-result/lesson.md",
+      "prose_changed": true,
+      "before": "1c54d8eb9e1f0cb11b7a5cf79022af8f81886c36321e07c1b5da8e5e97f4ee27",
+      "after": "642d418e3a2aff14be5b0d2e7e202c3e04eb91c1f964aefe5d5547ae092cfd71",
+      "tasks": 1,
+      "todos": [
+        {
+          "task": 1,
+          "line": 6,
+          "text": "Repair this condition to select only positive values; keep the addition."
+        }
+      ],
+      "starter_before": "3bce96c7389398457def585a7ccba7d4c87f2c8e6a6a1a211b370f723e21f4d5",
+      "starter_after": "c383b575ab1307c7f52b937fb0acf98f7eedd2ad5ca533bf0efda2d02f1bb4d9",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "16-reading-club-project/01-create-the-catalog/lesson.md",
+      "prose_changed": true,
+      "before": "56fd7870134116bf25b41c6e60419aa59591ace39e173e71df293f8b22764036",
+      "after": "6664e9b55985c919fbf08c44e4aa9b2820a7ce0948b05e7243c6d59846345c21",
+      "tasks": 3,
+      "todos": [
+        {
+          "task": 1,
+          "line": 13,
+          "text": "Replace this temporary record with the River Paths row from the table."
+        },
+        {
+          "task": 2,
+          "line": 15,
+          "text": "Replace this temporary record with the City Gardens row from the table."
+        },
+        {
+          "task": 3,
+          "line": 17,
+          "text": "Replace this temporary record with the Night Sky row from the table."
+        }
+      ],
+      "starter_before": "af973f860f6bc86bed13a1244db39b42c31367f97f9a4079931bd01f1d96a602",
+      "starter_after": "9296646fbae6bdf5631d2eb56b0ed2992aedf3f02ff5b3aa151f4009d3d63ede",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "16-reading-club-project/02-find-a-book/lesson.md",
+      "prose_changed": true,
+      "before": "db856148ef8904b3866f45a3757dd3e2fb44af6a957cba6172968145117ec5ae",
+      "after": "a38e236e2e43110deffb1fe23d2e4aa9f79ad4e52d7bdec7db1d0694fa349b55",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 19,
+          "text": "Insert a reference-loop search here; keep the null return for no match."
+        },
+        {
+          "task": 2,
+          "line": 23,
+          "text": "Replace the temporary return with a null check and the book title."
+        }
+      ],
+      "starter_before": "1cb1b7d15bf86ada018d12fb9c50bca028b4699c8966de9f9eb95ec2812b8061",
+      "starter_after": "b5845029541638034d9914b657bcf05873556483e17ddb670a996baea4e0acfe",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "16-reading-club-project/03-lend-and-return/lesson.md",
+      "prose_changed": true,
+      "before": "31fe51e465064bd5e79267397bab5f6e5b695833637bcc6720ebbc11b5c7b0f2",
+      "after": "6674b0dddd091e3c4e330b540920a0fb445574d638d5e8664883e730df487209",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 31,
+          "text": "Replace this temporary return: mark the found book on loan, then report success."
+        },
+        {
+          "task": 2,
+          "line": 37,
+          "text": "Replace this temporary return: mark the found book available, then report success."
+        }
+      ],
+      "starter_before": "db20c62488fb12f889935f64dbbff4b8d64eb6f696718fb07541b2a4f953b474",
+      "starter_after": "a44afcf3c042ce20ac638f35d7df4dac740bc489d52480d20b7526aac24a6e66",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "16-reading-club-project/04-summarize-the-shelves/lesson.md",
+      "prose_changed": true,
+      "before": "b1d98d26f21b6b55fa15177862613919ac52f178b62404fa1257b96a091dcd28",
+      "after": "5132c25edae4113f85d9eaf446f9e0569eeb9d94ec8283f9d81aea6a01b2c341",
+      "tasks": 2,
+      "todos": [
+        {
+          "task": 1,
+          "line": 42,
+          "text": "Loop through books by const reference here and count only available books."
+        },
+        {
+          "task": 2,
+          "line": 47,
+          "text": "Loop through books by const reference here and add every page count."
+        }
+      ],
+      "starter_before": "a38ba6ff2109ced82a717df1ebf33a0d3d3c940448121565553a103754705811",
+      "starter_after": "dd5f25de197ee101606531004ebf1c5013d4b713cd332d69e709f084af582061",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "16-reading-club-project/05-print-the-library-report/lesson.md",
+      "prose_changed": true,
+      "before": "d23fc2141ba9d71f8e563f941e02dad8c026d4f28a542ab4e9c4b676b93b3bce",
+      "after": "fcec7551510ef5c69fe60a129fbf237e687c5b05d09646c61d37c9ab20d1c87d",
+      "tasks": 3,
+      "todos": [
+        {
+          "task": 1,
+          "line": 55,
+          "text": "Replace the temporary return with the wording for this loan status."
+        },
+        {
+          "task": 2,
+          "line": 60,
+          "text": "Stream this book's fields and loanText into text here, without a newline."
+        },
+        {
+          "task": 3,
+          "line": 65,
+          "text": "Stream the summary into text here using size and the completed summary helpers."
+        }
+      ],
+      "starter_before": "9098bc732cdc64c05bc7993471683c5c49d8a2e1bee1af2ada6a36c90b53c3c8",
+      "starter_after": "28def2e65a600c8e56b2aac020041287c46215d0b563158965f7d2eb8d35d1e4",
+      "executable_tokens_unchanged": true
+    },
+    {
+      "lesson": "16-reading-club-project/06-where-to-go-next/lesson.md",
+      "prose_changed": true,
+      "before": "210672c07dc40903b0261b55b5dd509b7f0ea4c8faa7d87e7e2592e34654a6a2",
+      "after": "5fc2217eeb9d851b9954610c87a01ed807a3a41077056a6d8f9c4daa3368dc39"
+    }
+  ]
+}

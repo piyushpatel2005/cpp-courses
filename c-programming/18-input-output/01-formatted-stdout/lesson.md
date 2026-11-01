@@ -13,6 +13,8 @@ seo_keywords: ["C programming", "formatted-stdout", "workshop records"]
 
 # Match each value to its placeholder
 
+You can now keep records alive long enough to use them. This section turns their values into messages and checks that text fits before accepting it; keyboard input comes last as optional local practice.
+
 The event desk needs a sign for eight mending places. `printf` writes to stdout, the normal output stream. Its `%s` placeholder takes the activity string and `%d` takes the integer count, in that order. This program does not read stdin.
 
 The first argument is the **format string**. The text around the placeholders is printed as written; each placeholder describes the next argument. A mismatched type is not automatically converted to whatever the placeholder asks for and can cause undefined behavior.
