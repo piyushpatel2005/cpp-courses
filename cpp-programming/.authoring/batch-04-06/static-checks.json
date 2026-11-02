@@ -1,0 +1,117 @@
+{
+  "lesson_checks": [
+    {
+      "path": "04-loops/01-what-is-a-loop",
+      "body_words": 319,
+      "metadata_valid": true
+    },
+    {
+      "path": "04-loops/02-repeat-with-while",
+      "body_words": 258,
+      "metadata_valid": true
+    },
+    {
+      "path": "04-loops/03-count-with-for",
+      "body_words": 266,
+      "metadata_valid": true
+    },
+    {
+      "path": "04-loops/04-build-a-running-total",
+      "body_words": 264,
+      "metadata_valid": true
+    },
+    {
+      "path": "04-loops/05-run-at-least-once",
+      "body_words": 280,
+      "metadata_valid": true
+    },
+    {
+      "path": "04-loops/06-stop-or-skip",
+      "body_words": 274,
+      "metadata_valid": true
+    },
+    {
+      "path": "04-loops/07-rows-and-columns",
+      "body_words": 294,
+      "metadata_valid": true
+    },
+    {
+      "path": "04-loops/08-plan-seating",
+      "body_words": 288,
+      "metadata_valid": true
+    },
+    {
+      "path": "05-functions/01-return-a-result",
+      "body_words": 260,
+      "metadata_valid": true
+    },
+    {
+      "path": "05-functions/02-pass-arguments",
+      "body_words": 267,
+      "metadata_valid": true
+    },
+    {
+      "path": "05-functions/03-perform-an-action",
+      "body_words": 270,
+      "metadata_valid": true
+    },
+    {
+      "path": "05-functions/04-local-names",
+      "body_words": 272,
+      "metadata_valid": true
+    },
+    {
+      "path": "05-functions/05-declare-before-use",
+      "body_words": 282,
+      "metadata_valid": true
+    },
+    {
+      "path": "05-functions/06-default-arguments",
+      "body_words": 266,
+      "metadata_valid": true
+    },
+    {
+      "path": "05-functions/07-overload-a-function",
+      "body_words": 280,
+      "metadata_valid": true
+    },
+    {
+      "path": "05-functions/08-build-price-helpers",
+      "body_words": 278,
+      "metadata_valid": true
+    },
+    {
+      "path": "06-strings/01-store-and-join-text",
+      "body_words": 281,
+      "metadata_valid": true
+    },
+    {
+      "path": "06-strings/02-read-characters",
+      "body_words": 289,
+      "metadata_valid": true
+    },
+    {
+      "path": "06-strings/03-find-and-slice",
+      "body_words": 280,
+      "metadata_valid": true
+    },
+    {
+      "path": "06-strings/04-change-a-string",
+      "body_words": 280,
+      "metadata_valid": true
+    },
+    {
+      "path": "06-strings/05-read-values-from-text",
+      "body_words": 288,
+      "metadata_valid": true
+    },
+    {
+      "path": "06-strings/06-write-a-text-report",
+      "body_words": 300,
+      "metadata_valid": true
+    }
+  ],
+  "quizzes": 12,
+  "quiz_native_answers_match": true,
+  "scope": "YAML and source checks only; application loaders are parent-owned. Parent-added diagram companions allowed on informational lessons."
+}

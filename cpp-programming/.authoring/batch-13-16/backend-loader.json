@@ -1,0 +1,333 @@
+[
+  {
+    "slug": "organize-with-namespaces",
+    "type": "coding",
+    "sort_order": 1,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "name-a-type",
+    "type": "coding",
+    "sort_order": 2,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "compute-with-constexpr",
+    "type": "coding",
+    "sort_order": 3,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "check-an-assumption",
+    "type": "coding",
+    "sort_order": 4,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "write-a-function-template",
+    "type": "coding",
+    "sort_order": 5,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "write-a-class-template",
+    "type": "coding",
+    "sort_order": 6,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "overload-an-operator",
+    "type": "coding",
+    "sort_order": 7,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "pass-a-function",
+    "type": "coding",
+    "sort_order": 8,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "follow-recursion",
+    "type": "coding",
+    "sort_order": 9,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "module": "reusable-code",
+    "quiz_questions": 4
+  },
+  {
+    "slug": "extend-a-class",
+    "type": "coding",
+    "sort_order": 1,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "override-a-virtual-function",
+    "type": "coding",
+    "sort_order": 2,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "use-an-abstract-base",
+    "type": "coding",
+    "sort_order": 3,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "avoid-object-slicing",
+    "type": "coding",
+    "sort_order": 4,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "destroy-through-a-base",
+    "type": "coding",
+    "sort_order": 5,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "check-a-derived-type",
+    "type": "coding",
+    "sort_order": 6,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "choose-composition",
+    "type": "coding",
+    "sort_order": 7,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "module": "inheritance",
+    "quiz_questions": 4
+  },
+  {
+    "slug": "read-binary-flags",
+    "type": "coding",
+    "sort_order": 1,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "combine-bit-masks",
+    "type": "coding",
+    "sort_order": 2,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "respect-numeric-limits",
+    "type": "coding",
+    "sort_order": 3,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "return-a-status",
+    "type": "coding",
+    "sort_order": 4,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "repeat-a-random-sequence",
+    "type": "coding",
+    "sort_order": 5,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "use-math-functions",
+    "type": "coding",
+    "sort_order": 6,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "diagnose-a-wrong-result",
+    "type": "coding",
+    "sort_order": 7,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "module": "reliable-programs",
+    "quiz_questions": 4
+  },
+  {
+    "slug": "create-the-catalog",
+    "type": "coding",
+    "sort_order": 1,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "find-a-book",
+    "type": "coding",
+    "sort_order": 2,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "lend-and-return",
+    "type": "coding",
+    "sort_order": 3,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "summarize-the-shelves",
+    "type": "coding",
+    "sort_order": 4,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "print-the-library-report",
+    "type": "coding",
+    "sort_order": 5,
+    "code_files": [
+      "main.cpp"
+    ],
+    "solution_files": [
+      "main.cpp"
+    ]
+  },
+  {
+    "slug": "where-to-go-next",
+    "type": "informational",
+    "sort_order": 6,
+    "code_files": [],
+    "solution_files": []
+  },
+  {
+    "module": "reading-club-project",
+    "quiz_questions": 4
+  }
+]

@@ -1,0 +1,3794 @@
+{
+  "lessons": [
+    {
+      "lesson": "09-records/01-group-a-record",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "14e0b0c59a9d3313f03b74320f4ea9b3283685f52af5797caad98a26359d2786",
+          "sha256_after": "e4a4e384190bf2db91b3f0fc835bb316c4aed9fdfe87c804e22de94708c00de4"
+        },
+        "main.cpp": {
+          "sha256_before": "b9b5b06c543beab98573b5cdf11bb0c68c55187d46b468481f7adebf2d8e692b",
+          "sha256_after": "9faf253fec01292ded1c5a854dd78bb5a88fd59af071c10876573c91d4a5169b"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "8d4ae49b40390b1f7ed7219b7dc86ab98685e66453db4d670dce6a4b8e555d94",
+          "sha256_after": "8d4ae49b40390b1f7ed7219b7dc86ab98685e66453db4d670dce6a4b8e555d94"
+        },
+        "test.js": {
+          "sha256_before": "fe7773ed9790e6748e6a4e932cd3a4e435628045c5b0bcc05903bddf2a382f04",
+          "sha256_after": "fe7773ed9790e6748e6a4e932cd3a4e435628045c5b0bcc05903bddf2a382f04"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 9,
+          "instruction": "Replace the temporary name initializer.",
+          "task_text": "Change the `name` initializer in `item` to `\"Notebooks\"`. Expect `Item: Notebooks`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary name initializer. The marker sits immediately before `\"Pending\",`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        \"Pending\","
+        },
+        {
+          "task": 2,
+          "line": 11,
+          "instruction": "Replace the temporary units initializer.",
+          "task_text": "Change the `units` initializer in `item` to `14`. Expect `Units: 14`.",
+          "reason": "Task 2 requires this local edit: Replace the temporary units initializer. The marker sits immediately before `0`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        0"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 61,
+        "sha256": "19977444fa93bdf2ca0d9307d86216be9a8baebc63f5bc924e958ed0667e229c",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The starter supplies the `Item` type and a record with placeholder values. Replace the two initializers separately; the existing output statements already read the appropriate fields.",
+        "after": "The starter supplies the `Item` type, so you do not need to write another struct definition. In `item`'s braces, the first value fills `name` and the second fills `units`. Replace those temporary values one at a time. The two output lines read the fields separately, letting you see which initializer each change affects."
+      },
+      "native_starter": {
+        "stdout": "Item: Pending\nUnits: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Item",
+            "passed": false,
+            "error": "Error: false !== true"
+          },
+          {
+            "name": "Task 2: Units",
+            "passed": false,
+            "error": "Error: false !== true"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Item: Notebooks\nUnits: 14\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Item",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Units",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Change the `name` initializer in `item` to `\"Notebooks\"`. Expect `Item: Notebooks`.",
+          "Change the `units` initializer in `item` to `14`. Expect `Units: 14`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "09-records/02-pass-a-record",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "3b975b7d97659cde8ebefcdbbe15e7d16aae5e4d8b1235ed0c71e0cdb812bb9b",
+          "sha256_after": "6a94a0f0f4db22d4d32b2a36d2239fdf3a9525f9a03452c730097abf0e1503c7"
+        },
+        "main.cpp": {
+          "sha256_before": "fd9bec73d576cdbda475f4fff2361d1b601317b127c4f3156aecfbc2e69dd956",
+          "sha256_after": "9a3b6480bfe422097235f4e72191017ee2b261455fad6a7023b475565041d9af"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "6f84867a58342bb8a1f41b5888203af2c14397b8d63d81f163f77ecee4736e2d",
+          "sha256_after": "6f84867a58342bb8a1f41b5888203af2c14397b8d63d81f163f77ecee4736e2d"
+        },
+        "test.js": {
+          "sha256_before": "0d6a6e78bc9d0a0bef14e0ea6bca7e5ab34b518a4f6fe6f7d19c9dd08e9d47a0",
+          "sha256_after": "0d6a6e78bc9d0a0bef14e0ea6bca7e5ab34b518a4f6fe6f7d19c9dd08e9d47a0"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 8,
+          "instruction": "Replace the temporary return with the positive-units check.",
+          "task_text": "Return whether `item.units` is positive from `hasStock`. Expect `Available: 1` for the supplied record.",
+          "reason": "Task 1 requires this local edit: Replace the temporary return with the positive-units check. The marker sits immediately before `return false;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    return false;"
+        },
+        {
+          "task": 2,
+          "line": 12,
+          "instruction": "Add delivered to this item's units.",
+          "task_text": "In `addUnits`, add `delivered` to the referenced record's `units` field. Expect `Updated units: 7`.",
+          "reason": "Task 2 requires this local edit: Add delivered to this item's units. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "}"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 102,
+        "sha256": "d0f33648cf3bd7626a84a57b83a9fe45f68d6af2057d0e4422eda6f81458f570",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The first probe uses a separate record from the second probe. You can complete and check read-only reporting before implementing the update. Keep the parameter declarations and output statements supplied in the starter; your changes belong in the two small function bodies.",
+        "after": "The first output line calls `hasStock` with `pens`. The second reports `pads` after a call to `addUnits`. Because these are different records, you can check the reading function before writing the update. Keep the supplied parameter declarations: the presence or absence of `const` already gives each function the access it needs."
+      },
+      "native_starter": {
+        "stdout": "Available: 0\nUpdated units: 2\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Available",
+            "passed": false,
+            "error": "Error: false !== true"
+          },
+          {
+            "name": "Task 2: Updated units",
+            "passed": false,
+            "error": "Error: false !== true"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Available: 1\nUpdated units: 7\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Available",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Updated units",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Return whether `item.units` is positive from `hasStock`. Expect `Available: 1` for the supplied record.",
+          "In `addUnits`, add `delivered` to the referenced record's `units` field. Expect `Updated units: 7`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "09-records/03-name-a-state",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "b51aa55089f060e9f9b626e96cdad07f2e0198de7c35b449c9a06360a9268d4b",
+          "sha256_after": "61d932dbf4054173e9fad97f82c9e626b3ed7b23da0a5c5470ae4de4c41f44c8"
+        },
+        "main.cpp": {
+          "sha256_before": "0215e1c623c2a575b0aab77f0fb3a38bd84530b7d81b877a5e035fdf33f870b7",
+          "sha256_after": "eb168137300aff2b5085c408e838ca03928d8736fc2ea8d0f3d2c4e8ae80d588"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "e7fc5fdaeb62f20d5dea2a071c282a814ef7b2a3b705792e27df1462bf284eea",
+          "sha256_after": "e7fc5fdaeb62f20d5dea2a071c282a814ef7b2a3b705792e27df1462bf284eea"
+        },
+        "test.js": {
+          "sha256_before": "ab2e6de3c378a85c670ae262e0faf11a2cff5f8e24f501b361c318066c5e1117",
+          "sha256_after": "ab2e6de3c378a85c670ae262e0faf11a2cff5f8e24f501b361c318066c5e1117"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 7,
+          "instruction": "Replace this temporary return with the ready-state label.",
+          "task_text": "Return `\"In stock\"` for `StockState::ready`. Expect `Ready label: In stock`.",
+          "reason": "Task 1 requires this local edit: Replace this temporary return with the ready-state label. The marker sits immediately before `return \"Pending\";`.",
+          "additional_same_task_site": false,
+          "following_source_line": "            return \"Pending\";"
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "instruction": "Replace this temporary return with the ordered-state label.",
+          "task_text": "Return `\"On order\"` for `StockState::ordered`. Expect `Order label: On order`.",
+          "reason": "Task 2 requires this local edit: Replace this temporary return with the ordered-state label. The marker sits immediately before `return \"Pending\";`.",
+          "additional_same_task_site": false,
+          "following_source_line": "            return \"Pending\";"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 90,
+        "sha256": "393bae70189741c380cde16b154338e21afd05b3c707b70589a2093810eebbfa",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "In the starter, `StockState` distinguishes ready stock from stock on order. The label function already selects the right branch with `switch`; supply the text returned by each branch. The final fallback return makes the function complete without introducing any extra state in the task. Each probe passes its own named enumeration value, so the two labels can be completed independently.",
+        "after": "In the starter, `StockState` distinguishes ready stock from stock on order. The supplied `switch` already chooses a branch; replace the temporary text in each branch's `return`. A `return` leaves the entire function, so these cases do not need `break`. Leave the final `\"Unknown\"` fallback in place. The two calls in `main` exercise the named states separately."
+      },
+      "native_starter": {
+        "stdout": "Ready label: Pending\nOrder label: Pending\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Ready label",
+            "passed": false,
+            "error": "Error: false !== true"
+          },
+          {
+            "name": "Task 2: Order label",
+            "passed": false,
+            "error": "Error: false !== true"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Ready label: In stock\nOrder label: On order\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Ready label",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Order label",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Return `\"In stock\"` for `StockState::ready`. Expect `Ready label: In stock`.",
+          "Return `\"On order\"` for `StockState::ordered`. Expect `Order label: On order`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "09-records/04-store-many-records",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "ae12973064049d5007a0723a1391079d3e4115c0cbbdf23604babe0a36be0882",
+          "sha256_after": "8491509b4264a14d8f5cf6333c39d270b8668508d8b382496e46d523462c9564"
+        },
+        "main.cpp": {
+          "sha256_before": "b524c7c124d2e63b5b591eb20af56529655a5b4856eae093d403bb3978631add",
+          "sha256_after": "5f62d2cf64d63e9784c279e413b08b861f42abd1995b0fba91b82477409d21bd"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "8cdf4549e1bdd2f4f8be7acba5aaee89c650fcc3fbf341aa0be2d388f879f3ab",
+          "sha256_after": "8cdf4549e1bdd2f4f8be7acba5aaee89c650fcc3fbf341aa0be2d388f879f3ab"
+        },
+        "test.js": {
+          "sha256_before": "4c92385b603e37ff046b7663bf8f5d533dd2a6c819ea61b4070c21c6931e00a6",
+          "sha256_after": "4c92385b603e37ff046b7663bf8f5d533dd2a6c819ea61b4070c21c6931e00a6"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 10,
+          "instruction": "Append the Folders record to arrivals here.",
+          "task_text": "Append `Item{\"Folders\", 6}` to `arrivals` using `push_back`. Expect `Arrivals: 2 Folders 6`.",
+          "reason": "Task 1 requires this local edit: Append the Folders record to arrivals here. The marker sits immediately before `std::cout << \"Arrivals: \" << arrivals.size();`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    std::cout << \"Arrivals: \" << arrivals.size();"
+        },
+        {
+          "task": 2,
+          "line": 19,
+          "instruction": "Add the current item's units to total.",
+          "task_text": "Accumulate `item.units` in `total` while reading `catalog`. Expect `Catalog units: 14`.",
+          "reason": "Task 2 requires this local edit: Add the current item's units to total. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 148,
+        "sha256": "d265afcced16d7329fad86d2df58e0ac6b1b4643722f6eee7396b074690f2f9c",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "Your starter separates a small restocking list from a read-only catalog. Add one complete record to the first, then total the second list's units through the supplied const-reference loop. Do not grow a vector while that same vector is being traversed by a range loop.",
+        "after": "The starter uses two separate vectors. Append the new arrival before the first output line; its name and unit count should stay together in one `Item`. Then read `catalog` in the supplied loop, adding the current record's units to `total`. Neither operation needs an index. Keep the append outside any traversal of `arrivals`, because growing a vector can invalidate the positions a range loop uses."
+      },
+      "native_starter": {
+        "stdout": "Arrivals: 1\nCatalog units: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Arrivals",
+            "passed": false,
+            "error": "Error: false !== true"
+          },
+          {
+            "name": "Task 2: Catalog units",
+            "passed": false,
+            "error": "Error: false !== true"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Arrivals: 2 Folders 6\nCatalog units: 14\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Arrivals",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Catalog units",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Append `Item{\"Folders\", 6}` to `arrivals` using `push_back`. Expect `Arrivals: 2 Folders 6`.",
+          "Accumulate `item.units` in `total` while reading `catalog`. Expect `Catalog units: 14`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "09-records/05-build-a-stock-report",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "63af58e1371be76c5167b1173298e80328980d43b31cd2243b3bd96200f2bbb7",
+          "sha256_after": "919a6d3ba84ed9541f2ddff13814a413f50db6bd5b5c639e04717807e1b8e340"
+        },
+        "main.cpp": {
+          "sha256_before": "f028e14f365481ab227d725b93ea0a746cb3eef1d27a3622f1bc2b1ffac2dc6c",
+          "sha256_after": "e0eb85ccbcaaaab8b7a2029190c4b5f8ba408cada284be6ca89ca647b7147efa"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "c8bd358e0d850dfa8cc79dddfc74e61cce7d1e0d36569e29312c57a59a7d6a53",
+          "sha256_after": "c8bd358e0d850dfa8cc79dddfc74e61cce7d1e0d36569e29312c57a59a7d6a53"
+        },
+        "test.js": {
+          "sha256_before": "4e1966a0179351a4bd7f940d2b8bd6b9dab25b6c9634cf8ea563691978f516e1",
+          "sha256_after": "4e1966a0179351a4bd7f940d2b8bd6b9dab25b6c9634cf8ea563691978f516e1"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 13,
+          "instruction": "Add this item's units to total only when its state is ready.",
+          "task_text": "In `readyUnits`, add `item.units` only for records whose state is `StockState::ready`. Expect `Ready units: 13`.",
+          "reason": "Task 1 requires this local edit: Add this item's units to total only when its state is ready. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        },
+        {
+          "task": 2,
+          "line": 20,
+          "instruction": "Increment count only when this item's state is ordered.",
+          "task_text": "In `orderedItems`, increment `count` once for each `StockState::ordered` record. Expect `Ordered items: 1`.",
+          "reason": "Task 2 requires this local edit: Increment count only when this item's state is ordered. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 179,
+        "sha256": "40d3bfb3c31d0c3f83c92cfee399f82aa4bede767f7408854592a52338f6a8ec",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The supplied function structure separates selection from reporting. Complete one conditional accumulation and one conditional count. Both totals begin at zero, which is also the correct result for an empty catalog. The Console calls already display the results, so no extra output code is required.",
+        "after": "In `readyUnits`, a matching record contributes its unit count. In `orderedItems`, a matching record contributes just one, however many units it contains. That is the difference between counting stock and counting entries. Put each condition inside its supplied loop. The totals already start at zero and are returned after the loop, so an empty catalog needs no special branch."
+      },
+      "native_starter": {
+        "stdout": "Ready units: 0\nOrdered items: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Ready units",
+            "passed": false,
+            "error": "Error: false !== true"
+          },
+          {
+            "name": "Task 2: Ordered items",
+            "passed": false,
+            "error": "Error: false !== true"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Ready units: 13\nOrdered items: 1\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Ready units",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Ordered items",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "In `readyUnits`, add `item.units` only for records whose state is `StockState::ready`. Expect `Ready units: 13`.",
+          "In `orderedItems`, increment `count` once for each `StockState::ordered` record. Expect `Ordered items: 1`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "10-classes/01-introduce-a-class",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "6129c8d30db3c14ea6f415cf971ecc1d33a9d7e683e666ec4897440919f9a579",
+          "sha256_after": "e4025824f5f0c71c0fa83163e433e05a68f5170ebf6a28c4ad5f47e73a846334"
+        },
+        "main.cpp": {
+          "sha256_before": "d099c4c3d22f19af1654b81a303b6dc0107eb91b778ffc363d028dd9bb24368e",
+          "sha256_after": "68ef0fd7b57eec7e38b062c4f02b96460aa21ad2b78a21af19a48b26a8d9bafe"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "7c0dc8656c0c12fe5084f70e6f0592d657fa93afdc34838ea74af820d3a4438a",
+          "sha256_after": "7c0dc8656c0c12fe5084f70e6f0592d657fa93afdc34838ea74af820d3a4438a"
+        },
+        "test.js": {
+          "sha256_before": "76bdef54e77881a3a150d216197066b2f06e1992c5a3ab3d218bf929bd7690d6",
+          "sha256_after": "76bdef54e77881a3a150d216197066b2f06e1992c5a3ab3d218bf929bd7690d6"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 2,
+          "line": 7,
+          "instruction": "Increase this counter's visitors by one.",
+          "task_text": "Make `arrive()` increase `visitors` by one. The two supplied calls should produce `Morning: 2`.",
+          "reason": "Task 2 requires this local edit: Increase this counter's visitors by one. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        },
+        {
+          "task": 1,
+          "line": 10,
+          "instruction": "Replace the temporary return with the stored visitor count.",
+          "task_text": "Make `count()` return the stored `visitors` value. The untouched evening counter should report `Evening: 0`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary return with the stored visitor count. The marker sits immediately before `return -1;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        return -1;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 87,
+        "sha256": "7e74dda970d8de62a91d58f64145acaa9c4b345f2e3ebb1064a2c6e447b79bf3",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `5`. The caller asks the object to change itself rather than assigning to `ticks` directly. A public reading function provides controlled access to the stored value. In the editor, two separate counters help you check that only the counter receiving an arrival changes. The output statements are supplied; your work belongs inside the two member functions.",
+        "after": "The example prints `5`. Unlike the public record fields in the previous section, `ticks` cannot be assigned directly from `main`; callers use the public functions. In the editor, start with `count()`, even though `arrive()` appears above it. Returning the stored count lets the untouched evening counter report zero. Then implement `arrive()` and watch the morning count change while the evening count stays the same."
+      },
+      "native_starter": {
+        "stdout": "Morning: -1\nEvening: -1\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Make `count()` return the stored `visitors` value",
+            "passed": false,
+            "error": "Error: Expected complete line: Evening: 0"
+          },
+          {
+            "name": "Task 2: Make `arrive()` increase `visitors` by one",
+            "passed": false,
+            "error": "Error: Expected complete line: Morning: 2"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Morning: 2\nEvening: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Make `count()` return the stored `visitors` value",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Make `arrive()` increase `visitors` by one",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Make `arrive()` increase `visitors` by one. The two supplied calls should produce `Morning: 2`.",
+          "Make `count()` return the stored `visitors` value. The untouched evening counter should report `Evening: 0`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "10-classes/02-initialize-with-a-constructor",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "7b491f18e2975ffa6a128ee66dbee2bc6c5edb80866ac66e7dec9bb298d856e2",
+          "sha256_after": "1dfbdf86bf398f870e0e57b87a6b40acc8f0e6607d31b95b8c0a2ec9d707bd41"
+        },
+        "main.cpp": {
+          "sha256_before": "e34b58a8c67d303c89cfafba562496f4bf116a366c3b3e296d8dcdcd617118f8",
+          "sha256_after": "f08c3a14333cfe7ee25ca89ff2abbe3b589fdc7840854792ff9322147f8be74b"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "5280380d814fdc8bc298101e457734ad34998564a40251a19c03b725e639dcf4",
+          "sha256_after": "5280380d814fdc8bc298101e457734ad34998564a40251a19c03b725e639dcf4"
+        },
+        "test.js": {
+          "sha256_before": "1d04e97f06ca9540daaa31386750a03b321030790d4e4b2dac5c32ef90b0c181",
+          "sha256_after": "1d04e97f06ca9540daaa31386750a03b321030790d4e4b2dac5c32ef90b0c181"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 8,
+          "instruction": "Replace the temporary cents initializer with price.",
+          "task_text": "Initialize `cents` from the constructor parameter `price`, rather than zero. The supplied tickets should total `700` and `375` cents.",
+          "reason": "Task 1 requires this local edit: Replace the temporary cents initializer with price. The marker sits immediately before `: cents(0), quantity(count) {}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        : cents(0), quantity(count) {}"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 101,
+        "sha256": "14a2a40a624631f610288794eb055920bc605dae1262e6f91f165ede393f5997",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The empty constructor body is intentional: the initializer list already did the work. The example prints `7`. In the task, a ticket stores a price in whole cents and a quantity. The supplied `total()` multiplies them. Two tickets with different arguments help reveal a constructor that accidentally ignores a parameter. Keep the output calls unchanged and initialize the members from the matching arguments.",
+        "after": "The example prints `7` even though the constructor body is empty: `points(start)` has already stored the argument. Your `Ticket` constructor works the same way. Its `quantity(count)` entry is complete, but `cents(0)` ignores the supplied price. Change only that temporary initializer. The two tickets pass different prices, so both totals should come from their own constructor arguments."
+      },
+      "native_starter": {
+        "stdout": "Adult cents: 0\nChild cents: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Initialize `cents` from the constructor parameter `price`, rather than zero",
+            "passed": false,
+            "error": "Error: Expected complete line: Adult cents: 700"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Adult cents: 700\nChild cents: 375\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Initialize `cents` from the constructor parameter `price`, rather than zero",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Initialize `cents` from the constructor parameter `price`, rather than zero. The supplied tickets should total `700` and `375` cents."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "10-classes/03-protect-an-invariant",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "e7d357f705d971d2c0d4bd014990fb4afcca920525071a581be756a5ee0e5e64",
+          "sha256_after": "3df89afd5b41ca5455f2bebc0fefe145fea96d15acf026c43cc68c9c1c924cdf"
+        },
+        "main.cpp": {
+          "sha256_before": "1b077b795dd3955c139a8a3119e447d4e42f22ddb1755533495623896099ff7f",
+          "sha256_after": "9edbb8248138f3bbb7d4eb4e696a8e8fac4adc28a2e72442fe44704cb366f885"
+        },
+        "protect-an-invariant-example.excalidraw": {
+          "sha256_before": "4ffdb0e4797469f8c14ceb4b7406c4ab41850b3f1599451d10c10a57e99ea89d",
+          "sha256_after": "4ffdb0e4797469f8c14ceb4b7406c4ab41850b3f1599451d10c10a57e99ea89d",
+          "external_baseline_drift": false
+        },
+        "protect-an-invariant-example.svg": {
+          "sha256_before": "9b01ce527db4cd000b35aab6ecb3959110bd5e1f4e0d9f3fc74fffbec83bbcb2",
+          "sha256_after": "9b01ce527db4cd000b35aab6ecb3959110bd5e1f4e0d9f3fc74fffbec83bbcb2",
+          "external_baseline_drift": false
+        },
+        "solution/main.cpp": {
+          "sha256_before": "e8455505767a2351313b3f8584961c67c0e08911131a2509800d5bfc890f2d64",
+          "sha256_after": "e8455505767a2351313b3f8584961c67c0e08911131a2509800d5bfc890f2d64"
+        },
+        "test.js": {
+          "sha256_before": "25c61fc22fb89f1bebcc7f0a632d7b813dfa1015161599d2d29c56e55ecc74da",
+          "sha256_after": "25c61fc22fb89f1bebcc7f0a632d7b813dfa1015161599d2d29c56e55ecc74da"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 8,
+          "instruction": "Return false here for a negative amount or one above cents.",
+          "task_text": "Add an early rejection guard in `spend`: return `false` if `amount` is negative or exceeds `cents`. Both rejected calls must leave the balance at `500`.",
+          "reason": "Task 1 requires this local edit: Return false here for a negative amount or one above cents. The marker sits immediately before `// TODO (Task 2): Subtract the accepted amount from cents here.`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        // TODO (Task 2): Subtract the accepted amount from cents here."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "instruction": "Subtract the accepted amount from cents here.",
+          "task_text": "Subtract an accepted `amount` from `cents` after the guard. The successful payment should report `Paid: 1 375`.",
+          "reason": "Task 2 requires this local edit: Subtract the accepted amount from cents here. The marker sits immediately before `return true;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        return true;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 162,
+        "sha256": "5c2675a361832a3f0e0ffc0555ba546ff0a4d708c335adadecdc2c1c7f09a489",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `0 6`: a failed reservation does not consume seats. Boolean output uses `0` for false and `1` for true unless you request another format. In the editor, the balance constructor is already supplied and normalizes a negative starting amount to zero. Each probe uses its own wallet so the accepted-payment task does not depend on completing the rejection task first. Both paths belong in the same member function, with the rejection guard before the subtraction.",
+        "after": "The example prints `0 6`: the reservation fails and all six seats remain available. In the editor, the constructor already replaces a negative starting balance with zero. Your work is in `spend`. Put the rejection guard first so invalid requests leave immediately; the subtraction belongs after it, on the path that reaches the supplied `return true`. Each test call uses a fresh wallet, so a rejected request cannot affect the later accepted payment."
+      },
+      "native_starter": {
+        "stdout": "Too much: 1 500\nNegative: 1 500\nPaid: 1 500\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Add an early rejection guard in `spend`: return `false` if `amount` is negative or exceeds `cents`",
+            "passed": false,
+            "error": "Error: Expected complete line: Too much: 0 500"
+          },
+          {
+            "name": "Task 2: Subtract an accepted `amount` from `cents` after the guard",
+            "passed": false,
+            "error": "Error: Expected complete line: Paid: 1 375"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Too much: 0 500\nNegative: 0 500\nPaid: 1 375\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Add an early rejection guard in `spend`: return `false` if `amount` is negative or exceeds `cents`",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Subtract an accepted `amount` from `cents` after the guard",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Add an early rejection guard in `spend`: return `false` if `amount` is negative or exceeds `cents`. Both rejected calls must leave the balance at `500`.",
+          "Subtract an accepted `amount` from `cents` after the guard. The successful payment should report `Paid: 1 375`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "10-classes/04-read-a-const-object",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "1caeb9222773dfd05296f872d914815923690021369538dcf6f68a19f33c25ca",
+          "sha256_after": "d3ead83f09d712336c25c7eccf52dcddc0ddc24751a68f9dd07418be14ed008f"
+        },
+        "main.cpp": {
+          "sha256_before": "6869be093cd6d69ba3df9469c60afed127333857080feb7458bd27193d9d3ea1",
+          "sha256_after": "08a039d3bd0c96affbd89db2e13eed52d9ea4c5d9f314f75333ec1bb34f0d147"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "feb3610fdc2eb72cbafde2a2dc02ee8b2f7710dbeb817c9d7b249336eff4913b",
+          "sha256_after": "feb3610fdc2eb72cbafde2a2dc02ee8b2f7710dbeb817c9d7b249336eff4913b"
+        },
+        "test.js": {
+          "sha256_before": "0418fe236cadbb6247bf4efb4cad2f676bfd521e883020af473e6a3b4fa34c06",
+          "sha256_after": "0418fe236cadbb6247bf4efb4cad2f676bfd521e883020af473e6a3b4fa34c06"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 8,
+          "instruction": "Replace the temporary return with the stored value.",
+          "task_text": "Return the stored `value` from the const member `cents()`. The supplied read-only reporting function should print `Price cents: 275`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary return with the stored value. The marker sits immediately before `return 0;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        return 0;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 81,
+        "sha256": "38d2b219d91714eab565ed61300e264b7d114d3fb45170f99eb2276f0e533af3",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `42`. A parameter such as `const Price& price` borrows an existing object without copying it and permits only read-only access. The supplied reporting function uses that form. Its member call is safe because `cents()` is already declared `const`; the incomplete body simply returns the wrong value. Implement the reading operation without removing the qualifier or changing stored data.",
+        "after": "The example prints `42`. Follow the corresponding call in the starter: `show` receives a `const Price&`, then calls `price.cents()`. That call is allowed because `cents()` already has the trailing `const`. You only need to replace its temporary return value. Keep both uses of `const`: one restricts access through the parameter, and the other declares that the member function supports that access."
+      },
+      "native_starter": {
+        "stdout": "Price cents: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Return the stored `value` from the const member `cents()`",
+            "passed": false,
+            "error": "Error: Expected complete line: Price cents: 275"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Price cents: 275\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Return the stored `value` from the const member `cents()`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Return the stored `value` from the const member `cents()`. The supplied read-only reporting function should print `Price cents: 275`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "10-classes/05-compose-small-objects",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "11f15bae48a6a7f72d49889bf527d1671ed4d45b84475a1c5f47af1833e3fc26",
+          "sha256_after": "288da0c1c247ff87dc703bc3c7dfb7b4fb3cb41abd507fa820316da11b7d28d7"
+        },
+        "main.cpp": {
+          "sha256_before": "9632987d35edc1a415a2a613e753587cdeaf2a47ad9bd2e6597f8fd84ae75bfa",
+          "sha256_after": "68eb7ff5ce5774c0394f6307188b094d2a8365ff9ee9030415e192967cc41022"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "ee15d7bce96e391c919546d58dbffc14e63d3d9f8ecf43568f342e06a76a1106",
+          "sha256_after": "ee15d7bce96e391c919546d58dbffc14e63d3d9f8ecf43568f342e06a76a1106"
+        },
+        "test.js": {
+          "sha256_before": "502d6240248b3467baba22b806ca72b59f3ad79dec045755362dfa2f790dd751",
+          "sha256_after": "502d6240248b3467baba22b806ca72b59f3ad79dec045755362dfa2f790dd751"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 15,
+          "instruction": "Replace the temporary weight initializer with kg.",
+          "task_text": "Initialize the `weight` member from the `kg` constructor argument. The weight probe should print `Kilograms: 3`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary weight initializer with kg. The marker sits immediately before `: weight(0), centsPerKg(rate) {}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        : weight(0), centsPerKg(rate) {}"
+        },
+        {
+          "task": 2,
+          "line": 19,
+          "instruction": "Replace the temporary return with the weight-based charge.",
+          "task_text": "Return `weight.kg()` multiplied by `centsPerKg` from `cost()`. After task 1 the cost probe should print `Cost cents: 240`.",
+          "reason": "Task 2 requires this local edit: Replace the temporary return with the weight-based charge. The marker sits immediately before `return 0;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        return 0;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 140,
+        "sha256": "e81f0aa693b4ac98a6a254de6455db993115348be8ca0fd294df1cb718b3c62d",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `18`. Outside code does not need direct access to `label`. In the task, `Weight` already stores a whole number of kilograms. `Delivery` should create its weight member from the supplied kilograms, then ask that member for its value when calculating the charge. Separate probes show the constructed weight and the cost calculation. Complete the initialization first; the cost calculation then uses that valid weight.",
+        "after": "The example prints `18`: `Sign::number()` asks its contained `Label` to read the code. Your `Delivery` similarly contains a `Weight`, whose implementation is already complete. First replace the temporary zero in `weight(0)` so the member receives the constructor's kilograms. Then calculate the charge by calling that member's public `kg()` function. The cost check depends on the initialization, so verify the kilograms line before working on the total."
+      },
+      "native_starter": {
+        "stdout": "Kilograms: 0\nCost cents: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Initialize the `weight` member from the `kg` constructor argument",
+            "passed": false,
+            "error": "Error: Expected complete line: Kilograms: 3"
+          },
+          {
+            "name": "Task 2: Return `weight",
+            "passed": false,
+            "error": "Error: Expected complete line: Cost cents: 240"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Kilograms: 3\nCost cents: 240\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Initialize the `weight` member from the `kg` constructor argument",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Return `weight",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Initialize the `weight` member from the `kg` constructor argument. The weight probe should print `Kilograms: 3`.",
+          "Return `weight.kg()` multiplied by `centsPerKg` from `cost()`. After task 1 the cost probe should print `Cost cents: 240`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "10-classes/06-share-a-class-constant",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "0df821d263435595c5602badec433505363a48b6dfbf3b12486180e4bf680f90",
+          "sha256_after": "d86d5b0b009c345dc66823a7421ad31349d9cad4aed91e353171b9f09b57e283"
+        },
+        "main.cpp": {
+          "sha256_before": "b10e4d88983c15a968485915a388deea7749d3c0d9ce981b056b82cf69a36085",
+          "sha256_after": "d14d8e21417aa9da9c6b65d4ffe53fd2577d7ee985bb8c55d58db2c267e6c436"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "667a623a7ad00dea0d7dee46b162593370c7b8cfa86f5363805882e8225552d9",
+          "sha256_after": "667a623a7ad00dea0d7dee46b162593370c7b8cfa86f5363805882e8225552d9"
+        },
+        "test.js": {
+          "sha256_before": "3b4d6175f705319e3681f807bd8873a4e83c6a6b96d2e547c3cad56b5c7c8a33",
+          "sha256_after": "3b4d6175f705319e3681f807bd8873a4e83c6a6b96d2e547c3cad56b5c7c8a33"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 4,
+          "instruction": "Replace the temporary capacity with the shared limit of 8.",
+          "task_text": "Set the shared `capacity` constant to `8`. The supplied class-name access should print `Capacity: 8`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary capacity with the shared limit of 8. The marker sits immediately before `static const int capacity = 0;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    static const int capacity = 0;"
+        },
+        {
+          "task": 2,
+          "line": 7,
+          "instruction": "Replace the temporary return with the inclusive bounds check.",
+          "task_text": "Make `fits()` return whether `items` is between zero and `capacity`, including both endpoints. The boundary probe should print `Fits: 1 0 0`.",
+          "reason": "Task 2 requires this local edit: Replace the temporary return with the inclusive bounds check. The marker sits immediately before `return false;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        return false;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 92,
+        "sha256": "17d4e7fa8c8a77f0fd23db2883f3b21a4ecaeb7e1f2129ad35ef5024681c1b44",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `12 1`. There is no mutable global counter here: the shared value is a named rule. In the task, change the class constant rather than repeating a literal in the comparison. The output displays both the configured limit and what happens at its boundary. A second task asks you to enforce the nonnegative lower bound as well.",
+        "after": "The example prints `12 1`: the class supplies the limit, and the object answers whether the group fits. In the starter, set `capacity` before completing `fits()`, because its check should use that constant rather than a second copy of the number. An item count is valid only when it meets both bounds. The supplied calls check the capacity itself, one above it, and a negative count."
+      },
+      "native_starter": {
+        "stdout": "Capacity: 0\nFits: 0 0 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Set the shared `capacity` constant to `8`",
+            "passed": false,
+            "error": "Error: Expected complete line: Capacity: 8"
+          },
+          {
+            "name": "Task 2: Make `fits()` return whether `items` is between zero and `capacity`, including both endpoints",
+            "passed": false,
+            "error": "Error: Expected complete line: Fits: 1 0 0"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Capacity: 8\nFits: 1 0 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Set the shared `capacity` constant to `8`",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Make `fits()` return whether `items` is between zero and `capacity`, including both endpoints",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Set the shared `capacity` constant to `8`. The supplied class-name access should print `Capacity: 8`.",
+          "Make `fits()` return whether `items` is between zero and `capacity`, including both endpoints. The boundary probe should print `Fits: 1 0 0`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "10-classes/07-copy-an-object",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "86b4a8024998cc6e66e4d593ea62c346247fed82438ce258bf4525c813138038",
+          "sha256_after": "5dea525204eb3bcc07bf022ad647998b9301beeeb00cc8a244779f8ce755a09d"
+        },
+        "main.cpp": {
+          "sha256_before": "13143fb3c02fca2ec308c1b08c8b76e2e762618067b5b55643f7962152ecb91a",
+          "sha256_after": "8a6f9fefd8fb10365f4344975a4800eac31b5b5818fe5d9c09797995316e9e5e"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "eef5d47e9940a344644dbc73d0f427438a194e3f9f7dc7c61cccf09fcd653415",
+          "sha256_after": "eef5d47e9940a344644dbc73d0f427438a194e3f9f7dc7c61cccf09fcd653415"
+        },
+        "test.js": {
+          "sha256_before": "55786ce8847f51134fced57eab7f48a37c05e63bb83ade0034a43369f71357c4",
+          "sha256_after": "55786ce8847f51134fced57eab7f48a37c05e63bb83ade0034a43369f71357c4"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 9,
+          "instruction": "Assign text to this notebook's title here.",
+          "task_text": "Implement `rename()` by assigning its `text` parameter to this object's `title`. The copy must become `Weekend meals` while the original stays `Recipes`.",
+          "reason": "Task 1 requires this local edit: Assign text to this notebook's title here. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 112,
+        "sha256": "e253267f72b2547445af22ff41148c274c240c6addcea6f523aaac9e1df061b0",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `Workshop Meeting`. Both objects have their own string value, even though those values began equal. In the editor, the copy declaration is supplied. Implement the copied object's public rename operation. The two output lines let you check that the new title appears only on the duplicate; the original remains useful and unchanged.",
+        "after": "The example prints `Workshop Meeting`. Both objects started with equal strings, but they have separate values. In the starter, `Notebook copy = original` has already made the copy. The call `copy.rename(...)` selects which object to change; inside `rename`, `title` refers to that object's member. Replace the empty body rather than changing the copy declaration or the original notebook."
+      },
+      "native_starter": {
+        "stdout": "Original: Recipes\nCopy: Recipes\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Implement `rename()` by assigning its `text` parameter to this object's `title`",
+            "passed": false,
+            "error": "Error: Expected complete line: Copy: Weekend meals"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Original: Recipes\nCopy: Weekend meals\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Implement `rename()` by assigning its `text` parameter to this object's `title`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Implement `rename()` by assigning its `text` parameter to this object's `title`. The copy must become `Weekend meals` while the original stays `Recipes`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "10-classes/08-grant-a-friend-access",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "dae142cad215d445e08e1c94fa54c7eab0611669905acd5943fdda9b8d81538b",
+          "sha256_after": "43dcf307d1ace7a880b2f48eaabd3a7ece2eb69eae648005632f627c03a6a48c"
+        },
+        "main.cpp": {
+          "sha256_before": "f29f533a31c0118d74534311737922d7a1a565575563047d77576a3329d8b9a8",
+          "sha256_after": "e4a280e15cc09f964cdd8ef353c6b6ad01ebb6615650f134cdb89e000851f695"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "8e00dcb633e0926e9cc443340fbf368a8b19df9fc0b560f64e68f3c6fcf274f4",
+          "sha256_after": "8e00dcb633e0926e9cc443340fbf368a8b19df9fc0b560f64e68f3c6fcf274f4"
+        },
+        "test.js": {
+          "sha256_before": "7f78f1218b1aaf8b2d7a7839b6b2cd2d185887bd11efb4026983936060dd6a43",
+          "sha256_after": "7f78f1218b1aaf8b2d7a7839b6b2cd2d185887bd11efb4026983936060dd6a43"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 11,
+          "instruction": "Replace the temporary return with the sum of the private counts.",
+          "task_text": "Implement the declared friend `headcount()` by returning `attendance.adults + attendance.children`. Leave both fields private and the parameter read-only. The probe should print `Headcount: 19`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary return with the sum of the private counts. The marker sits immediately before `return 0;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    return 0;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 91,
+        "sha256": "f632d5462da9ba4a921c86abef8f99f6a7a23f4381aa712905af58af58a3148f",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `17`. Only the named helper gains this permission; unrelated functions still cannot read `code` directly. The editor already declares a read-only friend that combines two private counts for a report. Implement its calculation without adding public fields or mutating the object. This small example teaches the mechanism, not a default design: a normal const member query would often be preferable when no external helper is needed.",
+        "after": "The example prints `17`. The declaration inside `Label` grants access; the definition outside it does the reading. Find the same two parts for `headcount` in the starter. The declaration is complete, so edit the function body below the class. Because it is not a member function, it names the object explicitly when reading each field. This exercise shows how friendship works; a const member query is usually enough for a simple report like this."
+      },
+      "native_starter": {
+        "stdout": "Headcount: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Implement the declared friend `headcount()` by returning `attendance",
+            "passed": false,
+            "error": "Error: Expected complete line: Headcount: 19"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Headcount: 19\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Implement the declared friend `headcount()` by returning `attendance",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Implement the declared friend `headcount()` by returning `attendance.adults + attendance.children`. Leave both fields private and the parameter read-only. The probe should print `Headcount: 19`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "10-classes/09-build-a-basket",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "f6f5c426c0eb89167a548f0dde5bb66ee80ebf941e03e310d11860a40ce901d7",
+          "sha256_after": "7cbb8b2122785f809e6c9ec1574864e0fcb6505c6ce9bc5e8b4d9e7428f27de3"
+        },
+        "main.cpp": {
+          "sha256_before": "37c59426836dfc93828cab66f245e538b5f8b823f0e2e4959941007111deb897",
+          "sha256_after": "38da37890550069c7582f3fba5b1a5f33a154286b01853ef97f30789d0274f4b"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "71eebc8f4d99cddf80e99b02981a45d2412b113a450239a909cd3cfd6ab3bf66",
+          "sha256_after": "71eebc8f4d99cddf80e99b02981a45d2412b113a450239a909cd3cfd6ab3bf66"
+        },
+        "test.js": {
+          "sha256_before": "c1a048ec94e98f968e4bca15aeceeeccea9ba68dd604bc2632165488f59fe6ac",
+          "sha256_after": "c1a048ec94e98f968e4bca15aeceeeccea9ba68dd604bc2632165488f59fe6ac"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 10,
+          "instruction": "Append the accepted cents value to prices here.",
+          "task_text": "Append the accepted `cents` to `prices` in `add()`, after the supplied guard. The count should become `Items: 2`.",
+          "reason": "Task 1 requires this local edit: Append the accepted cents value to prices here. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        },
+        {
+          "task": 2,
+          "line": 14,
+          "instruction": "Replace the temporary return with a loop that sums prices.",
+          "task_text": "Implement `total()` with a local running total and a range loop over `prices`. Return the sum; the probe should print `Total cents: 375`.",
+          "reason": "Task 2 requires this local edit: Replace the temporary return with a loop that sums prices. The marker sits immediately before `return 0;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "        return 0;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 135,
+        "sha256": "ea6bf1dfbeda88d95c7be2e505329f5b29c835ba897463141cbe0d1fa1d8b443",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `8`. Your basket starts with no items. The supplied calls add two valid prices and try one negative price. `size()` returns the container's size type, `std::size_t`, rather than an `int`; the existing count query and output already handle that type. Complete the insertion step first, then the total. Afterward you will have a small object whose outside interface says what callers may do without exposing how the data is stored.",
+        "after": "The example prints `8`. Your basket begins empty, so complete `add()` before checking `total()`: there must be stored prices to sum. The negative-price guard is already supplied. Insert after that guard, then replace `total()`'s temporary return with a local sum and loop. The count query is complete too; it uses `std::size_t`, the type returned by the vector's `size()`. Keep that query and the output calls unchanged."
+      },
+      "native_starter": {
+        "stdout": "Items: 0\nTotal cents: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Append the accepted `cents` to `prices` in `add()`, after the supplied guard",
+            "passed": false,
+            "error": "Error: Expected complete line: Items: 2"
+          },
+          {
+            "name": "Task 2: Implement `total()` with a local running total and a range loop over `prices`",
+            "passed": false,
+            "error": "Error: Expected complete line: Total cents: 375"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Items: 2\nTotal cents: 375\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Append the accepted `cents` to `prices` in `add()`, after the supplied guard",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Implement `total()` with a local running total and a range loop over `prices`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Append the accepted `cents` to `prices` in `add()`, after the supplied guard. The count should become `Items: 2`.",
+          "Implement `total()` with a local running total and a range loop over `prices`. Return the sum; the probe should print `Total cents: 375`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "11-ownership/01-follow-a-scope",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "5dd24e3303295ae6429f063c55be643cf65d89289e210c716aa74d9f9d1c8d66",
+          "sha256_after": "4fce73c9f0f1629fd1f3cf7623625c50927b234812a3db695c57cc9cfb5c709e"
+        },
+        "main.cpp": {
+          "sha256_before": "5827cfabfe6fecd449f4eb7dbf76b81856f381555f8593d21f3303d117a44678",
+          "sha256_after": "c156b6d630bd5dcf641cd54f419e7aff89bf000e2c00d8e2600e87cd6265f66e"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "5f2499b3aa8b2bb3828632b26a664dcc4f85530ccffb4fdebc6e3646173ba4bd",
+          "sha256_after": "5f2499b3aa8b2bb3828632b26a664dcc4f85530ccffb4fdebc6e3646173ba4bd"
+        },
+        "test.js": {
+          "sha256_before": "ced5acb3c59f764b6ed30333b6d9a23de5dc6efe317e20eb976b7072d1635210",
+          "sha256_after": "ced5acb3c59f764b6ed30333b6d9a23de5dc6efe317e20eb976b7072d1635210"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 6,
+          "instruction": "Add subtotal to collected before leaving this block.",
+          "task_text": "Inside the inner block, add `subtotal` to `collected`. The outer value should remain available afterward and print `Collected cents: 325`.",
+          "reason": "Task 1 requires this local edit: Add subtotal to collected before leaving this block. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 35,
+        "sha256": "00f2a9323632215337106367d8bf1f892871bef55797eb08352d9dd99107a959",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "Braces do more than group statements: they define a block scope. A local variable declared inside that block is available from its declaration to the end of its scope. Its automatic lifetime normally ends when execution leaves the block. An outer variable can remain alive while several shorter-lived inner variables come and go.",
+        "after": "The basket in the previous section owns its vector, but how long does the basket itself exist? Begin with ordinary local variables. A pair of block braces creates a scope: a local name is available from its declaration to the closing brace. For the automatic variables here, leaving the block also ends the object's lifetime. A variable in an outer block can stay alive while an inner variable comes and goes."
+      },
+      "native_starter": {
+        "stdout": "Collected cents: 100\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Inside the inner block, add `subtotal` to `collected`",
+            "passed": false,
+            "error": "Error: Expected complete line: Collected cents: 325"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Collected cents: 325\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Inside the inner block, add `subtotal` to `collected`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Inside the inner block, add `subtotal` to `collected`. The outer value should remain available afterward and print `Collected cents: 325`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "11-ownership/02-observe-a-destructor",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "fc05bb1cbd5f4e70e802790459d3018f24b0f42e86effeb1747ea8d970cb4e65",
+          "sha256_after": "fac875efe2c4f35ff8bf64aaea32bb2cbbb2de00387041f89dc5028d1c53458f"
+        },
+        "main.cpp": {
+          "sha256_before": "d74abc3ac7c56b84680fea0a6d0537580ea9e996d861518484b9bc00d052853e",
+          "sha256_after": "127666450d8d0d04956d12e3f4949ca24bf6767e064dcc8bfd82ae5c944e0e5d"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "cbdad8fcb12361dba3614619a98f36842f669bf76a239ac01bd056dc3739c3e8",
+          "sha256_after": "cbdad8fcb12361dba3614619a98f36842f669bf76a239ac01bd056dc3739c3e8"
+        },
+        "test.js": {
+          "sha256_before": "59a9b79f18a8208f991a35548390b5d64143d1c8286ae6eb732f0c6848fa6cda",
+          "sha256_after": "59a9b79f18a8208f991a35548390b5d64143d1c8286ae6eb732f0c6848fa6cda"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 5,
+          "instruction": "Print Session closed and a newline from this destructor.",
+          "task_text": "Make `~Session()` print `Session closed` followed by a newline. The complete output should be `Working`, `Session closed`, and `After block`, in that order.",
+          "reason": "Task 1 requires this local edit: Print Session closed and a newline from this destructor. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 41,
+        "sha256": "b9d9498222f920107bf6d69a5a52f398b0e6dd7ebb866754142e71372fb3953d",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The lines appear as `Inside`, `End B`, `End A`, then `Outside`. No explicit cleanup call is present in `main`. In your task, the local object's block is already arranged. Add its closing trace to the destructor and leave the other messages where they are. The order of the three lines is the evidence that the object ends at the block boundary, rather than at the end of the whole program.",
+        "after": "Read the output alongside the closing brace: `Inside` prints first, then leaving the block destroys `second` and `first`, producing `End B` and `End A`. Only then does `Outside` print. In the starter, put the new message inside `~Session()`, not in `main`. The existing inner block triggers that destructor automatically between the two supplied messages."
+      },
+      "native_starter": {
+        "stdout": "Working\nAfter block\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Make `~Session()` print `Session closed` followed by a newline",
+            "passed": false,
+            "error": "Error: Working\nAfter block !== Working\nSession closed\nAfter block"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Working\nSession closed\nAfter block\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Make `~Session()` print `Session closed` followed by a newline",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Make `~Session()` print `Session closed` followed by a newline. The complete output should be `Working`, `Session closed`, and `After block`, in that order."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "11-ownership/03-allocate-and-release",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "dd505fe5239f3fe9a01b6a65485097b1fd1b09c29dbe0aef99e8afc32690c40b",
+          "sha256_after": "8330e6fcd4a51772b78ea16a1de049a9182b5f2a4e29a0545d0709fd1ba8c1a0"
+        },
+        "main.cpp": {
+          "sha256_before": "b7807ae10a3411b2e3acc243606bd33b53c882fb5b4c135bf54c28a74ffed2b1",
+          "sha256_after": "3772859fb1a1c23979408fdcc5d207093fb5b0fc87377353545610bfe8ec39ed"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "e256dd8727c4222b75f57d2298bae309edf0bcf1d0d6a894881194f9121c7178",
+          "sha256_after": "e256dd8727c4222b75f57d2298bae309edf0bcf1d0d6a894881194f9121c7178"
+        },
+        "test.js": {
+          "sha256_before": "c3a6ca64557fb45ba0a3e7ae24f9c13eb4e6cc508773d0c2f78c6d5ad8337222",
+          "sha256_after": "c3a6ca64557fb45ba0a3e7ae24f9c13eb4e6cc508773d0c2f78c6d5ad8337222"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 3,
+          "instruction": "Replace the temporary value in new int with 24.",
+          "task_text": "Initialize the dynamically allocated integer to `24`. Retain the supplied `delete` and null assignment: output should be `Seats: 24` and `Cleared: 1`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary value in new int with 24. The marker sits immediately before `int* seats = new int(0);`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    int* seats = new int(0);"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 53,
+        "sha256": "3eec149271f1a8cf8e7838f4c224a1b3419086fbb3648dd3388d4eca51501d19",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `9` and then `1`. The second line checks the pointer variable, not the destroyed integer. In the editor, the cleanup is already supplied, so even the incomplete program safely releases its allocation. Change the allocated value, not the ownership structure. The next lesson replaces this manual cleanup pattern with an object that handles it automatically; prefer that approach in new code.",
+        "after": "The example prints `9` before deletion and `1` after the pointer is set to null. There are two things to track: the pointer variable and the integer it points to. `delete` ends the allocated integer's lifetime; the pointer variable still exists and can be assigned `nullptr`. Your starter already does both cleanup steps. Replace only the temporary value in `new int(0)`. The next lesson gives this cleanup responsibility to an object."
+      },
+      "native_starter": {
+        "stdout": "Seats: 0\nCleared: 1\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Initialize the dynamically allocated integer to `24`",
+            "passed": false,
+            "error": "Error: Expected complete line: Seats: 24"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Seats: 24\nCleared: 1\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Initialize the dynamically allocated integer to `24`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Initialize the dynamically allocated integer to `24`. Retain the supplied `delete` and null assignment: output should be `Seats: 24` and `Cleared: 1`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "11-ownership/04-own-with-unique-ptr",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "e213a776b7b19b9b8cdddf39fa12ec9795da3f3522069d824612e5c443800df1",
+          "sha256_after": "b87d4fedca6708fd21eff5dd7eb2f6d1e5ed14b8dd1142ac01f52f6a4f76dd62"
+        },
+        "main.cpp": {
+          "sha256_before": "117c828772f3985b845410cc7c16c66e78719a60198ec57fb52cde314085b37f",
+          "sha256_after": "a98532a0158a4b120dfd6cf174f17e00ca82aa0b75023b00476310aae309cb50"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "a34e0127c321e21ef22db6f4b8b7cd8bd5c89754dd8cf86c2e0eb910cecd5fd5",
+          "sha256_after": "a34e0127c321e21ef22db6f4b8b7cd8bd5c89754dd8cf86c2e0eb910cecd5fd5"
+        },
+        "test.js": {
+          "sha256_before": "17dd54cf44adc339c89e4079271f3e92f50bf3967a3d7c21f3657aab8ce8d20e",
+          "sha256_after": "17dd54cf44adc339c89e4079271f3e92f50bf3967a3d7c21f3657aab8ce8d20e"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 4,
+          "instruction": "Add a make_unique initializer for an owned integer of 32.",
+          "task_text": "Initialize `reserved` using `std::make_unique<int>(32)`. The guarded probe should print `Reserved: 32`; leave cleanup to the unique pointer.",
+          "reason": "Task 1 requires this local edit: Add a make_unique initializer for an owned integer of 32. The marker sits immediately before `std::unique_ptr<int> reserved;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    std::unique_ptr<int> reserved;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 42,
+        "sha256": "26ce8399c74e74a8bd45e8fb7616873d56f773e37237ea2ab9e143d484a1e9fb",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `16`. At the end of `main`, the owner releases the allocation automatically. A unique pointer can also be empty, and must be checked before dereferencing. The starter uses a conditional expression to keep its probe safe even before you create an owned value. Do not allocate dynamically merely because you can: an ordinary local integer is simpler when its normal lifetime already fits the job.",
+        "after": "The example prints `16`. When `visitors` leaves scope, its destructor releases the integer; there is no separate `delete` statement to remember. In the starter, `reserved` is declared without an initializer and therefore owns nothing yet. Add the initializer at that declaration. The supplied conditional prints `-1` while it is empty and reads the integer only when an owner exists. An ordinary local integer would be simpler for this small calculation; the allocation is here to make ownership visible."
+      },
+      "native_starter": {
+        "stdout": "Reserved: -1\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Initialize `reserved` using `std::make_unique<int>(32)`",
+            "passed": false,
+            "error": "Error: Expected complete line: Reserved: 32"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Reserved: 32\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Initialize `reserved` using `std::make_unique<int>(32)`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Initialize `reserved` using `std::make_unique<int>(32)`. The guarded probe should print `Reserved: 32`; leave cleanup to the unique pointer."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "11-ownership/05-transfer-ownership",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "86338b1c67e69f995e0c8de77bcee3a562e1ea7c04f6b5a8cb578eaba2c683b2",
+          "sha256_after": "7173744658b8f6754da23da9082e77bc30d8fd79728aaa8dedffa79dcfe59ae7"
+        },
+        "main.cpp": {
+          "sha256_before": "a24e303a4713e4109b6ab44654fa4c78218d1b08ad104035d3cd690ff513038a",
+          "sha256_after": "3700fe82ee622911ec3cb917f2dda9ac82798673525312dd85787c1355758096"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "84bf5baf0780bd881cea649ae57cbd907bcfd4d0ab1953ce3994c05cf4959180",
+          "sha256_after": "84bf5baf0780bd881cea649ae57cbd907bcfd4d0ab1953ce3994c05cf4959180"
+        },
+        "test.js": {
+          "sha256_before": "d9a22f2a49da29c8bae41dd84885a1d3f2dc2baafc13b4f16eab3d9953711cd5",
+          "sha256_after": "d9a22f2a49da29c8bae41dd84885a1d3f2dc2baafc13b4f16eab3d9953711cd5"
+        },
+        "transfer-ownership-example.excalidraw": {
+          "sha256_before": "fd6d0c6cdce119659e9dde251430e3d677cff4e24942bc1eb93f5d460e8aa152",
+          "sha256_after": "0065d8b0e54439d2d9015f7df38b8a85cdfa21be89db646a71a1987361fe23d6",
+          "external_baseline_drift": true
+        },
+        "transfer-ownership-example.svg": {
+          "sha256_before": "5eee8ebb3fc997da5de87832e712b023081a27d4bd727fee706c4ec742dd9263",
+          "sha256_after": "02426b7ed4a00d7a39b92057fe3e00e011e5f4fd4c1c9303b5e469fe8194449f",
+          "external_baseline_drift": true
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 7,
+          "instruction": "Move prepared into the existing active owner here.",
+          "task_text": "Move `prepared` into `active` with `std::move`. The probes should print `Source empty: 1` and `Active: 45` without reading through the emptied source.",
+          "reason": "Task 1 requires this local edit: Move prepared into the existing active owner here. The marker sits immediately before `std::cout << \"Source empty: \" << (prepared == nullptr) << '\\n';`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    std::cout << \"Source empty: \" << (prepared == nullptr) << '\\n';"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 79,
+        "sha256": "3200ec2a1dcfa412c451cadd592483decafee9a8af205c5c63e41d3bc8286bfb",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `1` then `11`. Destruction of the empty source does nothing; destruction of the active owner releases the integer. In the editor, both output probes are guarded or compare pointers without dereferencing them. Transfer the prepared value into the empty destination. This is one ownership operation with two visible consequences, so its task check verifies both together.",
+        "after": "The example prints `1` then `11`: the source is empty, but the same integer is still available through its new owner. In the starter, `active` already exists, so use move assignment at the marked line rather than declaring another variable. Leave the two output checks in place. Together they show that ownership left `prepared` and arrived in `active` without reading through the empty source."
+      },
+      "native_starter": {
+        "stdout": "Source empty: 0\nActive: -1\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Move `prepared` into `active` with `std::move`",
+            "passed": false,
+            "error": "Error: Expected complete line: Source empty: 1"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Source empty: 1\nActive: 45\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Move `prepared` into `active` with `std::move`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Move `prepared` into `active` with `std::move`. The probes should print `Source empty: 1` and `Active: 45` without reading through the emptied source."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "11-ownership/06-prefer-the-rule-of-zero",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "43092256dc6c7368eba041f6cf442c8866fb10a9a1d05e3af7bd977372f555a7",
+          "sha256_after": "024cb555f3fe2d6c1d268774f5e51ebbf9e8d6d55627033a3bc6764211857890"
+        },
+        "main.cpp": {
+          "sha256_before": "3fb2c6cf63e710860dda111a19f6a5a12ace9571766d0d7d40d4364c99cd014b",
+          "sha256_after": "a340f0661fba3ee89a68950d4f103e94cca950144ea4cb5a635da0c9ad567826"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "8841ee16ebfda53fecbff552df3b840490282e9aad6b5c33271924ab2503a55f",
+          "sha256_after": "8841ee16ebfda53fecbff552df3b840490282e9aad6b5c33271924ab2503a55f"
+        },
+        "test.js": {
+          "sha256_before": "b2ba1118753fd0b6fe8e7178097c7cd5b5dfb3962edf30e2304cc40a6c1135ca",
+          "sha256_after": "b2ba1118753fd0b6fe8e7178097c7cd5b5dfb3962edf30e2304cc40a6c1135ca"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 12,
+          "instruction": "Append stop to this plan's stops vector.",
+          "task_text": "Implement `addStop()` using the vector's `push_back`. The revised plan must have `2` stops, the original must retain `1`, and the copied label must remain `Saturday`.",
+          "reason": "Task 1 requires this local edit: Append stop to this plan's stops vector. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 167,
+        "sha256": "24310487901b0411f6295f748fe8f842de674852484b5b9eaaa47aa696b8b262",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `2 3`. No destructor or custom copy operation is required. The outer braces initialize the struct, and the inner braces provide its vector values. Your `Plan` class also stores a string and vector directly. Its copied plan should gain one stop without changing the original. Implement only the application operation; do not add manual deletion or an owning raw pointer.",
+        "after": "The example prints `2 3`. The vector member supplies both independent copying and automatic cleanup. This explains why the notebook copy in the previous section needed no custom copying code either. Your `Plan` uses the same approach with a string and a vector. The copy is already made in `main`; append the new stop inside `addStop()`. The unchanged original count and label let you check that adding a stop did not disturb the copied data."
+      },
+      "native_starter": {
+        "stdout": "Original stops: 1\nRevised stops: 1\nLabel: Saturday\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Implement `addStop()` using the vector's `push_back`",
+            "passed": false,
+            "error": "Error: Expected complete line: Revised stops: 2"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Original stops: 1\nRevised stops: 2\nLabel: Saturday\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Implement `addStop()` using the vector's `push_back`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Implement `addStop()` using the vector's `push_back`. The revised plan must have `2` stops, the original must retain `1`, and the copied label must remain `Saturday`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/01-understand-iterators",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "8226e5aad51e90c6ef3f8716376f640df8899e0ab581f9107d4018dcfff9cc77",
+          "sha256_after": "b57f90c782e38b936c2eb6d864df3f4ef47cbca28ff036f7062dd332877bce7e"
+        },
+        "main.cpp": {
+          "sha256_before": "0c7e73be5e5acdb77ddefa74e3fd234a0138edc1c4897782e3db73d65687cec4",
+          "sha256_after": "7d5350173100233562ba1048899deaa31669b741c816cb852e11756e889b6185"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "0a21ada4a5df1a065a298115cd4dc96a38e0eb4c07f006f6999a65f56ca32bbb",
+          "sha256_after": "0a21ada4a5df1a065a298115cd4dc96a38e0eb4c07f006f6999a65f56ca32bbb"
+        },
+        "test.js": {
+          "sha256_before": "d68b5ad643e0bdf1ef0b7acc880c3e593dcb14c824d09a378d06a45423152da7",
+          "sha256_after": "d68b5ad643e0bdf1ef0b7acc880c3e593dcb14c824d09a378d06a45423152da7"
+        },
+        "understand-iterators-example.excalidraw": {
+          "sha256_before": "1a3017eaa21cc91c227ebb985eb2c2b292858675e0ce69f84124260efa8ee314",
+          "sha256_after": "1a3017eaa21cc91c227ebb985eb2c2b292858675e0ce69f84124260efa8ee314",
+          "external_baseline_drift": false
+        },
+        "understand-iterators-example.svg": {
+          "sha256_before": "b952cf6e1518e6ed31bf407a1695cf1d04618bbf3c1b5f7d528e65b28c0867a8",
+          "sha256_after": "b952cf6e1518e6ed31bf407a1695cf1d04618bbf3c1b5f7d528e65b28c0867a8",
+          "external_baseline_drift": false
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 6,
+          "instruction": "Add the value at position to total here.",
+          "task_text": "Inside `sum`'s iterator loop, add the value at `position` to `total`. The supplied probes should print `Total: 13` and `Empty: 0`.",
+          "reason": "Task 1 requires this local edit: Add the value at position to total here. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 112,
+        "sha256": "7d4c0b576ded56a27bef2aee4a8aea035d0d16a23850d4563bda44b26d70452d",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "An iterator represents a position in a container. It gives algorithms a common way to visit values without requiring a numeric index. For a vector, `begin()` returns an iterator to its first element. `end()` returns the position just past its last element, not the last element itself.",
+        "after": "You have used range loops to read vectors while the vectors manage their own storage. Library algorithms need a way to identify which part of that storage to visit. An iterator represents a position. For a nonempty vector, `begin()` identifies its first element and `end()` marks the position just past the last one. Neither iterator owns the vector or keeps it alive."
+      },
+      "native_starter": {
+        "stdout": "Total: 0\nEmpty: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Inside `sum`'s iterator loop, add the value at `position` to `total`",
+            "passed": false,
+            "error": "Error: Expected complete line: Total: 13"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Total: 13\nEmpty: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Inside `sum`'s iterator loop, add the value at `position` to `total`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Inside `sum`'s iterator loop, add the value at `position` to `total`. The supplied probes should print `Total: 13` and `Empty: 0`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/02-sort-a-range",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "e7cdec1f521323dda79de11c520a4c4aa423a2abbd497cb57d8366a718106aa9",
+          "sha256_after": "f945a4575953075ad1850959b7be7f7eb453da81134be46bacd295bbff828f02"
+        },
+        "main.cpp": {
+          "sha256_before": "d033eb4654172e2a954f398a0ebfe7b66fd1c0f0100cbefa95e4417674eb2a52",
+          "sha256_after": "e8ef9912599b64c9334097a2b5d3f83a1ec2226bf2ae61ca61bd579893247a17"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "e688fd8d5ed7af040764808dbbd58aadd67ab3c6277e30a2dbed77d2e6657b3e",
+          "sha256_after": "e688fd8d5ed7af040764808dbbd58aadd67ab3c6277e30a2dbed77d2e6657b3e"
+        },
+        "test.js": {
+          "sha256_before": "8011716388e9a4ea493b677b3a6e05860372c719deef42acd33e3b67f459f486",
+          "sha256_after": "8011716388e9a4ea493b677b3a6e05860372c719deef42acd33e3b67f459f486"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 12,
+          "instruction": "Sort the full prices range using smallerFirst as the third argument.",
+          "task_text": "Use `std::sort` over the complete `prices` range, passing the supplied `smallerFirst` function as its third argument. The supplied output loop should print `Prices: 120 120 300 450`.",
+          "reason": "Task 1 requires this local edit: Sort the full prices range using smallerFirst as the third argument. The marker sits immediately before `std::cout << \"Prices:\";`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    std::cout << \"Prices:\";"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 83,
+        "sha256": "bad256f0ae0cdb47319920b1e552564820622e3baa6fe25a876a1bd87866e9e7",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `8`, `11`, and `14` on separate lines. The output loop only observes the result; it does not do the sorting itself. In your starter, the prices are already supplied and the printing code formats a single labeled line. Use the algorithm before that loop. Notice the repeated price in the expected result: keeping both entries is part of preserving the collection's data.",
+        "after": "The example prints `8`, `11`, and `14` on separate lines. Sorting happens in the algorithm call, before the output loop begins. Put your call in the corresponding position in the starter and pass the supplied `smallerFirst` function by name. You do not need another loop or a new vector. The two equal prices should both remain: sorting changes where values appear, not how many values there are."
+      },
+      "native_starter": {
+        "stdout": "Prices: 450 120 300 120\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Use `std::sort` over the complete `prices` range",
+            "passed": false,
+            "error": "Error: Expected complete line: Prices: 120 120 300 450"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Prices: 120 120 300 450\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Use `std::sort` over the complete `prices` range",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Use `std::sort` over the complete `prices` range, passing the supplied `smallerFirst` function as its third argument. The supplied output loop should print `Prices: 120 120 300 450`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/03-find-and-count",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "b136be3e7270b82ebd60b60ddbc1106ce2419517e01c818b4533df7121c28af3",
+          "sha256_after": "aa1b88049bdb4617ff9919e9bc1fe4bdec4ca6dd126c0cb382e5fc460cfa64f1"
+        },
+        "main.cpp": {
+          "sha256_before": "b8df47157e9be7cebc044f02ccd782202a1693e0f85690f45ae3f70dbb4d1c15",
+          "sha256_after": "73c70d36eb67c63059718ad585e72d843c34fa23e3c14c4c0003127d09c58c84"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "e869b74c0fe8ef519aeb973502e61e1f7451484c061aad787d444670c4be2610",
+          "sha256_after": "e869b74c0fe8ef519aeb973502e61e1f7451484c061aad787d444670c4be2610"
+        },
+        "test.js": {
+          "sha256_before": "a468d1a9fd6b5c20f019799a57c5d27aeffa04d67ffc97c6ca1e586de333f5d8",
+          "sha256_after": "a468d1a9fd6b5c20f019799a57c5d27aeffa04d67ffc97c6ca1e586de333f5d8"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 5,
+          "instruction": "Replace the temporary return with a find-and-end comparison.",
+          "task_text": "Implement `contains()` with `std::find` and an endpoint comparison. The supplied searches should print `Found: 1 0`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary return with a find-and-end comparison. The marker sits immediately before `return false;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    return false;"
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "instruction": "Replace the temporary return with std::count converted to int.",
+          "task_text": "Implement `copies()` with `std::count`. Convert its result to `int` with `static_cast<int>` for this small fixture. The probe should print `Copies: 3`.",
+          "reason": "Task 2 requires this local edit: Replace the temporary return with std::count converted to int. The marker sits immediately before `return 0;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    return 0;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 121,
+        "sha256": "cc681b288f75438df14731a9cdc6703659fceb2b9b9f39f9be5b4f408a1e673e",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `5` and `2`. The search says where one matching value lives; the count says how many matches exist. Your task uses small helper functions so finding and counting can be completed independently. The search helper reports a boolean instead of exposing an iterator outside the function. Its missing-value probe confirms that an absent value is not treated as a valid position.",
+        "after": "The example prints `5` and `2`. Notice the different return values: `find` gives a position that must be checked, while `count` gives a number you can use directly. Your `contains` helper only needs to report whether a position was found, so it does not need to dereference the iterator. In `copies`, convert the count to the helper's `int` return type; the supplied collection is small enough for that conversion."
+      },
+      "native_starter": {
+        "stdout": "Found: 0 0\nCopies: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Implement `contains()` with `std::find` and an endpoint comparison",
+            "passed": false,
+            "error": "Error: Expected complete line: Found: 1 0"
+          },
+          {
+            "name": "Task 2: Implement `copies()` with `std::count`",
+            "passed": false,
+            "error": "Error: Expected complete line: Copies: 3"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Found: 1 0\nCopies: 3\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Implement `contains()` with `std::find` and an endpoint comparison",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Implement `copies()` with `std::count`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Implement `contains()` with `std::find` and an endpoint comparison. The supplied searches should print `Found: 1 0`.",
+          "Implement `copies()` with `std::count`. Convert its result to `int` with `static_cast<int>` for this small fixture. The probe should print `Copies: 3`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/04-write-a-lambda",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "5d2d478093b69701c0202e8d157e9bfdb648992be44f28cc93c73bbfa73e4e51",
+          "sha256_after": "c439e48a10fdd4f10a9fb1a717937eb9667bea6c86a851367dc1e94b925318f7"
+        },
+        "main.cpp": {
+          "sha256_before": "c8d7eb1ab6e43830a4cc4a9bc10e282b197f7fdf3c10cac0f6753583c465039e",
+          "sha256_after": "6675b64aacb558d0cb3145c6a14f3fb1738ccc89528d20037985a245d1fdc0a5"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "d566bee46bc01d04d84c0ad5b5450dea2a967e07e6822945d8748f6ba58156e4",
+          "sha256_after": "d566bee46bc01d04d84c0ad5b5450dea2a967e07e6822945d8748f6ba58156e4"
+        },
+        "test.js": {
+          "sha256_before": "6e5b1f1ad46e1ecd5871a8d10737bfc94009181d927e819ee60814b0c1875ad3",
+          "sha256_after": "6e5b1f1ad46e1ecd5871a8d10737bfc94009181d927e819ee60814b0c1875ad3"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 8,
+          "instruction": "Replace the temporary return with the page-threshold check.",
+          "task_text": "Make the lambda return whether its `count` parameter is at least `120`. The supplied algorithm should print `Long books: 3`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary return with the page-threshold check. The marker sits immediately before `return false;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "            return false;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 82,
+        "sha256": "e94d615cf47b7e05cb2339718a25485cbe1e44a6514c6608414678d426aac561",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `2`. The predicate distinguishes `count_if` from `count`, which checks equality with one supplied value. In the editor, the call, range, and Console probe are ready. Write only the rule inside the lambda. Use the inclusive comparison requested by the task so the boundary value is included, while the smaller values remain uncounted.",
+        "after": "The example prints `2`: the algorithm calls the lambda for every duration and counts the true results. In the editor, that calling machinery is already supplied. Replace `false` inside the lambda with the comparison for one book's page count. Do not write a loop inside the lambda; `count_if` does the repetition. Include the book exactly at the requested threshold."
+      },
+      "native_starter": {
+        "stdout": "Long books: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Make the lambda return whether its `count` parameter is at least `120`",
+            "passed": false,
+            "error": "Error: Expected complete line: Long books: 3"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Long books: 3\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Make the lambda return whether its `count` parameter is at least `120`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Make the lambda return whether its `count` parameter is at least `120`. The supplied algorithm should print `Long books: 3`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/05-capture-a-value",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "capture-a-value-example.excalidraw": {
+          "sha256_before": "8f27473699aec78e96dffd90406dd721ba39d5e0b48b2868369be63dd5d262c8",
+          "sha256_after": "8ca6df7379c493c614892841e51ac8137b993d922ef6b5b19a9300d0a4ee2400",
+          "external_baseline_drift": true
+        },
+        "capture-a-value-example.svg": {
+          "sha256_before": "7ce111872e0cfa05b55bb74cea420e20c5a42a9ca72153c487d9e316120fea5c",
+          "sha256_after": "f51c5ba2ec2807642c67ecf92f04007173807f106df17af64bac572f9a41c4e8",
+          "external_baseline_drift": true
+        },
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "2ca00adec232a396ce683392b5fa50c959bf4d800d960715bb4955d5533f8b34",
+          "sha256_after": "bc8a7783acdb8f2d78501863d55a913a788231cc8ff55bdf71b6307c0a76a633"
+        },
+        "main.cpp": {
+          "sha256_before": "59892879fae36f655005171a61a9be441d80b4250cbf978144a41229930ab8da",
+          "sha256_after": "8ba6eebe0632fdb3918443be057f084dfef1b385b556755b3229757f1230f929"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "843e520714c12765f19c2361254e441437436cefa985cb0b98a9eb01302dd997",
+          "sha256_after": "843e520714c12765f19c2361254e441437436cefa985cb0b98a9eb01302dd997"
+        },
+        "test.js": {
+          "sha256_before": "afe91a373e21afd98ae0d359ee9bd91af77fe8c2cb6b70dd9c094a1b4884381a",
+          "sha256_after": "afe91a373e21afd98ae0d359ee9bd91af77fe8c2cb6b70dd9c094a1b4884381a"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 6,
+          "instruction": "Capture limit by value and replace the temporary return with the price check.",
+          "task_text": "Define `affordable` with `[limit]` capture by value and return whether `price <= limit`. It should retain the original limit and print `Affordable: 2` while the outer value prints `Current limit: 25`.",
+          "reason": "Task 1 requires this local edit: Capture limit by value and replace the temporary return with the price check. The marker sits immediately before `auto affordable = [](int price) { return false; };`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    auto affordable = [](int price) { return false; };"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 104,
+        "sha256": "37c1a206ae2882c261c4eefd04b302cb5d89e6330e1cda357f5659ecfe10c4cf",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `1`: the rule kept the earlier threshold of `10`. In the editor, create the rule from the initial limit, then let the supplied code change the outer variable. The expected count intentionally reflects the original setting. Capture the named variable explicitly rather than using a broad default capture; this makes the rule's dependency visible to a reader.",
+        "after": "The example prints `1` because creating `qualifies` copied the earlier threshold of `10`. In the starter, edit the existing `affordable` lambda in two places on the same line: its capture list and its return expression. Keep the declaration before `limit = 25`. Moving it below that assignment would capture the newer limit instead, even with the right capture syntax."
+      },
+      "native_starter": {
+        "stdout": "Affordable: 0\nCurrent limit: 25\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Define `affordable` with `[limit]` capture by value and return whether `price <= limit`",
+            "passed": false,
+            "error": "Error: Expected complete line: Affordable: 2"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Affordable: 2\nCurrent limit: 25\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Define `affordable` with `[limit]` capture by value and return whether `price <= limit`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Define `affordable` with `[limit]` capture by value and return whether `price <= limit`. It should retain the original limit and print `Affordable: 2` while the outer value prints `Current limit: 25`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/06-accumulate-a-total",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "c57a26c8eb1d34f585a4838369f3dbb2486975e28a0a8e0cff45268b6336e414",
+          "sha256_after": "5acc1d845fd2e190abb683970da46eaf473d1cd12afbe2513ac746885a82700f"
+        },
+        "main.cpp": {
+          "sha256_before": "8560265b0282e1e1450b4d60ca87f287953cf9fd872c3ab6400d5be2ca39da34",
+          "sha256_after": "7bb1ac67f5074753d362f964ead84ef4ebc81eb48b126dfc09f83d490bdd323c"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "18607f4d5079b5493ed527ad45cc47b6fac879bda09b7d4ca5de39d31f769dfe",
+          "sha256_after": "18607f4d5079b5493ed527ad45cc47b6fac879bda09b7d4ca5de39d31f769dfe"
+        },
+        "test.js": {
+          "sha256_before": "1d973cb11018dd18dd2abe04cfc12fce290830f60e6049a5bdf59d9544db28e7",
+          "sha256_after": "1d973cb11018dd18dd2abe04cfc12fce290830f60e6049a5bdf59d9544db28e7"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 5,
+          "instruction": "Replace the temporary return with accumulation starting at fee.",
+          "task_text": "Return `std::accumulate` over `prices`, starting with `fee`. The supplied calls should produce `Payable cents: 500` and `Empty cents: 50`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary return with accumulation starting at fee. The marker sits immediately before `return 0;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    return 0;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 95,
+        "sha256": "a7b6334b5b4cd96e19de66471ac0afbc4975b28bfd2c6752572e7d8cdf51adfd",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `16`: the initial extra unit is included once, followed by all three lengths. The function reads the range and returns the total; it does not change the stored elements. Your helper receives a starting fee as a parameter. Use that parameter in the algorithm call so the same helper handles both a basket of items and an empty basket correctly.",
+        "after": "The example prints `16`. You can read the call as a running total that starts at one, then adds each length. In `payable`, the fee fills that starting-value role. Return the algorithm's result instead of adding the fee separately afterward. The empty-basket call is useful here: with no prices to visit, the result should still be the fee."
+      },
+      "native_starter": {
+        "stdout": "Payable cents: 0\nEmpty cents: 0\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Return `std::accumulate` over `prices`, starting with `fee`",
+            "passed": false,
+            "error": "Error: Expected complete line: Payable cents: 500"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Payable cents: 500\nEmpty cents: 50\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Return `std::accumulate` over `prices`, starting with `fee`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Return `std::accumulate` over `prices`, starting with `fee`. The supplied calls should produce `Payable cents: 500` and `Empty cents: 50`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/07-look-up-with-map",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "597eb0788266e3b4398bb3c749b8741171ac441820b982551fc3a810e69e129f",
+          "sha256_after": "6d5b1f7293b358fda9d1952835c42445fc6dda4e6628ac3ccbb68afedcf56d1e"
+        },
+        "main.cpp": {
+          "sha256_before": "4a60353a2d8dc27c95e952ff836426e52c4f0bf9194c31d6d047e57350053fce",
+          "sha256_after": "31f99f0e7dbd33a40499ea119144cbb4852314ca73b67daefbc0992c4b55e62f"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "c55585d541a77ee04e1ca4eb391bb6b1056385de69746d3375074fa643d08082",
+          "sha256_after": "c55585d541a77ee04e1ca4eb391bb6b1056385de69746d3375074fa643d08082"
+        },
+        "test.js": {
+          "sha256_before": "5b4030433c2bf4c9d95ba9085050267a8e9084f679417960f22f057dac05be35",
+          "sha256_after": "5b4030433c2bf4c9d95ba9085050267a8e9084f679417960f22f057dac05be35"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 7,
+          "instruction": "Replace the temporary return with the found entry's mapped value.",
+          "task_text": "After the supplied missing-key guard, return `position->second`. The probes should report `Cups: 12`, `Napkins: 0`, and the unchanged `Keys: 2`.",
+          "reason": "Task 1 requires this local edit: Replace the temporary return with the found entry's mapped value. The marker sits immediately before `return -1;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    return -1;"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 146,
+        "sha256": "c16b4a40b74cb12cab83f1e76528cfa2ad2ecd985704b98766be8b1e465baeba",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `5`. Check the iterator before accessing `second`. Your helper takes a const reference to the map, which expresses that a lookup must not change the inventory. Return zero for an absent key according to this helper's chosen policy. Zero can also be a real stored stock count, so this interface deliberately reports quantity, not whether the key exists.",
+        "after": "The example prints `5`. Your helper already calls `find` and returns zero when the key is absent. By the time execution reaches the temporary `return -1`, the iterator refers to a real entry, so it is safe to read its mapped value. Keep that guard in place. Zero is the chosen missing-key result here, but it could also be a stored quantity; callers cannot use zero alone to decide whether a key exists."
+      },
+      "native_starter": {
+        "stdout": "Cups: -1\nNapkins: 0\nKeys: 2\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: After the supplied missing-key guard, return `position->second`",
+            "passed": false,
+            "error": "Error: Expected complete line: Cups: 12"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Cups: 12\nNapkins: 0\nKeys: 2\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: After the supplied missing-key guard, return `position->second`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "After the supplied missing-key guard, return `position->second`. The probes should report `Cups: 12`, `Napkins: 0`, and the unchanged `Keys: 2`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/08-keep-unique-values",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "9486c2e157108d677dc3324bc19b35f5a7e016f5762ac9a3f31c78f0e0fb12a1",
+          "sha256_after": "370071b10b5f6a4723acfc5847de6965de51c0b38eb8b586ae66f74c149ae027"
+        },
+        "main.cpp": {
+          "sha256_before": "a274dcc5ae651350cb20add1a440d7c18048e13c849f4768ea71e88ad48c6177",
+          "sha256_after": "77a2971a1e230103b55ca5811e446be3e4ca1afc0dad9b04f0d6e903143326f4"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "40023d9610ba57b939e8f96bcc5bcdad1d7b7f773aa4507ef886edad372d1f3d",
+          "sha256_after": "40023d9610ba57b939e8f96bcc5bcdad1d7b7f773aa4507ef886edad372d1f3d"
+        },
+        "test.js": {
+          "sha256_before": "5e192ab67fcb53beabf8046ee15e8b36396b77f2def7b4c851045bff9094dd4f",
+          "sha256_after": "5e192ab67fcb53beabf8046ee15e8b36396b77f2def7b4c851045bff9094dd4f"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 9,
+          "instruction": "Insert the current place into destinations here.",
+          "task_text": "Insert each `place` into `destinations` inside the supplied loop. The result should contain three unique names and print `Destinations: Hall Library Park`.",
+          "reason": "Task 1 requires this local edit: Insert the current place into destinations here. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 111,
+        "sha256": "ec5f164f9301c51ffc38e6c43bd96738c55e9380b4662c8516792a0664ab5669",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `amber` and `blue`. There is one blue entry even though insertion was attempted twice. In the task, the source vector intentionally contains a duplicate destination. Keep the source unchanged and build a set from its values. The supplied output checks both the distinct count and the sorted names, so you can see which information the set preserves and which repetition it discards.",
+        "after": "The example prints `amber` and `blue`. The second attempt to insert `blue` adds nothing. Your source vector similarly contains a repeated destination. Inside the supplied loop, try inserting every `place`; you do not need an `if` to check whether it is already present. The set handles duplicates. The final traversal shows the set's sorted order rather than the order in which requests arrived."
+      },
+      "native_starter": {
+        "stdout": "Distinct: 0\nDestinations:\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Insert each `place` into `destinations` inside the supplied loop",
+            "passed": false,
+            "error": "Error: Expected complete line: Distinct: 3"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Distinct: 3\nDestinations: Hall Library Park\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Insert each `place` into `destinations` inside the supplied loop",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Insert each `place` into `destinations` inside the supplied loop. The result should contain three unique names and print `Destinations: Hall Library Park`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/09-stack-and-queue",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "01aac9a2244f4ad868b645226a51c5a6e814cd773bc93e288b70d1afeb87911c",
+          "sha256_after": "33b0410b76042e13b29f30cdd819ca7ff028e2e4bf605d72fb568916081957aa"
+        },
+        "main.cpp": {
+          "sha256_before": "5d45bfce298f74afd2d35c9d407d80e267da827535a954feae37ff607ac2b1cf",
+          "sha256_after": "41571a75bd35eac281ccbed4f4ba6874ec6e900ef2c6fb99d9553e1fc214365a"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "181eea4dda3947eca56f84f9806395a092526e4efc113930b5990e4b44388de1",
+          "sha256_after": "181eea4dda3947eca56f84f9806395a092526e4efc113930b5990e4b44388de1"
+        },
+        "test.js": {
+          "sha256_before": "703159452e003d604593f1da86fe0e3320c055a943a0cb1f6b1d55279c984365",
+          "sha256_after": "703159452e003d604593f1da86fe0e3320c055a943a0cb1f6b1d55279c984365"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 8,
+          "instruction": "Pop the newest item from undo here.",
+          "task_text": "Call `pop()` on the nonempty `undo` stack to remove its newest item. Its next value should print `Undo next: 3`.",
+          "reason": "Task 1 requires this local edit: Pop the newest item from undo here. The marker sits immediately before `std::cout << \"Undo next: \" << (undo.empty() ? -1 : undo.top()) << '\\n';`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    std::cout << \"Undo next: \" << (undo.empty() ? -1 : undo.top()) << '\\n';"
+        },
+        {
+          "task": 2,
+          "line": 13,
+          "instruction": "Pop the oldest item from waiting here.",
+          "task_text": "Call `pop()` on the nonempty `waiting` queue to remove its oldest item. Its next value should print `Waiting next: 7`.",
+          "reason": "Task 2 requires this local edit: Pop the oldest item from waiting here. The marker sits immediately before `std::cout << \"Waiting next: \" << (waiting.empty() ? -1 : waiting.front()) << '\\n';`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    std::cout << \"Waiting next: \" << (waiting.empty() ? -1 : waiting.front()) << '\\n';"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 115,
+        "sha256": "00905664deff2ff3a0fdbf638d0679bbd876b168d0aaa280eb5865740a53b540",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `20 10`: identical insertions lead to different next values. These types are container adapters, providing a restricted interface over underlying storage. The starter already guards its reads, so an empty result prints a safe marker instead of attempting invalid access. Remove one item from each prepared collection and let the probes show what remains next.",
+        "after": "The example prints `20 10`: the stack exposes the latest insertion, while the queue exposes the earliest. These are called container adapters because they restrict how an underlying container is used. In the starter, both collections receive the same two numbers. Call `pop()` once at each marker, then compare the next values. Do not try to print the result of `pop()` itself; the supplied `top()` and `front()` calls read what remains."
+      },
+      "native_starter": {
+        "stdout": "Undo next: 7\nWaiting next: 3\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Call `pop()` on the nonempty `undo` stack to remove its newest item",
+            "passed": false,
+            "error": "Error: Expected complete line: Undo next: 3"
+          },
+          {
+            "name": "Task 2: Call `pop()` on the nonempty `waiting` queue to remove its oldest item",
+            "passed": false,
+            "error": "Error: Expected complete line: Waiting next: 7"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Undo next: 3\nWaiting next: 7\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Call `pop()` on the nonempty `undo` stack to remove its newest item",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Call `pop()` on the nonempty `waiting` queue to remove its oldest item",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Call `pop()` on the nonempty `undo` stack to remove its newest item. Its next value should print `Undo next: 3`.",
+          "Call `pop()` on the nonempty `waiting` queue to remove its oldest item. Its next value should print `Waiting next: 7`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/10-work-at-both-ends",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "334cbf877a4addfe2b76f8ca8957e30e24fba707094c50f43d628bcd288015f2",
+          "sha256_after": "1c0acbc33e0dfc07d525e591405b166812a5dc2e0658aaf70a29fb747bcbabc8"
+        },
+        "main.cpp": {
+          "sha256_before": "98699b63c500a685349732aa8389bfe9d91d9369c070069a09dce0cb414ece38",
+          "sha256_after": "0a1f24683bc91c234bbf8eb5a4044aaa0fff8f9c2e826f50468f8dfa6aa485aa"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "95a155947b4afebfd15c8007f474f5db3c343a9a2adb784f5931e7afefd1ef43",
+          "sha256_after": "95a155947b4afebfd15c8007f474f5db3c343a9a2adb784f5931e7afefd1ef43"
+        },
+        "test.js": {
+          "sha256_before": "ba62b05a7ebab965af7ee428101e76457ba276ce7dab1e2d273b939a7d03bdbf",
+          "sha256_after": "ba62b05a7ebab965af7ee428101e76457ba276ce7dab1e2d273b939a7d03bdbf"
+        }
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 6,
+          "instruction": "Insert Inspect at the front of jobs here.",
+          "task_text": "Use `push_front` to add `\"Inspect\"` before the existing jobs. The first probe should print `First: Inspect`.",
+          "reason": "Task 1 requires this local edit: Insert Inspect at the front of jobs here. The marker sits immediately before `// TODO (Task 2): Insert Label at the back of jobs here.`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    // TODO (Task 2): Insert Label at the back of jobs here."
+        },
+        {
+          "task": 2,
+          "line": 7,
+          "instruction": "Insert Label at the back of jobs here.",
+          "task_text": "Use `push_back` to add `\"Label\"` after the existing jobs. The last probe should print `Last: Label`.",
+          "reason": "Task 2 requires this local edit: Insert Label at the back of jobs here. The marker sits immediately before `std::cout << \"First: \" << jobs.front() << '\\n';`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    std::cout << \"First: \" << jobs.front() << '\\n';"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 64,
+        "sha256": "c4c923e3a198d7681bb5a45ef4cc132861f785c00dbf580566d7f5b0d5c8251a",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `10`, `20`, `30`, and `40`. Neither insertion overwrites an existing value. Your work list begins with two ordinary jobs. Add an urgent job before them and a closing job after them. The supplied probes inspect each end independently, so completing the front insertion does not require completing the back insertion first.",
+        "after": "The example prints `10`, `20`, `30`, and `40`; the original middle values remain in order. Unlike the queue in the previous lesson, a deque lets you add at either end. Your starter already contains `Sort` followed by `Pack`. Insert the urgent job before them and the closing job after them, rather than replacing either existing entry. The two output lines let you check each insertion separately."
+      },
+      "native_starter": {
+        "stdout": "First: Sort\nLast: Pack\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Use `push_front` to add `\"Inspect\"` before the existing jobs",
+            "passed": false,
+            "error": "Error: Expected complete line: First: Inspect"
+          },
+          {
+            "name": "Task 2: Use `push_back` to add `\"Label\"` after the existing jobs",
+            "passed": false,
+            "error": "Error: Expected complete line: Last: Label"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "First: Inspect\nLast: Label\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Use `push_front` to add `\"Inspect\"` before the existing jobs",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Use `push_back` to add `\"Label\"` after the existing jobs",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Use `push_front` to add `\"Inspect\"` before the existing jobs. The first probe should print `First: Inspect`.",
+          "Use `push_back` to add `\"Label\"` after the existing jobs. The last probe should print `Last: Label`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/11-insert-in-a-list",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "2cde145b22355a463b9edf8494ebe0a8874e9deadf257c5e61d1f3682fe4ba75",
+          "sha256_after": "92d1022e5422d3571ac8e1a4c6a9f2888b7b8d622abd891b0d42c7636c6c5ff7"
+        },
+        "main.cpp": {
+          "sha256_before": "2c35f254808066753643ce9fa189d7b10c6776bd24cae931cfbc8f9b9500fcc4",
+          "sha256_after": "0d97278b739b6ccd92e2262773a8810b0fce7b6c5e620006f4bf6ee3eeb16ad0"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "99e7df28ff62acabc42cc9d44aececc6f4fae68c72a792494388140dbbacd53a",
+          "sha256_after": "99e7df28ff62acabc42cc9d44aececc6f4fae68c72a792494388140dbbacd53a"
+        },
+        "test.js": {
+          "sha256_before": "f56a7e00cd3af0643937626ff94054658a9280db94ca660525b42617407678cc",
+          "sha256_after": "f56a7e00cd3af0643937626ff94054658a9280db94ca660525b42617407678cc"
+        }
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 9,
+          "instruction": "Insert Cook into steps immediately before position.",
+          "task_text": "Inside the supplied guard, insert `\"Cook\"` before `position`. The sequence should print `Steps: Prepare Cook Serve`.",
+          "reason": "Task 1 requires this local edit: Insert Cook into steps immediately before position. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 106,
+        "sha256": "5fccdb474f0d93fd42e7bdd20759f9f38a73892974ca96c2721ea7016bf38da1",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `10`, `20`, and `30`. The iterator originally pointing to `30` still points to that element after insertion. Your starter finds a named step and guards the missing case. Insert only when that step exists. Keep the supplied traversal after the change so the Console shows the actual sequence rather than just the inserted value.",
+        "after": "The example prints `10`, `20`, and `30`. Inserting before `position` does not move that iterator to the new element: it still refers to `30`. Your starter obtains its position with the `std::find` algorithm you used on a vector. The guard confirms that `Serve` exists. Insert the missing step inside that guard, then let the supplied traversal display the whole sequence."
+      },
+      "native_starter": {
+        "stdout": "Steps: Prepare Serve\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Inside the supplied guard, insert `\"Cook\"` before `position`",
+            "passed": false,
+            "error": "Error: Expected complete line: Steps: Prepare Cook Serve"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Steps: Prepare Cook Serve\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Inside the supplied guard, insert `\"Cook\"` before `position`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Inside the supplied guard, insert `\"Cook\"` before `position`. The sequence should print `Steps: Prepare Cook Serve`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    },
+    {
+      "lesson": "12-algorithms-and-containers/12-organize-a-packing-list",
+      "read_coverage": "Complete lesson, starter, reference, tests and manifest in published order; module quiz reviewed.",
+      "files": {
+        "files.yaml": {
+          "sha256_before": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "sha256_after": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "lesson.md": {
+          "sha256_before": "dc10a58070e02466f31906125189aee7c2d0a70bc11612093103524a522c6260",
+          "sha256_after": "cf1d1db3259f22d5581857ea128c9f7b17e618783731bcbb610667c5e2583162"
+        },
+        "main.cpp": {
+          "sha256_before": "a815787fcfac902844652a274b4e456a0545123c7262b0bcef8f67332e40cf1c",
+          "sha256_after": "eff0a68f794626100410122a41d5993efeb2f1e303d4fc5b438a0b3ceabf1264"
+        },
+        "solution/main.cpp": {
+          "sha256_before": "e50e880d9cb772d5bf067af923fbf189967f20ccf3d026a5c845292caeb0792e",
+          "sha256_after": "e50e880d9cb772d5bf067af923fbf189967f20ccf3d026a5c845292caeb0792e"
+        },
+        "test.js": {
+          "sha256_before": "58d7b4cc854e6ee67cafd012c37d2e88c8a6853c8d92e67c983ff96a6bdf3f10",
+          "sha256_after": "58d7b4cc854e6ee67cafd012c37d2e88c8a6853c8d92e67c983ff96a6bdf3f10"
+        }
+      },
+      "task_count": 3,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 13,
+          "instruction": "Sort the weights copy using smallerFirst as the third argument.",
+          "task_text": "Sort the copied vector in `ordered()` with `std::sort`, passing the supplied `smallerFirst` function as its third argument. The first probe should print `Weights: 2 2 5 7`.",
+          "reason": "Task 1 requires this local edit: Sort the weights copy using smallerFirst as the third argument. The marker sits immediately before `return weights;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    return weights;"
+        },
+        {
+          "task": 2,
+          "line": 17,
+          "instruction": "Replace the temporary return with count_if for weights of at least 5 kg.",
+          "task_text": "Implement `heavyCount()` using `std::count_if` and a lambda that accepts weights of at least `5` kg. Convert the small count to `int`; the probe should print `Heavy parcels: 2`.",
+          "reason": "Task 2 requires this local edit: Replace the temporary return with count_if for weights of at least 5 kg. The marker sits immediately before `return 0;`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    return 0;"
+        },
+        {
+          "task": 3,
+          "line": 23,
+          "instruction": "Insert the current name into result here.",
+          "task_text": "Insert each `name` into `result` inside `destinations()`. The final probe should print `Destinations: East West`.",
+          "reason": "Task 3 requires this local edit: Insert the current name into result here. The marker sits immediately before `}`.",
+          "additional_same_task_site": false,
+          "following_source_line": "    }"
+        }
+      ],
+      "token_equivalence": {
+        "method": "Clang raw lexer; remove comment and whitespace tokens only",
+        "token_count": 236,
+        "sha256": "82725a5e66299e092f3b490c44e11cab8a61df1c6c37e01e0db4bdf703d1471a",
+        "equal": true
+      },
+      "preserved": {
+        "front_matter": true,
+        "fences": true,
+        "tasks": true,
+        "images": true,
+        "reference_tests_manifest": true
+      },
+      "prose_change": {
+        "before": "The example prints `Office` and `Studio`. The braced list supplied to `uniqueRooms` constructs the vector argument from those strings. Your packing probes use separately supplied fixtures so each helper can be completed and checked independently. Leave the formatting in `main` intact. Completing this report brings together range-based algorithms and container choice without manual memory management.",
+        "after": "The example prints `Office` and `Studio`. The braced argument creates a vector for the function to read; the returned set keeps the distinct room names. In your packing report, work through the helpers separately. `ordered` changes its local copy, `heavyCount` only reads the weights, and `destinations` builds a new set. The output calls are already complete. Keep them unchanged so each line shows the result of its helper."
+      },
+      "native_starter": {
+        "stdout": "Weights: 7 2 5 2\nHeavy parcels: 0\nDestinations:\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Sort the copied vector in `ordered()` with `std::sort`",
+            "passed": false,
+            "error": "Error: Expected complete line: Weights: 2 2 5 7"
+          },
+          {
+            "name": "Task 2: Implement `heavyCount()` using `std::count_if` and a lambda that accepts weights of at least `5` kg",
+            "passed": false,
+            "error": "Error: Expected complete line: Heavy parcels: 2"
+          },
+          {
+            "name": "Task 3: Insert each `name` into `result` inside `destinations()`",
+            "passed": false,
+            "error": "Error: Expected complete line: Destinations: East West"
+          }
+        ]
+      },
+      "native_reference": {
+        "stdout": "Weights: 2 2 5 7\nHeavy parcels: 2\nDestinations: East West\n",
+        "stderr": "",
+        "compiler_diagnostics": "",
+        "test_rows": [
+          {
+            "name": "Task 1: Sort the copied vector in `ordered()` with `std::sort`",
+            "passed": true
+          },
+          {
+            "name": "Task 2: Implement `heavyCount()` using `std::count_if` and a lambda that accepts weights of at least `5` kg",
+            "passed": true
+          },
+          {
+            "name": "Task 3: Insert each `name` into `result` inside `destinations()`",
+            "passed": true
+          }
+        ]
+      },
+      "prerequisite_review": {
+        "assessed_changes": [
+          "Sort the copied vector in `ordered()` with `std::sort`, passing the supplied `smallerFirst` function as its third argument. The first probe should print `Weights: 2 2 5 7`.",
+          "Implement `heavyCount()` using `std::count_if` and a lambda that accepts weights of at least `5` kg. Convert the small count to `int`; the probe should print `Heavy parcels: 2`.",
+          "Insert each `name` into `result` inside `destinations()`. The final probe should print `Destinations: East West`."
+        ],
+        "finding": "Required concepts are introduced in preceding lessons or explained locally; see boundary_findings and existing_issues for cross-lesson dependencies."
+      }
+    }
+  ],
+  "protected_files": [
+    {
+      "path": "09-records/01-group-a-record/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/01-group-a-record/solution/main.cpp",
+      "sha256": "8d4ae49b40390b1f7ed7219b7dc86ab98685e66453db4d670dce6a4b8e555d94",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/01-group-a-record/test.js",
+      "sha256": "fe7773ed9790e6748e6a4e932cd3a4e435628045c5b0bcc05903bddf2a382f04",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/02-pass-a-record/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/02-pass-a-record/solution/main.cpp",
+      "sha256": "6f84867a58342bb8a1f41b5888203af2c14397b8d63d81f163f77ecee4736e2d",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/02-pass-a-record/test.js",
+      "sha256": "0d6a6e78bc9d0a0bef14e0ea6bca7e5ab34b518a4f6fe6f7d19c9dd08e9d47a0",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/03-name-a-state/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/03-name-a-state/solution/main.cpp",
+      "sha256": "e7fc5fdaeb62f20d5dea2a071c282a814ef7b2a3b705792e27df1462bf284eea",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/03-name-a-state/test.js",
+      "sha256": "ab2e6de3c378a85c670ae262e0faf11a2cff5f8e24f501b361c318066c5e1117",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/04-store-many-records/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/04-store-many-records/solution/main.cpp",
+      "sha256": "8cdf4549e1bdd2f4f8be7acba5aaee89c650fcc3fbf341aa0be2d388f879f3ab",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/04-store-many-records/test.js",
+      "sha256": "4c92385b603e37ff046b7663bf8f5d533dd2a6c819ea61b4070c21c6931e00a6",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/05-build-a-stock-report/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/05-build-a-stock-report/solution/main.cpp",
+      "sha256": "c8bd358e0d850dfa8cc79dddfc74e61cce7d1e0d36569e29312c57a59a7d6a53",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/05-build-a-stock-report/test.js",
+      "sha256": "4e1966a0179351a4bd7f940d2b8bd6b9dab25b6c9634cf8ea563691978f516e1",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/quiz/index.yaml",
+      "sha256": "2d8b720ffd47e7b5220e05d054532e68c2ecbf253205a108ea9c9c14bc14afc1",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/quiz/q01.md",
+      "sha256": "3445141cfe8e94cc6a621ba657ae9afe8f2d406290b63e20393c82a58273f297",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/quiz/q02.md",
+      "sha256": "a481229498952a645dfefeafe02232c901e2828cf9dc9bc5d35b3d882114cdab",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/quiz/q03.md",
+      "sha256": "f1cb9cef84162738ccc569e18280e13784f0fb7b03fb47db53e0e76929974bdc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "09-records/quiz/q04.md",
+      "sha256": "ee114de1f99e5a275a1a147b61f46e4e454f5ed36b3d6e67cf8c44c7412019ef",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/01-introduce-a-class/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/01-introduce-a-class/solution/main.cpp",
+      "sha256": "7c0dc8656c0c12fe5084f70e6f0592d657fa93afdc34838ea74af820d3a4438a",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/01-introduce-a-class/test.js",
+      "sha256": "76bdef54e77881a3a150d216197066b2f06e1992c5a3ab3d218bf929bd7690d6",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/02-initialize-with-a-constructor/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/02-initialize-with-a-constructor/solution/main.cpp",
+      "sha256": "5280380d814fdc8bc298101e457734ad34998564a40251a19c03b725e639dcf4",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/02-initialize-with-a-constructor/test.js",
+      "sha256": "1d04e97f06ca9540daaa31386750a03b321030790d4e4b2dac5c32ef90b0c181",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/protect-an-invariant-example.excalidraw",
+      "sha256": "4ffdb0e4797469f8c14ceb4b7406c4ab41850b3f1599451d10c10a57e99ea89d",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/protect-an-invariant-example.svg",
+      "sha256": "9b01ce527db4cd000b35aab6ecb3959110bd5e1f4e0d9f3fc74fffbec83bbcb2",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/solution/main.cpp",
+      "sha256": "e8455505767a2351313b3f8584961c67c0e08911131a2509800d5bfc890f2d64",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/test.js",
+      "sha256": "25c61fc22fb89f1bebcc7f0a632d7b813dfa1015161599d2d29c56e55ecc74da",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/04-read-a-const-object/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/04-read-a-const-object/solution/main.cpp",
+      "sha256": "feb3610fdc2eb72cbafde2a2dc02ee8b2f7710dbeb817c9d7b249336eff4913b",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/04-read-a-const-object/test.js",
+      "sha256": "0418fe236cadbb6247bf4efb4cad2f676bfd521e883020af473e6a3b4fa34c06",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/05-compose-small-objects/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/05-compose-small-objects/solution/main.cpp",
+      "sha256": "ee15d7bce96e391c919546d58dbffc14e63d3d9f8ecf43568f342e06a76a1106",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/05-compose-small-objects/test.js",
+      "sha256": "502d6240248b3467baba22b806ca72b59f3ad79dec045755362dfa2f790dd751",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/06-share-a-class-constant/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/06-share-a-class-constant/solution/main.cpp",
+      "sha256": "667a623a7ad00dea0d7dee46b162593370c7b8cfa86f5363805882e8225552d9",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/06-share-a-class-constant/test.js",
+      "sha256": "3b4d6175f705319e3681f807bd8873a4e83c6a6b96d2e547c3cad56b5c7c8a33",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/07-copy-an-object/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/07-copy-an-object/solution/main.cpp",
+      "sha256": "eef5d47e9940a344644dbc73d0f427438a194e3f9f7dc7c61cccf09fcd653415",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/07-copy-an-object/test.js",
+      "sha256": "55786ce8847f51134fced57eab7f48a37c05e63bb83ade0034a43369f71357c4",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/08-grant-a-friend-access/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/08-grant-a-friend-access/solution/main.cpp",
+      "sha256": "8e00dcb633e0926e9cc443340fbf368a8b19df9fc0b560f64e68f3c6fcf274f4",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/08-grant-a-friend-access/test.js",
+      "sha256": "7f78f1218b1aaf8b2d7a7839b6b2cd2d185887bd11efb4026983936060dd6a43",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/09-build-a-basket/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/09-build-a-basket/solution/main.cpp",
+      "sha256": "71eebc8f4d99cddf80e99b02981a45d2412b113a450239a909cd3cfd6ab3bf66",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/09-build-a-basket/test.js",
+      "sha256": "c1a048ec94e98f968e4bca15aeceeeccea9ba68dd604bc2632165488f59fe6ac",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/quiz/index.yaml",
+      "sha256": "e1ff586df7722a4ecb95575e1ca422b751590997bdf0382772bd8d3472dfe1c4",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/quiz/q01.md",
+      "sha256": "2168220fe26001258e5f8c694dce474cfd197a9954bb2c0f5f3a4cce92957726",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/quiz/q02.md",
+      "sha256": "df665c1be5c01120810fd0a7aba2a2f4abfcc53ce883b155b0aedc601d4df748",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/quiz/q03.md",
+      "sha256": "1c5075507acc2eaefd9df42978a0f2ac54ad7f933eace5b2f93cc1e40e82168a",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "10-classes/quiz/q04.md",
+      "sha256": "6a2342da32cb7e58b843ab46a9273e8689c16b61939c07219077b0136bcf3b48",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/01-follow-a-scope/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/01-follow-a-scope/solution/main.cpp",
+      "sha256": "5f2499b3aa8b2bb3828632b26a664dcc4f85530ccffb4fdebc6e3646173ba4bd",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/01-follow-a-scope/test.js",
+      "sha256": "ced5acb3c59f764b6ed30333b6d9a23de5dc6efe317e20eb976b7072d1635210",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/02-observe-a-destructor/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/02-observe-a-destructor/solution/main.cpp",
+      "sha256": "cbdad8fcb12361dba3614619a98f36842f669bf76a239ac01bd056dc3739c3e8",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/02-observe-a-destructor/test.js",
+      "sha256": "59a9b79f18a8208f991a35548390b5d64143d1c8286ae6eb732f0c6848fa6cda",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/03-allocate-and-release/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/03-allocate-and-release/solution/main.cpp",
+      "sha256": "e256dd8727c4222b75f57d2298bae309edf0bcf1d0d6a894881194f9121c7178",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/03-allocate-and-release/test.js",
+      "sha256": "c3a6ca64557fb45ba0a3e7ae24f9c13eb4e6cc508773d0c2f78c6d5ad8337222",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/04-own-with-unique-ptr/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/04-own-with-unique-ptr/solution/main.cpp",
+      "sha256": "a34e0127c321e21ef22db6f4b8b7cd8bd5c89754dd8cf86c2e0eb910cecd5fd5",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/04-own-with-unique-ptr/test.js",
+      "sha256": "17dd54cf44adc339c89e4079271f3e92f50bf3967a3d7c21f3657aab8ce8d20e",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/solution/main.cpp",
+      "sha256": "84bf5baf0780bd881cea649ae57cbd907bcfd4d0ab1953ce3994c05cf4959180",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/test.js",
+      "sha256": "d9a22f2a49da29c8bae41dd84885a1d3f2dc2baafc13b4f16eab3d9953711cd5",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/transfer-ownership-example.excalidraw",
+      "sha256": "0065d8b0e54439d2d9015f7df38b8a85cdfa21be89db646a71a1987361fe23d6",
+      "unchanged_from_baseline": false,
+      "external_asset_drift": true
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/transfer-ownership-example.svg",
+      "sha256": "02426b7ed4a00d7a39b92057fe3e00e011e5f4fd4c1c9303b5e469fe8194449f",
+      "unchanged_from_baseline": false,
+      "external_asset_drift": true
+    },
+    {
+      "path": "11-ownership/06-prefer-the-rule-of-zero/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/06-prefer-the-rule-of-zero/solution/main.cpp",
+      "sha256": "8841ee16ebfda53fecbff552df3b840490282e9aad6b5c33271924ab2503a55f",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/06-prefer-the-rule-of-zero/test.js",
+      "sha256": "b2ba1118753fd0b6fe8e7178097c7cd5b5dfb3962edf30e2304cc40a6c1135ca",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/quiz/index.yaml",
+      "sha256": "a723e7ba5e9bfd4c0c43fa406cff5c416baa41949f9577d2286d14be2a5b4c7b",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/quiz/q01.md",
+      "sha256": "12fbd95e406dc0a7d74e364ce5c5711465c40dea5eae7a46295d0770f30cea7d",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/quiz/q02.md",
+      "sha256": "d7ef5718a11a0c3bdd231a4efee90793007d588908689ecf2d14c20ac609d14b",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/quiz/q03.md",
+      "sha256": "c9331fb2965438f35128447f2ab45fc79517cf3eb8193aa15d64a06aa18db809",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "11-ownership/quiz/q04.md",
+      "sha256": "48a6ce36a4b2d0875a768fa3ddf4cc48b7323f9c645b5b8955f5a89f82c6cde6",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/solution/main.cpp",
+      "sha256": "0a21ada4a5df1a065a298115cd4dc96a38e0eb4c07f006f6999a65f56ca32bbb",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/test.js",
+      "sha256": "d68b5ad643e0bdf1ef0b7acc880c3e593dcb14c824d09a378d06a45423152da7",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/understand-iterators-example.excalidraw",
+      "sha256": "1a3017eaa21cc91c227ebb985eb2c2b292858675e0ce69f84124260efa8ee314",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/understand-iterators-example.svg",
+      "sha256": "b952cf6e1518e6ed31bf407a1695cf1d04618bbf3c1b5f7d528e65b28c0867a8",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/02-sort-a-range/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/02-sort-a-range/solution/main.cpp",
+      "sha256": "e688fd8d5ed7af040764808dbbd58aadd67ab3c6277e30a2dbed77d2e6657b3e",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/02-sort-a-range/test.js",
+      "sha256": "8011716388e9a4ea493b677b3a6e05860372c719deef42acd33e3b67f459f486",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/03-find-and-count/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/03-find-and-count/solution/main.cpp",
+      "sha256": "e869b74c0fe8ef519aeb973502e61e1f7451484c061aad787d444670c4be2610",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/03-find-and-count/test.js",
+      "sha256": "a468d1a9fd6b5c20f019799a57c5d27aeffa04d67ffc97c6ca1e586de333f5d8",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/04-write-a-lambda/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/04-write-a-lambda/solution/main.cpp",
+      "sha256": "d566bee46bc01d04d84c0ad5b5450dea2a967e07e6822945d8748f6ba58156e4",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/04-write-a-lambda/test.js",
+      "sha256": "6e5b1f1ad46e1ecd5871a8d10737bfc94009181d927e819ee60814b0c1875ad3",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/capture-a-value-example.excalidraw",
+      "sha256": "8ca6df7379c493c614892841e51ac8137b993d922ef6b5b19a9300d0a4ee2400",
+      "unchanged_from_baseline": false,
+      "external_asset_drift": true
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/capture-a-value-example.svg",
+      "sha256": "f51c5ba2ec2807642c67ecf92f04007173807f106df17af64bac572f9a41c4e8",
+      "unchanged_from_baseline": false,
+      "external_asset_drift": true
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/solution/main.cpp",
+      "sha256": "843e520714c12765f19c2361254e441437436cefa985cb0b98a9eb01302dd997",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/test.js",
+      "sha256": "afe91a373e21afd98ae0d359ee9bd91af77fe8c2cb6b70dd9c094a1b4884381a",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/06-accumulate-a-total/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/06-accumulate-a-total/solution/main.cpp",
+      "sha256": "18607f4d5079b5493ed527ad45cc47b6fac879bda09b7d4ca5de39d31f769dfe",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/06-accumulate-a-total/test.js",
+      "sha256": "1d973cb11018dd18dd2abe04cfc12fce290830f60e6049a5bdf59d9544db28e7",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/07-look-up-with-map/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/07-look-up-with-map/solution/main.cpp",
+      "sha256": "c55585d541a77ee04e1ca4eb391bb6b1056385de69746d3375074fa643d08082",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/07-look-up-with-map/test.js",
+      "sha256": "5b4030433c2bf4c9d95ba9085050267a8e9084f679417960f22f057dac05be35",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/08-keep-unique-values/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/08-keep-unique-values/solution/main.cpp",
+      "sha256": "40023d9610ba57b939e8f96bcc5bcdad1d7b7f773aa4507ef886edad372d1f3d",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/08-keep-unique-values/test.js",
+      "sha256": "5e192ab67fcb53beabf8046ee15e8b36396b77f2def7b4c851045bff9094dd4f",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/09-stack-and-queue/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/09-stack-and-queue/solution/main.cpp",
+      "sha256": "181eea4dda3947eca56f84f9806395a092526e4efc113930b5990e4b44388de1",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/09-stack-and-queue/test.js",
+      "sha256": "703159452e003d604593f1da86fe0e3320c055a943a0cb1f6b1d55279c984365",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/10-work-at-both-ends/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/10-work-at-both-ends/solution/main.cpp",
+      "sha256": "95a155947b4afebfd15c8007f474f5db3c343a9a2adb784f5931e7afefd1ef43",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/10-work-at-both-ends/test.js",
+      "sha256": "ba62b05a7ebab965af7ee428101e76457ba276ce7dab1e2d273b939a7d03bdbf",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/11-insert-in-a-list/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/11-insert-in-a-list/solution/main.cpp",
+      "sha256": "99e7df28ff62acabc42cc9d44aececc6f4fae68c72a792494388140dbbacd53a",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/11-insert-in-a-list/test.js",
+      "sha256": "f56a7e00cd3af0643937626ff94054658a9280db94ca660525b42617407678cc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/12-organize-a-packing-list/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/12-organize-a-packing-list/solution/main.cpp",
+      "sha256": "e50e880d9cb772d5bf067af923fbf189967f20ccf3d026a5c845292caeb0792e",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/12-organize-a-packing-list/test.js",
+      "sha256": "58d7b4cc854e6ee67cafd012c37d2e88c8a6853c8d92e67c983ff96a6bdf3f10",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/index.yaml",
+      "sha256": "d7832429391c59fa54c2ecd6d5f440438cdf5355115ab0bfec08fe9c5013f394",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q01.md",
+      "sha256": "977880c82a0f3a62d662f0013cd10debdb3be61eb8204eb25ccb5b56c0689495",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q02.md",
+      "sha256": "b67db05bfd08cc1f7caf4d8a38f8157891a12b27647553b2945189b8ced5078a",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q03.md",
+      "sha256": "46b5edd4489e9a8944e30ac1b89ff35c5f4c1b788c49c851e63faaa0d2d6a8e8",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q04.md",
+      "sha256": "44ed2bf8ed0a4e279aeaa311e6407386dfa7425f02e74fa7c10ce1301fc07a4f",
+      "unchanged_from_baseline": true,
+      "external_asset_drift": false
+    }
+  ],
+  "counts": {
+    "lessons": 32,
+    "tasks": 47,
+    "todo_markers": 47,
+    "native_runs": 64,
+    "protected_files": 124
+  },
+  "limitations": [
+    "Native compilation and a small equal-only output-test evaluator are not application or WASM acceptance. Parent owns real loader/browser verification.",
+    "Fixed-fixture output tests do not establish that the requested algorithm was used. Tests and references are preserved."
+  ],
+  "boundary_findings": [
+    "08 final lifetime reading prepares borrowed access in 09 record functions; no dangling examples added.",
+    "09 public records lead into 10 controlled operations; opening class explanation now explicitly contrasts the interfaces.",
+    "10 Basket leads into 11 local lifetime and automatic member cleanup; opening scope explanation now makes that connection.",
+    "11 value ownership leads into 12 borrowed iterators; iterator introduction now states that positions do not own containers.",
+    "12 packing helpers precede 13 namespace grouping. Neighboring 13 first lesson read only; no unmet prerequisite found."
+  ],
+  "existing_issues": [
+    "10 compose-small-objects task 2 depends on task 1 initialization; prose already disclosed this and now gives a clearer order.",
+    "10 share-a-class-constant task 2 depends on task 1 capacity; clarified order without changing assessments.",
+    "10 build-a-basket task 2 depends on task 1 insertion; clarified order without changing assessments.",
+    "Existing displayed test names are truncated in 10 compose-small-objects Task 2 and grant-a-friend-access Task 1. Test-file repairs are outside ownership."
+  ],
+  "external_asset_drift": [
+    "11-ownership/05-transfer-ownership/transfer-ownership-example.excalidraw",
+    "11-ownership/05-transfer-ownership/transfer-ownership-example.svg",
+    "12-algorithms-and-containers/05-capture-a-value/capture-a-value-example.excalidraw",
+    "12-algorithms-and-containers/05-capture-a-value/capture-a-value-example.svg"
+  ],
+  "verification_note": "All reference/test/quiz/manifest bytes unchanged. Four protected image/companion files differ from shared baseline due to work outside this agent; no image writes performed here. Markdown image references preserved."
+}

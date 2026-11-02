@@ -1,5 +1,8 @@
 #include <stdio.h>
-struct Stock { const char *label; int rolls; };
+struct Stock {
+    const char *label;
+    int rolls;
+};
 int main(void) {
     struct Stock poster = {"Poster paper", 4};
     poster.rolls += 2;

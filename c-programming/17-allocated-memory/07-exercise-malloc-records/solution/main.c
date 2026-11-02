@@ -1,10 +1,13 @@
 #include <stdio.h>
 #include <stdlib.h>
-struct Part { int count; };
+struct Part {
+    int count;
+};
 int main(void) {
     size_t n = 3;
     struct Part *parts = malloc(n * sizeof *parts);
-    if (parts == NULL) return 1;
+    if (parts == NULL)
+        return 1;
     parts[0].count = 1;
     parts[1].count = 2;
     parts[2].count = 4;

@@ -1,0 +1,2738 @@
+{
+  "lessons": [
+    {
+      "lesson": "13-reusable-code/01-organize-with-namespaces/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "b0f9b13a07c7d01e12ae7179716018f794c7a4a6ac680ae6d7d7d9c4441d44a2",
+      "after_sha256": "fc2fdbb1b91f85823241dcb1ee61851ce1f95bd53be74787d821a1f9934f10d2",
+      "before_after_prose": {
+        "before": "The supplied output lines currently use placeholder numbers.",
+        "after": "The variables in `main` currently hold zero. The output lines print those variables, so you can leave the printing code alone."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 9,
+          "instruction": "Replace the temporary zero with a call to the morning places function.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 11,
+          "instruction": "Replace the temporary zero with a call to the evening places function.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "13-reusable-code/01-organize-with-namespaces/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "13-reusable-code/01-organize-with-namespaces/lesson.md": {
+          "before_sha256": "b0f9b13a07c7d01e12ae7179716018f794c7a4a6ac680ae6d7d7d9c4441d44a2",
+          "after_sha256": "fc2fdbb1b91f85823241dcb1ee61851ce1f95bd53be74787d821a1f9934f10d2"
+        },
+        "13-reusable-code/01-organize-with-namespaces/main.cpp": {
+          "before_sha256": "b228bcb3be0007d792438609bb373f2d7587299094f5c9a20b4b5d40b3eaaf8a",
+          "after_sha256": "1da9f0122bebe496c8f0942149b80976b4c8f37351c7d0578d2863d0bc1b8fd9"
+        },
+        "13-reusable-code/01-organize-with-namespaces/solution/main.cpp": {
+          "before_sha256": "7ef7b448e0c48ed7d6ae002e0e6da1b805df1fe681580f497e4b6fedce4cc855",
+          "after_sha256": "7ef7b448e0c48ed7d6ae002e0e6da1b805df1fe681580f497e4b6fedce4cc855"
+        },
+        "13-reusable-code/01-organize-with-namespaces/test.js": {
+          "before_sha256": "407e8e5c94b2644c1895e22c30992d8e2adddd8c4983c05b53dfda618182790c",
+          "after_sha256": "407e8e5c94b2644c1895e22c30992d8e2adddd8c4983c05b53dfda618182790c"
+        }
+      },
+      "prerequisites": "Prior functions, classes, reference and container lessons; callback connects to module 12 algorithms.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 67,
+        "sha256": "9d68dd0e5f76fe975f873fb7d184413d7fe98ecbb86f2180c16eddc3c6b656de",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Morning: 0\nEvening: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Initialize",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Initialize",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Morning: 18\nEvening: 24\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Initialize",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Initialize",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "13-reusable-code/02-name-a-type/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "a59a79b39196fd10a54a97baf6e72794858a807b7f7f060d1ee05313df308bcc",
+      "after_sha256": "44e10982f244b20e618757819a86cbdf6ef283e8ce5cb47d5c3604b563af346f",
+      "before_after_prose": {
+        "before": "The first task fills a collection; the second uses the same alias in a helper's implementation.",
+        "after": "First, return a reading list from `makeList`. Then complete `firstTitle`, which receives a list through that alias. Check whether the list is empty before reading its first element; an empty vector has no first title to return."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 6,
+          "instruction": "Replace the temporary empty list with the three requested titles.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "instruction": "Replace the temporary return with empty-list handling and the first title.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "13-reusable-code/02-name-a-type/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "13-reusable-code/02-name-a-type/lesson.md": {
+          "before_sha256": "a59a79b39196fd10a54a97baf6e72794858a807b7f7f060d1ee05313df308bcc",
+          "after_sha256": "44e10982f244b20e618757819a86cbdf6ef283e8ce5cb47d5c3604b563af346f"
+        },
+        "13-reusable-code/02-name-a-type/main.cpp": {
+          "before_sha256": "961900ed68dbe3698febbfaf728468cab1e787cda04c8d1223ace74da23b9241",
+          "after_sha256": "2548621303cb269141c08f9803197ebd764fa190a5aa21adb84a19c914c5ab3b"
+        },
+        "13-reusable-code/02-name-a-type/solution/main.cpp": {
+          "before_sha256": "7e664ab4fe069acd27dade83c31721c3042940b6257a7f6921d33154046029cb",
+          "after_sha256": "7e664ab4fe069acd27dade83c31721c3042940b6257a7f6921d33154046029cb"
+        },
+        "13-reusable-code/02-name-a-type/test.js": {
+          "before_sha256": "e3a3c4a0f6c56b67b41f08672e9e276bd6a741483c2cf58284ea3fe5ea375d6f",
+          "after_sha256": "e3a3c4a0f6c56b67b41f08672e9e276bd6a741483c2cf58284ea3fe5ea375d6f"
+        }
+      },
+      "prerequisites": "Prior functions, classes, reference and container lessons; callback connects to module 12 algorithms.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 117,
+        "sha256": "a552437f6afb1d1eea6c9259c7cf3e1c9cfb40151a60f783aa2b92e47ea4fb4a",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Count: 0\nFirst: unfinished\nEmpty first: unfinished\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/02-name-a-type/main.cpp:9:43: warning: unused parameter 'titles' [-Wunused-parameter]\n    9 | std::string firstTitle(const ReadingList& titles) {\n      |                                           ^\n1 warning generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Return a",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Complete",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Count: 3\nFirst: Harbor\nEmpty first: none\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Return a",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Complete",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "13-reusable-code/03-compute-with-constexpr/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "dfd487ef02f41e93ae2d8afb9346e3c1402ded0fea1c954bfee5cdf15c50c168",
+      "after_sha256": "c5d62625e2c8acd1f60d365febf16267069aa92aa22aad121dc9b0a41ac47454",
+      "before_after_prose": {
+        "before": "The two probes use separate declarations so the first change does not depend on the second.",
+        "after": "The first array gets its size from `capacity(3)`. The second uses `secondShelves * 4` directly. This lets you check the function and the shelf setting separately."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 4,
+          "instruction": "Replace the temporary return with the capacity for the given shelves.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "instruction": "Replace the temporary shelf count with the requested fixed count.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "13-reusable-code/03-compute-with-constexpr/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "13-reusable-code/03-compute-with-constexpr/lesson.md": {
+          "before_sha256": "dfd487ef02f41e93ae2d8afb9346e3c1402ded0fea1c954bfee5cdf15c50c168",
+          "after_sha256": "c5d62625e2c8acd1f60d365febf16267069aa92aa22aad121dc9b0a41ac47454"
+        },
+        "13-reusable-code/03-compute-with-constexpr/main.cpp": {
+          "before_sha256": "531fe7d8ff89b23b2395a0d53df44408fb3ba5dc8f2a91013112e06f0585d818",
+          "after_sha256": "b40b49675d53bb8921f5a5847cad1b0dd153d5ea094513741bbe41c066f4de8a"
+        },
+        "13-reusable-code/03-compute-with-constexpr/solution/main.cpp": {
+          "before_sha256": "96d8bd45cffcf4c3485d7b9bb443c43c3ab16a7ad5ef3f87c2d0925ad805fd6d",
+          "after_sha256": "96d8bd45cffcf4c3485d7b9bb443c43c3ab16a7ad5ef3f87c2d0925ad805fd6d"
+        },
+        "13-reusable-code/03-compute-with-constexpr/test.js": {
+          "before_sha256": "c2c1ab74f985f1d57cbd5f8ffc29abe0383c6e08c9a8e3abf26b4eb05fd2cdcb",
+          "after_sha256": "c2c1ab74f985f1d57cbd5f8ffc29abe0383c6e08c9a8e3abf26b4eb05fd2cdcb"
+        }
+      },
+      "prerequisites": "Prior functions, classes, reference and container lessons; callback connects to module 12 algorithms.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 99,
+        "sha256": "6aaef5e66a351c97b807bf347765ef7cf4ae860dd49023274f9cf69d7671b05f",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "First capacity: 0\nSecond capacity: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/03-compute-with-constexpr/main.cpp:3:28: warning: unused parameter 'shelves' [-Wunused-parameter]\n    3 | constexpr int capacity(int shelves) {\n      |                            ^\n1 warning generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Implement",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Set the",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "First capacity: 12\nSecond capacity: 20\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Implement",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Set the",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "13-reusable-code/04-check-an-assumption/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "ff001ed33962dcdc5b6cb948248b807ed41d6c7bb97be7849e7f7d80b67a2b61",
+      "after_sha256": "35ca6e0df9b80d4c31767f5405e8d321d3deeab1095969e0a02007957c5f192a",
+      "before_after_prose": {
+        "before": "Your edits preserve these rules while making the result useful.",
+        "after": "The first check requires a positive shelf count. The check inside `freePlaces` requires `used` to lie between zero and `capacity`. Once that condition holds, the unused places are the capacity left after subtracting the used places."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 3,
+          "instruction": "Replace the temporary shelf count; keep the positive-count assertion.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 8,
+          "instruction": "Replace the temporary return with unused places after the assertion.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "13-reusable-code/04-check-an-assumption/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "13-reusable-code/04-check-an-assumption/lesson.md": {
+          "before_sha256": "ff001ed33962dcdc5b6cb948248b807ed41d6c7bb97be7849e7f7d80b67a2b61",
+          "after_sha256": "35ca6e0df9b80d4c31767f5405e8d321d3deeab1095969e0a02007957c5f192a"
+        },
+        "13-reusable-code/04-check-an-assumption/main.cpp": {
+          "before_sha256": "e50d439164c7228e9b0a6966f609275a2524a83f5194b986059a704eee76adda",
+          "after_sha256": "a9adf7f6f89a1e74e0e05d7e1198382962fe561d3d7efeb74c97c7ac0ae0d4a6"
+        },
+        "13-reusable-code/04-check-an-assumption/solution/main.cpp": {
+          "before_sha256": "e617080d1c57b71c5312c8f2299f9acb206decc6557ad432823a108fce68b37c",
+          "after_sha256": "e617080d1c57b71c5312c8f2299f9acb206decc6557ad432823a108fce68b37c"
+        },
+        "13-reusable-code/04-check-an-assumption/test.js": {
+          "before_sha256": "8fa3a5b3db6a995d30cdc77811cc03a9102875c7e3309427b3015079d9de98f0",
+          "after_sha256": "8fa3a5b3db6a995d30cdc77811cc03a9102875c7e3309427b3015079d9de98f0"
+        }
+      },
+      "prerequisites": "Prior functions, classes, reference and container lessons; callback connects to module 12 algorithms.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 81,
+        "sha256": "a13e3e2a814b291a216591249f081cba1f8e658dcef027abeecba5d584ec33e6",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Configured shelves: 1\nFree places: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Set",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Return the unused places from",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Configured shelves: 4\nFree places: 13\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Set",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Return the unused places from",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "13-reusable-code/05-write-a-function-template/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "cd04cae684d0a155d9c04392689adf46da5826572be276f6f93e657ca8e0f142",
+      "after_sha256": "7f57717943e8faa45d6d6b37e995e2cdab54ca999509db3362d2898d1ff386df",
+      "before_after_prose": {
+        "before": "Complete its shared decision rather than writing separate integer and decimal functions.",
+        "after": "Replace the temporary `return a;` with a decision that compares both arguments. Returning the first argument happens to work for some calls, so use the reversed-argument probes to check that your function selects by value, not position."
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 4,
+          "instruction": "Replace this temporary return with a comparison that selects the larger argument.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "13-reusable-code/05-write-a-function-template/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "13-reusable-code/05-write-a-function-template/lesson.md": {
+          "before_sha256": "cd04cae684d0a155d9c04392689adf46da5826572be276f6f93e657ca8e0f142",
+          "after_sha256": "7f57717943e8faa45d6d6b37e995e2cdab54ca999509db3362d2898d1ff386df"
+        },
+        "13-reusable-code/05-write-a-function-template/main.cpp": {
+          "before_sha256": "184a9ba235488bff099ad44f9cb74f2e0b6dbab4978eaf3dcd62c5632f79f886",
+          "after_sha256": "f483da28d6a9c4583dad2ea8c44f7f6adbf1aea8b552357b5b60d6e0efde7494"
+        },
+        "13-reusable-code/05-write-a-function-template/solution/main.cpp": {
+          "before_sha256": "e54e75be9aa89c4c3a7ac24c979ad75687d3108e8d52ec46facfe26bf5f6393d",
+          "after_sha256": "e54e75be9aa89c4c3a7ac24c979ad75687d3108e8d52ec46facfe26bf5f6393d"
+        },
+        "13-reusable-code/05-write-a-function-template/test.js": {
+          "before_sha256": "e4c6ce49bc34842a28b1a80ef2902f04dfa0faff60b42be1f11de5a57b94e980",
+          "after_sha256": "e4c6ce49bc34842a28b1a80ef2902f04dfa0faff60b42be1f11de5a57b94e980"
+        },
+        "13-reusable-code/05-write-a-function-template/write-a-function-template-example.excalidraw": {
+          "before_sha256": "1b7b74877f10165f5621e67ea9f3424a7456b5c5ce991f3555911ad2e8ddc535",
+          "after_sha256": "859fcffa7a5556d97de8f0befc84dd5843830d524ca974b699de3d952ce4dc5b",
+          "external_asset_drift": true
+        },
+        "13-reusable-code/05-write-a-function-template/write-a-function-template-example.svg": {
+          "before_sha256": "20af7c29d102803a5a7f1509ce2f1de48b90d7ec3f63c7b43c92e67801f2a83c",
+          "after_sha256": "85d43e69d79890c64e6d5d1c43a7a937ed3a010efbce23f5512ad09c97d130cd",
+          "external_asset_drift": true
+        }
+      },
+      "prerequisites": "Prior functions, classes, reference and container lessons; callback connects to module 12 algorithms.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 105,
+        "sha256": "cdaa59fc73d2e1fa54e9234558bf1416a522e863ca9b3094c6580cbcf7ff9b4c",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Integer: 3\nDecimal: 1.5\nReversed integer: 9\nReversed decimal: 2.5\nEqual: 4\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/05-write-a-function-template/main.cpp:3:17: warning: unused parameter 'b' [-Wunused-parameter]\n    3 | T larger(T a, T b) {\n      |                 ^\n1 warning generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Integer: 9\nDecimal: 2.5\nReversed integer: 9\nReversed decimal: 2.5\nEqual: 4\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "13-reusable-code/06-write-a-class-template/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "d71862cf13886f6ee09eb20022fd102d3e42a77866de7f270c495c464323d7cb",
+      "after_sha256": "70ccdc0a69088b706db80f2ff0a36da9b91bf9262eae52f95ffe1729a91c5bd6",
+      "before_after_prose": {
+        "before": "You will finish the getter and setter independently.",
+        "after": "The constructor already puts its argument into `value`. The getter should read that same member; the setter should replace it with `replacement`. You do not need separate methods for integers and strings because `T` stands for the chosen type throughout the class."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 9,
+          "instruction": "Replace the temporary T{} return with the stored value.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 13,
+          "instruction": "Assign replacement to the stored value here.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "13-reusable-code/06-write-a-class-template/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "13-reusable-code/06-write-a-class-template/lesson.md": {
+          "before_sha256": "d71862cf13886f6ee09eb20022fd102d3e42a77866de7f270c495c464323d7cb",
+          "after_sha256": "70ccdc0a69088b706db80f2ff0a36da9b91bf9262eae52f95ffe1729a91c5bd6"
+        },
+        "13-reusable-code/06-write-a-class-template/main.cpp": {
+          "before_sha256": "51f8112e7ddbd122c19327515535d98c84c78d47f640fb0eeaa29f3ac2596348",
+          "after_sha256": "6961823d8225c2eecbfb9e6343734f7d897fcd9c0e8e29ee18bbe7969348e8f1"
+        },
+        "13-reusable-code/06-write-a-class-template/solution/main.cpp": {
+          "before_sha256": "af77853980997863c44bf4f85529a73a629f68cd86293d992ee937bf2731c5da",
+          "after_sha256": "af77853980997863c44bf4f85529a73a629f68cd86293d992ee937bf2731c5da"
+        },
+        "13-reusable-code/06-write-a-class-template/test.js": {
+          "before_sha256": "76a5e111409421eea562a73c5fa9a4cd05c63229431913b2645f29d1708443c8",
+          "after_sha256": "76a5e111409421eea562a73c5fa9a4cd05c63229431913b2645f29d1708443c8"
+        }
+      },
+      "prerequisites": "Prior functions, classes, reference and container lessons; callback connects to module 12 algorithms.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 128,
+        "sha256": "ee32517e61668c51032182d3fe177a4b6fe52dc0fa8a28794bc5d7315b1c473e",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Stored: 0\nChanged: Old\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/06-write-a-class-template/main.cpp:12:16: warning: unused parameter 'replacement' [-Wunused-parameter]\n   12 |     void set(T replacement) {\n      |                ^\n1 warning generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Stored: 8\nChanged: New\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "13-reusable-code/07-overload-an-operator/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "095f45a6557bc7412e3876f7155e4e3354b5ec0474b65237d1b37e179882d73a",
+      "after_sha256": "a1305db41a1dbc43063380ea0bb59c61d65d0787c22d15b4ae6f927bbd4367e0",
+      "before_after_prose": {
+        "before": "Operators are familiar function-call notation. For a class type, you can define what an operator does when the built-in operations do not already describe it. The goal is a predictable meaning, not a clever shortcut.",
+        "after": "You have used `+` to add numbers. For a small class such as a distance or a page count, you can write a function named `operator+` to define addition for that type. A reader should still be able to understand `a + b` as a sum, without knowing the function body."
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 6,
+          "instruction": "Replace the temporary zero count with a new combined PageCount.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "13-reusable-code/07-overload-an-operator/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "13-reusable-code/07-overload-an-operator/lesson.md": {
+          "before_sha256": "095f45a6557bc7412e3876f7155e4e3354b5ec0474b65237d1b37e179882d73a",
+          "after_sha256": "a1305db41a1dbc43063380ea0bb59c61d65d0787c22d15b4ae6f927bbd4367e0"
+        },
+        "13-reusable-code/07-overload-an-operator/main.cpp": {
+          "before_sha256": "779a8a50fb28b3a672312fd2180fada0e8e08823421b314fd5107937b4f49822",
+          "after_sha256": "00554d422e441dc35b67f4962f13b0405e8d510e5c942ad7bf4f08727a038b8c"
+        },
+        "13-reusable-code/07-overload-an-operator/solution/main.cpp": {
+          "before_sha256": "2aa97d8b573c293255e63cc0a21478dd54f36f06d649f17f0aac1423ce166edd",
+          "after_sha256": "2aa97d8b573c293255e63cc0a21478dd54f36f06d649f17f0aac1423ce166edd"
+        },
+        "13-reusable-code/07-overload-an-operator/test.js": {
+          "before_sha256": "4e09037419a87b722bb806dad3236cf995c4ac414f1a6c6aee872a442d3d8a56",
+          "after_sha256": "4e09037419a87b722bb806dad3236cf995c4ac414f1a6c6aee872a442d3d8a56"
+        }
+      },
+      "prerequisites": "Prior functions, classes, reference and container lessons; callback connects to module 12 algorithms.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 90,
+        "sha256": "00820d0e5d2095b2b585e67f478c7f33a1b7d115a88188db475deb947c521172",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Combined: 0\nOriginals: 120 80\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/07-overload-an-operator/main.cpp:5:38: warning: unused parameter 'a' [-Wunused-parameter]\n    5 | PageCount operator+(const PageCount& a, const PageCount& b) {\n      |                                      ^\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/07-overload-an-operator/main.cpp:5:58: warning: unused parameter 'b' [-Wunused-parameter]\n    5 | PageCount operator+(const PageCount& a, const PageCount& b) {\n      |                                                          ^\n2 warnings generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Implement",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Combined: 200\nOriginals: 120 80\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Implement",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "13-reusable-code/08-pass-a-function/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "66310b94e7e4cedddf41c8a1fd4490a65841e5f85bf815febc1d7d2b863d272b",
+      "after_sha256": "07dc256745475ab525d14590c32d87bbf41b8ea36f9902a71555669305cef4f5",
+      "before_after_prose": {
+        "before": "Your first edit lets the caller invoke a non-null callback; your second chooses which calculation a separate pointer stores.",
+        "after": "In `apply`, the null guard is already complete. Replace the return after it so the selected function computes the answer. In `main`, `selected` is a separate function pointer: change which function it names, leaving the later `selected(6)` call in place."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 7,
+          "instruction": "Replace this temporary return with the callback result; keep the null guard.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 12,
+          "instruction": "Replace the selected function name with doubleValue; do not call it here.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "13-reusable-code/08-pass-a-function/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "13-reusable-code/08-pass-a-function/lesson.md": {
+          "before_sha256": "66310b94e7e4cedddf41c8a1fd4490a65841e5f85bf815febc1d7d2b863d272b",
+          "after_sha256": "07dc256745475ab525d14590c32d87bbf41b8ea36f9902a71555669305cef4f5"
+        },
+        "13-reusable-code/08-pass-a-function/main.cpp": {
+          "before_sha256": "4e8269dac0c74a2fb0dedb6bab23a0c320daebf4f55740002b2da8a044277558",
+          "after_sha256": "d20561b62d271ca959278f1b308acf59e1244d563373b69744aa81288d8a4e1c"
+        },
+        "13-reusable-code/08-pass-a-function/solution/main.cpp": {
+          "before_sha256": "d2686d05f18f8d4b54dcbe34eb550e09ddba16ff7753914db494def99f87ff13",
+          "after_sha256": "d2686d05f18f8d4b54dcbe34eb550e09ddba16ff7753914db494def99f87ff13"
+        },
+        "13-reusable-code/08-pass-a-function/test.js": {
+          "before_sha256": "c921cade8796793affb4ff8bccd9bf3fc5085c94693652e7bf3045b4e9ef8322",
+          "after_sha256": "c921cade8796793affb4ff8bccd9bf3fc5085c94693652e7bf3045b4e9ef8322"
+        }
+      },
+      "prerequisites": "Prior functions, classes, reference and container lessons; callback connects to module 12 algorithms.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 119,
+        "sha256": "c57527de511786d921f20bc3b66686c065a72f5ef5c9b94eb1aed41d8876fad6",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Applied: 4\nSelected: 9\nNo callback: 4\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Call",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Set",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Applied: 7\nSelected: 12\nNo callback: 4\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Call",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Set",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "13-reusable-code/09-follow-recursion/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "03fe7706849a11047aefe5eabe078a4bafc48c1b9574aadc84baf4fe863b7ab1",
+      "after_sha256": "6391143b3116c085d4ee65568ba509e084c1f741874c8b5d512b5090e027df05",
+      "before_after_prose": {
+        "before": "Read a trace before pressing Run: note the arguments on the way down, then the returned totals on the way back. The base-case probe should remain zero after your edit.",
+        "after": "Before running your edit, trace a call with two links. The calls should reach one link and then zero; each waiting call adds its own box when the next result returns. Keep the supplied base case in place so zero links still needs zero boxes."
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 4,
+          "instruction": "Replace this temporary return with one box plus a call for one fewer link.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "13-reusable-code/09-follow-recursion/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "13-reusable-code/09-follow-recursion/follow-recursion-example.excalidraw": {
+          "before_sha256": "5e9c944e7f4895c6a3dbc04effce6e6a36a00e5d27cbb73d8b156262be85808c",
+          "after_sha256": "5e9c944e7f4895c6a3dbc04effce6e6a36a00e5d27cbb73d8b156262be85808c",
+          "external_asset_drift": false
+        },
+        "13-reusable-code/09-follow-recursion/follow-recursion-example.svg": {
+          "before_sha256": "e6b5e13e83de7981d8435dac4f05dce516f989608e1e750bf2ded62568de0ae7",
+          "after_sha256": "e6b5e13e83de7981d8435dac4f05dce516f989608e1e750bf2ded62568de0ae7",
+          "external_asset_drift": false
+        },
+        "13-reusable-code/09-follow-recursion/lesson.md": {
+          "before_sha256": "03fe7706849a11047aefe5eabe078a4bafc48c1b9574aadc84baf4fe863b7ab1",
+          "after_sha256": "6391143b3116c085d4ee65568ba509e084c1f741874c8b5d512b5090e027df05"
+        },
+        "13-reusable-code/09-follow-recursion/main.cpp": {
+          "before_sha256": "7dfbc27a2195c852ae11f66909d56f4aff0e849c411e2ec319aec657f44eecf7",
+          "after_sha256": "0f1a0ca55fa0c6c09c1be1f6004fe5afc8390beac4b25a7774bbe6896fdbecb9"
+        },
+        "13-reusable-code/09-follow-recursion/solution/main.cpp": {
+          "before_sha256": "2f39b1b60b6979962ddbaa78340ec61a03d9f7b37ea9f39b8ec068e797d3fdcd",
+          "after_sha256": "2f39b1b60b6979962ddbaa78340ec61a03d9f7b37ea9f39b8ec068e797d3fdcd"
+        },
+        "13-reusable-code/09-follow-recursion/test.js": {
+          "before_sha256": "0e6949c06f760c22a4d1d9f78a03d09d46eaf36b9959c979ff05dc505fd793bc",
+          "after_sha256": "0e6949c06f760c22a4d1d9f78a03d09d46eaf36b9959c979ff05dc505fd793bc"
+        }
+      },
+      "prerequisites": "Prior functions, classes, reference and container lessons; callback connects to module 12 algorithms.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 57,
+        "sha256": "cf8dcc73fd547a38b090308b6069c556acdf7c9ad0f3143a4a2beac1abf677d9",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Boxes: 0\nEmpty chain: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete the recursive step as one box plus the result for one fewer link. Expect",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Boxes: 4\nEmpty chain: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete the recursive step as one box plus the result for one fewer link. Expect",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "14-inheritance/01-extend-a-class/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "8076b99fe193d2c9019103634a6b50efa1a7cee4451b4f301a6b7b2bf3e9cb61",
+      "after_sha256": "d10401755fd636a2833c57079ac007baa6d4f7bc142118b105d02ab39561f54a",
+      "before_after_prose": {
+        "before": "Prefer this boundary when the base owns an invariant.",
+        "after": "This keeps the base responsible for rules about its own data, often called invariants. A derived object should use the base's public operations rather than bypassing those rules."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 13,
+          "instruction": "Replace the temporary base name with memberName.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 15,
+          "instruction": "Replace the temporary shift value with assignedShift.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "14-inheritance/01-extend-a-class/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "14-inheritance/01-extend-a-class/lesson.md": {
+          "before_sha256": "8076b99fe193d2c9019103634a6b50efa1a7cee4451b4f301a6b7b2bf3e9cb61",
+          "after_sha256": "d10401755fd636a2833c57079ac007baa6d4f7bc142118b105d02ab39561f54a"
+        },
+        "14-inheritance/01-extend-a-class/main.cpp": {
+          "before_sha256": "565962930b62da52ca95a3d6b5a17b84318cdb34151294a178902b44c16c84aa",
+          "after_sha256": "312565e2b42d6cfa3a10e573ea22e9ce4fac835cfd580489afc2bbea9f142d46"
+        },
+        "14-inheritance/01-extend-a-class/solution/main.cpp": {
+          "before_sha256": "ec858d92fca312d464e49547c3ec20b8d94d81bb6a8b5b59614e07a0fced008b",
+          "after_sha256": "ec858d92fca312d464e49547c3ec20b8d94d81bb6a8b5b59614e07a0fced008b"
+        },
+        "14-inheritance/01-extend-a-class/test.js": {
+          "before_sha256": "2bdfa6fbef015d7e9c3ee8a976d452106ecd2daad49e438804f9ae9d9f23b57a",
+          "after_sha256": "2bdfa6fbef015d7e9c3ee8a976d452106ecd2daad49e438804f9ae9d9f23b57a"
+        }
+      },
+      "prerequisites": "Classes and initializer lists, references and unique ownership precede inheritance; virtual destructor is explained before ownership exercise.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 135,
+        "sha256": "9b14e97fcb6a2cbef67e0c438d44e0cb1c3f2e776e0f8af200ca41a1ca19a259",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Member: Unassigned\nShift: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/14-inheritance/01-extend-a-class/main.cpp:12:27: warning: unused parameter 'memberName' [-Wunused-parameter]\n   12 |     Volunteer(std::string memberName, int assignedShift)\n      |                           ^\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/14-inheritance/01-extend-a-class/main.cpp:12:43: warning: unused parameter 'assignedShift' [-Wunused-parameter]\n   12 |     Volunteer(std::string memberName, int assignedShift)\n      |                                           ^\n2 warnings generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Forward",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Initialize the derived member",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Member: Mina\nShift: 2\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Forward",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Initialize the derived member",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "14-inheritance/02-override-a-virtual-function/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "98776ae2ec051971087683d11d8a78ee6e5feb3fbe1f8b535a60aea6ed5347f6",
+      "after_sha256": "3acbaafa77d20bae7ba475f584154df6407669bb0da3e7ee6840c4fe50c63f6f",
+      "before_after_prose": {
+        "before": "This is dynamic dispatch: the actual object's type matters, not only the reference's declared type.",
+        "after": "This choice is called dynamic dispatch. The declared type `Notice` tells you which operations the reference allows; the actual `Reminder` object determines which override runs. The reference does not turn the reminder into a plain notice."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 11,
+          "instruction": "Replace the temporary pickup label with the requested collection message.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 18,
+          "instruction": "Replace the temporary courier label with the requested delivery message.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "14-inheritance/02-override-a-virtual-function/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "14-inheritance/02-override-a-virtual-function/lesson.md": {
+          "before_sha256": "98776ae2ec051971087683d11d8a78ee6e5feb3fbe1f8b535a60aea6ed5347f6",
+          "after_sha256": "3acbaafa77d20bae7ba475f584154df6407669bb0da3e7ee6840c4fe50c63f6f"
+        },
+        "14-inheritance/02-override-a-virtual-function/main.cpp": {
+          "before_sha256": "6fc3f391b8d2c5415da1a8c6f05ce8cfeba37dd45d6da003cd5e5c4accf063f5",
+          "after_sha256": "d2ccdea9679755a6c8893bc2da69dc1f59afb036ad14a93d3883ac8cfd44d665"
+        },
+        "14-inheritance/02-override-a-virtual-function/override-a-virtual-function-example.excalidraw": {
+          "before_sha256": "42a34c069ce077dd4ae830155633ac86103c9bb67b02d54ff9b37024f27ed95e",
+          "after_sha256": "b3fb6dea9bedde1a6ba94eeab698f1fc88b8c5304a3164f376bc45369aa201ad",
+          "external_asset_drift": true
+        },
+        "14-inheritance/02-override-a-virtual-function/override-a-virtual-function-example.svg": {
+          "before_sha256": "1a45aece9a4dcb5c11efa89c44d0ef369e1275753ea964a35bd178dc94ba5ce3",
+          "after_sha256": "cd7d93fc1326e908faca0f665dd2e5464fa02e311cb2bd3e30fc0c356c0c6cdf",
+          "external_asset_drift": true
+        },
+        "14-inheritance/02-override-a-virtual-function/solution/main.cpp": {
+          "before_sha256": "bd1e9a4decaec94704e03eae6f2c80d18e484b8c48f2d894beb041c69776c6b1",
+          "after_sha256": "bd1e9a4decaec94704e03eae6f2c80d18e484b8c48f2d894beb041c69776c6b1"
+        },
+        "14-inheritance/02-override-a-virtual-function/test.js": {
+          "before_sha256": "7eac20ca6f38dbef073826362adccc7da0698ee970b06aa64fb410659a90da93",
+          "after_sha256": "7eac20ca6f38dbef073826362adccc7da0698ee970b06aa64fb410659a90da93"
+        }
+      },
+      "prerequisites": "Classes and initializer lists, references and unique ownership precede inheritance; virtual destructor is explained before ownership exercise.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 138,
+        "sha256": "2449570a90c0e05f16657ae9ff3c1ef65b231c098fd5007882eab5d63ea346d1",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "First: unfinished pickup\nSecond: unfinished courier\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "First: Collect at desk\nSecond: Deliver to door\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "14-inheritance/03-use-an-abstract-base/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "5c8b62d05928464efc0937e933237e846266eba039c8af013d9b8c0b69140f94",
+      "after_sha256": "e82cc8e6af6d76abf1af3bc726f794cb2c09071c1e857cdced454c501114097f",
+      "before_after_prose": {
+        "before": "This separates what a caller needs from how each object answers. A reporting function can accept `const Rule&` and call `limit` without knowing which concrete rule supplied the answer. New implementations can fit the same interface.",
+        "after": "Unlike the previous lesson's base label, `Rule::limit` has no default answer here. A reporting function can still accept `const Rule&` and call `limit`: the concrete object must supply that operation. The caller need not choose between derived types itself."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 10,
+          "instruction": "Replace the temporary return with the fee for the given day count.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 17,
+          "instruction": "Replace the temporary return with the free-loan charge.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "14-inheritance/03-use-an-abstract-base/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "14-inheritance/03-use-an-abstract-base/lesson.md": {
+          "before_sha256": "5c8b62d05928464efc0937e933237e846266eba039c8af013d9b8c0b69140f94",
+          "after_sha256": "e82cc8e6af6d76abf1af3bc726f794cb2c09071c1e857cdced454c501114097f"
+        },
+        "14-inheritance/03-use-an-abstract-base/main.cpp": {
+          "before_sha256": "cfba55f5743ea870eca7e491abca4f56c8d4d3f8dab856164df2b9a67e87c99e",
+          "after_sha256": "054b0a7691c2d0d879c3ebbd139a8a65fdf93de6c5829348f175ae6bc4e98e5c"
+        },
+        "14-inheritance/03-use-an-abstract-base/solution/main.cpp": {
+          "before_sha256": "933b199d0e38060f59bbe3e18172ac17d21f88803875e39a76c9088a28416a49",
+          "after_sha256": "933b199d0e38060f59bbe3e18172ac17d21f88803875e39a76c9088a28416a49"
+        },
+        "14-inheritance/03-use-an-abstract-base/test.js": {
+          "before_sha256": "f0f153045ab940e5e545726c0cd8b4c653552e3ae69df7325f3bf9c367875131",
+          "after_sha256": "f0f153045ab940e5e545726c0cd8b4c653552e3ae69df7325f3bf9c367875131"
+        }
+      },
+      "prerequisites": "Classes and initializer lists, references and unique ownership precede inheritance; virtual destructor is explained before ownership exercise.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 133,
+        "sha256": "1fbcd91a3e889a4ced735834ef64e95be559526a30e2f79a94461868cc814b3b",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Daily cents: 0\nFree cents: 1\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/14-inheritance/03-use-an-abstract-base/main.cpp:9:19: warning: unused parameter 'days' [-Wunused-parameter]\n    9 |     int cents(int days) const override {\n      |                   ^\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/14-inheritance/03-use-an-abstract-base/main.cpp:16:19: warning: unused parameter 'days' [-Wunused-parameter]\n   16 |     int cents(int days) const override {\n      |                   ^\n2 warnings generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Daily cents: 75\nFree cents: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/14-inheritance/03-use-an-abstract-base/solution/main.cpp:13:19: warning: unused parameter 'days' [-Wunused-parameter]\n   13 |     int cents(int days) const override { return 0; }\n      |                   ^\n1 warning generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "14-inheritance/04-avoid-object-slicing/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "d51f30697245c350b725b3948db1231768f5a85f288faf8b28f132cdb5b49c3f",
+      "after_sha256": "4af7863c4088bb6cb0f4153ee593fbdf1a200a41cd66a84c6c3bb8d2cb7f2c3e",
+      "before_after_prose": {
+        "before": "The copy really is a `Shape`, so its call uses the base result. The reference still refers to a `Triangle`, so its call uses the derived result. Virtual dispatch has not failed: it is answering for two different actual objects.",
+        "after": "The example prints `0 3`. `copy` is a new `Shape` object containing only the base part, so it uses the base result. `view` still refers to the original `Triangle` and uses its override. The triangle itself has not lost anything; the information is missing only from the copy."
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 12,
+          "instruction": "Change this parameter to a read-only Card reference to avoid slicing.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "14-inheritance/04-avoid-object-slicing/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "14-inheritance/04-avoid-object-slicing/lesson.md": {
+          "before_sha256": "d51f30697245c350b725b3948db1231768f5a85f288faf8b28f132cdb5b49c3f",
+          "after_sha256": "4af7863c4088bb6cb0f4153ee593fbdf1a200a41cd66a84c6c3bb8d2cb7f2c3e"
+        },
+        "14-inheritance/04-avoid-object-slicing/main.cpp": {
+          "before_sha256": "c6a91a943c7fc327dff8bc51221bc8db5f1314c4787284c47d75f86c996b33ca",
+          "after_sha256": "42735fa2c5faaf1a295b2c782bd7a41c12e1a95f239c6153baa53ab14ec62262"
+        },
+        "14-inheritance/04-avoid-object-slicing/solution/main.cpp": {
+          "before_sha256": "60dce7db9e3946f5cd10cb1381c3be9fdb190ccb6f515d1c63e4099119f8f891",
+          "after_sha256": "60dce7db9e3946f5cd10cb1381c3be9fdb190ccb6f515d1c63e4099119f8f891"
+        },
+        "14-inheritance/04-avoid-object-slicing/test.js": {
+          "before_sha256": "132eba8f7c858e10dfd3a41c07a5b15b1e582650be5c092f032652242259aca8",
+          "after_sha256": "132eba8f7c858e10dfd3a41c07a5b15b1e582650be5c092f032652242259aca8"
+        }
+      },
+      "prerequisites": "Classes and initializer lists, references and unique ownership precede inheritance; virtual destructor is explained before ownership exercise.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 114,
+        "sha256": "bc732a9ad1ee84540794d3544202b913ca8f3e6b285d921cbe71fbbea84a929e",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Inspected: basic\nOriginal: family\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Change",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Inspected: family\nOriginal: family\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Change",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "14-inheritance/05-destroy-through-a-base/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "d339888aa83780be85e0bad77de7363208cd81a7708ef5e6ea58c593be6c6fe1",
+      "after_sha256": "137872723f6c158ab02806ff65ab13158659f54efb91b517ecffc9e1b399cc8a",
+      "before_after_prose": {
+        "before": "The converting move from a derived unique owner to the base unique owner transfers ownership; it does not copy or slice the object.",
+        "after": "`make_unique` creates the derived object and returns its owner. Initializing the base-typed owner transfers that ownership, leaving the actual object a `ReadingSession`. Unlike copying into a base value, this does not slice off the derived part."
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 14,
+          "instruction": "Replace the null initializer with ownership of a new ReadingSession.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "14-inheritance/05-destroy-through-a-base/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "14-inheritance/05-destroy-through-a-base/lesson.md": {
+          "before_sha256": "d339888aa83780be85e0bad77de7363208cd81a7708ef5e6ea58c593be6c6fe1",
+          "after_sha256": "137872723f6c158ab02806ff65ab13158659f54efb91b517ecffc9e1b399cc8a"
+        },
+        "14-inheritance/05-destroy-through-a-base/main.cpp": {
+          "before_sha256": "71e7192d77d2e9d91ae90ba1c7d069c2579791dd73991e74c3f2d52b3663cbb0",
+          "after_sha256": "abd5ba0af6f30f303e51e4de2ab06e549b3602e6e72018674d7158eeda8ca105"
+        },
+        "14-inheritance/05-destroy-through-a-base/solution/main.cpp": {
+          "before_sha256": "57676d77d513ad735a6aa3e25afa64847a32fae4c803df9247ab4e367369cfcd",
+          "after_sha256": "57676d77d513ad735a6aa3e25afa64847a32fae4c803df9247ab4e367369cfcd"
+        },
+        "14-inheritance/05-destroy-through-a-base/test.js": {
+          "before_sha256": "a2151ec700c066723dcc5bbb79ddfa97a25ee7c9c041a969e01ae2eca1f3a2d0",
+          "after_sha256": "a2151ec700c066723dcc5bbb79ddfa97a25ee7c9c041a969e01ae2eca1f3a2d0"
+        }
+      },
+      "prerequisites": "Classes and initializer lists, references and unique ownership precede inheritance; virtual destructor is explained before ownership exercise.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 83,
+        "sha256": "1459c7f088c20c5f90b6b03bf7b5630e2f3e564ca4103387cd337e7a20b32988",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Begin\nEnd\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Own the derived session and observe cleanup order",
+              "passed": false,
+              "error": "Error: [\"Begin\\nEnd\",\"Begin\\nReading cleanup\\nBase cleanup\\nEnd\"]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Begin\nReading cleanup\nBase cleanup\nEnd\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Own the derived session and observe cleanup order",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "14-inheritance/06-check-a-derived-type/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "375b20d00328e5487333ee1e0311e007be9aa7976f72ca697fb27404875b5901",
+      "after_sha256": "57708a187c93f1e60709793c57851d3561d29c474541a0aa2f5c7a2ca0b9276b",
+      "before_after_prose": {
+        "before": "The supplied branch already handles failure. Test both an actual magazine and an ordinary publication; a reliable helper needs to handle both, not just its successful example.",
+        "after": "Leave the following null guard in place. A pointer to an ordinary `Publication` cannot provide a magazine issue, and a null input points to no object at all. Both should take that guard and return zero; only a successful cast should reach `magazine->issue()`."
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 11,
+          "instruction": "Replace the null initializer with a checked cast of publication; keep the guard.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "14-inheritance/06-check-a-derived-type/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "14-inheritance/06-check-a-derived-type/lesson.md": {
+          "before_sha256": "375b20d00328e5487333ee1e0311e007be9aa7976f72ca697fb27404875b5901",
+          "after_sha256": "57708a187c93f1e60709793c57851d3561d29c474541a0aa2f5c7a2ca0b9276b"
+        },
+        "14-inheritance/06-check-a-derived-type/main.cpp": {
+          "before_sha256": "17711a1d61f185e456d00dda3325a0e34d3b0ccda8517a945655c8db88e24df0",
+          "after_sha256": "3949a69280e8dbb2d08b83577d12751b15abf192b5bdf17c7268d42bc4eb7cc4"
+        },
+        "14-inheritance/06-check-a-derived-type/solution/main.cpp": {
+          "before_sha256": "433bc02a30955451b95666164a3769cd05a5b709088b1e98a1ea1215b8eb5ae0",
+          "after_sha256": "433bc02a30955451b95666164a3769cd05a5b709088b1e98a1ea1215b8eb5ae0"
+        },
+        "14-inheritance/06-check-a-derived-type/test.js": {
+          "before_sha256": "4a276a06002bb54aeba3177558cc1a98db3792cfbeeb6171bef52a502fcbcbab",
+          "after_sha256": "4a276a06002bb54aeba3177558cc1a98db3792cfbeeb6171bef52a502fcbcbab"
+        }
+      },
+      "prerequisites": "Classes and initializer lists, references and unique ownership precede inheritance; virtual destructor is explained before ownership exercise.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 126,
+        "sha256": "722bbee48d1531b3ffe527b3cec0433c440172ebb0cc8a7bcda453743f798b92",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Magazine issue: 0\nOrdinary issue: 0\nMissing issue: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/14-inheritance/06-check-a-derived-type/main.cpp:10:36: warning: unused parameter 'publication' [-Wunused-parameter]\n   10 | int issueOrZero(const Publication* publication) {\n      |                                    ^\n1 warning generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Use",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Magazine issue: 7\nOrdinary issue: 0\nMissing issue: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Use",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "14-inheritance/07-choose-composition/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "6338a3f81f20b543de58eb19a34eb98be679766529b858528c9ef8885a1e40e6",
+      "after_sha256": "269a9b3c9d2ec1c882c0a9cf6cba81e803b982d3a59d027eef21615e1e74fdd3",
+      "before_after_prose": {
+        "before": "One task connects recording to the component. Another connects reading to the component. The independent inspection probe is supplied so you can see the first task's effect before the reporting method is complete.",
+        "after": "Inside `LibraryDesk`, use the member named `loans`. Calling its `record` method updates the counter already stored in that desk; creating a new local counter would lose the update. The supplied `inspect` method shows that stored count even while your `total` method is unfinished."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 12,
+          "instruction": "Call record on this desk's loans member here.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 15,
+          "instruction": "Replace the temporary return with the loans member's total.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "14-inheritance/07-choose-composition/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "14-inheritance/07-choose-composition/lesson.md": {
+          "before_sha256": "6338a3f81f20b543de58eb19a34eb98be679766529b858528c9ef8885a1e40e6",
+          "after_sha256": "269a9b3c9d2ec1c882c0a9cf6cba81e803b982d3a59d027eef21615e1e74fdd3"
+        },
+        "14-inheritance/07-choose-composition/main.cpp": {
+          "before_sha256": "8041270e8e99c701c08e9826120e9a09d7a20d7c7f407e071252d602aa1ad75b",
+          "after_sha256": "71dd781c13b09fc11e6d538f69e79385b3cf90a66ba91f66117ceec1013cad81"
+        },
+        "14-inheritance/07-choose-composition/solution/main.cpp": {
+          "before_sha256": "4d0b3f0ffe5eae7526555acaf84ffb17cf7e5783af4a65dff1781a6c6d158300",
+          "after_sha256": "4d0b3f0ffe5eae7526555acaf84ffb17cf7e5783af4a65dff1781a6c6d158300"
+        },
+        "14-inheritance/07-choose-composition/test.js": {
+          "before_sha256": "2ec5c8eb52c05fe8c93b36220eac15813c4836c37a434bc17efe3ea8caf7141f",
+          "after_sha256": "2ec5c8eb52c05fe8c93b36220eac15813c4836c37a434bc17efe3ea8caf7141f"
+        }
+      },
+      "prerequisites": "Classes and initializer lists, references and unique ownership precede inheritance; virtual destructor is explained before ownership exercise.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 129,
+        "sha256": "7ec75fc6ebb735a16ac7aa5ce61d436ec2b5fb829d5fb0f3dde2469b6e60df14",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Recorded: 0\nEmpty total: -1\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Recorded: 2\nEmpty total: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "15-reliable-programs/01-read-binary-flags/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "1e1fb45cce81e2ccc8f97f18f75a18f29d2a882343d76aa7759cd110390e9b24",
+      "after_sha256": "67c49534ac601c99adbbea4ccecb4a0abbc6379f38b47409e79af47f886204b2",
+      "before_after_prose": {
+        "before": "The editor defines borrowing and editing permissions. The supplied flags allow borrowing but not editing.",
+        "after": "The editor defines borrowing and editing permissions. Read the supplied `0b101u` from right to left: the borrow bit is set, the edit bit is clear, and another bit is set. That extra bit is why equality with the borrow mask would give the wrong answer."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 6,
+          "instruction": "Replace the temporary false with a borrow-bit check on permissions.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 8,
+          "instruction": "Replace the temporary true with an edit-bit check on permissions.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "15-reliable-programs/01-read-binary-flags/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "15-reliable-programs/01-read-binary-flags/lesson.md": {
+          "before_sha256": "1e1fb45cce81e2ccc8f97f18f75a18f29d2a882343d76aa7759cd110390e9b24",
+          "after_sha256": "67c49534ac601c99adbbea4ccecb4a0abbc6379f38b47409e79af47f886204b2"
+        },
+        "15-reliable-programs/01-read-binary-flags/main.cpp": {
+          "before_sha256": "dad835b31bcff7269d94330eb2a77a0bd8612ba6d973b553effca96e8a01fdcc",
+          "after_sha256": "10bd12be646bc6e43f672b6d3314164faffee71c373e770a9bfa222ab7776bb2"
+        },
+        "15-reliable-programs/01-read-binary-flags/solution/main.cpp": {
+          "before_sha256": "f3fdd85e41d5f603147e1ceb0c035123e712b559dd4ed89e4bff5efe8c4c476c",
+          "after_sha256": "f3fdd85e41d5f603147e1ceb0c035123e712b559dd4ed89e4bff5efe8c4c476c"
+        },
+        "15-reliable-programs/01-read-binary-flags/test.js": {
+          "before_sha256": "798c7d58ff601d8c6067c97679884671d475be778a13c38a0af45144b6953072",
+          "after_sha256": "798c7d58ff601d8c6067c97679884671d475be778a13c38a0af45144b6953072"
+        }
+      },
+      "prerequisites": "Boolean conditions, references, assertions and loops precede range/status work; task 2 of numeric limits depends on task 1 and prose now says so.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 69,
+        "sha256": "92cdce6d8da7d6de01ef61fc58a4f045d4801d71777ccf482474b84e0a5af172",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Borrow: false\nEdit: true\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/01-read-binary-flags/main.cpp:5:18: warning: unused variable 'permissions' [-Wunused-variable]\n    5 |     unsigned int permissions = 0b101u;\n      |                  ^~~~~~~~~~~\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/01-read-binary-flags/main.cpp:2:24: warning: unused variable 'borrow' [-Wunused-const-variable]\n    2 | constexpr unsigned int borrow = 0b001u;\n      |                        ^~~~~~\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/01-read-binary-flags/main.cpp:3:24: warning: unused variable 'edit' [-Wunused-const-variable]\n    3 | constexpr unsigned int edit = 0b010u;\n      |                        ^~~~\n3 warnings generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Set",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Set",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Borrow: true\nEdit: false\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Set",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Set",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "15-reliable-programs/02-combine-bit-masks/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "d5aefddab3e54cd4add4f314be76f281843b8cdc9a7f7fbb4ef00a4e26d54496",
+      "after_sha256": "0045a259f1886225ae520566afcc8ef9f90ba1c939714728439531307c762d46",
+      "before_after_prose": {
+        "before": "This prints decimal representations of the updated integers. It does not print their binary spelling.",
+        "after": "The first update changes `0b001u` to `0b011u`; the second restores `0b001u`. The output shows the decimal values `3` and `1`, not those binary spellings."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 5,
+          "instruction": "Set the edit bit in granted here using bitwise OR assignment.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 7,
+          "instruction": "Clear the edit bit in restricted here using an inverted mask.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "15-reliable-programs/02-combine-bit-masks/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "15-reliable-programs/02-combine-bit-masks/lesson.md": {
+          "before_sha256": "d5aefddab3e54cd4add4f314be76f281843b8cdc9a7f7fbb4ef00a4e26d54496",
+          "after_sha256": "0045a259f1886225ae520566afcc8ef9f90ba1c939714728439531307c762d46"
+        },
+        "15-reliable-programs/02-combine-bit-masks/main.cpp": {
+          "before_sha256": "8a1d08f41e7bd8c50f0314e2d7a6afe2bc3fb385f5febbfe354119ee84c7de69",
+          "after_sha256": "8e8eaf6f7c33bdcea80b0894476b51e6b7ea46c4428dd0459db2d2af8c9340ad"
+        },
+        "15-reliable-programs/02-combine-bit-masks/solution/main.cpp": {
+          "before_sha256": "4bc738e37b57965b316e8f588702f520f6fc07deb52d61dfbb4b3819c1cb8811",
+          "after_sha256": "4bc738e37b57965b316e8f588702f520f6fc07deb52d61dfbb4b3819c1cb8811"
+        },
+        "15-reliable-programs/02-combine-bit-masks/test.js": {
+          "before_sha256": "09aee9f305f3920804321e242012ab196a830df342723b75cca54d9bc0cb6312",
+          "after_sha256": "09aee9f305f3920804321e242012ab196a830df342723b75cca54d9bc0cb6312"
+        }
+      },
+      "prerequisites": "Boolean conditions, references, assertions and loops precede range/status work; task 2 of numeric limits depends on task 1 and prose now says so.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 50,
+        "sha256": "02b439b87310ce5c8504b936a5e2168c45d2e0013027494cd593b60a136d2caa",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Granted: 1\nRestricted: 7\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/02-combine-bit-masks/main.cpp:2:24: warning: unused variable 'edit' [-Wunused-const-variable]\n    2 | constexpr unsigned int edit = 0b010u;\n      |                        ^~~~\n1 warning generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Use",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Use",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Granted: 3\nRestricted: 5\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Use",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Use",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "15-reliable-programs/03-respect-numeric-limits/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "f5e4eb64215fad9552034cd4d9fb0fe9af029f8ee5bfcb5e79069c1c714b7a33",
+      "after_sha256": "f7a881d12fb818ceb56661d012824a0c52f142c015bddbbbc0d739f3d4f4435f",
+      "before_after_prose": {
+        "before": "A second task uses the guard before a separate small addition and leaves the output argument unchanged on failure.",
+        "after": "Then complete `addChecked`, which calls `canAdd` before changing the output argument. Finish task 1 first: while `canAdd` always rejects the request, the success path in task 2 cannot run. On rejection, leave `result` unchanged."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 5,
+          "instruction": "Replace the temporary return with a safe nonnegative-addition range check.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "instruction": "Replace this temporary return: store the safe sum in result, then report success.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "15-reliable-programs/03-respect-numeric-limits/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "15-reliable-programs/03-respect-numeric-limits/lesson.md": {
+          "before_sha256": "f5e4eb64215fad9552034cd4d9fb0fe9af029f8ee5bfcb5e79069c1c714b7a33",
+          "after_sha256": "f7a881d12fb818ceb56661d012824a0c52f142c015bddbbbc0d739f3d4f4435f"
+        },
+        "15-reliable-programs/03-respect-numeric-limits/main.cpp": {
+          "before_sha256": "ec1ab7f3622457a55decd6bc465ee6ef49e7969006e1cd35ba0f5081b28869a3",
+          "after_sha256": "74bba3d44dde9f45bfc8ad772565b68fd22cd6fefd72ce3cab0ff25b62c8d997"
+        },
+        "15-reliable-programs/03-respect-numeric-limits/solution/main.cpp": {
+          "before_sha256": "61b88a23b0673f33f8b50d5158785158fb40c693743edb30e39501fe87bd68e5",
+          "after_sha256": "61b88a23b0673f33f8b50d5158785158fb40c693743edb30e39501fe87bd68e5"
+        },
+        "15-reliable-programs/03-respect-numeric-limits/test.js": {
+          "before_sha256": "d5ad8c77668d2597f0f10fc2ed9045b59ed6343d6bfbdcf328bff6ec0f8e9035",
+          "after_sha256": "d5ad8c77668d2597f0f10fc2ed9045b59ed6343d6bfbdcf328bff6ec0f8e9035"
+        }
+      },
+      "prerequisites": "Boolean conditions, references, assertions and loops precede range/status work; task 2 of numeric limits depends on task 1 and prose now says so.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 153,
+        "sha256": "e3a84b256af47c2334757c83b31be58994d63ee2063693059d8d66ad9012df3c",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Small fits: false\nToo large fits: false\nAdded: false -1\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/03-respect-numeric-limits/main.cpp:8:36: warning: unused parameter 'result' [-Wunused-parameter]\n    8 | bool addChecked(int a, int b, int& result) {\n      |                                    ^\n1 warning generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: After the supplied guard in",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Small fits: true\nToo large fits: false\nAdded: true 20\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete",
+              "passed": true
+            },
+            {
+              "name": "Task 2: After the supplied guard in",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "15-reliable-programs/04-return-a-status/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "a7c18da141d4d55c44af3050e367ee77cae37a2f667eef41e4f00093ede97c9a",
+      "after_sha256": "4232c5c71056d4d1f949fc8311a7f3b9072c5fb344b431b2a2ca7246d6ee9237",
+      "before_after_prose": {
+        "before": "The return value answers \u201cdid it succeed?\u201d The reference carries the computed answer only after the input passes validation.",
+        "after": "The boolean and the output reference have different jobs. The boolean tells the caller whether to use a new answer. The reference lets the function put that answer into the caller's variable, but only after validation succeeds."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 6,
+          "instruction": "Replace this temporary return: store the quotient in each, then report success.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 10,
+          "instruction": "Replace the temporary return with the message for the success status.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "15-reliable-programs/04-return-a-status/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "15-reliable-programs/04-return-a-status/lesson.md": {
+          "before_sha256": "a7c18da141d4d55c44af3050e367ee77cae37a2f667eef41e4f00093ede97c9a",
+          "after_sha256": "4232c5c71056d4d1f949fc8311a7f3b9072c5fb344b431b2a2ca7246d6ee9237"
+        },
+        "15-reliable-programs/04-return-a-status/main.cpp": {
+          "before_sha256": "4c60ed96206a9cc5ac032c9cab638fcb56e35ae685a0d2171f1b1d6dac1b7ed7",
+          "after_sha256": "2066e62788bd63d2345e3e3ad40ddc3af7af67c0c10da2bcca391c249ba9c041"
+        },
+        "15-reliable-programs/04-return-a-status/solution/main.cpp": {
+          "before_sha256": "e853b6e224859cd05fc790b18b9e756f4b02fa3e245fc3a5bd25f04b15cb8fb6",
+          "after_sha256": "e853b6e224859cd05fc790b18b9e756f4b02fa3e245fc3a5bd25f04b15cb8fb6"
+        },
+        "15-reliable-programs/04-return-a-status/test.js": {
+          "before_sha256": "2c9e64272bdc59c6fa810f6cbfb168c926c19abb152aa236c719affb6192f3d7",
+          "after_sha256": "2c9e64272bdc59c6fa810f6cbfb168c926c19abb152aa236c719affb6192f3d7"
+        }
+      },
+      "prerequisites": "Boolean conditions, references, assertions and loops precede range/status work; task 2 of numeric limits depends on task 1 and prose now says so.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 162,
+        "sha256": "d1240efea52d9b45d915cb8803f721405e3767c84fb1cb134c1027fdf1e4ce98",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Split: false -1\nRejected: false 99\nStatus: unfinished unfinished\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/04-return-a-status/main.cpp:3:46: warning: unused parameter 'each' [-Wunused-parameter]\n    3 | bool splitEvenly(int items, int people, int& each) {\n      |                                              ^\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/04-return-a-status/main.cpp:9:29: warning: unused parameter 'success' [-Wunused-parameter]\n    9 | std::string statusText(bool success) {\n      |                             ^\n2 warnings generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete the successful path of",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Split: true 6\nRejected: false 99\nStatus: rejected accepted\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete the successful path of",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Make",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "15-reliable-programs/05-repeat-a-random-sequence/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "690b336e86b4be7136c4e9a55e5fd6a42866744b28143629b949e1379b71cc07",
+      "after_sha256": "d4427cf97c767ec6773f4b0d2dd0e7077f47fa2560d177047d2e7859b09f1884",
+      "before_after_prose": {
+        "before": "Calling a distribution with an engine advances that engine. Repeated calls on one engine do not promise identical values.",
+        "after": "In `left(first)`, the distribution asks `first` for values and advances its state. A second call to `left(first)` continues the sequence; it does not restart it. To replay a sequence, initialize another engine with the same seed and make the same calls."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 5,
+          "instruction": "Replace the temporary seed with the same seed used by first.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 16,
+          "instruction": "Replace the temporary bounds with the requested inclusive sample range.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "15-reliable-programs/05-repeat-a-random-sequence/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "15-reliable-programs/05-repeat-a-random-sequence/lesson.md": {
+          "before_sha256": "690b336e86b4be7136c4e9a55e5fd6a42866744b28143629b949e1379b71cc07",
+          "after_sha256": "d4427cf97c767ec6773f4b0d2dd0e7077f47fa2560d177047d2e7859b09f1884"
+        },
+        "15-reliable-programs/05-repeat-a-random-sequence/main.cpp": {
+          "before_sha256": "278b510d28dcc99bffb8a58705c371a38619a080627ec81497018f3c5aedd9c0",
+          "after_sha256": "8f80fcf6332dea225e206493d2ffe94cf4437a205f8705b11f4a8af9eb0583d0"
+        },
+        "15-reliable-programs/05-repeat-a-random-sequence/solution/main.cpp": {
+          "before_sha256": "cf25569e903655b2a407ef99465ee4b95a98b9f67660bc7f2c193c10296a9485",
+          "after_sha256": "cf25569e903655b2a407ef99465ee4b95a98b9f67660bc7f2c193c10296a9485"
+        },
+        "15-reliable-programs/05-repeat-a-random-sequence/test.js": {
+          "before_sha256": "52cf993e5d82571aaeae2e51de1b57fa7ed0a92784f6f3250b18997571afdb70",
+          "after_sha256": "52cf993e5d82571aaeae2e51de1b57fa7ed0a92784f6f3250b18997571afdb70"
+        }
+      },
+      "prerequisites": "Boolean conditions, references, assertions and loops precede range/status work; task 2 of numeric limits depends on task 1 and prose now says so.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 175,
+        "sha256": "3c89c46829d919d46e343d7836fd524989e0944305c614bce62fc09d1c276ee5",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Repeatable: false\nIn range: false\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Initialize",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Give",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Repeatable: true\nIn range: true\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Initialize",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Give",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "15-reliable-programs/06-use-math-functions/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "742381b36c0884aa7bd591d0ec22cc9630bdcc5018e4e37ad85c1f82fcc920da",
+      "after_sha256": "5e1122d7c6ce712c2dfced755f8eb2d241fb961856f83c079c7a80bf72ba4f9f",
+      "before_after_prose": {
+        "before": "The task turns three independent measurements into readable values. Each placeholder corresponds to one function call.",
+        "after": "In the editor, `area` is the area of a square, so its square root gives the side length. `change` is negative, but the report needs its magnitude. `estimate` needs a whole-value approximation. Replace the three zero initializers with the appropriate calls, using the supplied variables as arguments."
+      },
+      "task_count": 3,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 7,
+          "instruction": "Replace the temporary zero with the square root of area.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 9,
+          "instruction": "Replace the temporary zero with the absolute value of change.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 3,
+          "line": 11,
+          "instruction": "Replace the temporary zero with the rounded estimate.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "15-reliable-programs/06-use-math-functions/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "15-reliable-programs/06-use-math-functions/lesson.md": {
+          "before_sha256": "742381b36c0884aa7bd591d0ec22cc9630bdcc5018e4e37ad85c1f82fcc920da",
+          "after_sha256": "5e1122d7c6ce712c2dfced755f8eb2d241fb961856f83c079c7a80bf72ba4f9f"
+        },
+        "15-reliable-programs/06-use-math-functions/main.cpp": {
+          "before_sha256": "75250d85a3b868cbb4152b2d47a1373e22e91a921c589bea0f130f376d8dffa1",
+          "after_sha256": "afe90d1c10caf7e0fc579d73dc109ca2340b6c26f1ce24f2025f48e5dc4b4bfb"
+        },
+        "15-reliable-programs/06-use-math-functions/solution/main.cpp": {
+          "before_sha256": "2722a52327485dd70e6e97d1e5edc5eeaf1def01123cc99f58448d156d037945",
+          "after_sha256": "2722a52327485dd70e6e97d1e5edc5eeaf1def01123cc99f58448d156d037945"
+        },
+        "15-reliable-programs/06-use-math-functions/test.js": {
+          "before_sha256": "f58edf5ffd6a3251620c8ba005af6ebd679518fa9fa475d37c603fdbcfa9480f",
+          "after_sha256": "f58edf5ffd6a3251620c8ba005af6ebd679518fa9fa475d37c603fdbcfa9480f"
+        }
+      },
+      "prerequisites": "Boolean conditions, references, assertions and loops precede range/status work; task 2 of numeric limits depends on task 1 and prose now says so.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 77,
+        "sha256": "cf837582d4489600bf888bae32d167b49b3ad51d1ce3a30f2854a838c733d785",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Side: 0\nMagnitude: 0\nRounded: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/06-use-math-functions/main.cpp:4:12: warning: unused variable 'area' [-Wunused-variable]\n    4 |     double area = 81.0;\n      |            ^~~~\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/06-use-math-functions/main.cpp:5:12: warning: unused variable 'change' [-Wunused-variable]\n    5 |     double change = -4.5;\n      |            ^~~~~~\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/15-reliable-programs/06-use-math-functions/main.cpp:6:12: warning: unused variable 'estimate' [-Wunused-variable]\n    6 |     double estimate = 6.6;\n      |            ^~~~~~~~\n3 warnings generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Initialize",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Initialize",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 3: Initialize",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Side: 9\nMagnitude: 4.5\nRounded: 7\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Initialize",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Initialize",
+              "passed": true
+            },
+            {
+              "name": "Task 3: Initialize",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "15-reliable-programs/07-diagnose-a-wrong-result/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "1c54d8eb9e1f0cb11b7a5cf79022af8f81886c36321e07c1b5da8e5e97f4ee27",
+      "after_sha256": "642d418e3a2aff14be5b0d2e7e202c3e04eb91c1f964aefe5d5547ae092cfd71",
+      "before_after_prose": {
+        "before": "For a separate sample `{4, -2, 0, 7}`, write the running total after each entry under the rule \u201cadd only positives.\u201d The negative and zero values should leave the total unchanged. Then compare that reasoning with the condition in the loop.",
+        "after": "For a separate sample `{4, -2, 0, 7}`, start the total at zero and follow the rule \u201cadd only positives.\u201d After `4`, the total is `4`. The next two entries leave it there; `7` contributes at the end. Compare which entries you selected with the condition in the starter's loop."
+      },
+      "task_count": 1,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 6,
+          "instruction": "Repair this condition to select only positive values; keep the addition.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "15-reliable-programs/07-diagnose-a-wrong-result/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "15-reliable-programs/07-diagnose-a-wrong-result/lesson.md": {
+          "before_sha256": "1c54d8eb9e1f0cb11b7a5cf79022af8f81886c36321e07c1b5da8e5e97f4ee27",
+          "after_sha256": "642d418e3a2aff14be5b0d2e7e202c3e04eb91c1f964aefe5d5547ae092cfd71"
+        },
+        "15-reliable-programs/07-diagnose-a-wrong-result/main.cpp": {
+          "before_sha256": "3bce96c7389398457def585a7ccba7d4c87f2c8e6a6a1a211b370f723e21f4d5",
+          "after_sha256": "c383b575ab1307c7f52b937fb0acf98f7eedd2ad5ca533bf0efda2d02f1bb4d9"
+        },
+        "15-reliable-programs/07-diagnose-a-wrong-result/solution/main.cpp": {
+          "before_sha256": "32de0dac99a8370bc7ed4bdf0b02ec989acdc858405832e9ac0bbfdb758c45ae",
+          "after_sha256": "32de0dac99a8370bc7ed4bdf0b02ec989acdc858405832e9ac0bbfdb758c45ae"
+        },
+        "15-reliable-programs/07-diagnose-a-wrong-result/test.js": {
+          "before_sha256": "6cc32950741bfc2116161876dc6bbfd5c96643fb86e0343ebaadae3fe966c3e3",
+          "after_sha256": "6cc32950741bfc2116161876dc6bbfd5c96643fb86e0343ebaadae3fe966c3e3"
+        }
+      },
+      "prerequisites": "Boolean conditions, references, assertions and loops precede range/status work; task 2 of numeric limits depends on task 1 and prose now says so.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 112,
+        "sha256": "bfa2b3163fff3b605966878ead1666644f6a40634bfca1c093e0ecd5ef54649e",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Mixed: -3\nNo positives: -4\nEmpty: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Repair the loop condition so only positive entries contribute. Expect",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Mixed: 13\nNo positives: 0\nEmpty: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Repair the loop condition so only positive entries contribute. Expect",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "16-reading-club-project/01-create-the-catalog/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "56fd7870134116bf25b41c6e60419aa59591ace39e173e71df293f8b22764036",
+      "after_sha256": "6664e9b55985c919fbf08c44e4aa9b2820a7ce0948b05e7243c6d59846345c21",
+      "before_after_prose": {
+        "before": "The starter contains three safe placeholder records. Replace their contents in the displayed order.",
+        "after": "The starter contains three placeholder records, one for each table row. They let the reporting loop run, but their zero identifiers and page counts are not valid catalog data. Replace all four fields in each record, keeping the table's order."
+      },
+      "task_count": 3,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 13,
+          "instruction": "Replace this temporary record with the River Paths row from the table.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 15,
+          "instruction": "Replace this temporary record with the City Gardens row from the table.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 3,
+          "line": 17,
+          "instruction": "Replace this temporary record with the Night Sky row from the table.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "16-reading-club-project/01-create-the-catalog/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "16-reading-club-project/01-create-the-catalog/lesson.md": {
+          "before_sha256": "56fd7870134116bf25b41c6e60419aa59591ace39e173e71df293f8b22764036",
+          "after_sha256": "6664e9b55985c919fbf08c44e4aa9b2820a7ce0948b05e7243c6d59846345c21"
+        },
+        "16-reading-club-project/01-create-the-catalog/main.cpp": {
+          "before_sha256": "af973f860f6bc86bed13a1244db39b42c31367f97f9a4079931bd01f1d96a602",
+          "after_sha256": "9296646fbae6bdf5631d2eb56b0ed2992aedf3f02ff5b3aa151f4009d3d63ede"
+        },
+        "16-reading-club-project/01-create-the-catalog/solution/main.cpp": {
+          "before_sha256": "db0977173d18aa35e60c96df57ab6e7de7c67a5e0852ea901f9198816f9b314f",
+          "after_sha256": "db0977173d18aa35e60c96df57ab6e7de7c67a5e0852ea901f9198816f9b314f"
+        },
+        "16-reading-club-project/01-create-the-catalog/test.js": {
+          "before_sha256": "17a1f709d810531d81173e1c61be524a8cf9ccc0978e8b62012dc05461c6ea6a",
+          "after_sha256": "17a1f709d810531d81173e1c61be524a8cf9ccc0978e8b62012dc05461c6ea6a"
+        }
+      },
+      "prerequisites": "Records, vectors, pointer lifetime, status results and reductions precede project; ostringstream explained at point of use.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 177,
+        "sha256": "d4941f881ae00b1841348c397d6f981bb37d978b54f92ab934e6d9531eaad320",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Record 1: 0 | unfinished first | 0 | false\nRecord 2: 0 | unfinished second | 0 | false\nRecord 3: 0 | unfinished third | 0 | false\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Replace the first placeholder with the complete River Paths record from the table. Expect",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Replace the second placeholder with the complete City Gardens record. Expect",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 3: Replace the third placeholder with the complete Night Sky record. Expect",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Record 1: 101 | River Paths | 180 | false\nRecord 2: 102 | City Gardens | 240 | true\nRecord 3: 103 | Night Sky | 120 | false\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Replace the first placeholder with the complete River Paths record from the table. Expect",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Replace the second placeholder with the complete City Gardens record. Expect",
+              "passed": true
+            },
+            {
+              "name": "Task 3: Replace the third placeholder with the complete Night Sky record. Expect",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "16-reading-club-project/02-find-a-book/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "db856148ef8904b3866f45a3757dd3e2fb44af6a957cba6172968145117ec5ae",
+      "after_sha256": "a38e236e2e43110deffb1fe23d2e4aa9f79ad4e52d7bdec7db1d0694fa349b55",
+      "before_after_prose": {
+        "before": "They guard unfinished lookup results, so a safe placeholder cannot crash the program or hide later task feedback.",
+        "after": "The found-id output checks for null before reading `found->id`. That is why the unfinished search can safely print `-1`. The label probe uses `&catalog[0]` directly, so you can check `labelFor` even before lookup is complete."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 19,
+          "instruction": "Insert a reference-loop search here; keep the null return for no match.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 23,
+          "instruction": "Replace the temporary return with a null check and the book title.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "16-reading-club-project/02-find-a-book/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "16-reading-club-project/02-find-a-book/lesson.md": {
+          "before_sha256": "db856148ef8904b3866f45a3757dd3e2fb44af6a957cba6172968145117ec5ae",
+          "after_sha256": "a38e236e2e43110deffb1fe23d2e4aa9f79ad4e52d7bdec7db1d0694fa349b55"
+        },
+        "16-reading-club-project/02-find-a-book/main.cpp": {
+          "before_sha256": "1cb1b7d15bf86ada018d12fb9c50bca028b4699c8966de9f9eb95ec2812b8061",
+          "after_sha256": "b5845029541638034d9914b657bcf05873556483e17ddb670a996baea4e0acfe"
+        },
+        "16-reading-club-project/02-find-a-book/solution/main.cpp": {
+          "before_sha256": "705dcf978f2f61ccf93b8afa853e4813e90ca7caae83a21740920bd10b96774a",
+          "after_sha256": "705dcf978f2f61ccf93b8afa853e4813e90ca7caae83a21740920bd10b96774a"
+        },
+        "16-reading-club-project/02-find-a-book/test.js": {
+          "before_sha256": "b833fdfb864fff8ff441a60be60f99e1b49fea52c8735d5c797ccd8e4964dd5f",
+          "after_sha256": "b833fdfb864fff8ff441a60be60f99e1b49fea52c8735d5c797ccd8e4964dd5f"
+        }
+      },
+      "prerequisites": "Records, vectors, pointer lifetime, status results and reductions precede project; ostringstream explained at point of use.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 294,
+        "sha256": "82d3091c06820857a4f0fc237a82b8cc429d6dbe5838c58fabbaaca0abea5a14",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Record 1: 101 | River Paths | 180 | false\nRecord 2: 102 | City Gardens | 240 | true\nRecord 3: 103 | Night Sky | 120 | false\nFound id: -1\nMissing id: true\nLabel: unfinished label\nMissing label: unfinished label\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/16-reading-club-project/02-find-a-book/main.cpp:18:35: warning: unused parameter 'books' [-Wunused-parameter]\n   18 | Book* findBook(std::vector<Book>& books, int id) {\n      |                                   ^\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/16-reading-club-project/02-find-a-book/main.cpp:18:46: warning: unused parameter 'id' [-Wunused-parameter]\n   18 | Book* findBook(std::vector<Book>& books, int id) {\n      |                                              ^\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/16-reading-club-project/02-find-a-book/main.cpp:22:34: warning: unused parameter 'book' [-Wunused-parameter]\n   22 | std::string labelFor(const Book* book) {\n      |                                  ^\n3 warnings generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Implement",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Complete",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Record 1: 101 | River Paths | 180 | false\nRecord 2: 102 | City Gardens | 240 | true\nRecord 3: 103 | Night Sky | 120 | false\nFound id: 102\nMissing id: true\nLabel: River Paths\nMissing label: missing\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Implement",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Complete",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "16-reading-club-project/03-lend-and-return/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "31fe51e465064bd5e79267397bab5f6e5b695833637bcc6720ebbc11b5c7b0f2",
+      "after_sha256": "6674b0dddd091e3c4e330b540920a0fb445574d638d5e8664883e730df487209",
+      "before_after_prose": {
+        "before": "A useful project grows through small additions rather than repeatedly rewriting its foundation, and these copies let us test transitions while preserving a predictable baseline for the later shelf report.",
+        "after": "Only the two success paths need edits here. The trial copies let you check the changes without altering the original catalog that the shelf report will use."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 31,
+          "instruction": "Replace this temporary return: mark the found book on loan, then report success.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 37,
+          "instruction": "Replace this temporary return: mark the found book available, then report success.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "16-reading-club-project/03-lend-and-return/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "16-reading-club-project/03-lend-and-return/lesson.md": {
+          "before_sha256": "31fe51e465064bd5e79267397bab5f6e5b695833637bcc6720ebbc11b5c7b0f2",
+          "after_sha256": "6674b0dddd091e3c4e330b540920a0fb445574d638d5e8664883e730df487209"
+        },
+        "16-reading-club-project/03-lend-and-return/main.cpp": {
+          "before_sha256": "db20c62488fb12f889935f64dbbff4b8d64eb6f696718fb07541b2a4f953b474",
+          "after_sha256": "a44afcf3c042ce20ac638f35d7df4dac740bc489d52480d20b7526aac24a6e66"
+        },
+        "16-reading-club-project/03-lend-and-return/solution/main.cpp": {
+          "before_sha256": "7fb1e0653ea44ec942a3a8ae0eb7f89a7a42d6deed8113e09ab7001ef3ddb974",
+          "after_sha256": "7fb1e0653ea44ec942a3a8ae0eb7f89a7a42d6deed8113e09ab7001ef3ddb974"
+        },
+        "16-reading-club-project/03-lend-and-return/test.js": {
+          "before_sha256": "25c1bd13ef9567235050d22fbf5cd63b926eb0d0611757fa3bb31cf0dc351005",
+          "after_sha256": "25c1bd13ef9567235050d22fbf5cd63b926eb0d0611757fa3bb31cf0dc351005"
+        }
+      },
+      "prerequisites": "Records, vectors, pointer lifetime, status results and reductions precede project; ostringstream explained at point of use.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 550,
+        "sha256": "232278b5ccf4fa91fc752ea58b091b501a37d4caeaa95f0b607c8d64a5c89a8a",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Record 1: 101 | River Paths | 180 | false\nRecord 2: 102 | City Gardens | 240 | true\nRecord 3: 103 | Night Sky | 120 | false\nFound id: 102\nMissing id: true\nLabel: River Paths\nMissing label: missing\nLending: false false false | on loan: false\nReturning: false false false | on loan: true\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete the successful path of",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Complete the successful path of",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Record 1: 101 | River Paths | 180 | false\nRecord 2: 102 | City Gardens | 240 | true\nRecord 3: 103 | Night Sky | 120 | false\nFound id: 102\nMissing id: true\nLabel: River Paths\nMissing label: missing\nLending: true false false | on loan: true\nReturning: true false false | on loan: false\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Complete the successful path of",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Complete the successful path of",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "16-reading-club-project/04-summarize-the-shelves/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "b1d98d26f21b6b55fa15177862613919ac52f178b62404fa1257b96a091dcd28",
+      "after_sha256": "5132c25edae4113f85d9eaf446f9e0569eeb9d94ec8283f9d81aea6a01b2c341",
+      "before_after_prose": {
+        "before": "For a counting loop, initialize a total to zero, inspect each record, and increment only when the condition is satisfied. For a sum, initialize zero and add the relevant field on every iteration.",
+        "after": "Use the `count` already initialized in `availableCount`: inspect each record and increment it only when the book is available. In `pageTotal`, add every record's `pages` to the supplied `total`, including books on loan. Do not add a second accumulator or move the return into the loop."
+      },
+      "task_count": 2,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 42,
+          "instruction": "Loop through books by const reference here and count only available books.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 47,
+          "instruction": "Loop through books by const reference here and add every page count.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "16-reading-club-project/04-summarize-the-shelves/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "16-reading-club-project/04-summarize-the-shelves/lesson.md": {
+          "before_sha256": "b1d98d26f21b6b55fa15177862613919ac52f178b62404fa1257b96a091dcd28",
+          "after_sha256": "5132c25edae4113f85d9eaf446f9e0569eeb9d94ec8283f9d81aea6a01b2c341"
+        },
+        "16-reading-club-project/04-summarize-the-shelves/main.cpp": {
+          "before_sha256": "a38ba6ff2109ced82a717df1ebf33a0d3d3c940448121565553a103754705811",
+          "after_sha256": "dd5f25de197ee101606531004ebf1c5013d4b713cd332d69e709f084af582061"
+        },
+        "16-reading-club-project/04-summarize-the-shelves/solution/main.cpp": {
+          "before_sha256": "8bb60ba75afa3cc2933b448eebb663697d936112b62dbed1e6a0498effd1833f",
+          "after_sha256": "8bb60ba75afa3cc2933b448eebb663697d936112b62dbed1e6a0498effd1833f"
+        },
+        "16-reading-club-project/04-summarize-the-shelves/test.js": {
+          "before_sha256": "ae7e5307e8156208d53aa6aa2d640ede9d752cb40e487aaa8e3ede4339e5d974",
+          "after_sha256": "ae7e5307e8156208d53aa6aa2d640ede9d752cb40e487aaa8e3ede4339e5d974"
+        }
+      },
+      "prerequisites": "Records, vectors, pointer lifetime, status results and reductions precede project; ostringstream explained at point of use.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 662,
+        "sha256": "1c7db897ae5a8d0d81eae0e48b3a3f61e77f20bb43c25e9d4339cded4416f4c2",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Record 1: 101 | River Paths | 180 | false\nRecord 2: 102 | City Gardens | 240 | true\nRecord 3: 103 | Night Sky | 120 | false\nFound id: 102\nMissing id: true\nLabel: River Paths\nMissing label: missing\nLending: true false false | on loan: true\nReturning: true false false | on loan: false\nAvailable: 0\nEmpty available: 0\nPages: 0\nEmpty pages: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/16-reading-club-project/04-summarize-the-shelves/main.cpp:40:45: warning: unused parameter 'books' [-Wunused-parameter]\n   40 | int availableCount(const std::vector<Book>& books) {\n      |                                             ^\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/16-reading-club-project/04-summarize-the-shelves/main.cpp:45:40: warning: unused parameter 'books' [-Wunused-parameter]\n   45 | int pageTotal(const std::vector<Book>& books) {\n      |                                        ^\n2 warnings generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Add a read-only loop to",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Add a read-only loop to",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Record 1: 101 | River Paths | 180 | false\nRecord 2: 102 | City Gardens | 240 | true\nRecord 3: 103 | Night Sky | 120 | false\nFound id: 102\nMissing id: true\nLabel: River Paths\nMissing label: missing\nLending: true false false | on loan: true\nReturning: true false false | on loan: false\nAvailable: 2\nEmpty available: 0\nPages: 540\nEmpty pages: 0\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Add a read-only loop to",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Add a read-only loop to",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "16-reading-club-project/05-print-the-library-report/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "d23fc2141ba9d71f8e563f941e02dad8c026d4f28a542ab4e9c4b676b93b3bce",
+      "after_sha256": "fcec7551510ef5c69fe60a129fbf237e687c5b05d09646c61d37c9ab20d1c87d",
+      "before_after_prose": {
+        "before": "Each new helper has an independent probe. The final report then prints a heading, all rows, and the summary.",
+        "after": "Complete `loanText` before `bookLine`, because each book row calls it to obtain the status wording. The separate status line checks `loanText` directly. `summaryLine` uses the already-completed counting helpers, so it does not depend on the new row formatter. The final report prints a heading, all rows, and the summary."
+      },
+      "task_count": 3,
+      "todo_mapping": [
+        {
+          "task": 1,
+          "line": 55,
+          "instruction": "Replace the temporary return with the wording for this loan status.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 2,
+          "line": 60,
+          "instruction": "Stream this book's fields and loanText into text here, without a newline.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        },
+        {
+          "task": 3,
+          "line": 65,
+          "instruction": "Stream the summary into text here using size and the completed summary helpers.",
+          "reason": "Single marker directly before the replacement or inside the insertion site assigned by this task; no prior-stage work marked."
+        }
+      ],
+      "files": {
+        "16-reading-club-project/05-print-the-library-report/files.yaml": {
+          "before_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+          "after_sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+        },
+        "16-reading-club-project/05-print-the-library-report/lesson.md": {
+          "before_sha256": "d23fc2141ba9d71f8e563f941e02dad8c026d4f28a542ab4e9c4b676b93b3bce",
+          "after_sha256": "fcec7551510ef5c69fe60a129fbf237e687c5b05d09646c61d37c9ab20d1c87d"
+        },
+        "16-reading-club-project/05-print-the-library-report/main.cpp": {
+          "before_sha256": "9098bc732cdc64c05bc7993471683c5c49d8a2e1bee1af2ada6a36c90b53c3c8",
+          "after_sha256": "28def2e65a600c8e56b2aac020041287c46215d0b563158965f7d2eb8d35d1e4"
+        },
+        "16-reading-club-project/05-print-the-library-report/solution/main.cpp": {
+          "before_sha256": "4566b839939b2ebdf8e22dd27b2c6fd76facb073e04d77000d54b3dddedfab6f",
+          "after_sha256": "4566b839939b2ebdf8e22dd27b2c6fd76facb073e04d77000d54b3dddedfab6f"
+        },
+        "16-reading-club-project/05-print-the-library-report/test.js": {
+          "before_sha256": "e675cbe30790addef02dba421888d498a3b2a3fe6ce8011d0924595c701037f8",
+          "after_sha256": "e675cbe30790addef02dba421888d498a3b2a3fe6ce8011d0924595c701037f8"
+        }
+      },
+      "prerequisites": "Records, vectors, pointer lifetime, status results and reductions precede project; ostringstream explained at point of use.",
+      "executable_tokens": {
+        "equal": true,
+        "count": 854,
+        "sha256": "a1db0915bab9259a6cc9cc9d12825df350ffa346a40d5d7698007e16d82933c0",
+        "method": "clang++ -Xclang -dump-raw-tokens; discard only comment and whitespace tokens"
+      },
+      "native": {
+        "starter": {
+          "stdout": "Record 1: 101 | River Paths | 180 | false\nRecord 2: 102 | City Gardens | 240 | true\nRecord 3: 103 | Night Sky | 120 | false\nFound id: 102\nMissing id: true\nLabel: River Paths\nMissing label: missing\nLending: true false false | on loan: true\nReturning: true false false | on loan: false\nAvailable: 2\nEmpty available: 0\nPages: 540\nEmpty pages: 0\nStatuses: unfinished status unfinished status\nRow: \nOverview: \nReading club library\n\n\n\n\n",
+          "stderr": "",
+          "compiler_diagnostics": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/16-reading-club-project/05-print-the-library-report/main.cpp:54:27: warning: unused parameter 'onLoan' [-Wunused-parameter]\n   54 | std::string loanText(bool onLoan) {\n      |                           ^\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/16-reading-club-project/05-print-the-library-report/main.cpp:58:34: warning: unused parameter 'book' [-Wunused-parameter]\n   58 | std::string bookLine(const Book& book) {\n      |                                  ^\n/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/16-reading-club-project/05-print-the-library-report/main.cpp:63:50: warning: unused parameter 'books' [-Wunused-parameter]\n   63 | std::string summaryLine(const std::vector<Book>& books) {\n      |                                                  ^\n3 warnings generated.\n",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 2: Use the stream in",
+              "passed": false,
+              "error": "Error: [false,true]"
+            },
+            {
+              "name": "Task 3: Use the stream in",
+              "passed": false,
+              "error": "Error: [false,true]"
+            }
+          ]
+        },
+        "reference": {
+          "stdout": "Record 1: 101 | River Paths | 180 | false\nRecord 2: 102 | City Gardens | 240 | true\nRecord 3: 103 | Night Sky | 120 | false\nFound id: 102\nMissing id: true\nLabel: River Paths\nMissing label: missing\nLending: true false false | on loan: true\nReturning: true false false | on loan: false\nAvailable: 2\nEmpty available: 0\nPages: 540\nEmpty pages: 0\nStatuses: available on loan\nRow: 101 | River Paths | 180 pages | available\nOverview: Summary: 3 books | 2 available | 540 pages\nReading club library\n101 | River Paths | 180 pages | available\n102 | City Gardens | 240 pages | on loan\n103 | Night Sky | 120 pages | available\nSummary: 3 books | 2 available | 540 pages\n",
+          "stderr": "",
+          "compiler_diagnostics": "",
+          "test_rows": [
+            {
+              "name": "Task 1: Make",
+              "passed": true
+            },
+            {
+              "name": "Task 2: Use the stream in",
+              "passed": true
+            },
+            {
+              "name": "Task 3: Use the stream in",
+              "passed": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lesson": "16-reading-club-project/06-where-to-go-next/lesson.md",
+      "read": "all lesson, starter, reference and tests in published order; quiz read separately",
+      "before_sha256": "210672c07dc40903b0261b55b5dd509b7f0ea4c8faa7d87e7e2592e34654a6a2",
+      "after_sha256": "5fc2217eeb9d851b9954610c87a01ed807a3a41077056a6d8f9c4daa3368dc39",
+      "before_after_prose": {
+        "before": "The project is complete within its stated boundary. Its small, deterministic fixture makes behavior easy to inspect, and its separated helpers provide a useful model for larger programs without pretending this browser catalog is a production storage system.",
+        "after": "For a next project, keep this catalog's lookup and loan rules and add one capability at a time. Saving records to a file would give you a reason to learn file handling in a local environment. Before adding it, keep the existing missing-book and repeated-loan checks: new storage should not change those rules."
+      },
+      "task_count": 0,
+      "todo_mapping": [],
+      "files": {
+        "16-reading-club-project/06-where-to-go-next/lesson.md": {
+          "before_sha256": "210672c07dc40903b0261b55b5dd509b7f0ea4c8faa7d87e7e2592e34654a6a2",
+          "after_sha256": "5fc2217eeb9d851b9954610c87a01ed807a3a41077056a6d8f9c4daa3368dc39"
+        }
+      },
+      "prerequisites": "Records, vectors, pointer lifetime, status results and reductions precede project; ostringstream explained at point of use."
+    }
+  ],
+  "project_continuity": [
+    {
+      "stage": 2,
+      "prior_definitions_preserved": true,
+      "token_count": 83
+    },
+    {
+      "stage": 3,
+      "prior_definitions_preserved": true,
+      "token_count": 152
+    },
+    {
+      "stage": 4,
+      "prior_definitions_preserved": true,
+      "token_count": 253
+    },
+    {
+      "stage": 5,
+      "prior_definitions_preserved": true,
+      "token_count": 337
+    }
+  ],
+  "fences": [
+    {
+      "stdout": "12\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "13-reusable-code/01-organize-with-namespaces/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "2\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "13-reusable-code/02-name-a-type/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "6\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "13-reusable-code/03-compute-with-constexpr/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "10\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "13-reusable-code/04-check-an-assumption/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "12\n2.5\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "13-reusable-code/05-write-a-function-template/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "7\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "13-reusable-code/06-write-a-class-template/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "75\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "13-reusable-code/07-overload-an-operator/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "7\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "13-reusable-code/08-pass-a-function/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "6\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "13-reusable-code/09-follow-recursion/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "2\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "14-inheritance/01-extend-a-class/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "Reminder\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "14-inheritance/02-override-a-virtual-function/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "3\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "14-inheritance/03-use-an-abstract-base/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "0 3\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "14-inheritance/04-avoid-object-slicing/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "Display ends\nResource ends\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "14-inheritance/05-destroy-through-a-base/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "15\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "14-inheritance/06-check-a-derived-type/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "1\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "14-inheritance/07-choose-composition/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "true\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "15-reliable-programs/01-read-binary-flags/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "3\n1\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "15-reliable-programs/02-combine-bit-masks/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "true\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "15-reliable-programs/03-respect-numeric-limits/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "true 5\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "15-reliable-programs/04-return-a-status/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "true\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "15-reliable-programs/05-repeat-a-random-sequence/lesson.md",
+      "index": 0
+    },
+    {
+      "stdout": "7\n2.5\n4\n",
+      "stderr": "",
+      "compiler_diagnostics": "",
+      "lesson": "15-reliable-programs/06-use-math-functions/lesson.md",
+      "index": 0
+    }
+  ],
+  "quiz_files": [
+    {
+      "path": "13-reusable-code/quiz/index.yaml",
+      "sha256": "f46b36874f6028af0979bc5667089169ef12caea1a3e12638b8d6b4025666bbe"
+    },
+    {
+      "path": "13-reusable-code/quiz/q01.md",
+      "sha256": "bfd82608a48865ae157390c7ffc40af571a02f3dc7ee4e9c78fa1d0267b42120"
+    },
+    {
+      "path": "13-reusable-code/quiz/q02.md",
+      "sha256": "fa1de7ab027142c45d193056f640431894fd88a53e8579f02b4891e5615fb752"
+    },
+    {
+      "path": "13-reusable-code/quiz/q03.md",
+      "sha256": "b82b6a68b6e12dca66c3533c326e9171369e2a0b6bc588b3ad22b0b16cb960ef"
+    },
+    {
+      "path": "13-reusable-code/quiz/q04.md",
+      "sha256": "9a44f65f9ffde3a89507e7c00ef7d54ab8fb1e04be670a9330f62d082ecb7cfc"
+    },
+    {
+      "path": "14-inheritance/quiz/index.yaml",
+      "sha256": "9703c10ee7e379ae7992693218a9bcdf85fc07b4da90daba8d72f697270a2d0b"
+    },
+    {
+      "path": "14-inheritance/quiz/q01.md",
+      "sha256": "c85c9155a595120c9aa5ab42ef98f817d3c0a9914c0803be9d017921f148dad0"
+    },
+    {
+      "path": "14-inheritance/quiz/q02.md",
+      "sha256": "ba8378fb1f095a071e50a516136540bd2f7b786aa16aeaa68ae1aa7fb47950b8"
+    },
+    {
+      "path": "14-inheritance/quiz/q03.md",
+      "sha256": "a067e79c907579dabdc16664a98f68fbe6400b85aa2a58b37f2ca3591deeece2"
+    },
+    {
+      "path": "14-inheritance/quiz/q04.md",
+      "sha256": "7b8104edc2b72d94c733d12c449c1e86b0e5581da7ac60912e7da47b5dca87fc"
+    },
+    {
+      "path": "15-reliable-programs/quiz/index.yaml",
+      "sha256": "facbabb1db550825141104f24e3a4239c342d00c337736f8c6035075af3c97cc"
+    },
+    {
+      "path": "15-reliable-programs/quiz/q01.md",
+      "sha256": "bb29318874a362199658d6f070141756b887cebd48cb5bc6f31736827c449202"
+    },
+    {
+      "path": "15-reliable-programs/quiz/q02.md",
+      "sha256": "6a8eb105bc2022f43965e31ba714d5f0273558c7dcc6dc05c0bbcc0884fa61a7"
+    },
+    {
+      "path": "15-reliable-programs/quiz/q03.md",
+      "sha256": "c1042cf3f7150ae22677066e9f5aa37bca875493d0459008a3cf5c6001d19b42"
+    },
+    {
+      "path": "15-reliable-programs/quiz/q04.md",
+      "sha256": "fb5a23edab20efa415e0618e330919edf2281ecdda240e23ed08328ea79d7966"
+    },
+    {
+      "path": "16-reading-club-project/quiz/index.yaml",
+      "sha256": "dc594a7c19498fe782e6d65f4303507f1a04a6d40b6ce46fe611569e8ffd56c7"
+    },
+    {
+      "path": "16-reading-club-project/quiz/q01.md",
+      "sha256": "32dd61b80967c9bc70930f0b51b45cbf157e06751dda88c00d557c53724dc783"
+    },
+    {
+      "path": "16-reading-club-project/quiz/q02.md",
+      "sha256": "61478b5059fe01814aba447e67672272aaffcaa2f7f8438a00359fe7a48614e3"
+    },
+    {
+      "path": "16-reading-club-project/quiz/q03.md",
+      "sha256": "82109c2a9cc4b055dcd6d1f8ba34d093b1be9e0a0fcd0ca9e2e0bba98847f392"
+    },
+    {
+      "path": "16-reading-club-project/quiz/q04.md",
+      "sha256": "e75edaaa53ccf116a5f1857aa8df0982277607ec69f8e2f74688edf6e8fa4636"
+    }
+  ],
+  "summary": {
+    "lessons": 29,
+    "coding_lessons": 28,
+    "tasks": 52,
+    "todos": 52,
+    "native_programs": 56,
+    "unchanged_fences_executed": 22
+  },
+  "boundaries": [
+    "Read full module 12 final packing lesson, starter and tests read-only: module 13 introduces namespace and alias organization after container practice.",
+    "Module 13 recursion is not an inheritance prerequisite; module 14 starts by returning to known classes and initialization.",
+    "Module 14 ends composition; module 15 changes focus to reliability with self-contained binary notation. No invented narrative bridge added.",
+    "Module 15 status and debugging checks feed directly into module 16 guarded lookup and state changes.",
+    "No following module: final informational lesson distinguishes in-memory browser scope from optional local work."
+  ],
+  "issues": [
+    "Existing output-only tests do not prove requested techniques or every input; references/tests intentionally preserved.",
+    "15/03 task 2 relies on task 1; clarified sequence without changing task semantics.",
+    "16/05 bookLine relies on loanText; removed inaccurate independent-probe claim and clarified order."
+  ],
+  "acceptance_scope": "Native Clang execution and existing test.js via Node equality harness; no browser/loader claim. Parent owns real loader/browser final-tree acceptance."
+}

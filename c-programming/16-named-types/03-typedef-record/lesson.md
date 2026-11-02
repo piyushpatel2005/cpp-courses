@@ -17,7 +17,10 @@ Several kits use the same record shape. The struct declaration below defines tha
 
 ```c run
 #include <stdio.h>
-typedef struct { const char *name; int count; } KitRecord;
+typedef struct {
+    const char *name;
+    int count;
+} KitRecord;
 int main(void) {
     KitRecord kit = {"Brushes", 2};
     printf("%s: %d\n", kit.name, kit.count);

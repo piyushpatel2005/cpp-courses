@@ -5,6 +5,6 @@ int main(void) {
     int *selected = NULL;
     (void) bay;
     (void) selected;
-    /* Add the null check and both output branches here. */
+    /* TODO (Task 1): Insert the null check and both output branches here. */
     return 0;
 }

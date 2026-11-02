@@ -28,8 +28,9 @@ Edit `main.c`, then use **Run** to inspect the result and **Submit** to compare 
 
 ## Your Task
 
-1. Replace `NULL` in the declaration of `parts` with `malloc(n * sizeof *parts)`. Keep the failure check before all indexed writes.
-2. Replace the three zero counts with 1, 2, and 4 in order. The supplied sum should print `Parts: 7`.
+1. Allocate and fill the records: replace `NULL` in the declaration of `parts` with `malloc(n * sizeof *parts)`, then replace the three zero counts with 1, 2, and 4 in order. Keep the failure check before all indexed writes. The supplied sum should print `Parts: 7`.
+
+Complete the allocation first and Run with the supplied safe zero counts. Then replace those counts and Run again. Submit checks the finished sum as one result, not separate allocation and initialization tasks.
 
 The check compares the complete output, ignoring whitespace at the beginning and end. It does not inspect your source or prove memory safety. Follow the requested function calls and review the code as well as the result.
 

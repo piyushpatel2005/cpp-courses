@@ -1,0 +1,1139 @@
+[
+  {
+    "lesson": "05-functions/01-return-a-result",
+    "lesson_before_sha256": "bafcf45dca27bfc040c0af79b2870e6b38e24fcc60fd01082f346a5b9864cdf6",
+    "lesson_after_sha256": "b3099628a3d0a425d1e53278eefe2e51d8f028662bda7ee993e92c17e6b82aaf",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Returning and printing are different jobs. The helper returns a number; `std::cout` displays it. A returned number could instead be used in arithmetic or a condition. The helper does not run just because its definition appears above `main`\u2014the call requests the work.",
+    "after_prose": "Returning and printing are different jobs. Follow the value in this example: `return 2;` sends it back to `main`, the assignment stores it in `days`, and only the `std::cout` statement displays it. You could use that same returned value in arithmetic or a condition without printing anything. Writing the helper's definition does not run it; execution reaches its body when `main` calls it.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Change `standardCapacity` to return the integer `24`. The existing call should print `Capacity: 24`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Replace the temporary return value with the standard capacity.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "974d7af1574cf131f7665d9d88b2a6432068be9ecc6e7ce9d9a2717d952d6003",
+    "starter_after_sha256": "7e01f1bc94f9b5463c9bf2c8d4a24f2b878abf58ebd3af397d375034a34cee88",
+    "clang_token_sha256": "8c2f0b0be2dfccb970c4307448aba90e4214a2f1d7a568458de257ebfefa2755",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "05-functions/01-return-a-result/test.js": "cf4ea3d81faa925299d5dd29627793c6514cc10d7fbf05be63247ff35ac0094b",
+      "05-functions/01-return-a-result/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "05-functions/01-return-a-result/lesson.md": "b3099628a3d0a425d1e53278eefe2e51d8f028662bda7ee993e92c17e6b82aaf",
+      "05-functions/01-return-a-result/main.cpp": "7e01f1bc94f9b5463c9bf2c8d4a24f2b878abf58ebd3af397d375034a34cee88",
+      "05-functions/01-return-a-result/solution/main.cpp": "43de98a043659bde71918fcfaaa9661fc8b0a2014418afbfa91595a07a03341b"
+    },
+    "boundary_prerequisite_findings": "Follows seating loops in main; explains call, return and caller before introducing a helper."
+  },
+  {
+    "lesson": "05-functions/02-pass-arguments",
+    "lesson_before_sha256": "acbeedff0b874f12820feb801d8e06821b5d35111d8c5a0c681cac2eb385d6f9",
+    "lesson_after_sha256": "f4aa3d0a80920f33b4478914395914f83a2697ac9e6f3930d4180cf58e6cc09d",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The output probes belong in `main`. You only need to replace the helper's placeholder return expression. Both lines together demonstrate the same change, so they form one task rather than two unrelated printing tasks.",
+    "after_prose": "Leave the two output statements in `main` as they are. Replace the temporary return value inside `totalCents`, using the parameter names in your calculation. When you run it, compare both lines: changing the quantity should change the result without requiring a second version of the function.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Make `totalCents` return `quantity * unitCents`. The supplied calls should print `Three: 375` and `Five: 625`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Replace the temporary return value with the total for quantity and unitCents.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "e91b7553bf9ecfd85d43ada75d42b086190de3d5e09641e45043345985647d92",
+    "starter_after_sha256": "435bb253230d8f2564ee90bd3a7cb7edfce28cb7e9ed50fae7170222dee4fdd9",
+    "clang_token_sha256": "b42c5fe01c9be32714ce8c7762a9ab649a98eb1b06696bb5d47291bf9fc7f684",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "05-functions/02-pass-arguments/test.js": "b3a2ed292ce35927e02939eea28ee0eff8372875be21e1e671867eacfcb6e45b",
+      "05-functions/02-pass-arguments/pass-arguments-example.svg": "e4ebe51d6edac0f074d58b7cb1997d3bf89481076eafa284657e13dd5b5d6c42",
+      "05-functions/02-pass-arguments/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "05-functions/02-pass-arguments/lesson.md": "f4aa3d0a80920f33b4478914395914f83a2697ac9e6f3930d4180cf58e6cc09d",
+      "05-functions/02-pass-arguments/pass-arguments-example.excalidraw": "a3eb27d081b91a217e10989984d32e47646da761123672b202736b2203ca8b5a",
+      "05-functions/02-pass-arguments/main.cpp": "435bb253230d8f2564ee90bd3a7cb7edfce28cb7e9ed50fae7170222dee4fdd9",
+      "05-functions/02-pass-arguments/solution/main.cpp": "4451b821190ff0280580c3cd1ce3c4d63c9ef5ed3d0c232eef5def87db57202b"
+    },
+    "boundary_prerequisite_findings": "Builds on returning a result; explains positional arguments and copies before parameter arithmetic."
+  },
+  {
+    "lesson": "05-functions/03-perform-an-action",
+    "lesson_before_sha256": "3d8bc78112b18ad5cae7d2e4ba95870228b79849f748f3d4cfef4a3aac21dd9f",
+    "lesson_after_sha256": "c1b4c3c354bc7122d0874665d37bddf3861227adb59c1d4fd64979fc4159c0bc",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Your starter calls `printWelcome` twice. Add one output statement inside that helper and let the existing calls repeat it. The blank body is valid C++, so the initial program runs silently. After your change, the Console should have two identical welcome lines. This keeps the reusable action in one place while leaving the decision about when to perform it with the caller.",
+    "after_prose": "Your starter calls `printWelcome` twice, but its empty body currently does nothing. Add the welcome output inside that body, not in `main`. The first call will print the line and return to `main`; the second call will run the same statement again. You write the message once, while the caller decides how often it appears.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Add one statement to `printWelcome` that prints `Welcome to the workshop` followed by a newline. The two supplied calls should produce that line twice."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Print the welcome message and a newline here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "07e2732b5030f246ba1d9fd31255c40cd84c81020ecea04912516eebb3b30342",
+    "starter_after_sha256": "8e1386b7e97a3c3cfae045f4696d0fd9dfb169f98787e8b1690549016f868dc3",
+    "clang_token_sha256": "9a130090bf2f9bc3cfb997fd68954cb459b69e6d7318c54d205305d63bc9d1d9",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "05-functions/03-perform-an-action/test.js": "6f657c0385fc558716ad19e31756196bb5bf3c70701dff09864dd8cca950b454",
+      "05-functions/03-perform-an-action/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "05-functions/03-perform-an-action/lesson.md": "c1b4c3c354bc7122d0874665d37bddf3861227adb59c1d4fd64979fc4159c0bc",
+      "05-functions/03-perform-an-action/main.cpp": "8e1386b7e97a3c3cfae045f4696d0fd9dfb169f98787e8b1690549016f868dc3",
+      "05-functions/03-perform-an-action/solution/main.cpp": "fbca4d89e7f55f6367b4be49d5c12fbcb79b78d92369e8f2d396236b8d147ad9"
+    },
+    "boundary_prerequisite_findings": "Contrasts void actions with the preceding value-returning helpers."
+  },
+  {
+    "lesson": "05-functions/04-local-names",
+    "lesson_before_sha256": "435685593622d4cbdc7cae71899f252e3989a069b2ed14a55cde4edf644c32fd",
+    "lesson_after_sha256": "5014454b042d48135a6b9b5b61c6d8ae466a506f6178bf39b8443dc146a9f30e",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Your starter's helper creates a local `adjusted` value and returns it. Change that local calculation to subtract 7 from the parameter. The supplied output shows both the returned result and the original argument. These two observations belong to one task: they show where the calculation happened and what stayed unchanged. There is no need for a global variable or a change to `main`.",
+    "after_prose": "In the starter, `adjusted` currently receives the same value as `seats`. Change its initializer to account for the seven reserved seats. The existing `return adjusted;` then sends that calculation back. Compare the two output lines: `Remaining` shows the helper's result, while `Original` reads the unchanged variable in `main`. You do not need to move `adjusted` outside the helper to use its returned value.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Inside `afterReservation`, initialize the local `adjusted` value to `seats - 7`. Expect `Remaining: 23` followed by `Original: 30`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Replace the temporary initializer with the seats remaining after reservation.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "e987ea459091ee05ee55ee2db53bd34a10344ebc26c214d85facafa3ee6fec3e",
+    "starter_after_sha256": "0da67b0eecb388295abea6aa41899d819ccd492a9b77c6caa7726bd375859ed9",
+    "clang_token_sha256": "3c03c3f503bbb99ca46a7c80761daa4177757810a7d169fe61e377bdbec49ac1",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "05-functions/04-local-names/test.js": "390fe50380ec866513544e031534b8cd329d292dec0e81d4282de2a7e0636483",
+      "05-functions/04-local-names/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "05-functions/04-local-names/lesson.md": "5014454b042d48135a6b9b5b61c6d8ae466a506f6178bf39b8443dc146a9f30e",
+      "05-functions/04-local-names/main.cpp": "0da67b0eecb388295abea6aa41899d819ccd492a9b77c6caa7726bd375859ed9",
+      "05-functions/04-local-names/solution/main.cpp": "758c11d2b8302b82cbdf68c5da3a8b851057e3971ce2530caee85132ae71f299"
+    },
+    "boundary_prerequisite_findings": "Uses the copy model from arguments to explain separate local state."
+  },
+  {
+    "lesson": "05-functions/05-declare-before-use",
+    "lesson_before_sha256": "89da2519f7fb7db1746bc6a03b272e69b99194a6ac0dd1823346d4d8b9dff639",
+    "lesson_after_sha256": "8cff318bc06c3f966e27a3200b596f8ea1d0314e4b62e5880a20d9918335c333",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Your starter already compiles: a declaration above `main` matches the safe placeholder definition below it. Keep that arrangement. Find the body below `main` and replace its return expression with the requested calculation. The two existing calls then exercise the same declared interface with different arguments.",
+    "after_prose": "There are two appearances of `seatsForRows` outside `main`, but only one place to write the calculation. The line above `main` ends in a semicolon and describes the function. The definition below `main` has braces and contains its work. Replace the temporary return value in that lower body; leave the declaration and both calls unchanged.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Complete the `seatsForRows` definition below `main` so it returns `rows * 6`, keeping the matching declaration above `main`. Expect `Two rows: 12` and `Four rows: 24`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 12,
+        "instruction": "Replace the temporary return value with the capacity for rows.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "f870cc73345f3a82f1f7249d2109efd3138167c529ae4cf94edca41f6771380d",
+    "starter_after_sha256": "0663a6d280d9bb634258b6d061549ad05834e5f4b7db29c2d0d4b55dba792c10",
+    "clang_token_sha256": "bbbe822552a4325847b18c76250603e5a05ca58c6d5cc5ffa185ea330c4e575b",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "05-functions/05-declare-before-use/test.js": "9c1315310b0fbb11379e233f3ec767a098d45f3a945eaabdda10ceb7a482c87a",
+      "05-functions/05-declare-before-use/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "05-functions/05-declare-before-use/lesson.md": "8cff318bc06c3f966e27a3200b596f8ea1d0314e4b62e5880a20d9918335c333",
+      "05-functions/05-declare-before-use/main.cpp": "0663a6d280d9bb634258b6d061549ad05834e5f4b7db29c2d0d4b55dba792c10",
+      "05-functions/05-declare-before-use/solution/main.cpp": "f3fadcf0dcb9541a7de8abc540e01fe34b0b6ecff5aca7ba364cf8b2375c015b"
+    },
+    "boundary_prerequisite_findings": "Separates an already familiar body from its declaration; learner edits only the body."
+  },
+  {
+    "lesson": "05-functions/06-default-arguments",
+    "lesson_before_sha256": "12599e8d6d25c2d63ae78f49b8bd2085439dab1a8c6dbb4814f9bbd406a54c41",
+    "lesson_after_sha256": "eb9b1cef799e9e40ba0419d4246f44e20e9c86d067e11dc7d0a78fa3ddddd385",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The editor already calculates an order total and includes both kinds of call. Change only the default fee from its placeholder zero. The explicitly supplied fee should continue to work unchanged; the output probes show that distinction.",
+    "after_prose": "Find `feeCents` in the function's parameter list, rather than in its body. The addition in the body already works; only the default fee needs changing. After your edit, the one-argument call should produce a different total. The two-argument call should keep its previous result because it supplies its own fee.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Give `feeCents` a default of `75`. Expect `Standard: 575` while the explicit-fee call still prints `Custom: 520`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 3,
+        "instruction": "Replace the temporary default for feeCents in this parameter list.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "66dea7c98d7365d93466a1491961c97a06bd1c3dd01c2ac9eae8be437791815f",
+    "starter_after_sha256": "99923f0edaa9bc9d5b91aeaf0b771179cbfb79bb87e88a9e44b571ca280a0d84",
+    "clang_token_sha256": "54e501a7e2a8e5d266b6dbe30d5faf52b81323c022e3dc59131d5e10329c4bf7",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "05-functions/06-default-arguments/test.js": "c8d490caef4cc0fb4565a8b7332b354fa9dad1a09286ccf5b75bc3c53c32a8ed",
+      "05-functions/06-default-arguments/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "05-functions/06-default-arguments/lesson.md": "eb9b1cef799e9e40ba0419d4246f44e20e9c86d067e11dc7d0a78fa3ddddd385",
+      "05-functions/06-default-arguments/main.cpp": "99923f0edaa9bc9d5b91aeaf0b771179cbfb79bb87e88a9e44b571ca280a0d84",
+      "05-functions/06-default-arguments/solution/main.cpp": "28cdd355ec7045c5580053d66554e8fdfe353be284f2b5cac293e33f7dd44bb2"
+    },
+    "boundary_prerequisite_findings": "Builds on parameter lists and declarations; distinguishes omission from explicit arguments."
+  },
+  {
+    "lesson": "05-functions/07-overload-a-function",
+    "lesson_before_sha256": "ba48c80ddefb329e9ad53f7543fd68ae5eacc65097290486cc5676d6b082673e",
+    "lesson_after_sha256": "5eabe1027b70369ff6972996ee3f0ddaa0d0e14682833ff30f881a46b0802fa1",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Your program has two overloads named `doubleAmount`. One handles a whole-number count; the other handles a decimal amount. Their safe placeholder bodies return zero. Complete them separately. The existing integer call uses `7`, and the existing decimal call uses `2.25`, so each probe selects one specific overload.",
+    "after_prose": "Your program has two bodies named `doubleAmount`. Read the parameter type to tell them apart: the `int` body handles whole-number amounts, and the `double` body handles decimal amounts. Both currently return a temporary zero. Finish the integer body first and run the program. The `Whole` line should change while `Decimal` stays unfinished, because the call with `2.25` uses the other body.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Complete the `int` overload to return twice its parameter. Expect `Whole: 14`.",
+      "2. Complete the `double` overload to return twice its parameter. Expect `Decimal: 4.5`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Replace the temporary return value with twice the integer amount.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 9,
+        "instruction": "Replace the temporary return value with twice the decimal amount.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "51c194837f62878aaf546450f63de326631101db48373ce6b4aba3f4fa67a929",
+    "starter_after_sha256": "aa72964f6c09b7006bde097ca3ef09cfdeb596c59038fda4e1ce69baff07d225",
+    "clang_token_sha256": "f1d5e24b889dbbba496dcb4187302a6ceec3917311a95f0d08ce0e55cdadde67",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "05-functions/07-overload-a-function/test.js": "f01667516c78bd7b0a5d0852b1286a30ccd4ff099ed03a4dda4caec99dd4bf9e",
+      "05-functions/07-overload-a-function/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "05-functions/07-overload-a-function/lesson.md": "5eabe1027b70369ff6972996ee3f0ddaa0d0e14682833ff30f881a46b0802fa1",
+      "05-functions/07-overload-a-function/main.cpp": "aa72964f6c09b7006bde097ca3ef09cfdeb596c59038fda4e1ce69baff07d225",
+      "05-functions/07-overload-a-function/solution/main.cpp": "05a5d9bd0aaeae61af2b59f83adaf90d7e30cecaf733bab8862c58851642f342"
+    },
+    "boundary_prerequisite_findings": "Uses int/double and parameter lists; contrasts overload selection with defaults."
+  },
+  {
+    "lesson": "05-functions/08-build-price-helpers",
+    "lesson_before_sha256": "5abad46ccef52c2645fc8f31ac30eaea196fdd2391da5505baf0bc6ca62588cd",
+    "lesson_after_sha256": "029284adcb5d7c690406b7529103acb8f8ef17b34a8b2a29d33f4affd9a17a84",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Work inside the two helper bodies, leaving the output probes in place. This section ends with a useful distinction: the helpers calculate and decide, while `main` chooses inputs and displays the results. That separation lets the same rules serve another caller without copying their implementations.",
+    "after_prose": "Work inside the two helper bodies and leave the supplied calls in place. In `deliveryCents`, replace the temporary `return -1;` with the complete decision: one path for free delivery and one for the fee. Check the boundary call as well as the small order. An order exactly at the threshold must take the free-delivery path.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Make `itemsCents` return the quantity multiplied by the unit price. Expect `Items: 1300`.",
+      "2. Implement the delivery rule in `deliveryCents`: return 0 at or above 2000 cents, otherwise 150. Expect `Delivery small: 150` and `Delivery boundary: 0`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Replace the temporary return value with the items subtotal.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 9,
+        "instruction": "Replace this temporary return with the free-delivery or fee decision.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "b9f245fd1eec30ebbfe4de4620a7514f0f7e715cf9ea82c205d6682eff652137",
+    "starter_after_sha256": "96ff8d5d851ea636f322a962fd8e8422800eba6edee903d85991abfe78b9babd",
+    "clang_token_sha256": "15aa2570d150439056620f50df764895443d4f2bd60de4ece4b314bbb0ea3714",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "05-functions/08-build-price-helpers/test.js": "08b515101e7ad9bc4e79ce92e1c228bc6b29476a2235f98985392db35400bf7d",
+      "05-functions/08-build-price-helpers/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "05-functions/08-build-price-helpers/lesson.md": "029284adcb5d7c690406b7529103acb8f8ef17b34a8b2a29d33f4affd9a17a84",
+      "05-functions/08-build-price-helpers/main.cpp": "96ff8d5d851ea636f322a962fd8e8422800eba6edee903d85991abfe78b9babd",
+      "05-functions/08-build-price-helpers/solution/main.cpp": "564b14adef4d2b0f606a420f4fc57a08cb5e1b8ef619f392e9c0f5b9c88979dd"
+    },
+    "boundary_prerequisite_findings": "Combines earlier arithmetic, branching and return; supplied calls keep tasks independent."
+  },
+  {
+    "lesson": "06-strings/01-store-and-join-text",
+    "lesson_before_sha256": "70b6ac516a7e1795f180af015b064903cab17f7b6e1454912ba9f5d769ef1101",
+    "lesson_after_sha256": "8fe2cc6e1b06d4b3491b9765b2b283aac8c2bbfe8523dc1729f0c122fba5cf47",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The empty literal `\"\"` contains no characters. It is useful as a safe placeholder, unlike a string containing a space, which already has one character. Your starter has separate first and last names plus an empty display name. Replace that placeholder with a joined value, including exactly one space between the names. The existing output will display the result.",
+    "after_prose": "The starter already stores the first and last names, but `displayName` contains `\"\"`: empty text. Replace that initializer with an expression using both name variables. Put the separating space inside quotes as its own piece of text. Without it, the join would run the two names together; printing the result does not add a separator for you.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Initialize `displayName` by joining `firstName`, one space, and `lastName`. Expect `Member: Mina Patel`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 7,
+        "instruction": "Replace the temporary empty value with the joined first and last names.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "8ef0b351d918737825ff2dba67876754bc5c3164ac4093151327961d7c24fbaa",
+    "starter_after_sha256": "4da2abb7fa1649c425b914dc9367ae8970142b8b729020198bc37a5cd71253da",
+    "clang_token_sha256": "a86ce37585f151402d9bcd68fff4b4ae0d796d54ca25baca57ee2a1626c833cc",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "06-strings/01-store-and-join-text/test.js": "56a3a1c8ade034924d7e0de29627a487873decbab45fde28bb1b4e076fd5ec1a",
+      "06-strings/01-store-and-join-text/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "06-strings/01-store-and-join-text/lesson.md": "8fe2cc6e1b06d4b3491b9765b2b283aac8c2bbfe8523dc1729f0c122fba5cf47",
+      "06-strings/01-store-and-join-text/main.cpp": "4da2abb7fa1649c425b914dc9367ae8970142b8b729020198bc37a5cd71253da",
+      "06-strings/01-store-and-join-text/solution/main.cpp": "9d88716d2c69f32feacc75c25dd308845b349f157bdf751d5da58f063c1a57b7"
+    },
+    "boundary_prerequisite_findings": "Follows helpers with named text values; explicitly introduces string concatenation and spaces."
+  },
+  {
+    "lesson": "06-strings/02-read-characters",
+    "lesson_before_sha256": "bd8e53cf9afc92c23c2a77883b05b1843e668ac7a9fec52914a94b276a82571c",
+    "lesson_after_sha256": "31a7ded486e01a2d197079d33989d65d80611b9da68d63f321f137d7518816c4",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Your fixture, `\"BOOK\"`, is known to be nonempty. First select its initial character. Then, independently, traverse the whole string with a bounded index loop. The newline after the loop is supplied; print each character inside the loop so the traversal spells the word on one line.",
+    "after_prose": "The supplied `code` is `\"BOOK\"`, so reading its first character is safe. For the second task, write a loop in the space after the `Walk: ` output statement. Print one character on each visit, without a newline inside the loop. The supplied newline after it finishes the whole line. The index should stop before `code.size()`, not visit that position.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Initialize `first` from index 0 of `code`. Expect `First: B`.",
+      "2. Use a `std::size_t` index loop from 0 while `index < code.size()` to print each character after the supplied `Walk: ` label. Expect `Walk: BOOK`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 7,
+        "instruction": "Replace the temporary character with the first character of code.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 11,
+        "instruction": "Insert an index loop that prints each character of code before the newline.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "67dadee252b25e8e64d67bec441e313f8cd4d6e4e92b4bc068cbcd15f2573717",
+    "starter_after_sha256": "8270fda69fce436190ee3904021f8318557b1fcb8a8e62e3c219f611fcf1ecd3",
+    "clang_token_sha256": "870a39aef135565c52d79af202009b642c8c2199fc4e58f5f9427a5168b0706a",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "06-strings/02-read-characters/test.js": "a91dfc98aea487de04951411686ef67bed22312aff90a5cca959a71777a88f97",
+      "06-strings/02-read-characters/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "06-strings/02-read-characters/lesson.md": "31a7ded486e01a2d197079d33989d65d80611b9da68d63f321f137d7518816c4",
+      "06-strings/02-read-characters/main.cpp": "8270fda69fce436190ee3904021f8318557b1fcb8a8e62e3c219f611fcf1ecd3",
+      "06-strings/02-read-characters/solution/main.cpp": "6f567495676c3a7b433dfd1a856650d16c565fd9b54893e47afe392acb66ea8e"
+    },
+    "boundary_prerequisite_findings": "Introduces size_t and zero-based string indexing before traversal."
+  },
+  {
+    "lesson": "06-strings/03-find-and-slice",
+    "lesson_before_sha256": "265225d618f724ca1442233d72d7719676042999bee7cbac3a92614ca52fd590",
+    "lesson_after_sha256": "008e28dea958c53aba746b18f368c9348c6b58bfaf1ebcde28d10327e0ebacc7",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Your starter searches `\"club:Garden\"`. First replace the not-found placeholder with a real search. Then implement the helper that extracts text after a known, valid separator. Its supplied test call uses position 4 directly, so you can complete that helper independently of the search task. The helper is for valid positions only; the checked example above shows how to guard a search before calling such code in a general program.",
+    "after_prose": "Start in `main`, where `separator` currently holds the not-found marker rather than a search result. Replace that initializer and leave the following check in place. Then move up to `afterSeparator` and replace its empty-string return. This helper assumes its position identifies a separator in the text. Its supplied call passes the known position `4`, so it can work even while the search task is unfinished. For text you have not checked, use the guarded search pattern shown above before calling the helper.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Initialize `separator` using `record.find(':')`. Keep the supplied not-found check. Expect `Separator: 4`.",
+      "2. Make `afterSeparator` return the substring beginning one position after its valid `position` parameter. Expect `Name: Garden`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 2,
+        "line": 6,
+        "instruction": "Replace the temporary return value with the text after position.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 1,
+        "line": 12,
+        "instruction": "Replace the temporary not-found value with a search for the colon.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "93b5977aea42c9ace2d77fc17056798540744d0f71f8551621036a7bf068cc24",
+    "starter_after_sha256": "87a05993fa8a8ccdfbef24e2a44a46a81bc11d4fec5c3cbe8bfbeb9cb9a2272e",
+    "clang_token_sha256": "50173387a59093f01adcc6074ce8da8dce142168875fdcbec398ae594d32e405",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "06-strings/03-find-and-slice/test.js": "db21c620f8d794d078b3fed8f860c28bcc681ac0cd11c77f6d0d23b2beb4381b",
+      "06-strings/03-find-and-slice/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "06-strings/03-find-and-slice/lesson.md": "008e28dea958c53aba746b18f368c9348c6b58bfaf1ebcde28d10327e0ebacc7",
+      "06-strings/03-find-and-slice/main.cpp": "87a05993fa8a8ccdfbef24e2a44a46a81bc11d4fec5c3cbe8bfbeb9cb9a2272e",
+      "06-strings/03-find-and-slice/solution/main.cpp": "4e6db10e4dc02d60fbed4b28195f81f9891c2e23681188776bb675b63fa6b71e"
+    },
+    "boundary_prerequisite_findings": "Reuses functions and indices; search guard and valid-position helper precondition stated."
+  },
+  {
+    "lesson": "06-strings/04-change-a-string",
+    "lesson_before_sha256": "d542f732383fd71710a0cff512062920446af1633d0c57a437cafe4ee6d2f017",
+    "lesson_after_sha256": "bae114272be910d29b5aa16e1565f2273c92d10fe1f458348f75e5398f4ecb16",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Your program uses two independent strings. Correct the lowercase first letter of one, then append a status to the other. Output statements are supplied immediately after each editing area. Keep the changes in their marked places so the Console shows the finished values rather than an earlier version.",
+    "after_prose": "Leave the initial strings in place and add the changes at their TODO comments. The first edit should replace a character in `heading`; the second should append text to `status`. Each output statement follows its editing area, so it will display the changed value. An update written after that output would happen too late to appear on its line.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Use indexed assignment to change `heading`'s first character to `'G'`. Expect `Heading: Garden club`.",
+      "2. Use `+=` to append `\" confirmed\"` to `status`. Expect `Status: Booking confirmed`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 6,
+        "instruction": "Assign the uppercase first character through an index of heading.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 10,
+        "instruction": "Append the confirmed suffix, including its leading space, to status.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "a0ebd5f6cd2cf748475dad0c7a53d981b288169e77121cd70fb2e61f1a182ff6",
+    "starter_after_sha256": "761e80ac32583414f092e5dd2f03f40c2d7090509b91e119b594627e9ee0259e",
+    "clang_token_sha256": "2da27ee20c52eec180ef824ea1e33c5375673481c9516b1e9bd0b198fe2a3aab",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "06-strings/04-change-a-string/test.js": "a27bac0d6acb1e0111d1ff3de9737411df1c110e1962da6afa6c131ba51df569",
+      "06-strings/04-change-a-string/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "06-strings/04-change-a-string/lesson.md": "bae114272be910d29b5aa16e1565f2273c92d10fe1f458348f75e5398f4ecb16",
+      "06-strings/04-change-a-string/main.cpp": "761e80ac32583414f092e5dd2f03f40c2d7090509b91e119b594627e9ee0259e",
+      "06-strings/04-change-a-string/solution/main.cpp": "7224b9811087a53786e8c2b852ba715fdf9919a51dd75e30a029f1eed28e8c5c"
+    },
+    "boundary_prerequisite_findings": "Contrasts prior substring result with mutation; both edit sites precede outputs."
+  },
+  {
+    "lesson": "06-strings/05-read-values-from-text",
+    "lesson_before_sha256": "7068079059b802577158f6a8051fb9cff04fa3b8bc44ddff15b3ff2048fae081",
+    "lesson_after_sha256": "86141869702216e9d539761beae642177e3f8d99b692b3ff6b7034b8ae5f5721",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The chained expression reads in order. Used as an `if` condition, it succeeds when the requested extractions succeed. A missing or unsuitable value takes the `else` path instead. Initializing destination variables gives them safe starting values, but you should still check extraction before relying on a record.",
+    "after_prose": "Read the chain from left to right: first fill `item`, then fill `quantity`. The stream keeps track of where it has reached, so the second extraction continues after the first word. In the `if` condition, the chain also checks whether both reads succeeded. If the quantity is missing or is not readable as an integer, the program takes the `else` path rather than reporting a complete record.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Replace `false` with a stream extraction chain that reads `item` and then `quantity` from `record`. Expect `Order: Notebooks 8`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 9,
+        "instruction": "Replace the temporary false condition by extracting item and quantity from record.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "277974c24c654c49756cf9986c8573005ada369176d7ee5927a7e929259f97d6",
+    "starter_after_sha256": "7a963fab78b129ebf990ce9202133228409a989af6df1a0985dbf45accec3bd7",
+    "clang_token_sha256": "f10db9bad14f8f77b450630ed7dd2d3c4aba5a848f0f200a55810da57dfe672d",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "06-strings/05-read-values-from-text/test.js": "ecd6ea6d3675890c2587ec3f7d095497676a64231d3192ab0efffebab91c7505",
+      "06-strings/05-read-values-from-text/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "06-strings/05-read-values-from-text/lesson.md": "86141869702216e9d539761beae642177e3f8d99b692b3ff6b7034b8ae5f5721",
+      "06-strings/05-read-values-from-text/main.cpp": "7a963fab78b129ebf990ce9202133228409a989af6df1a0985dbf45accec3bd7",
+      "06-strings/05-read-values-from-text/solution/main.cpp": "479eaeea77660e5d128498704e0b7282f746672729989244f8919cc9e8351864"
+    },
+    "boundary_prerequisite_findings": "Introduces stream extraction locally; no terminal-input dependency."
+  },
+  {
+    "lesson": "06-strings/06-write-a-text-report",
+    "lesson_before_sha256": "b5327461591d5347165adc78b884444a0652a9fa84ae7ee549396012df8031bf",
+    "lesson_after_sha256": "d580e51e135af69ea485e436be4a2fd93bc2af4e11b326cdd93a9632b2054e65",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The two tasks are independent, so either can be completed without the other. Together they give the report a title that preserves spaces and a consistently formatted member name. You now have text values that can be stored, inspected, changed, read from memory, and returned by functions.",
+    "after_prose": "The title-reading task is in `main`; the name-joining task is in the helper above it. Work on the title first and check that all three words appear on the `Book` line. Then finish `memberLabel` and check the space between the names. The caller already prints the returned label, so the helper itself should not print another line.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Replace `false` with `std::getline(source, title)` to read and check the full title. Expect `Book: The Quiet Orchard`.",
+      "2. Make `memberLabel` return its two parameters joined with one space. Expect `Member: Lena Ortiz`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 2,
+        "line": 6,
+        "instruction": "Replace the temporary return value with first and last joined by one space.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 1,
+        "line": 13,
+        "instruction": "Replace the temporary false condition with a checked full-line read into title.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "66a36ac3d38ec7343f302ecdc2d00d957645983bc509ce6b3251fb72c2e95829",
+    "starter_after_sha256": "433bd7ff0719baf217372433aea4fd45394304fa8d4f35e14712f5cd5744bce3",
+    "clang_token_sha256": "79186e83fa7f1efbed31f23af734d46a47d4ab11fb35f1f67d54c1664078eed7",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "06-strings/06-write-a-text-report/test.js": "afd598c54694b29869d13dbc2dd335c4dfad1abce438bb0d7244061339e1b3a8",
+      "06-strings/06-write-a-text-report/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "06-strings/06-write-a-text-report/lesson.md": "d580e51e135af69ea485e436be4a2fd93bc2af4e11b326cdd93a9632b2054e65",
+      "06-strings/06-write-a-text-report/main.cpp": "433bd7ff0719baf217372433aea4fd45394304fa8d4f35e14712f5cd5744bce3",
+      "06-strings/06-write-a-text-report/solution/main.cpp": "3e7d30a96b4a8f2adc5185a48d368831da00f57b81f6b41d13e440d84de36825"
+    },
+    "boundary_prerequisite_findings": "Introduces getline before task; reuses string-returning functions and a fresh stream."
+  },
+  {
+    "lesson": "07-collections/01-fixed-size-arrays",
+    "lesson_before_sha256": "4a9324092dd268ef5547beb05bb9227cfc28623758b7106381bd06c0bac2844b",
+    "lesson_after_sha256": "ab39d56e55d5d97fd100f98b8c4f0b1c092c75dc01150721a25440d672955ba4",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Unlike a single `int`, this array has several values, all of the same type. Its length cannot grow after creation. Choose it when the number of positions is part of the design, such as seven daily totals.",
+    "after_prose": "The indexing idea is the same one you used for string characters. What changes is the element type: here each position holds an `int`. This array always has three positions, though the values in them can change. Choose a fixed-size array when the count is part of the design, such as one total for each day of a week.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Initialize `middle` from the second element of `stock`. The supplied line should print `Middle: 5`.",
+      "2. Initialize `compartments` with `stock.size()`. Expect `Compartments: 3`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 5,
+        "instruction": "Replace the temporary value with the second element of stock.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 8,
+        "instruction": "Replace the temporary value with the size of stock.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "79d0e7b87ee2a105e92dbf5e4e21e9db86e638e66d0bd394af8e299698c44e04",
+    "starter_after_sha256": "86c49fded2289dd9fa3d7dd8069b73d6d7911c02eebd9bd4a5ef52e433b5ae6b",
+    "clang_token_sha256": "b3b52d315036bb41a8473d537ec34cda3e5c73479a02535b80a56b3d2c92e507",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "07-collections/01-fixed-size-arrays/test.js": "6d4a1bb58a95bb64c44606be5ce1d54e456b2eaa2cd96b3c419dce48a3ef4981",
+      "07-collections/01-fixed-size-arrays/fixed-size-arrays-example.svg": "929de9530c36f845bfe61420bbe15c7d5b7341fa063ed66cdea2b8c5d0ae2e5f",
+      "07-collections/01-fixed-size-arrays/fixed-size-arrays-example.excalidraw": "524cb6312cfab37ba1d9db89e470d8d9b1e1943e7ff0adf58ec3b65a0a23d7af",
+      "07-collections/01-fixed-size-arrays/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "07-collections/01-fixed-size-arrays/lesson.md": "ab39d56e55d5d97fd100f98b8c4f0b1c092c75dc01150721a25440d672955ba4",
+      "07-collections/01-fixed-size-arrays/main.cpp": "86c49fded2289dd9fa3d7dd8069b73d6d7911c02eebd9bd4a5ef52e433b5ae6b",
+      "07-collections/01-fixed-size-arrays/solution/main.cpp": "e58584aedc0571f17c9c15f6831b153ce2f53119d0774fb6b3819d1639fecc7d"
+    },
+    "boundary_prerequisite_findings": "Connects preceding string indexing to integer elements; size_t already introduced."
+  },
+  {
+    "lesson": "07-collections/02-grow-a-vector",
+    "lesson_before_sha256": "372ea94a4e78f46f90cdf5000a6a2982fba8c5214af3a3c1b83b070b0057777a",
+    "lesson_after_sha256": "af4cdcbac3ed8cbf8b5306271be31768d75a992a1c027e0eafcf8d5222611268",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The starter has two independent lists. Add one delivery to each so that completing one task does not depend on finishing the other. Both Console probes are already supplied.",
+    "after_prose": "Add the new values at the TODO comments, after each vector is created and before its output. The supplied checks wait until the new positions exist before reading them. You do not need to change those checks or enlarge a declared array bound: `push_back` creates the new element and updates the vector's size.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Call `morning.push_back(9)` at Task 1 to add the new delivery. Expect `Morning count: 3` and `Morning added: 9`. The supplied guard checks the new element only after it exists.",
+      "2. Append `4` to `afternoon` with `push_back`. The guarded probe will print `Afternoon total: 8 + 4`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 5,
+        "instruction": "Append the new delivery to morning before its size is printed.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 11,
+        "instruction": "Append the new delivery to afternoon before its elements are printed.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "95819d7ab7d90f769bfd4e3577d63089760af0d2b47b769c60959ac821acca51",
+    "starter_after_sha256": "44566d67d3f8f4a025ae2e7a474b74e4ea7531ee7eb5329255a7786ce74a852a",
+    "clang_token_sha256": "2f585d85d42e6546ddd388a44cbe687d5a46f3b9c3cde4f6b3179028c8fff6f1",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "07-collections/02-grow-a-vector/test.js": "e694763e7f6cb687d89e679cf8950481d002337eefb201f2ca6664a65b2ec09e",
+      "07-collections/02-grow-a-vector/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "07-collections/02-grow-a-vector/lesson.md": "af4cdcbac3ed8cbf8b5306271be31768d75a992a1c027e0eafcf8d5222611268",
+      "07-collections/02-grow-a-vector/main.cpp": "44566d67d3f8f4a025ae2e7a474b74e4ea7531ee7eb5329255a7786ce74a852a",
+      "07-collections/02-grow-a-vector/solution/main.cpp": "5dfacc6d258dd865c12d159a91df565ddc386d86e15e00560d6f111428ff282e"
+    },
+    "boundary_prerequisite_findings": "Contrasts fixed size with growing vectors; safe guarded element probes supplied."
+  },
+  {
+    "lesson": "07-collections/03-walk-through-values",
+    "lesson_before_sha256": "1501465a55f9cb6a3f17e12c512cf8247e13c19e7c97a184ea3592995225b40c",
+    "lesson_after_sha256": "de14d83680489ed901a931f97ec0dcea7165f146b787756ca6c52e7380de1e84",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "In the starter, one loop totals units and the other counts how many positions contain more than five units. Complete only their small loop bodies.",
+    "after_prose": "Both loop headers are supplied in the starter. In the first body, `units` is already the current value, so add it directly to the running total. In the second body, `i` is a position: read `stock[i]` to decide whether to increase the bin count. Keep the counters outside their loops so they retain earlier updates.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Add each `units` value to `total` inside the range-based loop. Expect `Units: 22`.",
+      "2. Inside the indexed loop, increment `largeBins` only when `stock[i] > 5`. Expect `Large bins: 2`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 8,
+        "instruction": "Add the current units value to total here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 13,
+        "instruction": "Increment largeBins here only when stock[i] is greater than five.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "07a92c0e4d99440fa6c1d7d8abbbdd4487e4f446047251f32226dc0de8d6bb6d",
+    "starter_after_sha256": "6f93555b392df8849fa4537d81c8a001a08d0663ff62119854bb9d7e60d23580",
+    "clang_token_sha256": "426b11724f4856d29328ecc3cada34aef1aae229ed3dbfe53de7d42e49cb7dd2",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "07-collections/03-walk-through-values/test.js": "65843fb197eade29a88dcba51a01b2482a2a08501d077d8de387bbff4c74dbb0",
+      "07-collections/03-walk-through-values/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "07-collections/03-walk-through-values/lesson.md": "de14d83680489ed901a931f97ec0dcea7165f146b787756ca6c52e7380de1e84",
+      "07-collections/03-walk-through-values/main.cpp": "6f93555b392df8849fa4537d81c8a001a08d0663ff62119854bb9d7e60d23580",
+      "07-collections/03-walk-through-values/solution/main.cpp": "3311464ae4e01d1d39154d65f8932de55f444291976242efcdfd5cefbac5a03e"
+    },
+    "boundary_prerequisite_findings": "Range loop taught before task; indexed loop reuses string traversal."
+  },
+  {
+    "lesson": "07-collections/04-change-and-remove-values",
+    "lesson_before_sha256": "3b1271680e400002b6ef59707aa202ffdfcbea4c27a7da9922ff83f11888b2c4",
+    "lesson_after_sha256": "7638d7d3a93ce30261040f651c0b85efa138a06d3aecd8e94672e64334ec553e",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The starter deliberately separates correction and cancellation into two lists. Its output statements are safe even before your changes. Use the supplied guards rather than deleting them to make the code shorter.",
+    "after_prose": "There are two separate lists in the starter. Correcting the first count in `corrected` should leave its size alone. Removing the last count in `canceled` should leave its earlier values alone. Put each operation inside its supplied nonempty check. The output for `corrected[0]` is safe here because that fixture starts nonempty and your edit does not remove anything from it.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Replace the first element of `corrected` with `11` inside its guard. Expect `Corrected: 11`.",
+      "2. Remove the final element of `canceled` inside its guard. Expect `Remaining: 2`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 6,
+        "instruction": "Assign the corrected count to the first element of corrected here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 11,
+        "instruction": "Remove the last element of canceled inside this nonempty guard.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "0199987b2aa97c001afa9132c7fbaac073cfaefc3fb84a13d9f3a242e915ca7d",
+    "starter_after_sha256": "570d43fb66300374798571b6891e30856b255770fc1c072fcfb3e949cd67687a",
+    "clang_token_sha256": "425d54715095f186aadfd25df757fab5f5034c9aa6a2879bd2342f8751af8bb3",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "07-collections/04-change-and-remove-values/test.js": "5516544a3f7075006af0c51bc825bf386a2432525d8ddcfe633080dcf9d64beb",
+      "07-collections/04-change-and-remove-values/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "07-collections/04-change-and-remove-values/lesson.md": "7638d7d3a93ce30261040f651c0b85efa138a06d3aecd8e94672e64334ec553e",
+      "07-collections/04-change-and-remove-values/main.cpp": "570d43fb66300374798571b6891e30856b255770fc1c072fcfb3e949cd67687a",
+      "07-collections/04-change-and-remove-values/solution/main.cpp": "3fdfaf9814779213ff8f612f799c39e18bb8deb0cd165fd94fcdb82493f6fbae"
+    },
+    "boundary_prerequisite_findings": "Introduces empty/pop_back before guarded edits; corrected[0] output relies on fixed nonempty fixture, now explicit."
+  },
+  {
+    "lesson": "07-collections/05-tables-of-values",
+    "lesson_before_sha256": "7f5444aa27b0ed95706c187f84cc876208b99dc6a0e2315991f32c9c70efe84e",
+    "lesson_after_sha256": "9c372e8911ca7959a60834fde0f4c764bab46183323b4ed25c8ed437514f6a0e",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The starter's known table has two rows of three values. Its first task selects one position; its second uses nested loops to visit all six values. These are independent ways to read the same table.",
+    "after_prose": "The starter has two rows of three values. For the first task, locate the row before counting across to the column; both counts start at zero. For the total, use the innermost TODO: that body runs once per bin. Adding there includes every bin, whereas adding only in the outer body would happen once per row.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Initialize `selected` from row index `1`, column index `2` of `shelves`. Expect `Selected: 6`.",
+      "2. Accumulate each `units` value in `total` inside the inner loop. Expect `Table total: 27`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 5,
+        "instruction": "Replace the temporary value with row 1, column 2 of shelves.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 11,
+        "instruction": "Add the current bin units to total inside this inner loop.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "122f6ae4c089dbd186010f3686585ac5247f5cf544da3d5a3ff1e9e4a29d8054",
+    "starter_after_sha256": "293a4f3d3ecfa7e5841f41de3ce7cdc9af313194807725e856d8a01255740545",
+    "clang_token_sha256": "235449941ecb9a6c31dc6b34bda037fb7ec402ddf566ba3e33f80d8fa71db014",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "07-collections/05-tables-of-values/test.js": "a130b0eedad0516cff10fd65dc0d5a4b27ffbe932dcead31b6d4304cb5e7127c",
+      "07-collections/05-tables-of-values/tables-of-values-example.svg": "5b4109dde8e8c7f7fb220ceecbdca5cdbdadb49d45d7ca34dec297678c11a401",
+      "07-collections/05-tables-of-values/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "07-collections/05-tables-of-values/lesson.md": "9c372e8911ca7959a60834fde0f4c764bab46183323b4ed25c8ed437514f6a0e",
+      "07-collections/05-tables-of-values/main.cpp": "293a4f3d3ecfa7e5841f41de3ce7cdc9af313194807725e856d8a01255740545",
+      "07-collections/05-tables-of-values/tables-of-values-example.excalidraw": "7f57b82d2b132b60a04d5e48f629aae11b8ac4aefe861762523ad60aeb7eab65",
+      "07-collections/05-tables-of-values/solution/main.cpp": "b41c2bbe2235968cfe7de1f0d67642a2d32025df821ea36f02392d35afbe0d32"
+    },
+    "boundary_prerequisite_findings": "Combines nested loops with vector elements; row copies explained before reference lesson."
+  },
+  {
+    "lesson": "07-collections/06-understand-raw-arrays",
+    "lesson_before_sha256": "17f32fe3d18fc7126a9feaf814105073bdc2f80db765296db4a9a20a2da1be8a",
+    "lesson_after_sha256": "40f5d346eed25a02961164e573e3ef158b3a48404a53aa5c96aa521242f9a40d",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Raw arrays have additional restrictions, including no whole-array assignment with `=`. Passing them to functions also behaves differently from passing a standard collection, which is another reason to prefer standard containers. This lesson keeps the raw array local and fully initialized, with every access inside its valid range.",
+    "after_prose": "You can replace an individual raw-array element, but you cannot assign an entire raw array to another with `=`. Passing a raw array to a function also differs from passing a standard container; you do not need that behavior for this exercise. Keep `counts` local and use the indexing and range-loop patterns you already know. Only the declaration syntax has changed here.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Initialize `first` from the first element of the raw array `counts`. Expect `First: 6`.",
+      "2. Add each `count` to `total` inside the supplied range loop. Expect `Raw total: 15`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Replace the temporary value with the first element of counts.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 9,
+        "instruction": "Add the current count to total here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "563d2294deb49de25b9c2ba0328f65660f6bb87ae3138022e36b3ba12bd89577",
+    "starter_after_sha256": "c07853265ce3873060bde2c4a1ba287a1c91296923d7883e0aa37d7e81f24390",
+    "clang_token_sha256": "51cb7bb4ffdea86f24f71a4293c30c943c6e564be2c89fae5ede9bcfa51eb81b",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "07-collections/06-understand-raw-arrays/test.js": "7cc8272639c229d448189b19efe514525e6be63e044b68e23871474032007dd1",
+      "07-collections/06-understand-raw-arrays/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "07-collections/06-understand-raw-arrays/lesson.md": "40f5d346eed25a02961164e573e3ef158b3a48404a53aa5c96aa521242f9a40d",
+      "07-collections/06-understand-raw-arrays/main.cpp": "c07853265ce3873060bde2c4a1ba287a1c91296923d7883e0aa37d7e81f24390",
+      "07-collections/06-understand-raw-arrays/solution/main.cpp": "653e6a3619e2f48e87b8c691e55f0584aa6ca342a4f3ac689e82e693063d7481"
+    },
+    "boundary_prerequisite_findings": "Recognition exercise after std::array/vector; no decay or pointer implementation required."
+  },
+  {
+    "lesson": "07-collections/07-summarize-stock",
+    "lesson_before_sha256": "02327b8f25da03f931bfedaa46705b1a2ce82b8a78a3f0ebe60438105af13a21",
+    "lesson_after_sha256": "c566da1c1652971694bbffb4e89afab4f9a3bc84b50dff859f8ea7ecf9f161f0",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "In your stock report, each task has its own loop and output probe. This makes it possible to finish and check the unit total before writing the low-stock condition. There is no need for indexing when you only need each value, and a range loop naturally handles an empty vector by doing no work. For an empty stock list, both initial zero counts would remain appropriate.",
+    "after_prose": "Finish the first loop and check the unit total before writing the low-stock condition in the second. The updates mean different things: the total increases by the number of units, but the low-stock counter increases by one for each qualifying bin. A bin with zero units still counts as one low-stock bin. Neither loop needs an index because both work directly with each value.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Accumulate every `units` value in `total`. Expect `Stock units: 14`.",
+      "2. Increment `low` for each bin with fewer than three units. Expect `Low bins: 2`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 7,
+        "instruction": "Add every units value to total here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 12,
+        "instruction": "Increment low here only for a bin with fewer than three units.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "79e5636fef1aa74065522971c275796bb2835a5d8807ec2aab6a902adf908c08",
+    "starter_after_sha256": "0f4ad4d0ed69044946b31dad2a7bb60e6996714d1a43b15381ef53517cb28d33",
+    "clang_token_sha256": "d7a5facfa1499ca9ac8e8e679883ff2a328533760edb6fca302ee5a67fd31855",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "07-collections/07-summarize-stock/test.js": "0f71ed0d59e788a1227f7417dcb1e0c37fd79c44945bc49bb7f4415f5fd226fb",
+      "07-collections/07-summarize-stock/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "07-collections/07-summarize-stock/lesson.md": "c566da1c1652971694bbffb4e89afab4f9a3bc84b50dff859f8ea7ecf9f161f0",
+      "07-collections/07-summarize-stock/main.cpp": "0f4ad4d0ed69044946b31dad2a7bb60e6996714d1a43b15381ef53517cb28d33",
+      "07-collections/07-summarize-stock/solution/main.cpp": "5c1049ab14880f477682dbe92f5b481433840dfd61fb00ce5637f74544f7670f"
+    },
+    "boundary_prerequisite_findings": "Combines prior accumulation/conditions; clarifies units versus qualifying-bin counts."
+  },
+  {
+    "lesson": "08-references-and-pointers/01-another-name-for-a-value",
+    "lesson_before_sha256": "0473ca5426d46feba9e3d04475ce50307fc3df2c9906dc66f97600099355381a",
+    "lesson_after_sha256": "9fca2aaafc84524224302343df3ce7941605a80357ee64ce8dc939d97a0df47b",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The starter deliberately declares `restock` as a copy. Change its type so the supplied increment reaches the original `units` variable. Do not change the increment or the output; observing the original is what makes the difference visible.",
+    "after_prose": "Run the starter before editing it: `restock` changes, but the output reads `units`, which is still a separate integer. Change the declaration of `restock` so it becomes another name for `units`. Keep the existing increment and output in place. Their behavior will show the difference between updating a copy and updating the original object.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Declare `restock` as an `int&` reference to `units` instead of a copy. Expect `Units after restock: 13`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Change the type of restock from a copy to a reference to units.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "cca9ce6cd4f5ad847cfe79db1731cb3771dc5eec1793fb06bb4bc4903bed0f07",
+    "starter_after_sha256": "5a9aa7681be97e0f71985b9ad69dde464d46a69dd16d920eda5c1ddb3a2766c0",
+    "clang_token_sha256": "347aa02b69d61bd1e24fe4656f5e72006173e36001e87dc763a637fe5dd33bfb",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "08-references-and-pointers/01-another-name-for-a-value/test.js": "ef2c81f34b291e5f53327e4662508f6dffe6ff45c464e382a3ca79368618a9e9",
+      "08-references-and-pointers/01-another-name-for-a-value/another-name-for-a-value-example.excalidraw": "da0b06228cde5769c08eb04894ff4e75d2d6b7a70d12c8d3f1c8baacd36d8e35",
+      "08-references-and-pointers/01-another-name-for-a-value/another-name-for-a-value-example.svg": "37673195acc2fd57f29afe9674f6245b0e30261bc9fb0f23ab47ea0326b8d566",
+      "08-references-and-pointers/01-another-name-for-a-value/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "08-references-and-pointers/01-another-name-for-a-value/lesson.md": "9fca2aaafc84524224302343df3ce7941605a80357ee64ce8dc939d97a0df47b",
+      "08-references-and-pointers/01-another-name-for-a-value/main.cpp": "5a9aa7681be97e0f71985b9ad69dde464d46a69dd16d920eda5c1ddb3a2766c0",
+      "08-references-and-pointers/01-another-name-for-a-value/solution/main.cpp": "8594a19b1c3f334b702bcbf023fad95ff6b9b950bafeb144533acde0c91cb5a4"
+    },
+    "boundary_prerequisite_findings": "Builds on copies in functions/range loops; reference update demonstrated separately."
+  },
+  {
+    "lesson": "08-references-and-pointers/02-pass-a-read-only-reference",
+    "lesson_before_sha256": "274084ec6786ba81b56d50aacdb4669ef0bfa44bf44684756378e603cd41f912",
+    "lesson_after_sha256": "c40f589d397e8a1a6af76ea6c403156c902c957f0127d05482dd2e157e8e2346",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "Your starter already supplies the reference parameter and two calls, including an empty vector. Implement the small calculation inside it. An empty collection needs no special indexing: the loop runs zero times and the initial total stays zero.",
+    "after_prose": "The const-reference parameter is already supplied; your edits belong inside the helper. First replace the temporary `-1` initializer with the starting value for a sum. The empty-vector call is useful here: its loop makes no visits, so it returns exactly that starting value. Then add the loop update to handle a nonempty vector. This second result depends on completing the initialization first.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Initialize the running `total` to zero so an empty vector returns zero. Expect `Empty total: 0`.",
+      "2. Add each `value` to `total` in the loop. With Task 1 complete, expect `Stock total: 15`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Replace the temporary starting value with the initial value for a sum.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 7,
+        "instruction": "Add the current value to total here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "52d990b11e4aa0ac4c11fa1e2ea577a9097923fff95892db5de76bbb168c0fad",
+    "starter_after_sha256": "92af6b812fcf5dca38b47436c891258b7982f4ef6efd389503240066e444f304",
+    "clang_token_sha256": "266da0b2f8a095c2efe7d57557f8e697d7af9b41fc68c1f66e7a43819d395a4f",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "08-references-and-pointers/02-pass-a-read-only-reference/test.js": "2309a3802b96960ee690d350d73d9527055c3fae0eb7965fabcabf04872b996d",
+      "08-references-and-pointers/02-pass-a-read-only-reference/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "08-references-and-pointers/02-pass-a-read-only-reference/lesson.md": "c40f589d397e8a1a6af76ea6c403156c902c957f0127d05482dd2e157e8e2346",
+      "08-references-and-pointers/02-pass-a-read-only-reference/main.cpp": "92af6b812fcf5dca38b47436c891258b7982f4ef6efd389503240066e444f304",
+      "08-references-and-pointers/02-pass-a-read-only-reference/solution/main.cpp": "9c1e21386f6c42c8b818e6f57b5ac31a763935466affa6d2a592eeab30bbd64b"
+    },
+    "boundary_prerequisite_findings": "Reuses vector sum with const-reference declaration supplied; Task 2 intentionally depends on Task 1 initializer."
+  },
+  {
+    "lesson": "08-references-and-pointers/03-change-through-a-reference",
+    "lesson_before_sha256": "341d33eda22b61f612253f3353aa29231f62e9662e67d40088d03c528b1350ba",
+    "lesson_after_sha256": "799be8100ae07bb2395ac778dec1884256a85b8c81717be4103d0bc6501f3aea",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "In the starter, the correct writable parameter is already supplied. Replace its no-op body with one addition. Two independent calls are printed so you can see that the helper uses its arguments rather than a single fixed count. These are one behavior and therefore one task.",
+    "after_prose": "The starter already declares `units` as a writable reference. Add the update inside the empty `restock` body, using `delivered` as the amount to add. There is no returned result to assign in `main`: when each call finishes, its original variable has already changed. Check both the pens and pads lines to see the same helper update two different objects.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Inside `restock`, add `delivered` to the referenced `units`. The supplied calls should print `Pens: 9` and `Pads: 8`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 3,
+        "instruction": "Add delivered to the referenced units here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "8b0e2cd1b5f7ef9ea93eefb0c62226d42df372022adbef44ed61a0607a39c23f",
+    "starter_after_sha256": "994f8ee9e8be7a1e6dcdccb2e8fd47ea5f04afb9542c832f7e8e204081617b0d",
+    "clang_token_sha256": "d9d701fb89b29893da6c47e92435da44d8fb5f4e8270ddbcfa1df3103ca5d4d0",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "08-references-and-pointers/03-change-through-a-reference/test.js": "d21edd79b6f7f5282a9cd4bd3f26b13ef481feb18ef94ea52cd9ceacfcd4d41f",
+      "08-references-and-pointers/03-change-through-a-reference/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "08-references-and-pointers/03-change-through-a-reference/lesson.md": "799be8100ae07bb2395ac778dec1884256a85b8c81717be4103d0bc6501f3aea",
+      "08-references-and-pointers/03-change-through-a-reference/main.cpp": "994f8ee9e8be7a1e6dcdccb2e8fd47ea5f04afb9542c832f7e8e204081617b0d",
+      "08-references-and-pointers/03-change-through-a-reference/solution/main.cpp": "d3cec1887273e860578e6b4535d64a86c7941705738b9bf9ce301f48c8a1211e"
+    },
+    "boundary_prerequisite_findings": "Contrasts read-only references and by-value integers; void already taught."
+  },
+  {
+    "lesson": "08-references-and-pointers/04-point-to-an-object",
+    "lesson_before_sha256": "d38034a9369aa28a711901381bfe0b81d6c23e23caf5064c8fe04eeb230a6e66",
+    "lesson_after_sha256": "e82399c91a1916d531bb06e01ac47bb363dcac7a062eb9d828ca8e57d8810c54",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "The two tasks use separate pointers. One tests selecting a different target; the other tests changing a value through a pointer, with output probes already in place.",
+    "after_prose": "For the first task, change the address stored when `selected` is initialized. You are choosing a bin, not changing either bin's count. For the second, leave `reservePointer` pointing at `reserve` and add the update through `*reservePointer`. Keeping these edits separate helps you see which operation changes an address and which changes an integer.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Initialize `selected` with the address of `largeBin` instead of `smallBin`. Expect `Selected units: 12`.",
+      "2. Add five through `*reservePointer`, without assigning directly to `reserve`. Expect `Reserve: 9`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 5,
+        "instruction": "Replace the temporary target address with the address of largeBin.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 10,
+        "instruction": "Add five to the integer reached through reservePointer here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "05b54574191f260e95da2e92f3ab1deb8ba71046ca661f8aceb3b9201128ecde",
+    "starter_after_sha256": "e6e7610516197cb93fd9c8ce84cd0bc4ebde8606ac4b25e06ac52778109dc913",
+    "clang_token_sha256": "0abd2dbf0981bff2be294cdf1f833d995f523ae70b54476c3e4a3389c71b71fe",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "08-references-and-pointers/04-point-to-an-object/test.js": "b41f692dcabc91ca3d3dfd26a3d68645bffe488cd89b5b1137aa6f0b2abd7acf",
+      "08-references-and-pointers/04-point-to-an-object/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "08-references-and-pointers/04-point-to-an-object/point-to-an-object-example.svg": "b6101c8ca3224eac54b351ffbbf7b78a804cf839321947f9c112ad004b90802d",
+      "08-references-and-pointers/04-point-to-an-object/lesson.md": "e82399c91a1916d531bb06e01ac47bb363dcac7a062eb9d828ca8e57d8810c54",
+      "08-references-and-pointers/04-point-to-an-object/point-to-an-object-example.excalidraw": "48ac7eac975a6d27a7fea3e362adb3d0ad4e534d71de56c827e9e9324d3e6e24",
+      "08-references-and-pointers/04-point-to-an-object/main.cpp": "e6e7610516197cb93fd9c8ce84cd0bc4ebde8606ac4b25e06ac52778109dc913",
+      "08-references-and-pointers/04-point-to-an-object/solution/main.cpp": "c3055944330a710513ddaae499c130ed505ca84c737ebab778ff40ce24532cb9"
+    },
+    "boundary_prerequisite_findings": "Distinguishes reference/address/dereference uses of symbols before separate task sites."
+  },
+  {
+    "lesson": "08-references-and-pointers/05-check-for-null",
+    "lesson_before_sha256": "a5440ebd258557e6fd95bdadf0072170a4f18c2645924e1a7b9129209a46797c",
+    "lesson_after_sha256": "95c04b6c4b2d93225d25bd0c145b83a2f6ff292c723609bb3e72bb417ef82a28",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "In your starter, `readOrMissing` uses `-1` as a visible missing-value marker because these stock counts are nonnegative. Its temporary `-99` returns are safe placeholders, not real stock data. Keep the guard before the dereference. The two supplied calls let you finish the missing-target path first and the live-target path second without ever running unsafe code.",
+    "after_prose": "The starter has two temporary `return -99;` statements. They are in different paths: the first handles `nullptr`, and the second handles a supplied live target. Replace the return inside the null branch with the missing-value marker `-1`. Only the return after that branch should read through the pointer. Because the null branch returns immediately, a missing target never reaches that later dereference.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Return `-1` in the null-pointer branch. Expect `Missing: -1`.",
+      "2. After the null branch, return the value reached through `units`. Expect `Present: 8`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 4,
+        "instruction": "Replace the temporary return value with the missing-target marker.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 7,
+        "instruction": "Replace the temporary return value by reading through the live units pointer.",
+        "reason": "Immediately before the temporary expression/declaration to replace.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "011b91423d7a1126c29426acc3a6442d3b76a8ada4a36b46bc08691414325bb7",
+    "starter_after_sha256": "beaa2634e83f5bd0716a9573e808e951f816d916ae1d859d06928b37394d4a00",
+    "clang_token_sha256": "9f36a5a262e632c5be77d9e3e21c129e718656528e2285a43b5e9ca8d7704d95",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "08-references-and-pointers/05-check-for-null/test.js": "ae2c880f678af18f06576ae89e6ccc68c25b5389e2f564aecde1cb7446f8b1c7",
+      "08-references-and-pointers/05-check-for-null/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "08-references-and-pointers/05-check-for-null/lesson.md": "95c04b6c4b2d93225d25bd0c145b83a2f6ff292c723609bb3e72bb417ef82a28",
+      "08-references-and-pointers/05-check-for-null/main.cpp": "beaa2634e83f5bd0716a9573e808e951f816d916ae1d859d06928b37394d4a00",
+      "08-references-and-pointers/05-check-for-null/solution/main.cpp": "2b6dc33253d5c67b31d8f6d5cf4a902bbd7f35a0c9dd3de45ff197e99f172248"
+    },
+    "boundary_prerequisite_findings": "Introduces nullptr and pointer-to-const locally before guard/dereference tasks."
+  },
+  {
+    "lesson": "08-references-and-pointers/06-const-and-pointers",
+    "lesson_before_sha256": "c39e109b3ca0def5daad106d38866301eb9b94287e1d17a9f51622bc8c48bc35",
+    "lesson_after_sha256": "2b025cf7076b7371f7871ad808af36d6d86a8c3f9df9b4b251b4dbdbe226499e",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "In the starter, preserve the declared types. Task 1 redirects a read-only view, and Task 2 updates through a fixed pointer. All targets are initialized local integers that remain alive until both probes have run. No address printing or unsafe cast is needed.",
+    "after_prose": "Keep both pointer declarations unchanged in the starter. At the first TODO, assign to `view` itself to select another address. At the second, update the integer reached through `link`, not `link` itself. If the compiler rejects an assignment, check which side of `*` the declaration puts `const` on before changing any types. The declarations already allow the operations requested here.",
+    "changes": [
+      "Clarified lesson-specific reasoning and editing sequence",
+      "Added or replaced task-position comments without changing executable tokens"
+    ],
+    "tasks": [
+      "1. Assign the address of `second` to `view`. Expect `Viewed: 10`.",
+      "2. Add two to the integer reached through `link`. Expect `Linked: 9`."
+    ],
+    "todo_mapping": [
+      {
+        "task": 1,
+        "line": 6,
+        "instruction": "Assign the address of second to view here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      },
+      {
+        "task": 2,
+        "line": 10,
+        "instruction": "Add two to the integer reached through link here.",
+        "reason": "At the required insertion site, inside the supplied body or guard and before its output.",
+        "duplicate_site": false
+      }
+    ],
+    "starter_before_sha256": "9865a6bf4e22c6d99c9b842af8a277d037881a0c066eb115e6fae37dcceaf6a6",
+    "starter_after_sha256": "11e8fe1348ba70d806b4055d89a64abc27615a36ad76b55815263a2005070cb5",
+    "clang_token_sha256": "a2b62642e2d03fe411c93a7b165f0040197240f5a1259cc44ad8517f4df9ee54",
+    "clang_tokens_equal": true,
+    "reviewed_file_hashes": {
+      "08-references-and-pointers/06-const-and-pointers/test.js": "627728767f5468c8049927ef8cec39922a6577b8bff6e589b2767a90fcb20ee8",
+      "08-references-and-pointers/06-const-and-pointers/files.yaml": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc",
+      "08-references-and-pointers/06-const-and-pointers/lesson.md": "2b025cf7076b7371f7871ad808af36d6d86a8c3f9df9b4b251b4dbdbe226499e",
+      "08-references-and-pointers/06-const-and-pointers/main.cpp": "11e8fe1348ba70d806b4055d89a64abc27615a36ad76b55815263a2005070cb5",
+      "08-references-and-pointers/06-const-and-pointers/solution/main.cpp": "da8554f10ef4ec017d23c04f0188b4acf337f8c0ad8dcef3838fbe83a002170d"
+    },
+    "boundary_prerequisite_findings": "Expands preceding const int* to const pointer; separate address/value updates."
+  },
+  {
+    "lesson": "08-references-and-pointers/07-respect-object-lifetimes",
+    "lesson_before_sha256": "32159076b969a455ff8704a69e37c23c78de9f58469469613f847f2d4f3a38b2",
+    "lesson_after_sha256": "3ba904008bc48e821eda6dff8ae2d92a0234b12fa6ccbab82b4f4c9a782e1d87",
+    "reviewed": "Complete prose, example, task, starter, reference and test read in published order; module quizzes read.",
+    "before_prose": "For these lessons, prefer local values, standard collections, and short-lived references. Use a reference when a live target is required; use a pointer when selecting another target or representing no target is useful. Later ownership lessons introduce tools for managing longer-lived objects. None of that requires deliberately executing a dangling dereference to see what happens.",
+    "after_prose": "When you read a pointer or reference in a program, trace it back to the object it identifies. Then check whether execution can leave that object's block, or change its collection's storage, before the access happens. A null check cannot answer those questions. Keep borrowed access short: use it while the target is known to be alive, and return a value when the caller needs to keep a local calculation's result. Later ownership lessons will cover objects that need a different lifetime.",
+    "changes": [
+      "Clarified lifetime tracing and safe borrowed access"
+    ],
+    "tasks": [],
+    "todo_mapping": [],
+    "reviewed_file_hashes": {
+      "08-references-and-pointers/07-respect-object-lifetimes/respect-object-lifetimes-example.svg": "715efb43fe199253453a4374cf35070ab1bd979d3e22d0c2b894435c843ca737",
+      "08-references-and-pointers/07-respect-object-lifetimes/respect-object-lifetimes-example.excalidraw": "36d0365532b40a404286350e52ba872f9613eb27be9357001636f482a9ea6196",
+      "08-references-and-pointers/07-respect-object-lifetimes/lesson.md": "3ba904008bc48e821eda6dff8ae2d92a0234b12fa6ccbab82b4f4c9a782e1d87"
+    },
+    "boundary_prerequisite_findings": "Reading-only safety lesson; ties block lifetime and vector growth to borrowed access, then records can reuse this model."
+  }
+]

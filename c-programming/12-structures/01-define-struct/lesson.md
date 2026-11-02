@@ -23,7 +23,10 @@ An array groups values of one element type. A workshop tool needs two different 
 
 ```c run
 #include <stdio.h>
-struct Tool { const char *name; int count; };
+struct Tool {
+    const char *name;
+    int count;
+};
 int main(void) {
     struct Tool tool = {"Brush", 3};
     printf("%s: %d\n", tool.name, tool.count);

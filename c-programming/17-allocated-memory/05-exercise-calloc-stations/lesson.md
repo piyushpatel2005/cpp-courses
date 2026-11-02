@@ -31,8 +31,9 @@ Edit `main.c`, then use **Run** to inspect the result and **Submit** to compare 
 
 ## Your Task
 
-1. Replace `NULL` in the declaration of `visits` with `calloc(stations, sizeof *visits)`.
-2. After the failure check, set `visits[2]` to 4. Leave the first two elements at their initial zero values. The supplied print should show `Stations: 0, 0, 4`.
+1. Allocate and update the station log: replace `NULL` in the declaration of `visits` with `calloc(stations, sizeof *visits)`, then set `visits[2]` to 4 after the failure check. Leave the first two elements at their initial zero values. The supplied print should show `Stations: 0, 0, 4`.
+
+Run after the allocation to see three zero counters, then add the third-counter update and Run again. Submit checks their final report together; these stages do not earn separate credit.
 
 The check compares the complete output, ignoring whitespace at the beginning and end. It does not inspect your source or prove memory safety. Follow the requested function calls and review the code as well as the result.
 

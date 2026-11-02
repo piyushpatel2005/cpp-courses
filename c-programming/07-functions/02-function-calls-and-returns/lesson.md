@@ -13,6 +13,8 @@ seo_keywords: ["C programming", "C function calls and returns", "learn C for beg
 
 # Follow a call out and back
 
+`announce` did its work by printing. What if the caller needs a number to use in a later calculation instead? A return value brings that result back to the waiting expression; printing can happen afterward, wherever the caller needs it.
+
 A function call temporarily hands control to another function. The *caller* is the function making the call; the *callee* is the one being called. Returning ends that one invocation (one particular call), then resumes the caller at the place waiting for it. It does not restart `main`.
 
 Here `main` asks `double_points` for a result. The argument value 4 is copied into the parameter `points`; `doubled` becomes 8. `return doubled;` sends the value 8 back, so `main` can finish initializing `result`.

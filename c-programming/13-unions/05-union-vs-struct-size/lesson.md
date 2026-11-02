@@ -24,8 +24,14 @@ A `struct` keeps both its fields at once. A `union` uses shared space for altern
 ```c run
 #include <stdio.h>
 
-struct Separate { int count; double weight; };
-union Shared { int count; double weight; };
+struct Separate {
+    int count;
+    double weight;
+};
+union Shared {
+    int count;
+    double weight;
+};
 
 int main(void) {
     printf("Union fits int: %d\n", sizeof(union Shared) >= sizeof(int));

@@ -17,11 +17,15 @@ Tape and glue sit in separate bins, but the desk needs one total. `bins[i]` pick
 
 ```c run
 #include <stdio.h>
-struct Bin { const char *item; int units; };
+struct Bin {
+    const char *item;
+    int units;
+};
 int main(void) {
     struct Bin bins[] = {{"Tape", 2}, {"Glue", 5}};
     int total = 0;
-    for (int i = 0; i < 2; i++) total += bins[i].units;
+    for (int i = 0; i < 2; i++)
+        total += bins[i].units;
     printf("Units: %d\n", total);
     return 0;
 }

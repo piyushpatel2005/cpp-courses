@@ -3,7 +3,7 @@
 int main(void) {
     int stock = 6;
 #ifdef SHOW_DEBUG
-    /* Print the diagnostic here. */
+    /* TODO (Task 1): Insert the debug print inside this conditional block. */
 #endif
     printf("Stock: %d\n", stock);
     return 0;

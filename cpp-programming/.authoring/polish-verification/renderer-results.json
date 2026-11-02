@@ -1,0 +1,4167 @@
+{
+  "scope": "Actual production MarkdownRenderer and inline Run, preview CSS; not full application layout or coding workspace",
+  "records": [
+    {
+      "slug": "welcome-to-cpp",
+      "width": 1000,
+      "bodyHash": "7e72f4b7cc9ee0d385c175373d2eca438dbd08ba37a863102b1a00949cccda3f",
+      "observed": {
+        "headings": [
+          "Welcome to C++",
+          "Read just the message line first"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Hello, neighbor!\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [],
+        "inlineRun": "Hello, neighbor!"
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/welcome-to-cpp-1000.png"
+    },
+    {
+      "slug": "change-a-message",
+      "width": 1000,
+      "bodyHash": "3668d4ff91cc34a79d360a8c2b86057b5f5643284796c7d3dfc4266d2271cad6",
+      "observed": {
+        "headings": [
+          "Change a Message",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Library open\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/change-a-message-1000.png"
+    },
+    {
+      "slug": "write-two-lines",
+      "width": 1000,
+      "bodyHash": "7fbc8e9aa895fd0a8319791c71e11eeb083fc184343c1fff2584d15d49cf4d1a",
+      "observed": {
+        "headings": [
+          "Write Two Lines",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Repair cafe\" << \"\\n\";\n    std::cout << \"Workshop 2\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-two-lines-1000.png"
+    },
+    {
+      "slug": "read-a-program",
+      "width": 1000,
+      "bodyHash": "005b9f538c49fecfa8c33ce53c0f071f762e6de60c86d6dcfd31dfe256f93f51",
+      "observed": {
+        "headings": [
+          "Read a Program",
+          "The line before main",
+          "Where execution begins",
+          "Read an error as a clue"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Doors open\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-a-program-1000.png"
+    },
+    {
+      "slug": "comments-and-spacing",
+      "width": 1000,
+      "bodyHash": "5f7bb2c6d11e3a22e339b2785d8e41b42dc51340e8dbc174b63c12fed1f5467f",
+      "observed": {
+        "headings": [
+          "Comments and Spacing",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    // This notice belongs at the entrance.\n    std::cout << \"Please sign in\" << \"\\n\"; // A visible message\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/comments-and-spacing-1000.png"
+    },
+    {
+      "slug": "name-a-value",
+      "width": 1000,
+      "bodyHash": "c00f2df9a64ddc23496529721357187af04a7f968d2737a54cf7dd22959b9303",
+      "observed": {
+        "headings": [
+          "Name a Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int tables = 6;\n    std::cout << \"Tables: \" << tables << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/name-a-value-1000.png"
+    },
+    {
+      "slug": "update-a-value",
+      "width": 1000,
+      "bodyHash": "6c616cf6d0cca82913849f3ffa36e38aab0906a4709a0508f9b28fa1d4c2cb1c",
+      "observed": {
+        "headings": [
+          "Update a Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int trays = 3;\n    trays = 7;\n    std::cout << \"Trays: \" << trays << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/update-a-value-1000.png"
+    },
+    {
+      "slug": "announcement-card",
+      "width": 1000,
+      "bodyHash": "89d8ae02630bed5d12c16e19ee2a99a368fb15505e0a9f72be87e94f86572d2f",
+      "observed": {
+        "headings": [
+          "Build an Announcement Card",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int seats = 8;\n    std::cout << \"Poetry circle\" << \"\\n\";\n    std::cout << \"Seats: \" << seats << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/announcement-card-1000.png"
+    },
+    {
+      "slug": "choose-a-type",
+      "width": 1000,
+      "bodyHash": "cb220f52a187af1a3d847ad117b23bfdd4ce4806f8a0ed03999cdfd213185046",
+      "observed": {
+        "headings": [
+          "Choose a Type",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int boxes = 9;\n    double weight = 1.5;\n    std::string label = \"West room\";\n    std::cout << boxes << \"\\n\";\n    std::cout << weight << \"\\n\";\n    std::cout << label << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-a-type-1000.png"
+    },
+    {
+      "slug": "characters-and-booleans",
+      "width": 1000,
+      "bodyHash": "ff8fc3b8b5b211401cdadd0c2f838784ab1a655262d5e721ec35a2a692da8db9",
+      "observed": {
+        "headings": [
+          "Characters and Booleans",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    char shelf = 'C';\n    bool reserved = false;\n    std::cout << \"Shelf: \" << shelf << \"\\n\";\n    std::cout << std::boolalpha;\n    std::cout << \"Reserved: \" << reserved << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/characters-and-booleans-1000.png"
+    },
+    {
+      "slug": "keep-a-constant",
+      "width": 1000,
+      "bodyHash": "fc5c166c52d3f89a6332109d93153fbc052fcbc7975c3add074ac886f97f5bd6",
+      "observed": {
+        "headings": [
+          "Keep a Constant",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    const int tablesPerRoom = 5;\n    std::cout << \"Tables per room: \" << tablesPerRoom << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/keep-a-constant-1000.png"
+    },
+    {
+      "slug": "arithmetic-and-precedence",
+      "width": 1000,
+      "bodyHash": "9bcf0c59d6b6053d26e3f290482cddb00d48f40737973e52791cced025b9eb4e",
+      "observed": {
+        "headings": [
+          "Arithmetic and Precedence",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int first = 4 + 3 * 2;\n    int second = (4 + 3) * 2;\n    std::cout << first << \"\\n\";\n    std::cout << second << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/arithmetic-and-precedence-1000.png"
+    },
+    {
+      "slug": "division-and-remainders",
+      "width": 1000,
+      "bodyHash": "f7cc4b3eb63d3a1dd79443e47863f9a9a8a3b0954c0ddc4e0801e166055cae7b",
+      "observed": {
+        "headings": [
+          "Division and Remainders",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int markers = 17;\n    int perPack = 5;\n    std::cout << \"Full packs: \" << markers / perPack << \"\\n\";\n    std::cout << \"Left over: \" << markers % perPack << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/division-and-remainders-1000.png"
+    },
+    {
+      "slug": "convert-a-number",
+      "width": 1000,
+      "bodyHash": "1990bb111f38b37b00f86dc0a13ef15323dbfd5068cc274022d5fc7c4672a9df",
+      "observed": {
+        "headings": [
+          "Convert a Number",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int liters = 7;\n    int containers = 2;\n    double wholeFirst = liters / containers;\n    double share = static_cast<double>(liters) / containers;\n    std::cout << wholeFirst << \"\\n\";\n    std::cout << share << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/convert-a-number-1000.png"
+    },
+    {
+      "slug": "format-a-price",
+      "width": 1000,
+      "bodyHash": "23f1ab767640170bc0b468753850dbbec8d054c9bd5e4c5f8f3d54ee5585957c",
+      "observed": {
+        "headings": [
+          "Format a Price",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int cents = 725;\n    double dollars = static_cast<double>(cents) / 100;\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Price: $\" << dollars << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/format-a-price-1000.png"
+    },
+    {
+      "slug": "calculate-a-receipt",
+      "width": 1000,
+      "bodyHash": "d64452f16d3118182e8d551f638e6256363cbf831e47f68da279d82d2ab46918",
+      "observed": {
+        "headings": [
+          "Calculate a Receipt",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/calculate-a-receipt-1000.png"
+    },
+    {
+      "slug": "compare-values",
+      "width": 1000,
+      "bodyHash": "fb2bfdcee980380680b483ba82f91d7092a7859f12cf9723ad375a84e7a52ad5",
+      "observed": {
+        "headings": [
+          "Compare Values",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int visitors = 7;\n    int capacity = 10;\n    bool full = visitors == capacity;\n    bool space = visitors < capacity;\n    std::cout << std::boolalpha;\n    std::cout << full << \"\\n\";\n    std::cout << space << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/compare-values-1000.png"
+    },
+    {
+      "slug": "combine-conditions",
+      "width": 1000,
+      "bodyHash": "8d9c8bc197bceea2377a594b1c501b0ad26f850ce281d252c2ebb2c08673153a",
+      "observed": {
+        "headings": [
+          "Combine Conditions",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    bool booked = true;\n    bool hasBadge = false;\n    bool admitted = booked && hasBadge;\n    bool needsBadge = !hasBadge;\n    std::cout << std::boolalpha;\n    std::cout << admitted << \"\\n\";\n    std::cout << needsBadge << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/combine-conditions-1000.png"
+    },
+    {
+      "slug": "choose-with-if",
+      "width": 1000,
+      "bodyHash": "a902f57adf7bd7a603ea2c99fac024bfcd88ce9e0156a80ea297b219949dffb0",
+      "observed": {
+        "headings": [
+          "Choose with if",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int available = 4;\n    std::string notice = \"No places\";\n    if (available > 0) {\n        notice = \"Booking available\";\n    }\n    std::cout << notice << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-with-if-1000.png"
+    },
+    {
+      "slug": "choose-an-alternative",
+      "width": 1000,
+      "bodyHash": "dd2aaf8816b2e1d5307458fad09f6ebce2edd1d2f0a1be9763ab7690f27ae826",
+      "observed": {
+        "headings": [
+          "Choose an Alternative",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int visitors = 6;\n    int limit = 9;\n    std::string status = \"Pending\";\n    if (visitors < limit) {\n        status = \"Available\";\n    } else {\n        status = \"Full\";\n    }\n    std::cout << status << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-an-alternative-1000.png"
+    },
+    {
+      "slug": "choose-between-ranges",
+      "width": 1000,
+      "bodyHash": "0d5ee0ac993b7a7ac9eb1826835e0227620c797ec12aa18b7704a648ef92fe27",
+      "observed": {
+        "headings": [
+          "Choose Between Ranges",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int minutes = 50;\n    std::string length = \"Pending\";\n    if (minutes < 30) {\n        length = \"Short\";\n    } else if (minutes < 90) {\n        length = \"Standard\";\n    } else {\n        length = \"Extended\";\n    }\n    std::cout << length << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-between-ranges-1000.png"
+    },
+    {
+      "slug": "select-with-switch",
+      "width": 1000,
+      "bodyHash": "f9a418886e4476ebdb61f69558358cf6d0f648af594ccb6221008d5b3f1b62f4",
+      "observed": {
+        "headings": [
+          "Select with switch",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int roomCode = 3;\n    std::string room = \"Pending\";\n    switch (roomCode) {\n        case 1:\n            room = \"Kitchen\";\n            break;\n        case 3:\n            room = \"Studio\";\n            break;\n        default:\n            room = \"Reception\";\n            break;\n    }\n    std::cout << room << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/select-with-switch-1000.png"
+    },
+    {
+      "slug": "pick-a-short-result",
+      "width": 1000,
+      "bodyHash": "f34d31a562bca7f4c679ef6064570e37477c367b18bb5bc7cc1af1258fe88192",
+      "observed": {
+        "headings": [
+          "Pick a Short Result",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    bool quietSession = true;\n    std::string sign = quietSession ? \"Quiet room\" : \"Conversation room\";\n    std::cout << sign << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pick-a-short-result-1000.png"
+    },
+    {
+      "slug": "price-a-ticket",
+      "width": 1000,
+      "bodyHash": "a0af0d0995c7818bb4e81012680511b5e66665f9b58f7d744989ad2f50b753d5",
+      "observed": {
+        "headings": [
+          "Price a Ticket",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/price-a-ticket-1000.png"
+    },
+    {
+      "slug": "what-is-a-loop",
+      "width": 1000,
+      "bodyHash": "63548e979311c725323522b00fdeca42b045c9ad246ecd0e64392d1a8c2d765b",
+      "observed": {
+        "headings": [
+          "What Is a Loop?",
+          "Three questions before writing code",
+          "Make the stopping point reachable"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/what-is-a-loop-1000.png"
+    },
+    {
+      "slug": "repeat-with-while",
+      "width": 1000,
+      "bodyHash": "b389c99a4cb8f8861ac94cb47b5ce646206ba2092bba36b2c2ba17a658dcf3e9",
+      "observed": {
+        "headings": [
+          "Repeat with While",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int remaining = 2;\n    while (remaining > 0) {\n        std::cout << \"Delivery \" << remaining << '\\n';\n        remaining = remaining - 1;\n    }\n    std::cout << \"Finished\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/repeat-with-while-1000.png"
+    },
+    {
+      "slug": "count-with-for",
+      "width": 1000,
+      "bodyHash": "2cf01095a215bcb74e24fae586081a61819226af81602c53300a8964f6566ab2",
+      "observed": {
+        "headings": [
+          "Count with For",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    for (int shelf = 2; shelf <= 4; shelf = shelf + 1) {\n        std::cout << \"Shelf \" << shelf << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/count-with-for-1000.png"
+    },
+    {
+      "slug": "build-a-running-total",
+      "width": 1000,
+      "bodyHash": "89a9c68625ce417119bc0fdbf1ffa5c8a8bdf4c9329a9f5e5d03caeeb176d923",
+      "observed": {
+        "headings": [
+          "Build a Running Total",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int minutes = 0;\n    for (int session = 1; session <= 3; session = session + 1) {\n        minutes = minutes + 10;\n    }\n    std::cout << minutes << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/build-a-running-total-1000.png"
+    },
+    {
+      "slug": "run-at-least-once",
+      "width": 1000,
+      "bodyHash": "d4eaa8b33b01c4c6f56723366fa815adf3f3d5b19fb67fa1d7ba68d54ea90f67",
+      "observed": {
+        "headings": [
+          "Run at Least Once",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int checks = 0;\n    do {\n        checks = checks + 1;\n    } while (checks < 2);\n    std::cout << \"Checks: \" << checks << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/run-at-least-once-1000.png"
+    },
+    {
+      "slug": "stop-or-skip",
+      "width": 1000,
+      "bodyHash": "01ae23026f7af6bcf208a8206a554c5d8f36835a0930868b78cc96f6fe7ac1fe",
+      "observed": {
+        "headings": [
+          "Stop or Skip",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    for (int rack = 1; rack <= 6; rack = rack + 1) {\n        if (rack == 5) {\n            break;\n        }\n        if (rack == 2) {\n            continue;\n        }\n        std::cout << rack << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/stop-or-skip-1000.png"
+    },
+    {
+      "slug": "rows-and-columns",
+      "width": 1000,
+      "bodyHash": "6d37d111076275bda6d68462424ab1f2bb32ed8581ee6f97a8eaaae4c468fa5f",
+      "observed": {
+        "headings": [
+          "Rows and Columns",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    for (int row = 1; row <= 2; row = row + 1) {\n        for (int seat = 1; seat <= 3; seat = seat + 1) {\n            std::cout << row << ':' << seat << '\\n';\n        }\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/rows-and-columns-1000.png"
+    },
+    {
+      "slug": "plan-seating",
+      "width": 1000,
+      "bodyHash": "c3057a33c1d97c43932f12fcb89d2d4b3612af2bfa5a63e3c091c708822635b7",
+      "observed": {
+        "headings": [
+          "Plan Seating for a Workshop",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/plan-seating-1000.png"
+    },
+    {
+      "slug": "return-a-result",
+      "width": 1000,
+      "bodyHash": "9c8c979e888705d174123ba2d819c4d72dc745f72e9090ca81517ed3440aa27a",
+      "observed": {
+        "headings": [
+          "Return a Result",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint daysInWeekend() {\n    return 2;\n}\n\nint main() {\n    int days = daysInWeekend();\n    std::cout << days << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/return-a-result-1000.png"
+    },
+    {
+      "slug": "pass-arguments",
+      "width": 1000,
+      "bodyHash": "b933d1083cb92edaf8a162549911fc984841f39d971f427cb3b123f059418dde",
+      "observed": {
+        "headings": [
+          "Pass Arguments",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint travelMinutes(int stops, int minutesPerStop) {\n    return stops * minutesPerStop;\n}\n\nint main() {\n    std::cout << travelMinutes(3, 8) << '\\n';\n    std::cout << travelMinutes(5, 8) << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pass-arguments-1000.png"
+    },
+    {
+      "slug": "perform-an-action",
+      "width": 1000,
+      "bodyHash": "218eed0acb1d4fea4e8e3f98038d73dc1e5243d758e366eb2f23d8ec9bd0b80b",
+      "observed": {
+        "headings": [
+          "Perform an Action",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nvoid printDivider() {\n    std::cout << \"---\\n\";\n}\n\nint main() {\n    printDivider();\n    std::cout << \"Schedule\\n\";\n    printDivider();\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/perform-an-action-1000.png"
+    },
+    {
+      "slug": "local-names",
+      "width": 1000,
+      "bodyHash": "6d17b071f52fba120f7a8d5db9fc766f4b4d692d1bbc974b043437bb99da0a2a",
+      "observed": {
+        "headings": [
+          "Keep Names Local",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint addBuffer(int minutes) {\n    int buffered = minutes + 5;\n    return buffered;\n}\n\nint main() {\n    int minutes = 20;\n    std::cout << addBuffer(minutes) << '\\n';\n    std::cout << minutes << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/local-names-1000.png"
+    },
+    {
+      "slug": "declare-before-use",
+      "width": 1000,
+      "bodyHash": "5dec5022ebd90a4a435f0f77ed8822bb9a071d6c1317cb1021941430dfd8f940",
+      "observed": {
+        "headings": [
+          "Declare Before Use",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint doubleCount(int count);\n\nint main() {\n    std::cout << doubleCount(6) << '\\n';\n    return 0;\n}\n\nint doubleCount(int count) {\n    return count * 2;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/declare-before-use-1000.png"
+    },
+    {
+      "slug": "default-arguments",
+      "width": 1000,
+      "bodyHash": "2a0fc9690dd9f57fbb34e0a4641113da3c9a97846e30dba015a9b91d85996090",
+      "observed": {
+        "headings": [
+          "Supply a Default Argument",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint packedCost(int itemCents, int packingCents = 40) {\n    return itemCents + packingCents;\n}\n\nint main() {\n    std::cout << packedCost(300) << '\\n';\n    std::cout << packedCost(300, 10) << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/default-arguments-1000.png"
+    },
+    {
+      "slug": "overload-a-function",
+      "width": 1000,
+      "bodyHash": "40f1a3237344951cc2ed4de93854d26662335e88617e1beeadda5cfccb0d700a",
+      "observed": {
+        "headings": [
+          "Overload a Function",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint triple(int value) {\n    return value * 3;\n}\n\ndouble triple(double value) {\n    return value * 3;\n}\n\nint main() {\n    std::cout << triple(4) << '\\n';\n    std::cout << triple(1.5) << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/overload-a-function-1000.png"
+    },
+    {
+      "slug": "build-price-helpers",
+      "width": 1000,
+      "bodyHash": "7671db964af326cff1f43f7d28c2171bc85f97fa8180a6eca32a93fdaa747ac6",
+      "observed": {
+        "headings": [
+          "Build Price Helpers",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/build-price-helpers-1000.png"
+    },
+    {
+      "slug": "store-and-join-text",
+      "width": 1000,
+      "bodyHash": "090fe6c791c1d40fcc024bdc93a1bf2d0ee8204b2089f1a72d02b6c4c0a4ecf0",
+      "observed": {
+        "headings": [
+          "Store and Join Text",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    std::string place = \"Riverside\";\n    std::string notice = place + \" market\";\n    std::cout << notice << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/store-and-join-text-1000.png"
+    },
+    {
+      "slug": "read-characters",
+      "width": 1000,
+      "bodyHash": "d8f423358cebb0285d26201d684d84f70fd8ea0e7c886aca24d4e1b19a2c3350",
+      "observed": {
+        "headings": [
+          "Read Characters Safely",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n#include <cstddef>\n\nint main() {\n    std::string word = \"MAP\";\n    for (std::size_t index = 0; index < word.size(); index = index + 1) {\n        std::cout << word[index] << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-characters-1000.png"
+    },
+    {
+      "slug": "find-and-slice",
+      "width": 1000,
+      "bodyHash": "f5a6f6b7ff506576300a848ef378ec06687be2552fac57f6cd3a5d8dd16609a2",
+      "observed": {
+        "headings": [
+          "Find and Slice Text",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n#include <cstddef>\n\nint main() {\n    std::string record = \"room:west\";\n    std::size_t separator = record.find(':');\n    if (separator != std::string::npos) {\n        std::string side = record.substr(separator + 1);\n        std::cout << side << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/find-and-slice-1000.png"
+    },
+    {
+      "slug": "change-a-string",
+      "width": 1000,
+      "bodyHash": "a1c672d5355485c0fd0a69ed86992d817d957821ed22f46e622b02d5826111b0",
+      "observed": {
+        "headings": [
+          "Change a String",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    std::string label = \"hall\";\n    label[0] = 'H';\n    label += \" B\";\n    std::cout << label << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/change-a-string-1000.png"
+    },
+    {
+      "slug": "read-values-from-text",
+      "width": 1000,
+      "bodyHash": "8f9f70898b7aca7ff4d27452b3b7544d172fd1de7c3259f4bf4b82bf7ceefaef",
+      "observed": {
+        "headings": [
+          "Read Values from Text",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <sstream>\n#include <string>\n\nint main() {\n    std::istringstream source(\"Pens 6\");\n    std::string item = \"\";\n    int quantity = 0;\n    if (source >> item >> quantity) {\n        std::cout << item << \": \" << quantity << '\\n';\n    } else {\n        std::cout << \"Could not read the record\\n\";\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-values-from-text-1000.png"
+    },
+    {
+      "slug": "write-a-text-report",
+      "width": 1000,
+      "bodyHash": "d9a2d79d2888f7f73bef55f0721cb646bb14c89defcc91b89ca277c725c9a12b",
+      "observed": {
+        "headings": [
+          "Write a Text Report",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <sstream>\n#include <string>\n\nint main() {\n    std::istringstream source(\"Evening Walks\\n\");\n    std::string title = \"\";\n    if (std::getline(source, title)) {\n        std::cout << \"Title: \" << title << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-a-text-report-1000.png"
+    },
+    {
+      "slug": "fixed-size-arrays",
+      "width": 1000,
+      "bodyHash": "740b1f4394fae34d263bee0a90da396e11d05c33fc6203e6cd94ea2d6fc3c363",
+      "observed": {
+        "headings": [
+          "Keep a Fixed Set of Counts",
+          "Your Task"
+        ],
+        "code": [
+          "#include <array>\n#include <iostream>\nint main() {\n    std::array<int, 3> trays{6, 2, 9};\n    std::cout << trays[0] << '\\n';\n    std::cout << trays.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/fixed-size-arrays-1000.png"
+    },
+    {
+      "slug": "grow-a-vector",
+      "width": 1000,
+      "bodyHash": "3e9f268d99b999b2e90f2f806982090863718ba2423924cea3e19868265e8013",
+      "observed": {
+        "headings": [
+          "Add Values to a Vector",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> deliveries{4, 7};\n    deliveries.push_back(2);\n    std::cout << deliveries.size() << '\\n';\n    std::cout << deliveries[2] << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/grow-a-vector-1000.png"
+    },
+    {
+      "slug": "walk-through-values",
+      "width": 1000,
+      "bodyHash": "32f517cac39e2b3a0143371b87ec6f29f422fffdbed84beca77804a2732d19c4",
+      "observed": {
+        "headings": [
+          "Visit Every Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> minutes{10, 15, 5};\n    int total = 0;\n    for (int duration : minutes) {\n        total += duration;\n    }\n    std::cout << total << '\\n';\n}\n",
+          "#include <cstddef>\n#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> rooms{2, 4};\n    for (std::size_t i = 0; i < rooms.size(); ++i) {\n        std::cout << i << \": \" << rooms[i] << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/walk-through-values-1000.png"
+    },
+    {
+      "slug": "change-and-remove-values",
+      "width": 1000,
+      "bodyHash": "c4879a42c9e3804531aee22c6b7be1acbf32a5f8699aa0528d8d16bad6f158c1",
+      "observed": {
+        "headings": [
+          "Revise a List Safely",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> counts{5, 8, 3};\n    counts[0] = 6;\n    if (!counts.empty()) {\n        counts.pop_back();\n    }\n    std::cout << counts[0] << '\\n';\n    std::cout << counts.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/change-and-remove-values-1000.png"
+    },
+    {
+      "slug": "tables-of-values",
+      "width": 1000,
+      "bodyHash": "4d7954267872565fb24d20db2d77d6d492c07086a66aab8dce4fac0ba8023ab5",
+      "observed": {
+        "headings": [
+          "Read Rows and Columns",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<std::vector<int>> seats{{2, 3}, {4, 6}};\n    std::cout << seats[1][0] << '\\n';\n    int total = 0;\n    for (std::vector<int> row : seats) {\n        for (int count : row) {\n            total += count;\n        }\n    }\n    std::cout << total << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/tables-of-values-1000.png"
+    },
+    {
+      "slug": "understand-raw-arrays",
+      "width": 1000,
+      "bodyHash": "08c2126c9e45e3ba55248bd6f57a457e5eb4fef51a0967fb941484559e923212",
+      "observed": {
+        "headings": [
+          "Recognize a Raw Array",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int readings[3]{11, 14, 12};\n    int total = 0;\n    for (int reading : readings) {\n        total += reading;\n    }\n    std::cout << readings[1] << '\\n';\n    std::cout << total << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/understand-raw-arrays-1000.png"
+    },
+    {
+      "slug": "summarize-stock",
+      "width": 1000,
+      "bodyHash": "9704e10dc0265bb1ad2cdead23e9bc4d78984405b97595f85032bd0609199bd3",
+      "observed": {
+        "headings": [
+          "Summarize Shelf Stock",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> guests{12, 4, 18};\n    int busy = 0;\n    for (int count : guests) {\n        if (count >= 10) {\n            ++busy;\n        }\n    }\n    std::cout << busy << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/summarize-stock-1000.png"
+    },
+    {
+      "slug": "another-name-for-a-value",
+      "width": 1000,
+      "bodyHash": "31cc0d839731cd2c3dd3cb5489e35ede3fb5412c41b0526780c5e70fb7e265f3",
+      "observed": {
+        "headings": [
+          "Give a Value Another Name",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int tickets = 8;\n    int copy = tickets;\n    int& alias = tickets;\n    alias += 2;\n    std::cout << tickets << '\\n';\n    std::cout << copy << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/another-name-for-a-value-1000.png"
+    },
+    {
+      "slug": "pass-a-read-only-reference",
+      "width": 1000,
+      "bodyHash": "75ef07e21ccef61ef9a0cf310e63004e22e4d394676241bf7d1e98fb17f873af",
+      "observed": {
+        "headings": [
+          "Read Without Copying a Collection",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint sum(const std::vector<int>& values) {\n    int result = 0;\n    for (int value : values) {\n        result += value;\n    }\n    return result;\n}\nint main() {\n    std::vector<int> minutes{6, 9};\n    std::cout << sum(minutes) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pass-a-read-only-reference-1000.png"
+    },
+    {
+      "slug": "change-through-a-reference",
+      "width": 1000,
+      "bodyHash": "140a7c43688361304d9420f90f446596526e6ad781912aa851e8699c7a5bf9c1",
+      "observed": {
+        "headings": [
+          "Let a Function Update the Caller",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nvoid addGuests(int& count, int arriving) {\n    count += arriving;\n}\nint main() {\n    int guests = 4;\n    addGuests(guests, 3);\n    std::cout << guests << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/change-through-a-reference-1000.png"
+    },
+    {
+      "slug": "point-to-an-object",
+      "width": 1000,
+      "bodyHash": "290a8dda651de860677b16ee490891c592dc1972ef0bea4228f5251a4cba4d12",
+      "observed": {
+        "headings": [
+          "Point to an Existing Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int apples = 6;\n    int* chosen = &apples;\n    *chosen += 1;\n    std::cout << apples << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/point-to-an-object-1000.png"
+    },
+    {
+      "slug": "check-for-null",
+      "width": 1000,
+      "bodyHash": "6c833ddf397c17b8ad898049f13207f70a6d7f98b75cffac850edca52759fc8f",
+      "observed": {
+        "headings": [
+          "Handle a Missing Target",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint readOrZero(const int* value) {\n    if (value == nullptr) {\n        return 0;\n    }\n    return *value;\n}\nint main() {\n    int visitors = 11;\n    std::cout << readOrZero(&visitors) << '\\n';\n    std::cout << readOrZero(nullptr) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/check-for-null-1000.png"
+    },
+    {
+      "slug": "const-and-pointers",
+      "width": 1000,
+      "bodyHash": "20b27e5c20a5c9dd8cbf80f830aaf6f98c3acec20842d20aec51ae8d4e59b1d4",
+      "observed": {
+        "headings": [
+          "Separate a Fixed Target from Read-Only Access",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int left = 2;\n    int right = 6;\n    const int* view = &left;\n    view = &right;\n    int* const link = &left;\n    *link += 3;\n    std::cout << *view << '\\n';\n    std::cout << left << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/const-and-pointers-1000.png"
+    },
+    {
+      "slug": "respect-object-lifetimes",
+      "width": 1000,
+      "bodyHash": "5876d6d2451ec12763b6466d9bab34bd007aeaff7ba26328c0b1c051a0a6d9a8",
+      "observed": {
+        "headings": [
+          "Keep Borrowed Access Within Its Lifetime",
+          "When a collection changes",
+          "A null check is not a lifetime check"
+        ],
+        "code": [
+          "#include <iostream>\nint startingCount() {\n    int count = 6;\n    return count;\n}\nint main() {\n    int saved = startingCount();\n    const int* view = &saved;\n    std::cout << *view << '\\n';\n}\n",
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> counts{3};\n    counts.push_back(8);\n    const int& first = counts[0];\n    std::cout << first << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/respect-object-lifetimes-1000.png"
+    },
+    {
+      "slug": "group-a-record",
+      "width": 1000,
+      "bodyHash": "51d5cbd7bc567e0a3e03f5286a9d95aa37db69c2e9cd39ee19fc9092504def63",
+      "observed": {
+        "headings": [
+          "Keep Related Fields in a Struct",
+          "Your Task"
+        ],
+        "code": [
+          "#include <string>\n#include <iostream>\nstruct Session {\n    std::string title;\n    int seats;\n};\nint main() {\n    Session morning{\"Drawing\", 12};\n    std::cout << morning.title << '\\n';\n    std::cout << morning.seats << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/group-a-record-1000.png"
+    },
+    {
+      "slug": "pass-a-record",
+      "width": 1000,
+      "bodyHash": "ca1782af75df498648accdb4ed106a460e65909bed9439d0726ceaa257f7028a",
+      "observed": {
+        "headings": [
+          "Read and Update Records in Functions",
+          "Your Task"
+        ],
+        "code": [
+          "#include <string>\n#include <iostream>\nstruct Session {\n    std::string title;\n    int seats;\n};\nbool hasSpace(const Session& session) {\n    return session.seats > 0;\n}\nvoid addSeat(Session& session) {\n    ++session.seats;\n}\nint main() {\n    Session art{\"Art\", 0};\n    addSeat(art);\n    std::cout << hasSpace(art) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pass-a-record-1000.png"
+    },
+    {
+      "slug": "name-a-state",
+      "width": 1000,
+      "bodyHash": "14389c03c10f00fd3ef59edaabc7bc8f664dbac3fb08005863abfa465f97e7c7",
+      "observed": {
+        "headings": [
+          "Give States Meaningful Names",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nenum class DoorState { closed, open };\nint main() {\n    DoorState door = DoorState::open;\n    if (door == DoorState::open) {\n        std::cout << \"Enter\" << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/name-a-state-1000.png"
+    },
+    {
+      "slug": "store-many-records",
+      "width": 1000,
+      "bodyHash": "0c52a69ff1999302823e54abda6fefe4a5ab93cb3359ed7d765fd82b02f0d1df",
+      "observed": {
+        "headings": [
+          "Keep a Collection of Records",
+          "Your Task"
+        ],
+        "code": [
+          "#include <string>\n#include <vector>\n#include <iostream>\nstruct Session {\n    std::string title;\n    int seats;\n};\nint main() {\n    std::vector<Session> sessions{{\"Art\", 5}, {\"Music\", 8}};\n    sessions.push_back(Session{\"Drama\", 3});\n    for (const Session& session : sessions) {\n        std::cout << session.title << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/store-many-records-1000.png"
+    },
+    {
+      "slug": "build-a-stock-report",
+      "width": 1000,
+      "bodyHash": "409ebf4a7d5f8c63a376c8fa7841fdbe2e41e1386ff2ce47fbb9ded7f8819e99",
+      "observed": {
+        "headings": [
+          "Report Stock by Record and State",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nstruct Room {\n    int seats;\n    bool open;\n};\nint main() {\n    std::vector<Room> rooms{{6, true}, {4, false}};\n    int usable = 0;\n    for (const Room& room : rooms) {\n        if (room.open) {\n            usable += room.seats;\n        }\n    }\n    std::cout << usable << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/build-a-stock-report-1000.png"
+    },
+    {
+      "slug": "introduce-a-class",
+      "width": 1000,
+      "bodyHash": "6abcf6d212040c54b43b4748726b4121579e8dab721b02238aa902ee5960a921",
+      "observed": {
+        "headings": [
+          "Introduce a Class",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Meter {\nprivate:\n    int ticks = 4;\npublic:\n    void tick() { ticks += 1; }\n    int read() { return ticks; }\n};\nint main() {\n    Meter meter;\n    meter.tick();\n    std::cout << meter.read() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/introduce-a-class-1000.png"
+    },
+    {
+      "slug": "initialize-with-a-constructor",
+      "width": 1000,
+      "bodyHash": "62a227d88b183c3da1339c7ae5272c685389d652a9149e727d04da3a118e809f",
+      "observed": {
+        "headings": [
+          "Initialize with a Constructor",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Score {\nprivate:\n    int points;\npublic:\n    Score(int start) : points(start) {}\n    int read() { return points; }\n};\nint main() {\n    Score board(7);\n    std::cout << board.read() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/initialize-with-a-constructor-1000.png"
+    },
+    {
+      "slug": "protect-an-invariant",
+      "width": 1000,
+      "bodyHash": "afdbee7812a753875c8b23827b53bb435599a6c0fb67c1fab98960671d9d6013",
+      "observed": {
+        "headings": [
+          "Protect an Invariant",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Seats {\nprivate:\n    int available = 6;\npublic:\n    bool reserve(int requested) {\n        if (requested < 0 || requested > available) { return false; }\n        available -= requested;\n        return true;\n    }\n    int left() { return available; }\n};\nint main() {\n    Seats hall;\n    std::cout << hall.reserve(8) << ' ' << hall.left() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/protect-an-invariant-1000.png"
+    },
+    {
+      "slug": "read-a-const-object",
+      "width": 1000,
+      "bodyHash": "23f7b802911865880f1675df316318dad980b14067afdf616e4637b221a87165",
+      "observed": {
+        "headings": [
+          "Read a Const Object",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Label {\nprivate:\n    int code;\npublic:\n    Label(int value) : code(value) {}\n    int read() const { return code; }\n};\nint main() {\n    const Label shelf(42);\n    std::cout << shelf.read() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-a-const-object-1000.png"
+    },
+    {
+      "slug": "compose-small-objects",
+      "width": 1000,
+      "bodyHash": "2d1ac27622a1ea598b6c5290d4c15ca60f981f1a77747352045e6a0653e9abe9",
+      "observed": {
+        "headings": [
+          "Compose Small Objects",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Label {\nprivate:\n    int code;\npublic:\n    Label(int value) : code(value) {}\n    int read() const { return code; }\n};\nclass Sign {\nprivate:\n    Label label;\npublic:\n    Sign(int number) : label(number) {}\n    int number() const { return label.read(); }\n};\nint main() {\n    Sign door(18);\n    std::cout << door.number() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/compose-small-objects-1000.png"
+    },
+    {
+      "slug": "share-a-class-constant",
+      "width": 1000,
+      "bodyHash": "755e585c74821d0ea941f38ba109947e4ecd5537f847a065e30753a9ec40aa13",
+      "observed": {
+        "headings": [
+          "Share a Class Constant",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Room {\npublic:\n    static const int limit = 12;\n    bool fits(int guests) const { return guests <= limit; }\n};\nconst int Room::limit;\nint main() {\n    Room sideRoom;\n    std::cout << Room::limit << ' ' << sideRoom.fits(10) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/share-a-class-constant-1000.png"
+    },
+    {
+      "slug": "copy-an-object",
+      "width": 1000,
+      "bodyHash": "96102ecab576f039425f7a2e807ba5c2238cb148732114083ee576561411708b",
+      "observed": {
+        "headings": [
+          "Copy an Object",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\nclass Card {\npublic:\n    std::string heading;\n    Card(std::string text) : heading(text) {}\n};\nint main() {\n    Card first(\"Workshop\");\n    Card second = first;\n    second.heading = \"Meeting\";\n    std::cout << first.heading << ' ' << second.heading << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/copy-an-object-1000.png"
+    },
+    {
+      "slug": "grant-a-friend-access",
+      "width": 1000,
+      "bodyHash": "cbaa31d288925c291252ae86722a4dd4e3bdc0d8f23ce3611548fb0f6a4cda7c",
+      "observed": {
+        "headings": [
+          "Grant a Friend Access",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Label {\nprivate:\n    int code;\npublic:\n    Label(int value) : code(value) {}\n    friend int readCode(const Label& label);\n};\nint readCode(const Label& label) { return label.code; }\nint main() {\n    const Label label(17);\n    std::cout << readCode(label) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/grant-a-friend-access-1000.png"
+    },
+    {
+      "slug": "build-a-basket",
+      "width": 1000,
+      "bodyHash": "cc03aeb5b55e4576fb1caba066fde419a1ab0f1ab624dc78b6dcbae304753811",
+      "observed": {
+        "headings": [
+          "Build a Basket",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <vector>\nclass RainLog {\nprivate:\n    std::vector<int> millimeters{2, 5, 1};\npublic:\n    int total() const {\n        int sum = 0;\n        for (int value : millimeters) { sum += value; }\n        return sum;\n    }\n};\nint main() {\n    const RainLog week;\n    std::cout << week.total() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/build-a-basket-1000.png"
+    },
+    {
+      "slug": "follow-a-scope",
+      "width": 1000,
+      "bodyHash": "80e1f0de9c70a8b4a5ad4f1aa340c35f42439a41e928df4986b78aa05a4525f5",
+      "observed": {
+        "headings": [
+          "Follow a Scope",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int saved = 0;\n    {\n        int temporary = 6 * 3;\n        saved = temporary;\n    }\n    std::cout << saved << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/follow-a-scope-1000.png"
+    },
+    {
+      "slug": "observe-a-destructor",
+      "width": 1000,
+      "bodyHash": "561443aec1a797d6991cda2492ef9cacae42628587631d1c2d99bde1f898dc7c",
+      "observed": {
+        "headings": [
+          "Observe a Destructor",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\nclass Notice {\nprivate:\n    std::string label;\npublic:\n    Notice(std::string text) : label(text) {}\n    ~Notice() { std::cout << \"End \" << label << '\\n'; }\n};\nint main() {\n    {\n        Notice first(\"A\");\n        Notice second(\"B\");\n        std::cout << \"Inside\\n\";\n    }\n    std::cout << \"Outside\\n\";\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/observe-a-destructor-1000.png"
+    },
+    {
+      "slug": "allocate-and-release",
+      "width": 1000,
+      "bodyHash": "44e76036a312b6ff666344bf7f6e9e8de846b2803ec12339d29823c2f415a78d",
+      "observed": {
+        "headings": [
+          "Allocate and Release",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int* sample = new int(9);\n    std::cout << *sample << '\\n';\n    delete sample;\n    sample = nullptr;\n    std::cout << (sample == nullptr) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/allocate-and-release-1000.png"
+    },
+    {
+      "slug": "own-with-unique-ptr",
+      "width": 1000,
+      "bodyHash": "d060647672e857ec23491a7bb9826477ca1896b12b211fdcd7111e6f0f735738",
+      "observed": {
+        "headings": [
+          "Own with unique_ptr",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <memory>\nint main() {\n    std::unique_ptr<int> visitors = std::make_unique<int>(16);\n    std::cout << *visitors << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/own-with-unique-ptr-1000.png"
+    },
+    {
+      "slug": "transfer-ownership",
+      "width": 1000,
+      "bodyHash": "7bf8319428eaac61317c38b83383e153f469dd5a389fde366613aaf055470c39",
+      "observed": {
+        "headings": [
+          "Transfer Ownership",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <memory>\n#include <utility>\nint main() {\n    std::unique_ptr<int> incoming = std::make_unique<int>(11);\n    std::unique_ptr<int> active = std::move(incoming);\n    std::cout << (incoming == nullptr) << '\\n';\n    if (active) { std::cout << *active << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/transfer-ownership-1000.png"
+    },
+    {
+      "slug": "prefer-the-rule-of-zero",
+      "width": 1000,
+      "bodyHash": "43055d14bf8a9459ae63f37d12f149f19f21516a090f7b7bc3aba719dd9b1ff9",
+      "observed": {
+        "headings": [
+          "Prefer the Rule of Zero",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <vector>\nstruct Readings {\n    std::vector<int> values;\n};\nint main() {\n    Readings original{{4, 6}};\n    Readings revised = original;\n    revised.values.push_back(8);\n    std::cout << original.values.size() << ' ' << revised.values.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/prefer-the-rule-of-zero-1000.png"
+    },
+    {
+      "slug": "understand-iterators",
+      "width": 1000,
+      "bodyHash": "ffbfdd397df851fb18e414de5f731d16104bb3f17ee3f018845d9e9d74f3116c",
+      "observed": {
+        "headings": [
+          "Understand Iterators",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> readings{7, 9};\n    for (auto position = readings.begin(); position != readings.end(); ++position) {\n        std::cout << *position << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/understand-iterators-1000.png"
+    },
+    {
+      "slug": "sort-a-range",
+      "width": 1000,
+      "bodyHash": "8b886affdfd0397b8e22a17641baeba44c09e517094fdd2ae8aefb5e4a46c20a",
+      "observed": {
+        "headings": [
+          "Sort a Range",
+          "Your Task"
+        ],
+        "code": [
+          "#include <algorithm>\n#include <iostream>\n#include <vector>\n\nbool shorterFirst(int left, int right) {\n    return left < right;\n}\n\nint main() {\n    std::vector<int> heights{14, 8, 11};\n    std::sort(heights.begin(), heights.end(), shorterFirst);\n    for (int height : heights) { std::cout << height << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/sort-a-range-1000.png"
+    },
+    {
+      "slug": "find-and-count",
+      "width": 1000,
+      "bodyHash": "cc02b6a9c9c4ba26c6410d00a928eb676f6b7d7674982e723a11dbf6cb5f9c02",
+      "observed": {
+        "headings": [
+          "Find and Count",
+          "Your Task"
+        ],
+        "code": [
+          "#include <algorithm>\n#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> zones{2, 5, 2};\n    auto found = std::find(zones.begin(), zones.end(), 5);\n    if (found != zones.end()) { std::cout << *found << '\\n'; }\n    auto matches = std::count(zones.begin(), zones.end(), 2);\n    std::cout << matches << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/find-and-count-1000.png"
+    },
+    {
+      "slug": "write-a-lambda",
+      "width": 1000,
+      "bodyHash": "8ff2857fb39b62691c2aa610514b00af7781abfce78acf604b261aac581db99d",
+      "observed": {
+        "headings": [
+          "Write a Lambda",
+          "Your Task"
+        ],
+        "code": [
+          "#include <algorithm>\n#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> minutes{20, 45, 35};\n    auto longVisits = std::count_if(minutes.begin(), minutes.end(),\n        [](int duration) { return duration > 30; });\n    std::cout << longVisits << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-a-lambda-1000.png"
+    },
+    {
+      "slug": "capture-a-value",
+      "width": 1000,
+      "bodyHash": "62ebd57baa2bf21d4405fe7e730f1612b8cd2620034289b57a7645f0a358eb98",
+      "observed": {
+        "headings": [
+          "Capture a Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int minimum = 10;\n    auto qualifies = [minimum](int value) { return value >= minimum; };\n    minimum = 20;\n    std::cout << qualifies(12) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/capture-a-value-1000.png"
+    },
+    {
+      "slug": "accumulate-a-total",
+      "width": 1000,
+      "bodyHash": "375b4750a162104fdabe5b2335882196fd0e1946b19112e58c0b2d3bacdb6880",
+      "observed": {
+        "headings": [
+          "Accumulate a Total",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <numeric>\n#include <vector>\nint main() {\n    std::vector<int> lengths{5, 8, 2};\n    int total = std::accumulate(lengths.begin(), lengths.end(), 1);\n    std::cout << total << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/accumulate-a-total-1000.png"
+    },
+    {
+      "slug": "look-up-with-map",
+      "width": 1000,
+      "bodyHash": "81eb7695127f506d54fe2152dcaf7ad4312c51de5be29413ea85a4dd564c5acc",
+      "observed": {
+        "headings": [
+          "Look Up with map",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <map>\n#include <string>\nint main() {\n    std::map<std::string, int> stock{{\"pens\", 8}, {\"cards\", 5}};\n    auto position = stock.find(\"cards\");\n    if (position != stock.end()) { std::cout << position->second << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/look-up-with-map-1000.png"
+    },
+    {
+      "slug": "keep-unique-values",
+      "width": 1000,
+      "bodyHash": "eacdede9eea3c2e72c0fd8950c21e7b01c2f449ffbeaeba3fc2a032b825df5b4",
+      "observed": {
+        "headings": [
+          "Keep Unique Values",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <set>\n#include <string>\nint main() {\n    std::set<std::string> colors;\n    colors.insert(\"blue\");\n    colors.insert(\"amber\");\n    colors.insert(\"blue\");\n    for (std::string color : colors) { std::cout << color << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/keep-unique-values-1000.png"
+    },
+    {
+      "slug": "stack-and-queue",
+      "width": 1000,
+      "bodyHash": "81044a5d060188d57e57e56ad22846db3fa8889f6297f48619319f77b456d088",
+      "observed": {
+        "headings": [
+          "Use a Stack and a Queue",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <stack>\n#include <queue>\nint main() {\n    std::stack<int> trays;\n    trays.push(10);\n    trays.push(20);\n    std::queue<int> tickets;\n    tickets.push(10);\n    tickets.push(20);\n    std::cout << trays.top() << ' ' << tickets.front() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/stack-and-queue-1000.png"
+    },
+    {
+      "slug": "work-at-both-ends",
+      "width": 1000,
+      "bodyHash": "7ecbc2cd1343bce36289a9b0db74b6c6be6a15c7d57f8d035d51f58a6d56542b",
+      "observed": {
+        "headings": [
+          "Work at Both Ends",
+          "Your Task"
+        ],
+        "code": [
+          "#include <deque>\n#include <iostream>\nint main() {\n    std::deque<int> stops{20, 30};\n    stops.push_front(10);\n    stops.push_back(40);\n    for (int stop : stops) { std::cout << stop << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/work-at-both-ends-1000.png"
+    },
+    {
+      "slug": "insert-in-a-list",
+      "width": 1000,
+      "bodyHash": "1088e95c414b6d351904f22c7eae91ef809933021d382756fc37cae7b222ad31",
+      "observed": {
+        "headings": [
+          "Insert in a List",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <list>\nint main() {\n    std::list<int> stations{10, 30};\n    auto position = stations.begin();\n    ++position;\n    stations.insert(position, 20);\n    for (int station : stations) { std::cout << station << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/insert-in-a-list-1000.png"
+    },
+    {
+      "slug": "organize-a-packing-list",
+      "width": 1000,
+      "bodyHash": "23dcb8776b1e95b59fb27b2b57a50b490f735a35fbce48d33c11160e93aa35f7",
+      "observed": {
+        "headings": [
+          "Organize a Packing List",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <set>\n#include <string>\n#include <vector>\nstd::set<std::string> uniqueRooms(const std::vector<std::string>& names) {\n    std::set<std::string> rooms;\n    for (std::string name : names) { rooms.insert(name); }\n    return rooms;\n}\nint main() {\n    for (std::string room : uniqueRooms({\"Studio\", \"Office\", \"Studio\"})) {\n        std::cout << room << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/organize-a-packing-list-1000.png"
+    },
+    {
+      "slug": "organize-with-namespaces",
+      "width": 1000,
+      "bodyHash": "bc479a90cb46fb2b3aab30e72fcb4ab93438fc566fd76471c9019b319c23a29f",
+      "observed": {
+        "headings": [
+          "Organize with Namespaces",
+          "Give a name a home",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nnamespace workshop {\n    int seats() { return 12; }\n}\nint main() {\n    std::cout << workshop::seats() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/organize-with-namespaces-1000.png"
+    },
+    {
+      "slug": "name-a-type",
+      "width": 1000,
+      "bodyHash": "933404338a99a75899502ef2cce2f29a75ee4a8310f99367da6b4093d1328b83",
+      "observed": {
+        "headings": [
+          "Name a Type",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n#include <vector>\nusing Route = std::vector<std::string>;\nint main() {\n    Route stops = {\"Park\", \"Museum\"};\n    std::cout << stops.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/name-a-type-1000.png"
+    },
+    {
+      "slug": "compute-with-constexpr",
+      "width": 1000,
+      "bodyHash": "b97fd86663698a386f6419cceb4833a773384e5167f82125308522fa08542bdc",
+      "observed": {
+        "headings": [
+          "Compute with constexpr",
+          "Your Task"
+        ],
+        "code": [
+          "#include <array>\n#include <iostream>\nconstexpr int trays(int rows) {\n    return rows * 2;\n}\nint main() {\n    constexpr int count = trays(3);\n    std::array<int, count> labels = {};\n    std::cout << labels.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/compute-with-constexpr-1000.png"
+    },
+    {
+      "slug": "check-an-assumption",
+      "width": 1000,
+      "bodyHash": "0ce77f49eac3bf13b9daaf5d5f2260627b94399ceae894f199fbb8459c26dfa0",
+      "observed": {
+        "headings": [
+          "Check an Assumption",
+          "Your Task"
+        ],
+        "code": [
+          "#include <cassert>\n#include <iostream>\nconstexpr int seats = 16;\nstatic_assert(seats > 0, \"A room needs seats\");\nint main() {\n    int reserved = 6;\n    assert(reserved <= seats);\n    std::cout << seats - reserved << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/check-an-assumption-1000.png"
+    },
+    {
+      "slug": "write-a-function-template",
+      "width": 1000,
+      "bodyHash": "7e52b2f9857c8c4ab74f72ce8a02281542b34d9a12083106544853278038e1f0",
+      "observed": {
+        "headings": [
+          "Write a Function Template",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\ntemplate <typename T>\nT doubled(T value) {\n    return value + value;\n}\nint main() {\n    std::cout << doubled(6) << '\\n';\n    std::cout << doubled(1.25) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-a-function-template-1000.png"
+    },
+    {
+      "slug": "write-a-class-template",
+      "width": 1000,
+      "bodyHash": "648225fcd833509cdb89e014fd762c681a38339e2b35ed28286caca151b5cdf8",
+      "observed": {
+        "headings": [
+          "Write a Class Template",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\ntemplate <typename T>\nclass Pair {\n    T left;\n    T right;\npublic:\n    Pair(T a, T b) : left(a), right(b) {}\n    T first() const { return left; }\n};\nint main() {\n    Pair<int> counts(7, 9);\n    std::cout << counts.first() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-a-class-template-1000.png"
+    },
+    {
+      "slug": "overload-an-operator",
+      "width": 1000,
+      "bodyHash": "72b477a19b4b61685299f75597c37943044978d1c228a534c5607e0f349cc1f8",
+      "observed": {
+        "headings": [
+          "Overload an Operator",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nstruct Distance {\n    int metres;\n};\nDistance operator+(const Distance& a, const Distance& b) {\n    return Distance{a.metres + b.metres};\n}\nint main() {\n    Distance trip = Distance{30} + Distance{45};\n    std::cout << trip.metres << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/overload-an-operator-1000.png"
+    },
+    {
+      "slug": "pass-a-function",
+      "width": 1000,
+      "bodyHash": "08c7dae07463055f1745dd0640a8a85a9bfde8c7abc251ef6f7a795f8a41fcc9",
+      "observed": {
+        "headings": [
+          "Pass a Function",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint addTwo(int value) { return value + 2; }\nusing Adjustment = int (*)(int);\nint apply(int value, Adjustment operation) {\n    if (operation == nullptr) return value;\n    return operation(value);\n}\nint main() {\n    std::cout << apply(5, addTwo) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pass-a-function-1000.png"
+    },
+    {
+      "slug": "follow-recursion",
+      "width": 1000,
+      "bodyHash": "1687b1f4899fbacfa519b5dee4de056e6cd0099bae110c06252f40437d3d93d6",
+      "observed": {
+        "headings": [
+          "Follow Recursion",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint sumDown(int n) {\n    if (n <= 0) return 0;\n    return n + sumDown(n - 1);\n}\nint main() {\n    std::cout << sumDown(3) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/follow-recursion-1000.png"
+    },
+    {
+      "slug": "extend-a-class",
+      "width": 1000,
+      "bodyHash": "041b650fa54e7d1b5abda539e492ff3cf375214ec7b291823bf2957e1a147624",
+      "observed": {
+        "headings": [
+          "Extend a Class",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Pass {\n    int days;\npublic:\n    Pass(int length) : days(length) {}\n    int duration() const { return days; }\n};\nclass WeekendPass : public Pass {\npublic:\n    WeekendPass() : Pass(2) {}\n};\nint main() {\n    WeekendPass ticket;\n    std::cout << ticket.duration() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/extend-a-class-1000.png"
+    },
+    {
+      "slug": "override-a-virtual-function",
+      "width": 1000,
+      "bodyHash": "b97373ac4398de5c1d7221ab5655c3073dc538fe4dcebf1b05821f9d53a0124e",
+      "observed": {
+        "headings": [
+          "Override a Virtual Function",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\nclass Notice {\npublic:\n    virtual std::string label() const { return \"Notice\"; }\n    virtual ~Notice() = default;\n};\nclass Reminder : public Notice {\npublic:\n    std::string label() const override { return \"Reminder\"; }\n};\nint main() {\n    Reminder item;\n    const Notice& view = item;\n    std::cout << view.label() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/override-a-virtual-function-1000.png"
+    },
+    {
+      "slug": "use-an-abstract-base",
+      "width": 1000,
+      "bodyHash": "b5108d25bfe9c342e6c02b4de18476346fb02e345773dd00c9c8b47ea6649c6c",
+      "observed": {
+        "headings": [
+          "Use an Abstract Base",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Rule {\npublic:\n    virtual int limit() const = 0;\n    virtual ~Rule() = default;\n};\nclass SmallRule : public Rule {\npublic:\n    int limit() const override { return 3; }\n};\nint main() {\n    SmallRule rule;\n    const Rule& view = rule;\n    std::cout << view.limit() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/use-an-abstract-base-1000.png"
+    },
+    {
+      "slug": "avoid-object-slicing",
+      "width": 1000,
+      "bodyHash": "a1ae859bf87c6740512997735b61642688a218cd7aa510c6f07c21c0649b07c5",
+      "observed": {
+        "headings": [
+          "Avoid Object Slicing",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Shape {\npublic:\n    virtual int sides() const { return 0; }\n    virtual ~Shape() = default;\n};\nclass Triangle : public Shape {\npublic:\n    int sides() const override { return 3; }\n};\nint main() {\n    Triangle original;\n    Shape copy = original;\n    const Shape& view = original;\n    std::cout << copy.sides() << ' ' << view.sides() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/avoid-object-slicing-1000.png"
+    },
+    {
+      "slug": "destroy-through-a-base",
+      "width": 1000,
+      "bodyHash": "376c2cb1fd56528594ec45c54c01710b8c68063c5b4d4ace822f54ea82ab9d6f",
+      "observed": {
+        "headings": [
+          "Destroy Through a Base",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <memory>\nclass Resource {\npublic:\n    virtual ~Resource() { std::cout << \"Resource ends\\n\"; }\n};\nclass Display : public Resource {\npublic:\n    ~Display() override { std::cout << \"Display ends\\n\"; }\n};\nint main() {\n    std::unique_ptr<Resource> item = std::make_unique<Display>();\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/destroy-through-a-base-1000.png"
+    },
+    {
+      "slug": "check-a-derived-type",
+      "width": 1000,
+      "bodyHash": "303a20e5dac0f09aa399e99b9085db04b4a657324482ee652be718866a436dc4",
+      "observed": {
+        "headings": [
+          "Check a Derived Type",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Item {\npublic:\n    virtual ~Item() = default;\n};\nclass Audio : public Item {\npublic:\n    int minutes() const { return 15; }\n};\nint main() {\n    Audio clip;\n    Item* item = &clip;\n    Audio* audio = dynamic_cast<Audio*>(item);\n    if (audio != nullptr) std::cout << audio->minutes() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/check-a-derived-type-1000.png"
+    },
+    {
+      "slug": "choose-composition",
+      "width": 1000,
+      "bodyHash": "eea0d33ebf20f9700aa612927364422d4785dca8499b8e9f89ee3138e88f295c",
+      "observed": {
+        "headings": [
+          "Choose Composition",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Counter {\n    int count = 0;\npublic:\n    void add() { ++count; }\n    int value() const { return count; }\n};\nclass Gate {\n    Counter visitors;\npublic:\n    void enter() { visitors.add(); }\n    int total() const { return visitors.value(); }\n};\nint main() {\n    Gate gate;\n    gate.enter();\n    std::cout << gate.total() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-composition-1000.png"
+    },
+    {
+      "slug": "read-binary-flags",
+      "width": 1000,
+      "bodyHash": "9c52257eb721be6223d3a119a9c7a946066da0737498021a80ec3d37443f3344",
+      "observed": {
+        "headings": [
+          "Read Binary Flags",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    constexpr unsigned int visible = 0b001u;\n    unsigned int options = 0b101u;\n    bool shown = (options & visible) != 0;\n    std::cout << std::boolalpha << shown << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-binary-flags-1000.png"
+    },
+    {
+      "slug": "combine-bit-masks",
+      "width": 1000,
+      "bodyHash": "51ed3c5a20e0c919b482ba701a0e21e80febf21a07470a2a49b62dd30a58b514",
+      "observed": {
+        "headings": [
+          "Combine Bit Masks",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    constexpr unsigned int highlighted = 0b010u;\n    unsigned int style = 0b001u;\n    style |= highlighted;\n    std::cout << style << '\\n';\n    style &= ~highlighted;\n    std::cout << style << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/combine-bit-masks-1000.png"
+    },
+    {
+      "slug": "respect-numeric-limits",
+      "width": 1000,
+      "bodyHash": "0e5b3c1c2ba0cea2d3789461ff2e908eeaff402b38757b17606693063bc02903",
+      "observed": {
+        "headings": [
+          "Respect Numeric Limits",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <limits>\nbool fits(int amount, int extra) {\n    if (amount < 0 || extra < 0) return false;\n    int maximum = std::numeric_limits<int>::max();\n    return amount <= maximum - extra;\n}\nint main() {\n    std::cout << std::boolalpha << fits(40, 2) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/respect-numeric-limits-1000.png"
+    },
+    {
+      "slug": "return-a-status",
+      "width": 1000,
+      "bodyHash": "63172ea33bf9feed393600840189e7aa0df975b9d4bf74235b982febb18433db",
+      "observed": {
+        "headings": [
+          "Return a Status",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nbool halfEven(int value, int& result) {\n    if (value % 2 != 0) return false;\n    result = value / 2;\n    return true;\n}\nint main() {\n    int half = -1;\n    bool accepted = halfEven(10, half);\n    std::cout << std::boolalpha << accepted << ' ' << half << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/return-a-status-1000.png"
+    },
+    {
+      "slug": "repeat-a-random-sequence",
+      "width": 1000,
+      "bodyHash": "d457920d76d83ab176aad2798530546f4a6d80df31d153ac95c6709b72432c22",
+      "observed": {
+        "headings": [
+          "Repeat a Random Sequence",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <random>\nint main() {\n    std::mt19937 first(17);\n    std::mt19937 second(17);\n    std::uniform_int_distribution<int> left(1, 6);\n    std::uniform_int_distribution<int> right(1, 6);\n    bool same = left(first) == right(second);\n    std::cout << std::boolalpha << same << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/repeat-a-random-sequence-1000.png"
+    },
+    {
+      "slug": "use-math-functions",
+      "width": 1000,
+      "bodyHash": "607e23fa2ede0a8e9b5c88df8d53a4b75cae95be7c0c38c84a4cc1dc063cc0f5",
+      "observed": {
+        "headings": [
+          "Use Math Functions",
+          "Your Task"
+        ],
+        "code": [
+          "#include <cmath>\n#include <iostream>\nint main() {\n    std::cout << std::sqrt(49.0) << '\\n';\n    std::cout << std::abs(-2.5) << '\\n';\n    std::cout << std::round(3.5) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/use-math-functions-1000.png"
+    },
+    {
+      "slug": "diagnose-a-wrong-result",
+      "width": 1000,
+      "bodyHash": "9072ec18c93e642396afe228b54d508d9306c44817e8b977feee1a7a0974a977",
+      "observed": {
+        "headings": [
+          "Diagnose a Wrong Result",
+          "Trace one value at a time",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/diagnose-a-wrong-result-1000.png"
+    },
+    {
+      "slug": "create-the-catalog",
+      "width": 1000,
+      "bodyHash": "4024b13e5bbdbd45c6991a9ab6ec95cebd6ee38fb5a9ca4d01d4e66783ae07b0",
+      "observed": {
+        "headings": [
+          "Create the Catalog",
+          "Agree on the records",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/create-the-catalog-1000.png"
+    },
+    {
+      "slug": "find-a-book",
+      "width": 1000,
+      "bodyHash": "6fe4abf5e87074b8acd80c2aaba55c720b0a5b113123d1cd6c92e5be7734667b",
+      "observed": {
+        "headings": [
+          "Find a Book",
+          "Return a view, not a new book",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/find-a-book-1000.png"
+    },
+    {
+      "slug": "lend-and-return",
+      "width": 1000,
+      "bodyHash": "c3c8fb34d3c94e71c36059997f71eb7770241d6206aa67bc8925628fc022a1a6",
+      "observed": {
+        "headings": [
+          "Lend and Return",
+          "Keep rejection separate from mutation",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/lend-and-return-1000.png"
+    },
+    {
+      "slug": "summarize-the-shelves",
+      "width": 1000,
+      "bodyHash": "078293fbe93ee1f5e9957da9eb00bad45a5ad26fddf0e266edac167f9ac02cb3",
+      "observed": {
+        "headings": [
+          "Summarize the Shelves",
+          "Build a reduction deliberately",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/summarize-the-shelves-1000.png"
+    },
+    {
+      "slug": "print-the-library-report",
+      "width": 1000,
+      "bodyHash": "4593fdefe5c66f14c50431f534300735cac390cf8c438eb2f99bebf0e77e64f5",
+      "observed": {
+        "headings": [
+          "Print the Library Report",
+          "Build text before printing it",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/print-the-library-report-1000.png"
+    },
+    {
+      "slug": "where-to-go-next",
+      "width": 1000,
+      "bodyHash": "ec3b02fa99e62f8e1bfa050b3f8edb53c87bdfde1cce297b8f8f245e1b7204af",
+      "observed": {
+        "headings": [
+          "Where to Go Next",
+          "What this workspace does",
+          "A broader C++ environment",
+          "Carry the habits forward"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/where-to-go-next-1000.png"
+    },
+    {
+      "slug": "welcome-to-cpp",
+      "width": 390,
+      "bodyHash": "7e72f4b7cc9ee0d385c175373d2eca438dbd08ba37a863102b1a00949cccda3f",
+      "observed": {
+        "headings": [
+          "Welcome to C++",
+          "Read just the message line first"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Hello, neighbor!\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [],
+        "inlineRun": "Hello, neighbor!"
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/welcome-to-cpp-390.png"
+    },
+    {
+      "slug": "change-a-message",
+      "width": 390,
+      "bodyHash": "3668d4ff91cc34a79d360a8c2b86057b5f5643284796c7d3dfc4266d2271cad6",
+      "observed": {
+        "headings": [
+          "Change a Message",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Library open\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/change-a-message-390.png"
+    },
+    {
+      "slug": "write-two-lines",
+      "width": 390,
+      "bodyHash": "7fbc8e9aa895fd0a8319791c71e11eeb083fc184343c1fff2584d15d49cf4d1a",
+      "observed": {
+        "headings": [
+          "Write Two Lines",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Repair cafe\" << \"\\n\";\n    std::cout << \"Workshop 2\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-two-lines-390.png"
+    },
+    {
+      "slug": "read-a-program",
+      "width": 390,
+      "bodyHash": "005b9f538c49fecfa8c33ce53c0f071f762e6de60c86d6dcfd31dfe256f93f51",
+      "observed": {
+        "headings": [
+          "Read a Program",
+          "The line before main",
+          "Where execution begins",
+          "Read an error as a clue"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    std::cout << \"Doors open\" << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-a-program-390.png"
+    },
+    {
+      "slug": "comments-and-spacing",
+      "width": 390,
+      "bodyHash": "5f7bb2c6d11e3a22e339b2785d8e41b42dc51340e8dbc174b63c12fed1f5467f",
+      "observed": {
+        "headings": [
+          "Comments and Spacing",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    // This notice belongs at the entrance.\n    std::cout << \"Please sign in\" << \"\\n\"; // A visible message\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/comments-and-spacing-390.png"
+    },
+    {
+      "slug": "name-a-value",
+      "width": 390,
+      "bodyHash": "c00f2df9a64ddc23496529721357187af04a7f968d2737a54cf7dd22959b9303",
+      "observed": {
+        "headings": [
+          "Name a Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int tables = 6;\n    std::cout << \"Tables: \" << tables << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/name-a-value-390.png"
+    },
+    {
+      "slug": "update-a-value",
+      "width": 390,
+      "bodyHash": "6c616cf6d0cca82913849f3ffa36e38aab0906a4709a0508f9b28fa1d4c2cb1c",
+      "observed": {
+        "headings": [
+          "Update a Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int trays = 3;\n    trays = 7;\n    std::cout << \"Trays: \" << trays << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/update-a-value-390.png"
+    },
+    {
+      "slug": "announcement-card",
+      "width": 390,
+      "bodyHash": "89d8ae02630bed5d12c16e19ee2a99a368fb15505e0a9f72be87e94f86572d2f",
+      "observed": {
+        "headings": [
+          "Build an Announcement Card",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int seats = 8;\n    std::cout << \"Poetry circle\" << \"\\n\";\n    std::cout << \"Seats: \" << seats << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/announcement-card-390.png"
+    },
+    {
+      "slug": "choose-a-type",
+      "width": 390,
+      "bodyHash": "cb220f52a187af1a3d847ad117b23bfdd4ce4806f8a0ed03999cdfd213185046",
+      "observed": {
+        "headings": [
+          "Choose a Type",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int boxes = 9;\n    double weight = 1.5;\n    std::string label = \"West room\";\n    std::cout << boxes << \"\\n\";\n    std::cout << weight << \"\\n\";\n    std::cout << label << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-a-type-390.png"
+    },
+    {
+      "slug": "characters-and-booleans",
+      "width": 390,
+      "bodyHash": "ff8fc3b8b5b211401cdadd0c2f838784ab1a655262d5e721ec35a2a692da8db9",
+      "observed": {
+        "headings": [
+          "Characters and Booleans",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    char shelf = 'C';\n    bool reserved = false;\n    std::cout << \"Shelf: \" << shelf << \"\\n\";\n    std::cout << std::boolalpha;\n    std::cout << \"Reserved: \" << reserved << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/characters-and-booleans-390.png"
+    },
+    {
+      "slug": "keep-a-constant",
+      "width": 390,
+      "bodyHash": "fc5c166c52d3f89a6332109d93153fbc052fcbc7975c3add074ac886f97f5bd6",
+      "observed": {
+        "headings": [
+          "Keep a Constant",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    const int tablesPerRoom = 5;\n    std::cout << \"Tables per room: \" << tablesPerRoom << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/keep-a-constant-390.png"
+    },
+    {
+      "slug": "arithmetic-and-precedence",
+      "width": 390,
+      "bodyHash": "9bcf0c59d6b6053d26e3f290482cddb00d48f40737973e52791cced025b9eb4e",
+      "observed": {
+        "headings": [
+          "Arithmetic and Precedence",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int first = 4 + 3 * 2;\n    int second = (4 + 3) * 2;\n    std::cout << first << \"\\n\";\n    std::cout << second << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/arithmetic-and-precedence-390.png"
+    },
+    {
+      "slug": "division-and-remainders",
+      "width": 390,
+      "bodyHash": "f7cc4b3eb63d3a1dd79443e47863f9a9a8a3b0954c0ddc4e0801e166055cae7b",
+      "observed": {
+        "headings": [
+          "Division and Remainders",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int markers = 17;\n    int perPack = 5;\n    std::cout << \"Full packs: \" << markers / perPack << \"\\n\";\n    std::cout << \"Left over: \" << markers % perPack << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/division-and-remainders-390.png"
+    },
+    {
+      "slug": "convert-a-number",
+      "width": 390,
+      "bodyHash": "1990bb111f38b37b00f86dc0a13ef15323dbfd5068cc274022d5fc7c4672a9df",
+      "observed": {
+        "headings": [
+          "Convert a Number",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int liters = 7;\n    int containers = 2;\n    double wholeFirst = liters / containers;\n    double share = static_cast<double>(liters) / containers;\n    std::cout << wholeFirst << \"\\n\";\n    std::cout << share << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/convert-a-number-390.png"
+    },
+    {
+      "slug": "format-a-price",
+      "width": 390,
+      "bodyHash": "23f1ab767640170bc0b468753850dbbec8d054c9bd5e4c5f8f3d54ee5585957c",
+      "observed": {
+        "headings": [
+          "Format a Price",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int cents = 725;\n    double dollars = static_cast<double>(cents) / 100;\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Price: $\" << dollars << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/format-a-price-390.png"
+    },
+    {
+      "slug": "calculate-a-receipt",
+      "width": 390,
+      "bodyHash": "d64452f16d3118182e8d551f638e6256363cbf831e47f68da279d82d2ab46918",
+      "observed": {
+        "headings": [
+          "Calculate a Receipt",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/calculate-a-receipt-390.png"
+    },
+    {
+      "slug": "compare-values",
+      "width": 390,
+      "bodyHash": "fb2bfdcee980380680b483ba82f91d7092a7859f12cf9723ad375a84e7a52ad5",
+      "observed": {
+        "headings": [
+          "Compare Values",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int visitors = 7;\n    int capacity = 10;\n    bool full = visitors == capacity;\n    bool space = visitors < capacity;\n    std::cout << std::boolalpha;\n    std::cout << full << \"\\n\";\n    std::cout << space << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/compare-values-390.png"
+    },
+    {
+      "slug": "combine-conditions",
+      "width": 390,
+      "bodyHash": "8d9c8bc197bceea2377a594b1c501b0ad26f850ce281d252c2ebb2c08673153a",
+      "observed": {
+        "headings": [
+          "Combine Conditions",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    bool booked = true;\n    bool hasBadge = false;\n    bool admitted = booked && hasBadge;\n    bool needsBadge = !hasBadge;\n    std::cout << std::boolalpha;\n    std::cout << admitted << \"\\n\";\n    std::cout << needsBadge << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/combine-conditions-390.png"
+    },
+    {
+      "slug": "choose-with-if",
+      "width": 390,
+      "bodyHash": "a902f57adf7bd7a603ea2c99fac024bfcd88ce9e0156a80ea297b219949dffb0",
+      "observed": {
+        "headings": [
+          "Choose with if",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int available = 4;\n    std::string notice = \"No places\";\n    if (available > 0) {\n        notice = \"Booking available\";\n    }\n    std::cout << notice << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-with-if-390.png"
+    },
+    {
+      "slug": "choose-an-alternative",
+      "width": 390,
+      "bodyHash": "dd2aaf8816b2e1d5307458fad09f6ebce2edd1d2f0a1be9763ab7690f27ae826",
+      "observed": {
+        "headings": [
+          "Choose an Alternative",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int visitors = 6;\n    int limit = 9;\n    std::string status = \"Pending\";\n    if (visitors < limit) {\n        status = \"Available\";\n    } else {\n        status = \"Full\";\n    }\n    std::cout << status << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-an-alternative-390.png"
+    },
+    {
+      "slug": "choose-between-ranges",
+      "width": 390,
+      "bodyHash": "0d5ee0ac993b7a7ac9eb1826835e0227620c797ec12aa18b7704a648ef92fe27",
+      "observed": {
+        "headings": [
+          "Choose Between Ranges",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int minutes = 50;\n    std::string length = \"Pending\";\n    if (minutes < 30) {\n        length = \"Short\";\n    } else if (minutes < 90) {\n        length = \"Standard\";\n    } else {\n        length = \"Extended\";\n    }\n    std::cout << length << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-between-ranges-390.png"
+    },
+    {
+      "slug": "select-with-switch",
+      "width": 390,
+      "bodyHash": "f9a418886e4476ebdb61f69558358cf6d0f648af594ccb6221008d5b3f1b62f4",
+      "observed": {
+        "headings": [
+          "Select with switch",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    int roomCode = 3;\n    std::string room = \"Pending\";\n    switch (roomCode) {\n        case 1:\n            room = \"Kitchen\";\n            break;\n        case 3:\n            room = \"Studio\";\n            break;\n        default:\n            room = \"Reception\";\n            break;\n    }\n    std::cout << room << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/select-with-switch-390.png"
+    },
+    {
+      "slug": "pick-a-short-result",
+      "width": 390,
+      "bodyHash": "f34d31a562bca7f4c679ef6064570e37477c367b18bb5bc7cc1af1258fe88192",
+      "observed": {
+        "headings": [
+          "Pick a Short Result",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    bool quietSession = true;\n    std::string sign = quietSession ? \"Quiet room\" : \"Conversation room\";\n    std::cout << sign << \"\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pick-a-short-result-390.png"
+    },
+    {
+      "slug": "price-a-ticket",
+      "width": 390,
+      "bodyHash": "a0af0d0995c7818bb4e81012680511b5e66665f9b58f7d744989ad2f50b753d5",
+      "observed": {
+        "headings": [
+          "Price a Ticket",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/price-a-ticket-390.png"
+    },
+    {
+      "slug": "what-is-a-loop",
+      "width": 390,
+      "bodyHash": "63548e979311c725323522b00fdeca42b045c9ad246ecd0e64392d1a8c2d765b",
+      "observed": {
+        "headings": [
+          "What Is a Loop?",
+          "Three questions before writing code",
+          "Make the stopping point reachable"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/what-is-a-loop-390.png"
+    },
+    {
+      "slug": "repeat-with-while",
+      "width": 390,
+      "bodyHash": "b389c99a4cb8f8861ac94cb47b5ce646206ba2092bba36b2c2ba17a658dcf3e9",
+      "observed": {
+        "headings": [
+          "Repeat with While",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int remaining = 2;\n    while (remaining > 0) {\n        std::cout << \"Delivery \" << remaining << '\\n';\n        remaining = remaining - 1;\n    }\n    std::cout << \"Finished\\n\";\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/repeat-with-while-390.png"
+    },
+    {
+      "slug": "count-with-for",
+      "width": 390,
+      "bodyHash": "2cf01095a215bcb74e24fae586081a61819226af81602c53300a8964f6566ab2",
+      "observed": {
+        "headings": [
+          "Count with For",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    for (int shelf = 2; shelf <= 4; shelf = shelf + 1) {\n        std::cout << \"Shelf \" << shelf << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/count-with-for-390.png"
+    },
+    {
+      "slug": "build-a-running-total",
+      "width": 390,
+      "bodyHash": "89a9c68625ce417119bc0fdbf1ffa5c8a8bdf4c9329a9f5e5d03caeeb176d923",
+      "observed": {
+        "headings": [
+          "Build a Running Total",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int minutes = 0;\n    for (int session = 1; session <= 3; session = session + 1) {\n        minutes = minutes + 10;\n    }\n    std::cout << minutes << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/build-a-running-total-390.png"
+    },
+    {
+      "slug": "run-at-least-once",
+      "width": 390,
+      "bodyHash": "d4eaa8b33b01c4c6f56723366fa815adf3f3d5b19fb67fa1d7ba68d54ea90f67",
+      "observed": {
+        "headings": [
+          "Run at Least Once",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    int checks = 0;\n    do {\n        checks = checks + 1;\n    } while (checks < 2);\n    std::cout << \"Checks: \" << checks << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/run-at-least-once-390.png"
+    },
+    {
+      "slug": "stop-or-skip",
+      "width": 390,
+      "bodyHash": "01ae23026f7af6bcf208a8206a554c5d8f36835a0930868b78cc96f6fe7ac1fe",
+      "observed": {
+        "headings": [
+          "Stop or Skip",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    for (int rack = 1; rack <= 6; rack = rack + 1) {\n        if (rack == 5) {\n            break;\n        }\n        if (rack == 2) {\n            continue;\n        }\n        std::cout << rack << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/stop-or-skip-390.png"
+    },
+    {
+      "slug": "rows-and-columns",
+      "width": 390,
+      "bodyHash": "6d37d111076275bda6d68462424ab1f2bb32ed8581ee6f97a8eaaae4c468fa5f",
+      "observed": {
+        "headings": [
+          "Rows and Columns",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint main() {\n    for (int row = 1; row <= 2; row = row + 1) {\n        for (int seat = 1; seat <= 3; seat = seat + 1) {\n            std::cout << row << ':' << seat << '\\n';\n        }\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/rows-and-columns-390.png"
+    },
+    {
+      "slug": "plan-seating",
+      "width": 390,
+      "bodyHash": "c3057a33c1d97c43932f12fcb89d2d4b3612af2bfa5a63e3c091c708822635b7",
+      "observed": {
+        "headings": [
+          "Plan Seating for a Workshop",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/plan-seating-390.png"
+    },
+    {
+      "slug": "return-a-result",
+      "width": 390,
+      "bodyHash": "9c8c979e888705d174123ba2d819c4d72dc745f72e9090ca81517ed3440aa27a",
+      "observed": {
+        "headings": [
+          "Return a Result",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint daysInWeekend() {\n    return 2;\n}\n\nint main() {\n    int days = daysInWeekend();\n    std::cout << days << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/return-a-result-390.png"
+    },
+    {
+      "slug": "pass-arguments",
+      "width": 390,
+      "bodyHash": "b933d1083cb92edaf8a162549911fc984841f39d971f427cb3b123f059418dde",
+      "observed": {
+        "headings": [
+          "Pass Arguments",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint travelMinutes(int stops, int minutesPerStop) {\n    return stops * minutesPerStop;\n}\n\nint main() {\n    std::cout << travelMinutes(3, 8) << '\\n';\n    std::cout << travelMinutes(5, 8) << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pass-arguments-390.png"
+    },
+    {
+      "slug": "perform-an-action",
+      "width": 390,
+      "bodyHash": "218eed0acb1d4fea4e8e3f98038d73dc1e5243d758e366eb2f23d8ec9bd0b80b",
+      "observed": {
+        "headings": [
+          "Perform an Action",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nvoid printDivider() {\n    std::cout << \"---\\n\";\n}\n\nint main() {\n    printDivider();\n    std::cout << \"Schedule\\n\";\n    printDivider();\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/perform-an-action-390.png"
+    },
+    {
+      "slug": "local-names",
+      "width": 390,
+      "bodyHash": "6d17b071f52fba120f7a8d5db9fc766f4b4d692d1bbc974b043437bb99da0a2a",
+      "observed": {
+        "headings": [
+          "Keep Names Local",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint addBuffer(int minutes) {\n    int buffered = minutes + 5;\n    return buffered;\n}\n\nint main() {\n    int minutes = 20;\n    std::cout << addBuffer(minutes) << '\\n';\n    std::cout << minutes << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/local-names-390.png"
+    },
+    {
+      "slug": "declare-before-use",
+      "width": 390,
+      "bodyHash": "5dec5022ebd90a4a435f0f77ed8822bb9a071d6c1317cb1021941430dfd8f940",
+      "observed": {
+        "headings": [
+          "Declare Before Use",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint doubleCount(int count);\n\nint main() {\n    std::cout << doubleCount(6) << '\\n';\n    return 0;\n}\n\nint doubleCount(int count) {\n    return count * 2;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/declare-before-use-390.png"
+    },
+    {
+      "slug": "default-arguments",
+      "width": 390,
+      "bodyHash": "2a0fc9690dd9f57fbb34e0a4641113da3c9a97846e30dba015a9b91d85996090",
+      "observed": {
+        "headings": [
+          "Supply a Default Argument",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint packedCost(int itemCents, int packingCents = 40) {\n    return itemCents + packingCents;\n}\n\nint main() {\n    std::cout << packedCost(300) << '\\n';\n    std::cout << packedCost(300, 10) << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/default-arguments-390.png"
+    },
+    {
+      "slug": "overload-a-function",
+      "width": 390,
+      "bodyHash": "40f1a3237344951cc2ed4de93854d26662335e88617e1beeadda5cfccb0d700a",
+      "observed": {
+        "headings": [
+          "Overload a Function",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n\nint triple(int value) {\n    return value * 3;\n}\n\ndouble triple(double value) {\n    return value * 3;\n}\n\nint main() {\n    std::cout << triple(4) << '\\n';\n    std::cout << triple(1.5) << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/overload-a-function-390.png"
+    },
+    {
+      "slug": "build-price-helpers",
+      "width": 390,
+      "bodyHash": "7671db964af326cff1f43f7d28c2171bc85f97fa8180a6eca32a93fdaa747ac6",
+      "observed": {
+        "headings": [
+          "Build Price Helpers",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/build-price-helpers-390.png"
+    },
+    {
+      "slug": "store-and-join-text",
+      "width": 390,
+      "bodyHash": "090fe6c791c1d40fcc024bdc93a1bf2d0ee8204b2089f1a72d02b6c4c0a4ecf0",
+      "observed": {
+        "headings": [
+          "Store and Join Text",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    std::string place = \"Riverside\";\n    std::string notice = place + \" market\";\n    std::cout << notice << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/store-and-join-text-390.png"
+    },
+    {
+      "slug": "read-characters",
+      "width": 390,
+      "bodyHash": "d8f423358cebb0285d26201d684d84f70fd8ea0e7c886aca24d4e1b19a2c3350",
+      "observed": {
+        "headings": [
+          "Read Characters Safely",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n#include <cstddef>\n\nint main() {\n    std::string word = \"MAP\";\n    for (std::size_t index = 0; index < word.size(); index = index + 1) {\n        std::cout << word[index] << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-characters-390.png"
+    },
+    {
+      "slug": "find-and-slice",
+      "width": 390,
+      "bodyHash": "f5a6f6b7ff506576300a848ef378ec06687be2552fac57f6cd3a5d8dd16609a2",
+      "observed": {
+        "headings": [
+          "Find and Slice Text",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n#include <cstddef>\n\nint main() {\n    std::string record = \"room:west\";\n    std::size_t separator = record.find(':');\n    if (separator != std::string::npos) {\n        std::string side = record.substr(separator + 1);\n        std::cout << side << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/find-and-slice-390.png"
+    },
+    {
+      "slug": "change-a-string",
+      "width": 390,
+      "bodyHash": "a1c672d5355485c0fd0a69ed86992d817d957821ed22f46e622b02d5826111b0",
+      "observed": {
+        "headings": [
+          "Change a String",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n\nint main() {\n    std::string label = \"hall\";\n    label[0] = 'H';\n    label += \" B\";\n    std::cout << label << '\\n';\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/change-a-string-390.png"
+    },
+    {
+      "slug": "read-values-from-text",
+      "width": 390,
+      "bodyHash": "8f9f70898b7aca7ff4d27452b3b7544d172fd1de7c3259f4bf4b82bf7ceefaef",
+      "observed": {
+        "headings": [
+          "Read Values from Text",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <sstream>\n#include <string>\n\nint main() {\n    std::istringstream source(\"Pens 6\");\n    std::string item = \"\";\n    int quantity = 0;\n    if (source >> item >> quantity) {\n        std::cout << item << \": \" << quantity << '\\n';\n    } else {\n        std::cout << \"Could not read the record\\n\";\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-values-from-text-390.png"
+    },
+    {
+      "slug": "write-a-text-report",
+      "width": 390,
+      "bodyHash": "d9a2d79d2888f7f73bef55f0721cb646bb14c89defcc91b89ca277c725c9a12b",
+      "observed": {
+        "headings": [
+          "Write a Text Report",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <sstream>\n#include <string>\n\nint main() {\n    std::istringstream source(\"Evening Walks\\n\");\n    std::string title = \"\";\n    if (std::getline(source, title)) {\n        std::cout << \"Title: \" << title << '\\n';\n    }\n    return 0;\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-a-text-report-390.png"
+    },
+    {
+      "slug": "fixed-size-arrays",
+      "width": 390,
+      "bodyHash": "740b1f4394fae34d263bee0a90da396e11d05c33fc6203e6cd94ea2d6fc3c363",
+      "observed": {
+        "headings": [
+          "Keep a Fixed Set of Counts",
+          "Your Task"
+        ],
+        "code": [
+          "#include <array>\n#include <iostream>\nint main() {\n    std::array<int, 3> trays{6, 2, 9};\n    std::cout << trays[0] << '\\n';\n    std::cout << trays.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/fixed-size-arrays-390.png"
+    },
+    {
+      "slug": "grow-a-vector",
+      "width": 390,
+      "bodyHash": "3e9f268d99b999b2e90f2f806982090863718ba2423924cea3e19868265e8013",
+      "observed": {
+        "headings": [
+          "Add Values to a Vector",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> deliveries{4, 7};\n    deliveries.push_back(2);\n    std::cout << deliveries.size() << '\\n';\n    std::cout << deliveries[2] << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/grow-a-vector-390.png"
+    },
+    {
+      "slug": "walk-through-values",
+      "width": 390,
+      "bodyHash": "32f517cac39e2b3a0143371b87ec6f29f422fffdbed84beca77804a2732d19c4",
+      "observed": {
+        "headings": [
+          "Visit Every Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> minutes{10, 15, 5};\n    int total = 0;\n    for (int duration : minutes) {\n        total += duration;\n    }\n    std::cout << total << '\\n';\n}\n",
+          "#include <cstddef>\n#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> rooms{2, 4};\n    for (std::size_t i = 0; i < rooms.size(); ++i) {\n        std::cout << i << \": \" << rooms[i] << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/walk-through-values-390.png"
+    },
+    {
+      "slug": "change-and-remove-values",
+      "width": 390,
+      "bodyHash": "c4879a42c9e3804531aee22c6b7be1acbf32a5f8699aa0528d8d16bad6f158c1",
+      "observed": {
+        "headings": [
+          "Revise a List Safely",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> counts{5, 8, 3};\n    counts[0] = 6;\n    if (!counts.empty()) {\n        counts.pop_back();\n    }\n    std::cout << counts[0] << '\\n';\n    std::cout << counts.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/change-and-remove-values-390.png"
+    },
+    {
+      "slug": "tables-of-values",
+      "width": 390,
+      "bodyHash": "4d7954267872565fb24d20db2d77d6d492c07086a66aab8dce4fac0ba8023ab5",
+      "observed": {
+        "headings": [
+          "Read Rows and Columns",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<std::vector<int>> seats{{2, 3}, {4, 6}};\n    std::cout << seats[1][0] << '\\n';\n    int total = 0;\n    for (std::vector<int> row : seats) {\n        for (int count : row) {\n            total += count;\n        }\n    }\n    std::cout << total << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/tables-of-values-390.png"
+    },
+    {
+      "slug": "understand-raw-arrays",
+      "width": 390,
+      "bodyHash": "08c2126c9e45e3ba55248bd6f57a457e5eb4fef51a0967fb941484559e923212",
+      "observed": {
+        "headings": [
+          "Recognize a Raw Array",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int readings[3]{11, 14, 12};\n    int total = 0;\n    for (int reading : readings) {\n        total += reading;\n    }\n    std::cout << readings[1] << '\\n';\n    std::cout << total << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/understand-raw-arrays-390.png"
+    },
+    {
+      "slug": "summarize-stock",
+      "width": 390,
+      "bodyHash": "9704e10dc0265bb1ad2cdead23e9bc4d78984405b97595f85032bd0609199bd3",
+      "observed": {
+        "headings": [
+          "Summarize Shelf Stock",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> guests{12, 4, 18};\n    int busy = 0;\n    for (int count : guests) {\n        if (count >= 10) {\n            ++busy;\n        }\n    }\n    std::cout << busy << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/summarize-stock-390.png"
+    },
+    {
+      "slug": "another-name-for-a-value",
+      "width": 390,
+      "bodyHash": "31cc0d839731cd2c3dd3cb5489e35ede3fb5412c41b0526780c5e70fb7e265f3",
+      "observed": {
+        "headings": [
+          "Give a Value Another Name",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int tickets = 8;\n    int copy = tickets;\n    int& alias = tickets;\n    alias += 2;\n    std::cout << tickets << '\\n';\n    std::cout << copy << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/another-name-for-a-value-390.png"
+    },
+    {
+      "slug": "pass-a-read-only-reference",
+      "width": 390,
+      "bodyHash": "75ef07e21ccef61ef9a0cf310e63004e22e4d394676241bf7d1e98fb17f873af",
+      "observed": {
+        "headings": [
+          "Read Without Copying a Collection",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nint sum(const std::vector<int>& values) {\n    int result = 0;\n    for (int value : values) {\n        result += value;\n    }\n    return result;\n}\nint main() {\n    std::vector<int> minutes{6, 9};\n    std::cout << sum(minutes) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pass-a-read-only-reference-390.png"
+    },
+    {
+      "slug": "change-through-a-reference",
+      "width": 390,
+      "bodyHash": "140a7c43688361304d9420f90f446596526e6ad781912aa851e8699c7a5bf9c1",
+      "observed": {
+        "headings": [
+          "Let a Function Update the Caller",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nvoid addGuests(int& count, int arriving) {\n    count += arriving;\n}\nint main() {\n    int guests = 4;\n    addGuests(guests, 3);\n    std::cout << guests << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/change-through-a-reference-390.png"
+    },
+    {
+      "slug": "point-to-an-object",
+      "width": 390,
+      "bodyHash": "290a8dda651de860677b16ee490891c592dc1972ef0bea4228f5251a4cba4d12",
+      "observed": {
+        "headings": [
+          "Point to an Existing Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int apples = 6;\n    int* chosen = &apples;\n    *chosen += 1;\n    std::cout << apples << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/point-to-an-object-390.png"
+    },
+    {
+      "slug": "check-for-null",
+      "width": 390,
+      "bodyHash": "6c833ddf397c17b8ad898049f13207f70a6d7f98b75cffac850edca52759fc8f",
+      "observed": {
+        "headings": [
+          "Handle a Missing Target",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint readOrZero(const int* value) {\n    if (value == nullptr) {\n        return 0;\n    }\n    return *value;\n}\nint main() {\n    int visitors = 11;\n    std::cout << readOrZero(&visitors) << '\\n';\n    std::cout << readOrZero(nullptr) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/check-for-null-390.png"
+    },
+    {
+      "slug": "const-and-pointers",
+      "width": 390,
+      "bodyHash": "20b27e5c20a5c9dd8cbf80f830aaf6f98c3acec20842d20aec51ae8d4e59b1d4",
+      "observed": {
+        "headings": [
+          "Separate a Fixed Target from Read-Only Access",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int left = 2;\n    int right = 6;\n    const int* view = &left;\n    view = &right;\n    int* const link = &left;\n    *link += 3;\n    std::cout << *view << '\\n';\n    std::cout << left << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/const-and-pointers-390.png"
+    },
+    {
+      "slug": "respect-object-lifetimes",
+      "width": 390,
+      "bodyHash": "5876d6d2451ec12763b6466d9bab34bd007aeaff7ba26328c0b1c051a0a6d9a8",
+      "observed": {
+        "headings": [
+          "Keep Borrowed Access Within Its Lifetime",
+          "When a collection changes",
+          "A null check is not a lifetime check"
+        ],
+        "code": [
+          "#include <iostream>\nint startingCount() {\n    int count = 6;\n    return count;\n}\nint main() {\n    int saved = startingCount();\n    const int* view = &saved;\n    std::cout << *view << '\\n';\n}\n",
+          "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> counts{3};\n    counts.push_back(8);\n    const int& first = counts[0];\n    std::cout << first << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/respect-object-lifetimes-390.png"
+    },
+    {
+      "slug": "group-a-record",
+      "width": 390,
+      "bodyHash": "51d5cbd7bc567e0a3e03f5286a9d95aa37db69c2e9cd39ee19fc9092504def63",
+      "observed": {
+        "headings": [
+          "Keep Related Fields in a Struct",
+          "Your Task"
+        ],
+        "code": [
+          "#include <string>\n#include <iostream>\nstruct Session {\n    std::string title;\n    int seats;\n};\nint main() {\n    Session morning{\"Drawing\", 12};\n    std::cout << morning.title << '\\n';\n    std::cout << morning.seats << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/group-a-record-390.png"
+    },
+    {
+      "slug": "pass-a-record",
+      "width": 390,
+      "bodyHash": "ca1782af75df498648accdb4ed106a460e65909bed9439d0726ceaa257f7028a",
+      "observed": {
+        "headings": [
+          "Read and Update Records in Functions",
+          "Your Task"
+        ],
+        "code": [
+          "#include <string>\n#include <iostream>\nstruct Session {\n    std::string title;\n    int seats;\n};\nbool hasSpace(const Session& session) {\n    return session.seats > 0;\n}\nvoid addSeat(Session& session) {\n    ++session.seats;\n}\nint main() {\n    Session art{\"Art\", 0};\n    addSeat(art);\n    std::cout << hasSpace(art) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pass-a-record-390.png"
+    },
+    {
+      "slug": "name-a-state",
+      "width": 390,
+      "bodyHash": "14389c03c10f00fd3ef59edaabc7bc8f664dbac3fb08005863abfa465f97e7c7",
+      "observed": {
+        "headings": [
+          "Give States Meaningful Names",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nenum class DoorState { closed, open };\nint main() {\n    DoorState door = DoorState::open;\n    if (door == DoorState::open) {\n        std::cout << \"Enter\" << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/name-a-state-390.png"
+    },
+    {
+      "slug": "store-many-records",
+      "width": 390,
+      "bodyHash": "0c52a69ff1999302823e54abda6fefe4a5ab93cb3359ed7d765fd82b02f0d1df",
+      "observed": {
+        "headings": [
+          "Keep a Collection of Records",
+          "Your Task"
+        ],
+        "code": [
+          "#include <string>\n#include <vector>\n#include <iostream>\nstruct Session {\n    std::string title;\n    int seats;\n};\nint main() {\n    std::vector<Session> sessions{{\"Art\", 5}, {\"Music\", 8}};\n    sessions.push_back(Session{\"Drama\", 3});\n    for (const Session& session : sessions) {\n        std::cout << session.title << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/store-many-records-390.png"
+    },
+    {
+      "slug": "build-a-stock-report",
+      "width": 390,
+      "bodyHash": "409ebf4a7d5f8c63a376c8fa7841fdbe2e41e1386ff2ce47fbb9ded7f8819e99",
+      "observed": {
+        "headings": [
+          "Report Stock by Record and State",
+          "Your Task"
+        ],
+        "code": [
+          "#include <vector>\n#include <iostream>\nstruct Room {\n    int seats;\n    bool open;\n};\nint main() {\n    std::vector<Room> rooms{{6, true}, {4, false}};\n    int usable = 0;\n    for (const Room& room : rooms) {\n        if (room.open) {\n            usable += room.seats;\n        }\n    }\n    std::cout << usable << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/build-a-stock-report-390.png"
+    },
+    {
+      "slug": "introduce-a-class",
+      "width": 390,
+      "bodyHash": "6abcf6d212040c54b43b4748726b4121579e8dab721b02238aa902ee5960a921",
+      "observed": {
+        "headings": [
+          "Introduce a Class",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Meter {\nprivate:\n    int ticks = 4;\npublic:\n    void tick() { ticks += 1; }\n    int read() { return ticks; }\n};\nint main() {\n    Meter meter;\n    meter.tick();\n    std::cout << meter.read() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/introduce-a-class-390.png"
+    },
+    {
+      "slug": "initialize-with-a-constructor",
+      "width": 390,
+      "bodyHash": "62a227d88b183c3da1339c7ae5272c685389d652a9149e727d04da3a118e809f",
+      "observed": {
+        "headings": [
+          "Initialize with a Constructor",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Score {\nprivate:\n    int points;\npublic:\n    Score(int start) : points(start) {}\n    int read() { return points; }\n};\nint main() {\n    Score board(7);\n    std::cout << board.read() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/initialize-with-a-constructor-390.png"
+    },
+    {
+      "slug": "protect-an-invariant",
+      "width": 390,
+      "bodyHash": "afdbee7812a753875c8b23827b53bb435599a6c0fb67c1fab98960671d9d6013",
+      "observed": {
+        "headings": [
+          "Protect an Invariant",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Seats {\nprivate:\n    int available = 6;\npublic:\n    bool reserve(int requested) {\n        if (requested < 0 || requested > available) { return false; }\n        available -= requested;\n        return true;\n    }\n    int left() { return available; }\n};\nint main() {\n    Seats hall;\n    std::cout << hall.reserve(8) << ' ' << hall.left() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/protect-an-invariant-390.png"
+    },
+    {
+      "slug": "read-a-const-object",
+      "width": 390,
+      "bodyHash": "23f7b802911865880f1675df316318dad980b14067afdf616e4637b221a87165",
+      "observed": {
+        "headings": [
+          "Read a Const Object",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Label {\nprivate:\n    int code;\npublic:\n    Label(int value) : code(value) {}\n    int read() const { return code; }\n};\nint main() {\n    const Label shelf(42);\n    std::cout << shelf.read() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-a-const-object-390.png"
+    },
+    {
+      "slug": "compose-small-objects",
+      "width": 390,
+      "bodyHash": "2d1ac27622a1ea598b6c5290d4c15ca60f981f1a77747352045e6a0653e9abe9",
+      "observed": {
+        "headings": [
+          "Compose Small Objects",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Label {\nprivate:\n    int code;\npublic:\n    Label(int value) : code(value) {}\n    int read() const { return code; }\n};\nclass Sign {\nprivate:\n    Label label;\npublic:\n    Sign(int number) : label(number) {}\n    int number() const { return label.read(); }\n};\nint main() {\n    Sign door(18);\n    std::cout << door.number() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/compose-small-objects-390.png"
+    },
+    {
+      "slug": "share-a-class-constant",
+      "width": 390,
+      "bodyHash": "755e585c74821d0ea941f38ba109947e4ecd5537f847a065e30753a9ec40aa13",
+      "observed": {
+        "headings": [
+          "Share a Class Constant",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Room {\npublic:\n    static const int limit = 12;\n    bool fits(int guests) const { return guests <= limit; }\n};\nconst int Room::limit;\nint main() {\n    Room sideRoom;\n    std::cout << Room::limit << ' ' << sideRoom.fits(10) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/share-a-class-constant-390.png"
+    },
+    {
+      "slug": "copy-an-object",
+      "width": 390,
+      "bodyHash": "96102ecab576f039425f7a2e807ba5c2238cb148732114083ee576561411708b",
+      "observed": {
+        "headings": [
+          "Copy an Object",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\nclass Card {\npublic:\n    std::string heading;\n    Card(std::string text) : heading(text) {}\n};\nint main() {\n    Card first(\"Workshop\");\n    Card second = first;\n    second.heading = \"Meeting\";\n    std::cout << first.heading << ' ' << second.heading << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/copy-an-object-390.png"
+    },
+    {
+      "slug": "grant-a-friend-access",
+      "width": 390,
+      "bodyHash": "cbaa31d288925c291252ae86722a4dd4e3bdc0d8f23ce3611548fb0f6a4cda7c",
+      "observed": {
+        "headings": [
+          "Grant a Friend Access",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Label {\nprivate:\n    int code;\npublic:\n    Label(int value) : code(value) {}\n    friend int readCode(const Label& label);\n};\nint readCode(const Label& label) { return label.code; }\nint main() {\n    const Label label(17);\n    std::cout << readCode(label) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/grant-a-friend-access-390.png"
+    },
+    {
+      "slug": "build-a-basket",
+      "width": 390,
+      "bodyHash": "cc03aeb5b55e4576fb1caba066fde419a1ab0f1ab624dc78b6dcbae304753811",
+      "observed": {
+        "headings": [
+          "Build a Basket",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <vector>\nclass RainLog {\nprivate:\n    std::vector<int> millimeters{2, 5, 1};\npublic:\n    int total() const {\n        int sum = 0;\n        for (int value : millimeters) { sum += value; }\n        return sum;\n    }\n};\nint main() {\n    const RainLog week;\n    std::cout << week.total() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/build-a-basket-390.png"
+    },
+    {
+      "slug": "follow-a-scope",
+      "width": 390,
+      "bodyHash": "80e1f0de9c70a8b4a5ad4f1aa340c35f42439a41e928df4986b78aa05a4525f5",
+      "observed": {
+        "headings": [
+          "Follow a Scope",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int saved = 0;\n    {\n        int temporary = 6 * 3;\n        saved = temporary;\n    }\n    std::cout << saved << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/follow-a-scope-390.png"
+    },
+    {
+      "slug": "observe-a-destructor",
+      "width": 390,
+      "bodyHash": "561443aec1a797d6991cda2492ef9cacae42628587631d1c2d99bde1f898dc7c",
+      "observed": {
+        "headings": [
+          "Observe a Destructor",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\nclass Notice {\nprivate:\n    std::string label;\npublic:\n    Notice(std::string text) : label(text) {}\n    ~Notice() { std::cout << \"End \" << label << '\\n'; }\n};\nint main() {\n    {\n        Notice first(\"A\");\n        Notice second(\"B\");\n        std::cout << \"Inside\\n\";\n    }\n    std::cout << \"Outside\\n\";\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/observe-a-destructor-390.png"
+    },
+    {
+      "slug": "allocate-and-release",
+      "width": 390,
+      "bodyHash": "44e76036a312b6ff666344bf7f6e9e8de846b2803ec12339d29823c2f415a78d",
+      "observed": {
+        "headings": [
+          "Allocate and Release",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int* sample = new int(9);\n    std::cout << *sample << '\\n';\n    delete sample;\n    sample = nullptr;\n    std::cout << (sample == nullptr) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/allocate-and-release-390.png"
+    },
+    {
+      "slug": "own-with-unique-ptr",
+      "width": 390,
+      "bodyHash": "d060647672e857ec23491a7bb9826477ca1896b12b211fdcd7111e6f0f735738",
+      "observed": {
+        "headings": [
+          "Own with unique_ptr",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <memory>\nint main() {\n    std::unique_ptr<int> visitors = std::make_unique<int>(16);\n    std::cout << *visitors << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/own-with-unique-ptr-390.png"
+    },
+    {
+      "slug": "transfer-ownership",
+      "width": 390,
+      "bodyHash": "7bf8319428eaac61317c38b83383e153f469dd5a389fde366613aaf055470c39",
+      "observed": {
+        "headings": [
+          "Transfer Ownership",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <memory>\n#include <utility>\nint main() {\n    std::unique_ptr<int> incoming = std::make_unique<int>(11);\n    std::unique_ptr<int> active = std::move(incoming);\n    std::cout << (incoming == nullptr) << '\\n';\n    if (active) { std::cout << *active << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/transfer-ownership-390.png"
+    },
+    {
+      "slug": "prefer-the-rule-of-zero",
+      "width": 390,
+      "bodyHash": "43055d14bf8a9459ae63f37d12f149f19f21516a090f7b7bc3aba719dd9b1ff9",
+      "observed": {
+        "headings": [
+          "Prefer the Rule of Zero",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <vector>\nstruct Readings {\n    std::vector<int> values;\n};\nint main() {\n    Readings original{{4, 6}};\n    Readings revised = original;\n    revised.values.push_back(8);\n    std::cout << original.values.size() << ' ' << revised.values.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/prefer-the-rule-of-zero-390.png"
+    },
+    {
+      "slug": "understand-iterators",
+      "width": 390,
+      "bodyHash": "ffbfdd397df851fb18e414de5f731d16104bb3f17ee3f018845d9e9d74f3116c",
+      "observed": {
+        "headings": [
+          "Understand Iterators",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> readings{7, 9};\n    for (auto position = readings.begin(); position != readings.end(); ++position) {\n        std::cout << *position << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/understand-iterators-390.png"
+    },
+    {
+      "slug": "sort-a-range",
+      "width": 390,
+      "bodyHash": "8b886affdfd0397b8e22a17641baeba44c09e517094fdd2ae8aefb5e4a46c20a",
+      "observed": {
+        "headings": [
+          "Sort a Range",
+          "Your Task"
+        ],
+        "code": [
+          "#include <algorithm>\n#include <iostream>\n#include <vector>\n\nbool shorterFirst(int left, int right) {\n    return left < right;\n}\n\nint main() {\n    std::vector<int> heights{14, 8, 11};\n    std::sort(heights.begin(), heights.end(), shorterFirst);\n    for (int height : heights) { std::cout << height << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/sort-a-range-390.png"
+    },
+    {
+      "slug": "find-and-count",
+      "width": 390,
+      "bodyHash": "cc02b6a9c9c4ba26c6410d00a928eb676f6b7d7674982e723a11dbf6cb5f9c02",
+      "observed": {
+        "headings": [
+          "Find and Count",
+          "Your Task"
+        ],
+        "code": [
+          "#include <algorithm>\n#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> zones{2, 5, 2};\n    auto found = std::find(zones.begin(), zones.end(), 5);\n    if (found != zones.end()) { std::cout << *found << '\\n'; }\n    auto matches = std::count(zones.begin(), zones.end(), 2);\n    std::cout << matches << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/find-and-count-390.png"
+    },
+    {
+      "slug": "write-a-lambda",
+      "width": 390,
+      "bodyHash": "8ff2857fb39b62691c2aa610514b00af7781abfce78acf604b261aac581db99d",
+      "observed": {
+        "headings": [
+          "Write a Lambda",
+          "Your Task"
+        ],
+        "code": [
+          "#include <algorithm>\n#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> minutes{20, 45, 35};\n    auto longVisits = std::count_if(minutes.begin(), minutes.end(),\n        [](int duration) { return duration > 30; });\n    std::cout << longVisits << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-a-lambda-390.png"
+    },
+    {
+      "slug": "capture-a-value",
+      "width": 390,
+      "bodyHash": "62ebd57baa2bf21d4405fe7e730f1612b8cd2620034289b57a7645f0a358eb98",
+      "observed": {
+        "headings": [
+          "Capture a Value",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    int minimum = 10;\n    auto qualifies = [minimum](int value) { return value >= minimum; };\n    minimum = 20;\n    std::cout << qualifies(12) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/capture-a-value-390.png"
+    },
+    {
+      "slug": "accumulate-a-total",
+      "width": 390,
+      "bodyHash": "375b4750a162104fdabe5b2335882196fd0e1946b19112e58c0b2d3bacdb6880",
+      "observed": {
+        "headings": [
+          "Accumulate a Total",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <numeric>\n#include <vector>\nint main() {\n    std::vector<int> lengths{5, 8, 2};\n    int total = std::accumulate(lengths.begin(), lengths.end(), 1);\n    std::cout << total << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/accumulate-a-total-390.png"
+    },
+    {
+      "slug": "look-up-with-map",
+      "width": 390,
+      "bodyHash": "81eb7695127f506d54fe2152dcaf7ad4312c51de5be29413ea85a4dd564c5acc",
+      "observed": {
+        "headings": [
+          "Look Up with map",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <map>\n#include <string>\nint main() {\n    std::map<std::string, int> stock{{\"pens\", 8}, {\"cards\", 5}};\n    auto position = stock.find(\"cards\");\n    if (position != stock.end()) { std::cout << position->second << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/look-up-with-map-390.png"
+    },
+    {
+      "slug": "keep-unique-values",
+      "width": 390,
+      "bodyHash": "eacdede9eea3c2e72c0fd8950c21e7b01c2f449ffbeaeba3fc2a032b825df5b4",
+      "observed": {
+        "headings": [
+          "Keep Unique Values",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <set>\n#include <string>\nint main() {\n    std::set<std::string> colors;\n    colors.insert(\"blue\");\n    colors.insert(\"amber\");\n    colors.insert(\"blue\");\n    for (std::string color : colors) { std::cout << color << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/keep-unique-values-390.png"
+    },
+    {
+      "slug": "stack-and-queue",
+      "width": 390,
+      "bodyHash": "81044a5d060188d57e57e56ad22846db3fa8889f6297f48619319f77b456d088",
+      "observed": {
+        "headings": [
+          "Use a Stack and a Queue",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <stack>\n#include <queue>\nint main() {\n    std::stack<int> trays;\n    trays.push(10);\n    trays.push(20);\n    std::queue<int> tickets;\n    tickets.push(10);\n    tickets.push(20);\n    std::cout << trays.top() << ' ' << tickets.front() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/stack-and-queue-390.png"
+    },
+    {
+      "slug": "work-at-both-ends",
+      "width": 390,
+      "bodyHash": "7ecbc2cd1343bce36289a9b0db74b6c6be6a15c7d57f8d035d51f58a6d56542b",
+      "observed": {
+        "headings": [
+          "Work at Both Ends",
+          "Your Task"
+        ],
+        "code": [
+          "#include <deque>\n#include <iostream>\nint main() {\n    std::deque<int> stops{20, 30};\n    stops.push_front(10);\n    stops.push_back(40);\n    for (int stop : stops) { std::cout << stop << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/work-at-both-ends-390.png"
+    },
+    {
+      "slug": "insert-in-a-list",
+      "width": 390,
+      "bodyHash": "1088e95c414b6d351904f22c7eae91ef809933021d382756fc37cae7b222ad31",
+      "observed": {
+        "headings": [
+          "Insert in a List",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <list>\nint main() {\n    std::list<int> stations{10, 30};\n    auto position = stations.begin();\n    ++position;\n    stations.insert(position, 20);\n    for (int station : stations) { std::cout << station << '\\n'; }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/insert-in-a-list-390.png"
+    },
+    {
+      "slug": "organize-a-packing-list",
+      "width": 390,
+      "bodyHash": "23dcb8776b1e95b59fb27b2b57a50b490f735a35fbce48d33c11160e93aa35f7",
+      "observed": {
+        "headings": [
+          "Organize a Packing List",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <set>\n#include <string>\n#include <vector>\nstd::set<std::string> uniqueRooms(const std::vector<std::string>& names) {\n    std::set<std::string> rooms;\n    for (std::string name : names) { rooms.insert(name); }\n    return rooms;\n}\nint main() {\n    for (std::string room : uniqueRooms({\"Studio\", \"Office\", \"Studio\"})) {\n        std::cout << room << '\\n';\n    }\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/organize-a-packing-list-390.png"
+    },
+    {
+      "slug": "organize-with-namespaces",
+      "width": 390,
+      "bodyHash": "bc479a90cb46fb2b3aab30e72fcb4ab93438fc566fd76471c9019b319c23a29f",
+      "observed": {
+        "headings": [
+          "Organize with Namespaces",
+          "Give a name a home",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nnamespace workshop {\n    int seats() { return 12; }\n}\nint main() {\n    std::cout << workshop::seats() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/organize-with-namespaces-390.png"
+    },
+    {
+      "slug": "name-a-type",
+      "width": 390,
+      "bodyHash": "933404338a99a75899502ef2cce2f29a75ee4a8310f99367da6b4093d1328b83",
+      "observed": {
+        "headings": [
+          "Name a Type",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\n#include <vector>\nusing Route = std::vector<std::string>;\nint main() {\n    Route stops = {\"Park\", \"Museum\"};\n    std::cout << stops.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/name-a-type-390.png"
+    },
+    {
+      "slug": "compute-with-constexpr",
+      "width": 390,
+      "bodyHash": "b97fd86663698a386f6419cceb4833a773384e5167f82125308522fa08542bdc",
+      "observed": {
+        "headings": [
+          "Compute with constexpr",
+          "Your Task"
+        ],
+        "code": [
+          "#include <array>\n#include <iostream>\nconstexpr int trays(int rows) {\n    return rows * 2;\n}\nint main() {\n    constexpr int count = trays(3);\n    std::array<int, count> labels = {};\n    std::cout << labels.size() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/compute-with-constexpr-390.png"
+    },
+    {
+      "slug": "check-an-assumption",
+      "width": 390,
+      "bodyHash": "0ce77f49eac3bf13b9daaf5d5f2260627b94399ceae894f199fbb8459c26dfa0",
+      "observed": {
+        "headings": [
+          "Check an Assumption",
+          "Your Task"
+        ],
+        "code": [
+          "#include <cassert>\n#include <iostream>\nconstexpr int seats = 16;\nstatic_assert(seats > 0, \"A room needs seats\");\nint main() {\n    int reserved = 6;\n    assert(reserved <= seats);\n    std::cout << seats - reserved << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/check-an-assumption-390.png"
+    },
+    {
+      "slug": "write-a-function-template",
+      "width": 390,
+      "bodyHash": "7e52b2f9857c8c4ab74f72ce8a02281542b34d9a12083106544853278038e1f0",
+      "observed": {
+        "headings": [
+          "Write a Function Template",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\ntemplate <typename T>\nT doubled(T value) {\n    return value + value;\n}\nint main() {\n    std::cout << doubled(6) << '\\n';\n    std::cout << doubled(1.25) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-a-function-template-390.png"
+    },
+    {
+      "slug": "write-a-class-template",
+      "width": 390,
+      "bodyHash": "648225fcd833509cdb89e014fd762c681a38339e2b35ed28286caca151b5cdf8",
+      "observed": {
+        "headings": [
+          "Write a Class Template",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\ntemplate <typename T>\nclass Pair {\n    T left;\n    T right;\npublic:\n    Pair(T a, T b) : left(a), right(b) {}\n    T first() const { return left; }\n};\nint main() {\n    Pair<int> counts(7, 9);\n    std::cout << counts.first() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/write-a-class-template-390.png"
+    },
+    {
+      "slug": "overload-an-operator",
+      "width": 390,
+      "bodyHash": "72b477a19b4b61685299f75597c37943044978d1c228a534c5607e0f349cc1f8",
+      "observed": {
+        "headings": [
+          "Overload an Operator",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nstruct Distance {\n    int metres;\n};\nDistance operator+(const Distance& a, const Distance& b) {\n    return Distance{a.metres + b.metres};\n}\nint main() {\n    Distance trip = Distance{30} + Distance{45};\n    std::cout << trip.metres << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/overload-an-operator-390.png"
+    },
+    {
+      "slug": "pass-a-function",
+      "width": 390,
+      "bodyHash": "08c7dae07463055f1745dd0640a8a85a9bfde8c7abc251ef6f7a795f8a41fcc9",
+      "observed": {
+        "headings": [
+          "Pass a Function",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint addTwo(int value) { return value + 2; }\nusing Adjustment = int (*)(int);\nint apply(int value, Adjustment operation) {\n    if (operation == nullptr) return value;\n    return operation(value);\n}\nint main() {\n    std::cout << apply(5, addTwo) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/pass-a-function-390.png"
+    },
+    {
+      "slug": "follow-recursion",
+      "width": 390,
+      "bodyHash": "1687b1f4899fbacfa519b5dee4de056e6cd0099bae110c06252f40437d3d93d6",
+      "observed": {
+        "headings": [
+          "Follow Recursion",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint sumDown(int n) {\n    if (n <= 0) return 0;\n    return n + sumDown(n - 1);\n}\nint main() {\n    std::cout << sumDown(3) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/follow-recursion-390.png"
+    },
+    {
+      "slug": "extend-a-class",
+      "width": 390,
+      "bodyHash": "041b650fa54e7d1b5abda539e492ff3cf375214ec7b291823bf2957e1a147624",
+      "observed": {
+        "headings": [
+          "Extend a Class",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Pass {\n    int days;\npublic:\n    Pass(int length) : days(length) {}\n    int duration() const { return days; }\n};\nclass WeekendPass : public Pass {\npublic:\n    WeekendPass() : Pass(2) {}\n};\nint main() {\n    WeekendPass ticket;\n    std::cout << ticket.duration() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/extend-a-class-390.png"
+    },
+    {
+      "slug": "override-a-virtual-function",
+      "width": 390,
+      "bodyHash": "b97373ac4398de5c1d7221ab5655c3073dc538fe4dcebf1b05821f9d53a0124e",
+      "observed": {
+        "headings": [
+          "Override a Virtual Function",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <string>\nclass Notice {\npublic:\n    virtual std::string label() const { return \"Notice\"; }\n    virtual ~Notice() = default;\n};\nclass Reminder : public Notice {\npublic:\n    std::string label() const override { return \"Reminder\"; }\n};\nint main() {\n    Reminder item;\n    const Notice& view = item;\n    std::cout << view.label() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": [
+          true
+        ]
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/override-a-virtual-function-390.png"
+    },
+    {
+      "slug": "use-an-abstract-base",
+      "width": 390,
+      "bodyHash": "b5108d25bfe9c342e6c02b4de18476346fb02e345773dd00c9c8b47ea6649c6c",
+      "observed": {
+        "headings": [
+          "Use an Abstract Base",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Rule {\npublic:\n    virtual int limit() const = 0;\n    virtual ~Rule() = default;\n};\nclass SmallRule : public Rule {\npublic:\n    int limit() const override { return 3; }\n};\nint main() {\n    SmallRule rule;\n    const Rule& view = rule;\n    std::cout << view.limit() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/use-an-abstract-base-390.png"
+    },
+    {
+      "slug": "avoid-object-slicing",
+      "width": 390,
+      "bodyHash": "a1ae859bf87c6740512997735b61642688a218cd7aa510c6f07c21c0649b07c5",
+      "observed": {
+        "headings": [
+          "Avoid Object Slicing",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Shape {\npublic:\n    virtual int sides() const { return 0; }\n    virtual ~Shape() = default;\n};\nclass Triangle : public Shape {\npublic:\n    int sides() const override { return 3; }\n};\nint main() {\n    Triangle original;\n    Shape copy = original;\n    const Shape& view = original;\n    std::cout << copy.sides() << ' ' << view.sides() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/avoid-object-slicing-390.png"
+    },
+    {
+      "slug": "destroy-through-a-base",
+      "width": 390,
+      "bodyHash": "376c2cb1fd56528594ec45c54c01710b8c68063c5b4d4ace822f54ea82ab9d6f",
+      "observed": {
+        "headings": [
+          "Destroy Through a Base",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <memory>\nclass Resource {\npublic:\n    virtual ~Resource() { std::cout << \"Resource ends\\n\"; }\n};\nclass Display : public Resource {\npublic:\n    ~Display() override { std::cout << \"Display ends\\n\"; }\n};\nint main() {\n    std::unique_ptr<Resource> item = std::make_unique<Display>();\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/destroy-through-a-base-390.png"
+    },
+    {
+      "slug": "check-a-derived-type",
+      "width": 390,
+      "bodyHash": "303a20e5dac0f09aa399e99b9085db04b4a657324482ee652be718866a436dc4",
+      "observed": {
+        "headings": [
+          "Check a Derived Type",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Item {\npublic:\n    virtual ~Item() = default;\n};\nclass Audio : public Item {\npublic:\n    int minutes() const { return 15; }\n};\nint main() {\n    Audio clip;\n    Item* item = &clip;\n    Audio* audio = dynamic_cast<Audio*>(item);\n    if (audio != nullptr) std::cout << audio->minutes() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/check-a-derived-type-390.png"
+    },
+    {
+      "slug": "choose-composition",
+      "width": 390,
+      "bodyHash": "eea0d33ebf20f9700aa612927364422d4785dca8499b8e9f89ee3138e88f295c",
+      "observed": {
+        "headings": [
+          "Choose Composition",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nclass Counter {\n    int count = 0;\npublic:\n    void add() { ++count; }\n    int value() const { return count; }\n};\nclass Gate {\n    Counter visitors;\npublic:\n    void enter() { visitors.add(); }\n    int total() const { return visitors.value(); }\n};\nint main() {\n    Gate gate;\n    gate.enter();\n    std::cout << gate.total() << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/choose-composition-390.png"
+    },
+    {
+      "slug": "read-binary-flags",
+      "width": 390,
+      "bodyHash": "9c52257eb721be6223d3a119a9c7a946066da0737498021a80ec3d37443f3344",
+      "observed": {
+        "headings": [
+          "Read Binary Flags",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    constexpr unsigned int visible = 0b001u;\n    unsigned int options = 0b101u;\n    bool shown = (options & visible) != 0;\n    std::cout << std::boolalpha << shown << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/read-binary-flags-390.png"
+    },
+    {
+      "slug": "combine-bit-masks",
+      "width": 390,
+      "bodyHash": "51ed3c5a20e0c919b482ba701a0e21e80febf21a07470a2a49b62dd30a58b514",
+      "observed": {
+        "headings": [
+          "Combine Bit Masks",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nint main() {\n    constexpr unsigned int highlighted = 0b010u;\n    unsigned int style = 0b001u;\n    style |= highlighted;\n    std::cout << style << '\\n';\n    style &= ~highlighted;\n    std::cout << style << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/combine-bit-masks-390.png"
+    },
+    {
+      "slug": "respect-numeric-limits",
+      "width": 390,
+      "bodyHash": "0e5b3c1c2ba0cea2d3789461ff2e908eeaff402b38757b17606693063bc02903",
+      "observed": {
+        "headings": [
+          "Respect Numeric Limits",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <limits>\nbool fits(int amount, int extra) {\n    if (amount < 0 || extra < 0) return false;\n    int maximum = std::numeric_limits<int>::max();\n    return amount <= maximum - extra;\n}\nint main() {\n    std::cout << std::boolalpha << fits(40, 2) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/respect-numeric-limits-390.png"
+    },
+    {
+      "slug": "return-a-status",
+      "width": 390,
+      "bodyHash": "63172ea33bf9feed393600840189e7aa0df975b9d4bf74235b982febb18433db",
+      "observed": {
+        "headings": [
+          "Return a Status",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\nbool halfEven(int value, int& result) {\n    if (value % 2 != 0) return false;\n    result = value / 2;\n    return true;\n}\nint main() {\n    int half = -1;\n    bool accepted = halfEven(10, half);\n    std::cout << std::boolalpha << accepted << ' ' << half << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/return-a-status-390.png"
+    },
+    {
+      "slug": "repeat-a-random-sequence",
+      "width": 390,
+      "bodyHash": "d457920d76d83ab176aad2798530546f4a6d80df31d153ac95c6709b72432c22",
+      "observed": {
+        "headings": [
+          "Repeat a Random Sequence",
+          "Your Task"
+        ],
+        "code": [
+          "#include <iostream>\n#include <random>\nint main() {\n    std::mt19937 first(17);\n    std::mt19937 second(17);\n    std::uniform_int_distribution<int> left(1, 6);\n    std::uniform_int_distribution<int> right(1, 6);\n    bool same = left(first) == right(second);\n    std::cout << std::boolalpha << same << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/repeat-a-random-sequence-390.png"
+    },
+    {
+      "slug": "use-math-functions",
+      "width": 390,
+      "bodyHash": "607e23fa2ede0a8e9b5c88df8d53a4b75cae95be7c0c38c84a4cc1dc063cc0f5",
+      "observed": {
+        "headings": [
+          "Use Math Functions",
+          "Your Task"
+        ],
+        "code": [
+          "#include <cmath>\n#include <iostream>\nint main() {\n    std::cout << std::sqrt(49.0) << '\\n';\n    std::cout << std::abs(-2.5) << '\\n';\n    std::cout << std::round(3.5) << '\\n';\n}\n"
+        ],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/use-math-functions-390.png"
+    },
+    {
+      "slug": "diagnose-a-wrong-result",
+      "width": 390,
+      "bodyHash": "9072ec18c93e642396afe228b54d508d9306c44817e8b977feee1a7a0974a977",
+      "observed": {
+        "headings": [
+          "Diagnose a Wrong Result",
+          "Trace one value at a time",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/diagnose-a-wrong-result-390.png"
+    },
+    {
+      "slug": "create-the-catalog",
+      "width": 390,
+      "bodyHash": "4024b13e5bbdbd45c6991a9ab6ec95cebd6ee38fb5a9ca4d01d4e66783ae07b0",
+      "observed": {
+        "headings": [
+          "Create the Catalog",
+          "Agree on the records",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/create-the-catalog-390.png"
+    },
+    {
+      "slug": "find-a-book",
+      "width": 390,
+      "bodyHash": "6fe4abf5e87074b8acd80c2aaba55c720b0a5b113123d1cd6c92e5be7734667b",
+      "observed": {
+        "headings": [
+          "Find a Book",
+          "Return a view, not a new book",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/find-a-book-390.png"
+    },
+    {
+      "slug": "lend-and-return",
+      "width": 390,
+      "bodyHash": "c3c8fb34d3c94e71c36059997f71eb7770241d6206aa67bc8925628fc022a1a6",
+      "observed": {
+        "headings": [
+          "Lend and Return",
+          "Keep rejection separate from mutation",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/lend-and-return-390.png"
+    },
+    {
+      "slug": "summarize-the-shelves",
+      "width": 390,
+      "bodyHash": "078293fbe93ee1f5e9957da9eb00bad45a5ad26fddf0e266edac167f9ac02cb3",
+      "observed": {
+        "headings": [
+          "Summarize the Shelves",
+          "Build a reduction deliberately",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/summarize-the-shelves-390.png"
+    },
+    {
+      "slug": "print-the-library-report",
+      "width": 390,
+      "bodyHash": "4593fdefe5c66f14c50431f534300735cac390cf8c438eb2f99bebf0e77e64f5",
+      "observed": {
+        "headings": [
+          "Print the Library Report",
+          "Build text before printing it",
+          "Your Task"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/print-the-library-report-390.png"
+    },
+    {
+      "slug": "where-to-go-next",
+      "width": 390,
+      "bodyHash": "ec3b02fa99e62f8e1bfa050b3f8edb53c87bdfde1cce297b8f8f245e1b7204af",
+      "observed": {
+        "headings": [
+          "Where to Go Next",
+          "What this workspace does",
+          "A broader C++ environment",
+          "Carry the habits forward"
+        ],
+        "code": [],
+        "overflow": false,
+        "images": []
+      },
+      "screenshot": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-polish-_nicsn0y/renderer/where-to-go-next-390.png"
+    }
+  ]
+}

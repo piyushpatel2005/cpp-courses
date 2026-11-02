@@ -1,5 +1,5 @@
 #include <stdio.h>
 int main(void) {
-    /* Print G, O, newline with putchar. */
+    /* TODO (Task 1): Insert the three putchar calls here. */
     return 0;
 }

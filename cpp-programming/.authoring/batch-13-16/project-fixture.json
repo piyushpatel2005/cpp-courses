@@ -1,0 +1,36 @@
+{
+  "record": "Book",
+  "fields": [
+    "int id",
+    "std::string title",
+    "int pages",
+    "bool onLoan"
+  ],
+  "books": [
+    {
+      "id": 101,
+      "title": "River Paths",
+      "pages": 180,
+      "onLoan": false
+    },
+    {
+      "id": 102,
+      "title": "City Gardens",
+      "pages": 240,
+      "onLoan": true
+    },
+    {
+      "id": 103,
+      "title": "Night Sky",
+      "pages": 120,
+      "onLoan": false
+    }
+  ],
+  "invariants": [
+    "unique positive ids",
+    "positive pages",
+    "true means on loan"
+  ],
+  "persistence": "in-memory; every Run starts from makeCatalog",
+  "mutations": "stage 3 uses copies; canonical catalog stays unchanged"
+}

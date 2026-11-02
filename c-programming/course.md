@@ -82,7 +82,7 @@ If a program won't compile, start with the first diagnostic and the line it poin
 ## What you'll learn
 
 - Write a first program, give values names, and print a readable result.
-- Choose a path with a condition and repeat work with a loop.
+- Choose an action with a condition and repeat work with a loop.
 - Break a program into functions. Follow a call into a function, track its parameters and local values, and see where execution resumes after `return`.
 - Store related values in arrays and text in character arrays. Learn what an index selects and where its valid range ends.
 - Use pointers to refer to existing objects. Distinguish an address from the value stored there, and check how long that object remains usable.

@@ -1,9 +1,15 @@
 #include <stdio.h>
 
-enum Kind { PARTS, GRADE };
+enum Kind {
+    PARTS,
+    GRADE
+};
 struct Ticket {
     enum Kind kind;
-    union { int count; char grade; } value;
+    union {
+        int count;
+        char grade;
+    } value;
 };
 
 int main(void) {

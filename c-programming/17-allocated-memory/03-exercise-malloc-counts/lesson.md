@@ -33,8 +33,9 @@ The supplied `(void)n;` line tells the compiler that `n` is intentionally unused
 
 ## Your Task
 
-1. Replace `NULL` in the declaration of `counts` with `malloc(n * sizeof *counts)`. Leave the failure check immediately after it.
-2. After the check, assign 2, 5, and 7 to `counts[0]`, `counts[1]`, and `counts[2]`. The supplied sum should print `Repairs: 14`.
+1. Allocate and fill the report: replace `NULL` in the declaration of `counts` with `malloc(n * sizeof *counts)`, then replace the three zero element values with 2, 5, and 7 in order. Leave the failure check immediately after the allocation. The supplied sum should print `Repairs: 14`.
+
+First complete the allocation and Run: the supplied zero assignments keep the report safe, but unfinished. Then replace the element values and Run again. These are two stages of one output check, not separately graded tasks.
 
 The check compares the complete output, ignoring whitespace at the beginning and end. It does not inspect your source or prove memory safety. Follow the requested function calls and review the code as well as the result.
 

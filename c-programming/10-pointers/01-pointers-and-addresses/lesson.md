@@ -13,6 +13,8 @@ seo_keywords: ["C programming", "C pointers and addresses", "learn C for beginne
 
 # Reach a value through its address
 
+The string comparisons distinguished matching text from matching addresses. Now we will use an address to reach one existing value. This gives us a way to update that value without making a separate copy.
+
 ![The pointer stores the location of a live int, and dereferencing reaches the same integer.](pointer-to-live-integer.svg)
 
 

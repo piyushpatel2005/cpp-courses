@@ -1,0 +1,3805 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "node": "v26.9.0",
+  "loaded": [
+    {
+      "path": "10-classes/01-introduce-a-class",
+      "slug": "introduce-a-class",
+      "order": 1,
+      "tasks": 2,
+      "prose_words": 266
+    },
+    {
+      "path": "10-classes/02-initialize-with-a-constructor",
+      "slug": "initialize-with-a-constructor",
+      "order": 2,
+      "tasks": 1,
+      "prose_words": 253
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant",
+      "slug": "protect-an-invariant",
+      "order": 3,
+      "tasks": 2,
+      "prose_words": 280
+    },
+    {
+      "path": "10-classes/04-read-a-const-object",
+      "slug": "read-a-const-object",
+      "order": 4,
+      "tasks": 1,
+      "prose_words": 253
+    },
+    {
+      "path": "10-classes/05-compose-small-objects",
+      "slug": "compose-small-objects",
+      "order": 5,
+      "tasks": 2,
+      "prose_words": 273
+    },
+    {
+      "path": "10-classes/06-share-a-class-constant",
+      "slug": "share-a-class-constant",
+      "order": 6,
+      "tasks": 2,
+      "prose_words": 279
+    },
+    {
+      "path": "10-classes/07-copy-an-object",
+      "slug": "copy-an-object",
+      "order": 7,
+      "tasks": 1,
+      "prose_words": 256
+    },
+    {
+      "path": "10-classes/08-grant-a-friend-access",
+      "slug": "grant-a-friend-access",
+      "order": 8,
+      "tasks": 1,
+      "prose_words": 280
+    },
+    {
+      "path": "10-classes/09-build-a-basket",
+      "slug": "build-a-basket",
+      "order": 9,
+      "tasks": 2,
+      "prose_words": 284
+    },
+    {
+      "path": "11-ownership/01-follow-a-scope",
+      "slug": "follow-a-scope",
+      "order": 1,
+      "tasks": 1,
+      "prose_words": 257
+    },
+    {
+      "path": "11-ownership/02-observe-a-destructor",
+      "slug": "observe-a-destructor",
+      "order": 2,
+      "tasks": 1,
+      "prose_words": 269
+    },
+    {
+      "path": "11-ownership/03-allocate-and-release",
+      "slug": "allocate-and-release",
+      "order": 3,
+      "tasks": 1,
+      "prose_words": 270
+    },
+    {
+      "path": "11-ownership/04-own-with-unique-ptr",
+      "slug": "own-with-unique-ptr",
+      "order": 4,
+      "tasks": 1,
+      "prose_words": 256
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership",
+      "slug": "transfer-ownership",
+      "order": 5,
+      "tasks": 1,
+      "prose_words": 248
+    },
+    {
+      "path": "11-ownership/06-prefer-the-rule-of-zero",
+      "slug": "prefer-the-rule-of-zero",
+      "order": 6,
+      "tasks": 1,
+      "prose_words": 269
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators",
+      "slug": "understand-iterators",
+      "order": 1,
+      "tasks": 1,
+      "prose_words": 266
+    },
+    {
+      "path": "12-algorithms-and-containers/02-sort-a-range",
+      "slug": "sort-a-range",
+      "order": 2,
+      "tasks": 1,
+      "prose_words": 246
+    },
+    {
+      "path": "12-algorithms-and-containers/03-find-and-count",
+      "slug": "find-and-count",
+      "order": 3,
+      "tasks": 2,
+      "prose_words": 254
+    },
+    {
+      "path": "12-algorithms-and-containers/04-write-a-lambda",
+      "slug": "write-a-lambda",
+      "order": 4,
+      "tasks": 1,
+      "prose_words": 264
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value",
+      "slug": "capture-a-value",
+      "order": 5,
+      "tasks": 1,
+      "prose_words": 282
+    },
+    {
+      "path": "12-algorithms-and-containers/06-accumulate-a-total",
+      "slug": "accumulate-a-total",
+      "order": 6,
+      "tasks": 1,
+      "prose_words": 254
+    },
+    {
+      "path": "12-algorithms-and-containers/07-look-up-with-map",
+      "slug": "look-up-with-map",
+      "order": 7,
+      "tasks": 1,
+      "prose_words": 267
+    },
+    {
+      "path": "12-algorithms-and-containers/08-keep-unique-values",
+      "slug": "keep-unique-values",
+      "order": 8,
+      "tasks": 1,
+      "prose_words": 267
+    },
+    {
+      "path": "12-algorithms-and-containers/09-stack-and-queue",
+      "slug": "stack-and-queue",
+      "order": 9,
+      "tasks": 2,
+      "prose_words": 259
+    },
+    {
+      "path": "12-algorithms-and-containers/10-work-at-both-ends",
+      "slug": "work-at-both-ends",
+      "order": 10,
+      "tasks": 2,
+      "prose_words": 274
+    },
+    {
+      "path": "12-algorithms-and-containers/11-insert-in-a-list",
+      "slug": "insert-in-a-list",
+      "order": 11,
+      "tasks": 1,
+      "prose_words": 261
+    },
+    {
+      "path": "12-algorithms-and-containers/12-organize-a-packing-list",
+      "slug": "organize-a-packing-list",
+      "order": 12,
+      "tasks": 3,
+      "prose_words": 304
+    }
+  ],
+  "quizzes": [
+    {
+      "path": "10-classes/quiz/q01.md",
+      "correct": "a",
+      "options": [
+        {
+          "id": "a",
+          "text": "A function declared with const after its parameter list"
+        },
+        {
+          "id": "b",
+          "text": "Every function whose return type is int"
+        },
+        {
+          "id": "c",
+          "text": "Only the constructor"
+        }
+      ]
+    },
+    {
+      "path": "10-classes/quiz/q02.md",
+      "correct": "b",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "The program has no initialized value"
+        }
+      ]
+    },
+    {
+      "path": "10-classes/quiz/q03.md",
+      "correct": "b",
+      "options": [
+        {
+          "id": "a",
+          "text": "Subtract anyway and report success"
+        },
+        {
+          "id": "b",
+          "text": "Return failure without changing the balance"
+        },
+        {
+          "id": "c",
+          "text": "Delete the wallet"
+        }
+      ]
+    },
+    {
+      "path": "10-classes/quiz/q04.md",
+      "correct": "c",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 3"
+        },
+        {
+          "id": "b",
+          "text": "2 2"
+        },
+        {
+          "id": "c",
+          "text": "2 3"
+        }
+      ]
+    },
+    {
+      "path": "11-ownership/quiz/q01.md",
+      "correct": "c",
+      "options": [
+        {
+          "id": "a",
+          "text": "Done, Inside, Outside"
+        },
+        {
+          "id": "b",
+          "text": "Inside, Outside, Done"
+        },
+        {
+          "id": "c",
+          "text": "Inside, Done, Outside"
+        }
+      ]
+    },
+    {
+      "path": "11-ownership/quiz/q02.md",
+      "correct": "a",
+      "options": [
+        {
+          "id": "a",
+          "text": "delete p; p = nullptr;"
+        },
+        {
+          "id": "b",
+          "text": "p = nullptr; delete p;"
+        },
+        {
+          "id": "c",
+          "text": "delete p; std::cout << *p;"
+        }
+      ]
+    },
+    {
+      "path": "11-ownership/quiz/q03.md",
+      "correct": "b",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 8"
+        },
+        {
+          "id": "b",
+          "text": "1 8"
+        },
+        {
+          "id": "c",
+          "text": "1 0"
+        }
+      ]
+    },
+    {
+      "path": "11-ownership/quiz/q04.md",
+      "correct": "c",
+      "options": [
+        {
+          "id": "a",
+          "text": "Write a destructor that manually deletes the members"
+        },
+        {
+          "id": "b",
+          "text": "Replace the members with owning raw pointers"
+        },
+        {
+          "id": "c",
+          "text": "Let those members manage their own storage without custom cleanup or copy operations"
+        }
+      ]
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q01.md",
+      "correct": "a",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every element but not the past-the-end position"
+        },
+        {
+          "id": "b",
+          "text": "The past-the-end position as its last element"
+        },
+        {
+          "id": "c",
+          "text": "Only the first element"
+        }
+      ]
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q02.md",
+      "correct": "b",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q03.md",
+      "correct": "c",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use map[key] without checking"
+        },
+        {
+          "id": "b",
+          "text": "Insert the key before reading"
+        },
+        {
+          "id": "c",
+          "text": "Call find(key), compare with end(), then read second only when found"
+        }
+      ]
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q04.md",
+      "correct": "b",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 9"
+        },
+        {
+          "id": "b",
+          "text": "9 5"
+        },
+        {
+          "id": "c",
+          "text": "9 9"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "introduce-a-class--starter",
+      "expected": [
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/introduce-a-class--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/introduce-a-class--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "d099c4c3d22f19af1654b81a303b6dc0107eb91b778ffc363d028dd9bb24368e",
+      "run_exit": 0,
+      "stdout": "Morning: -1\nEvening: -1\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Make `count()` return the stored `visitors` value",
+          "pass": false,
+          "error": "Expected complete line: Evening: 0"
+        },
+        {
+          "name": "Task 2: Make `arrive()` increase `visitors` by one",
+          "pass": false,
+          "error": "Expected complete line: Morning: 2"
+        }
+      ],
+      "vector": [
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "introduce-a-class--solution",
+      "expected": [
+        true,
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/introduce-a-class--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/introduce-a-class--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "357d22aaa0728968e31568035bc1539518554b336296ac97073b26f0309f61ed",
+      "run_exit": 0,
+      "stdout": "Morning: 2\nEvening: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Make `count()` return the stored `visitors` value",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Make `arrive()` increase `visitors` by one",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true,
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "introduce-a-class--prefix-1",
+      "expected": [
+        true,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/introduce-a-class--prefix-1/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/introduce-a-class--prefix-1/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "d9d4d8f2abe718d72019da79aaf2980386ae28a9d1c6b277feab17d452d1ab59",
+      "run_exit": 0,
+      "stdout": "Morning: 0\nEvening: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Make `count()` return the stored `visitors` value",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Make `arrive()` increase `visitors` by one",
+          "pass": false,
+          "error": "Expected complete line: Morning: 2"
+        }
+      ],
+      "vector": [
+        true,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "introduce-a-class--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/introduce-a-class--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/introduce-a-class--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "2888157d895acb022cae4699a1553a85883d8952141a9fbf8aa42a70e6894180",
+      "run_exit": 0,
+      "stdout": "5\n",
+      "stderr": "",
+      "expected_stdout": "5\n",
+      "matched_expected": true
+    },
+    {
+      "id": "initialize-with-a-constructor--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/initialize-with-a-constructor--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/initialize-with-a-constructor--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "e34b58a8c67d303c89cfafba562496f4bf116a366c3b3e296d8dcdcd617118f8",
+      "run_exit": 0,
+      "stdout": "Adult cents: 0\nChild cents: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Initialize `cents` from the constructor parameter `price`, rather than zero",
+          "pass": false,
+          "error": "Expected complete line: Adult cents: 700"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "initialize-with-a-constructor--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/initialize-with-a-constructor--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/initialize-with-a-constructor--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "ceeb0badec68e2c64086cfb5bdc746e198f0ff308d6636a070f14a7e02956e3c",
+      "run_exit": 0,
+      "stdout": "Adult cents: 700\nChild cents: 375\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Initialize `cents` from the constructor parameter `price`, rather than zero",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "initialize-with-a-constructor--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/initialize-with-a-constructor--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/initialize-with-a-constructor--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "c2f1795e3aefb4ccf361395871cf9dbe31db9dcab323452d6b79abfcc358f64e",
+      "run_exit": 0,
+      "stdout": "7\n",
+      "stderr": "",
+      "expected_stdout": "7\n",
+      "matched_expected": true
+    },
+    {
+      "id": "protect-an-invariant--starter",
+      "expected": [
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/protect-an-invariant--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/protect-an-invariant--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "1b077b795dd3955c139a8a3119e447d4e42f22ddb1755533495623896099ff7f",
+      "run_exit": 0,
+      "stdout": "Too much: 1 500\nNegative: 1 500\nPaid: 1 500\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Add an early rejection guard in `spend`: return `false` if `amount` is negative or exceeds `cents`",
+          "pass": false,
+          "error": "Expected complete line: Too much: 0 500"
+        },
+        {
+          "name": "Task 2: Subtract an accepted `amount` from `cents` after the guard",
+          "pass": false,
+          "error": "Expected complete line: Paid: 1 375"
+        }
+      ],
+      "vector": [
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "protect-an-invariant--solution",
+      "expected": [
+        true,
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/protect-an-invariant--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/protect-an-invariant--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "e8455505767a2351313b3f8584961c67c0e08911131a2509800d5bfc890f2d64",
+      "run_exit": 0,
+      "stdout": "Too much: 0 500\nNegative: 0 500\nPaid: 1 375\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Add an early rejection guard in `spend`: return `false` if `amount` is negative or exceeds `cents`",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Subtract an accepted `amount` from `cents` after the guard",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true,
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "protect-an-invariant--prefix-1",
+      "expected": [
+        true,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/protect-an-invariant--prefix-1/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/protect-an-invariant--prefix-1/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "d1cff255faadd82ae0c14f9219a0ee5eb58406437c0c29c84a91834792a618dc",
+      "run_exit": 0,
+      "stdout": "Too much: 0 500\nNegative: 0 500\nPaid: 1 500\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Add an early rejection guard in `spend`: return `false` if `amount` is negative or exceeds `cents`",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Subtract an accepted `amount` from `cents` after the guard",
+          "pass": false,
+          "error": "Expected complete line: Paid: 1 375"
+        }
+      ],
+      "vector": [
+        true,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "protect-an-invariant--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/protect-an-invariant--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/protect-an-invariant--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "955f4899845e4f9acca6707a992d315e18058e6495b639a28a1cb3e9b41c6e13",
+      "run_exit": 0,
+      "stdout": "0 6\n",
+      "stderr": "",
+      "expected_stdout": "0 6\n",
+      "matched_expected": true
+    },
+    {
+      "id": "read-a-const-object--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/read-a-const-object--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/read-a-const-object--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "6869be093cd6d69ba3df9469c60afed127333857080feb7458bd27193d9d3ea1",
+      "run_exit": 0,
+      "stdout": "Price cents: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Return the stored `value` from the const member `cents()`",
+          "pass": false,
+          "error": "Expected complete line: Price cents: 275"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "read-a-const-object--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/read-a-const-object--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/read-a-const-object--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "c087c07305f6b04bccb28bbcbcad28ac63e6e667a9b292b92b8b7339b8bafe0c",
+      "run_exit": 0,
+      "stdout": "Price cents: 275\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Return the stored `value` from the const member `cents()`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "read-a-const-object--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/read-a-const-object--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/read-a-const-object--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "39d67f32daad5a6cf47143792cdf2f6d7ccad82604b6dbc47ad7b77f213225d9",
+      "run_exit": 0,
+      "stdout": "42\n",
+      "stderr": "",
+      "expected_stdout": "42\n",
+      "matched_expected": true
+    },
+    {
+      "id": "compose-small-objects--starter",
+      "expected": [
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/compose-small-objects--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/compose-small-objects--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "9632987d35edc1a415a2a613e753587cdeaf2a47ad9bd2e6597f8fd84ae75bfa",
+      "run_exit": 0,
+      "stdout": "Kilograms: 0\nCost cents: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Initialize the `weight` member from the `kg` constructor argument",
+          "pass": false,
+          "error": "Expected complete line: Kilograms: 3"
+        },
+        {
+          "name": "Task 2: Return `weight",
+          "pass": false,
+          "error": "Expected complete line: Cost cents: 240"
+        }
+      ],
+      "vector": [
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "compose-small-objects--solution",
+      "expected": [
+        true,
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/compose-small-objects--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/compose-small-objects--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "46ae8228a4a56088dac56bd98b257998e396809e8077753e0fdad7ec8e209af3",
+      "run_exit": 0,
+      "stdout": "Kilograms: 3\nCost cents: 240\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Initialize the `weight` member from the `kg` constructor argument",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Return `weight",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true,
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "compose-small-objects--prefix-1",
+      "expected": [
+        true,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/compose-small-objects--prefix-1/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/compose-small-objects--prefix-1/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "fd794a5f75af0825b68d7e86982f9090c0a38872b6124d2a94096c4b88c4fd8d",
+      "run_exit": 0,
+      "stdout": "Kilograms: 3\nCost cents: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Initialize the `weight` member from the `kg` constructor argument",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Return `weight",
+          "pass": false,
+          "error": "Expected complete line: Cost cents: 240"
+        }
+      ],
+      "vector": [
+        true,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "compose-small-objects--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/compose-small-objects--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/compose-small-objects--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "f71a74dc0220118a40c09351ddf4727a195d9df08d571155592d6e4c5b4e1cb1",
+      "run_exit": 0,
+      "stdout": "18\n",
+      "stderr": "",
+      "expected_stdout": "18\n",
+      "matched_expected": true
+    },
+    {
+      "id": "share-a-class-constant--starter",
+      "expected": [
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/share-a-class-constant--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/share-a-class-constant--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "b10e4d88983c15a968485915a388deea7749d3c0d9ce981b056b82cf69a36085",
+      "run_exit": 0,
+      "stdout": "Capacity: 0\nFits: 0 0 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Set the shared `capacity` constant to `8`",
+          "pass": false,
+          "error": "Expected complete line: Capacity: 8"
+        },
+        {
+          "name": "Task 2: Make `fits()` return whether `items` is between zero and `capacity`, including both endpoints",
+          "pass": false,
+          "error": "Expected complete line: Fits: 1 0 0"
+        }
+      ],
+      "vector": [
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "share-a-class-constant--solution",
+      "expected": [
+        true,
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/share-a-class-constant--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/share-a-class-constant--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "81a044787cc88dee5cdc83a258c1ae60c4bb466125bf1ede661b00e27760ea5c",
+      "run_exit": 0,
+      "stdout": "Capacity: 8\nFits: 1 0 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Set the shared `capacity` constant to `8`",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Make `fits()` return whether `items` is between zero and `capacity`, including both endpoints",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true,
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "share-a-class-constant--prefix-1",
+      "expected": [
+        true,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/share-a-class-constant--prefix-1/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/share-a-class-constant--prefix-1/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "76e96e9e811ed05a18608d2288ebb8f4310cbc111e4e5e994ab451327e700399",
+      "run_exit": 0,
+      "stdout": "Capacity: 8\nFits: 0 0 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Set the shared `capacity` constant to `8`",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Make `fits()` return whether `items` is between zero and `capacity`, including both endpoints",
+          "pass": false,
+          "error": "Expected complete line: Fits: 1 0 0"
+        }
+      ],
+      "vector": [
+        true,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "share-a-class-constant--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/share-a-class-constant--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/share-a-class-constant--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "6854e1fa510a3beb2df9a636aa85ce4b7d14cd0ecd131c672e03934516c6221e",
+      "run_exit": 0,
+      "stdout": "12 1\n",
+      "stderr": "",
+      "expected_stdout": "12 1\n",
+      "matched_expected": true
+    },
+    {
+      "id": "copy-an-object--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/copy-an-object--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/copy-an-object--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "13143fb3c02fca2ec308c1b08c8b76e2e762618067b5b55643f7962152ecb91a",
+      "run_exit": 0,
+      "stdout": "Original: Recipes\nCopy: Recipes\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Implement `rename()` by assigning its `text` parameter to this object's `title`",
+          "pass": false,
+          "error": "Expected complete line: Copy: Weekend meals"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "copy-an-object--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/copy-an-object--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/copy-an-object--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "eef5d47e9940a344644dbc73d0f427438a194e3f9f7dc7c61cccf09fcd653415",
+      "run_exit": 0,
+      "stdout": "Original: Recipes\nCopy: Weekend meals\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Implement `rename()` by assigning its `text` parameter to this object's `title`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "copy-an-object--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/copy-an-object--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/copy-an-object--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "dfbc935ee9e233068b0913dd27785bb88d87cd1fe8348be1a718eff6fba2f5c4",
+      "run_exit": 0,
+      "stdout": "Workshop Meeting\n",
+      "stderr": "",
+      "expected_stdout": "Workshop Meeting\n",
+      "matched_expected": true
+    },
+    {
+      "id": "grant-a-friend-access--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/grant-a-friend-access--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/grant-a-friend-access--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "f29f533a31c0118d74534311737922d7a1a565575563047d77576a3329d8b9a8",
+      "run_exit": 0,
+      "stdout": "Headcount: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Implement the declared friend `headcount()` by returning `attendance",
+          "pass": false,
+          "error": "Expected complete line: Headcount: 19"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "grant-a-friend-access--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/grant-a-friend-access--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/grant-a-friend-access--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "d9d10f65ee8be4ad40f1a3373ded1a7680a8f31e1617f738891f8d9d797fea94",
+      "run_exit": 0,
+      "stdout": "Headcount: 19\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Implement the declared friend `headcount()` by returning `attendance",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "grant-a-friend-access--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/grant-a-friend-access--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/grant-a-friend-access--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "641ce5fe208b911fe84c23a25503b069b121b866c1ce45e2fd70f0114f4701b1",
+      "run_exit": 0,
+      "stdout": "17\n",
+      "stderr": "",
+      "expected_stdout": "17\n",
+      "matched_expected": true
+    },
+    {
+      "id": "build-a-basket--starter",
+      "expected": [
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/build-a-basket--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/build-a-basket--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "37c59426836dfc93828cab66f245e538b5f8b823f0e2e4959941007111deb897",
+      "run_exit": 0,
+      "stdout": "Items: 0\nTotal cents: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Append the accepted `cents` to `prices` in `add()`, after the supplied guard",
+          "pass": false,
+          "error": "Expected complete line: Items: 2"
+        },
+        {
+          "name": "Task 2: Implement `total()` with a local running total and a range loop over `prices`",
+          "pass": false,
+          "error": "Expected complete line: Total cents: 375"
+        }
+      ],
+      "vector": [
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "build-a-basket--solution",
+      "expected": [
+        true,
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/build-a-basket--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/build-a-basket--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "12a0b9ca80f456bd56a895a19784407052273af515f085ac59266e692954a08a",
+      "run_exit": 0,
+      "stdout": "Items: 2\nTotal cents: 375\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Append the accepted `cents` to `prices` in `add()`, after the supplied guard",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Implement `total()` with a local running total and a range loop over `prices`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true,
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "build-a-basket--prefix-1",
+      "expected": [
+        true,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/build-a-basket--prefix-1/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/build-a-basket--prefix-1/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "7fc416d4cb5a6da06f67f9ed724fdd92c3e7b474bf2ff995d9532a8921d6b217",
+      "run_exit": 0,
+      "stdout": "Items: 2\nTotal cents: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Append the accepted `cents` to `prices` in `add()`, after the supplied guard",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Implement `total()` with a local running total and a range loop over `prices`",
+          "pass": false,
+          "error": "Expected complete line: Total cents: 375"
+        }
+      ],
+      "vector": [
+        true,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "build-a-basket--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/build-a-basket--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/build-a-basket--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "50ad77dc2a130abbf95fa423382a5fc183311df1f41da53c8a08b1a85ea8e502",
+      "run_exit": 0,
+      "stdout": "8\n",
+      "stderr": "",
+      "expected_stdout": "8\n",
+      "matched_expected": true
+    },
+    {
+      "id": "classes--quiz-2-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/classes--quiz-2-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/classes--quiz-2-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "6c43c9f64e4b92cb72dd8c61e0a5dc79ee232ae538cdc119d6028ac089303f08",
+      "run_exit": 0,
+      "stdout": "6\n",
+      "stderr": "",
+      "expected_stdout": "6\n",
+      "matched_expected": true
+    },
+    {
+      "id": "classes--quiz-4-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/classes--quiz-4-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/classes--quiz-4-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "318fc6e3aaa8a5df0df6b6c631907dd37be3f8eaf5118cf8352b647c76b30598",
+      "run_exit": 0,
+      "stdout": "2 3\n",
+      "stderr": "",
+      "expected_stdout": "2 3\n",
+      "matched_expected": true
+    },
+    {
+      "id": "follow-a-scope--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/follow-a-scope--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/follow-a-scope--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "5827cfabfe6fecd449f4eb7dbf76b81856f381555f8593d21f3303d117a44678",
+      "run_exit": 0,
+      "stdout": "Collected cents: 100\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Inside the inner block, add `subtotal` to `collected`",
+          "pass": false,
+          "error": "Expected complete line: Collected cents: 325"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "follow-a-scope--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/follow-a-scope--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/follow-a-scope--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "5f2499b3aa8b2bb3828632b26a664dcc4f85530ccffb4fdebc6e3646173ba4bd",
+      "run_exit": 0,
+      "stdout": "Collected cents: 325\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Inside the inner block, add `subtotal` to `collected`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "follow-a-scope--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/follow-a-scope--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/follow-a-scope--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "b7357927e2c04cbbd6a05d1d404f3f31d7a7093f3754b206dd24d3f424630719",
+      "run_exit": 0,
+      "stdout": "18\n",
+      "stderr": "",
+      "expected_stdout": "18\n",
+      "matched_expected": true
+    },
+    {
+      "id": "observe-a-destructor--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/observe-a-destructor--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/observe-a-destructor--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "d74abc3ac7c56b84680fea0a6d0537580ea9e996d861518484b9bc00d052853e",
+      "run_exit": 0,
+      "stdout": "Working\nAfter block\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Make `~Session()` print `Session closed` followed by a newline",
+          "pass": false,
+          "error": "Values differ"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "observe-a-destructor--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/observe-a-destructor--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/observe-a-destructor--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "cbdad8fcb12361dba3614619a98f36842f669bf76a239ac01bd056dc3739c3e8",
+      "run_exit": 0,
+      "stdout": "Working\nSession closed\nAfter block\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Make `~Session()` print `Session closed` followed by a newline",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "observe-a-destructor--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/observe-a-destructor--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/observe-a-destructor--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "3ccdb464c986cf228932db3aba4a90641673a94e5aacf200774118023bc02acd",
+      "run_exit": 0,
+      "stdout": "Inside\nEnd B\nEnd A\nOutside\n",
+      "stderr": "",
+      "expected_stdout": "Inside\nEnd B\nEnd A\nOutside\n",
+      "matched_expected": true
+    },
+    {
+      "id": "allocate-and-release--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/allocate-and-release--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/allocate-and-release--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "b7807ae10a3411b2e3acc243606bd33b53c882fb5b4c135bf54c28a74ffed2b1",
+      "run_exit": 0,
+      "stdout": "Seats: 0\nCleared: 1\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Initialize the dynamically allocated integer to `24`",
+          "pass": false,
+          "error": "Expected complete line: Seats: 24"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "allocate-and-release--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/allocate-and-release--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/allocate-and-release--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "44579143650ca9220d90ce3b820bc123e31a6432fc21832442b70b15c7fae5bc",
+      "run_exit": 0,
+      "stdout": "Seats: 24\nCleared: 1\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Initialize the dynamically allocated integer to `24`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "allocate-and-release--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/allocate-and-release--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/allocate-and-release--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "713451aa5b3b20844a434067ca4f587fd645a7e9a19319a35ae26c5139d4d669",
+      "run_exit": 0,
+      "stdout": "9\n1\n",
+      "stderr": "",
+      "expected_stdout": "9\n1\n",
+      "matched_expected": true
+    },
+    {
+      "id": "own-with-unique-ptr--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/own-with-unique-ptr--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/own-with-unique-ptr--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "117c828772f3985b845410cc7c16c66e78719a60198ec57fb52cde314085b37f",
+      "run_exit": 0,
+      "stdout": "Reserved: -1\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Initialize `reserved` using `std::make_unique<int>(32)`",
+          "pass": false,
+          "error": "Expected complete line: Reserved: 32"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "own-with-unique-ptr--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/own-with-unique-ptr--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/own-with-unique-ptr--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "8ec35c87d8f0f1bb76655577ee42ff64d8c28661777e1327fb3c751d6c113bc6",
+      "run_exit": 0,
+      "stdout": "Reserved: 32\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Initialize `reserved` using `std::make_unique<int>(32)`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "own-with-unique-ptr--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/own-with-unique-ptr--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/own-with-unique-ptr--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "445936c0e3e1f868fc551f69a8f3798831f7cf62f0f48cac38292e17f9de48e2",
+      "run_exit": 0,
+      "stdout": "16\n",
+      "stderr": "",
+      "expected_stdout": "16\n",
+      "matched_expected": true
+    },
+    {
+      "id": "transfer-ownership--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/transfer-ownership--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/transfer-ownership--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "a24e303a4713e4109b6ab44654fa4c78218d1b08ad104035d3cd690ff513038a",
+      "run_exit": 0,
+      "stdout": "Source empty: 0\nActive: -1\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Move `prepared` into `active` with `std::move`",
+          "pass": false,
+          "error": "Expected complete line: Source empty: 1"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "transfer-ownership--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/transfer-ownership--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/transfer-ownership--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "84bf5baf0780bd881cea649ae57cbd907bcfd4d0ab1953ce3994c05cf4959180",
+      "run_exit": 0,
+      "stdout": "Source empty: 1\nActive: 45\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Move `prepared` into `active` with `std::move`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "transfer-ownership--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/transfer-ownership--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/transfer-ownership--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "eee733b8d0232b1425569fc72c8b1b322ee4b3f730aa1dadff45a0a683d50d81",
+      "run_exit": 0,
+      "stdout": "1\n11\n",
+      "stderr": "",
+      "expected_stdout": "1\n11\n",
+      "matched_expected": true
+    },
+    {
+      "id": "prefer-the-rule-of-zero--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/prefer-the-rule-of-zero--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/prefer-the-rule-of-zero--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "3fb2c6cf63e710860dda111a19f6a5a12ace9571766d0d7d40d4364c99cd014b",
+      "run_exit": 0,
+      "stdout": "Original stops: 1\nRevised stops: 1\nLabel: Saturday\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Implement `addStop()` using the vector's `push_back`",
+          "pass": false,
+          "error": "Expected complete line: Revised stops: 2"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "prefer-the-rule-of-zero--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/prefer-the-rule-of-zero--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/prefer-the-rule-of-zero--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "8841ee16ebfda53fecbff552df3b840490282e9aad6b5c33271924ab2503a55f",
+      "run_exit": 0,
+      "stdout": "Original stops: 1\nRevised stops: 2\nLabel: Saturday\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Implement `addStop()` using the vector's `push_back`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "prefer-the-rule-of-zero--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/prefer-the-rule-of-zero--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/prefer-the-rule-of-zero--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "d3f8d2bb279023ba292fbe6798779b634823fe9c22e48a5f720d1d905bd2ebe0",
+      "run_exit": 0,
+      "stdout": "2 3\n",
+      "stderr": "",
+      "expected_stdout": "2 3\n",
+      "matched_expected": true
+    },
+    {
+      "id": "ownership--quiz-1-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/ownership--quiz-1-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/ownership--quiz-1-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "b2e449d825a61eb312b035de7cef20be6befe5cd44aca0e50172a481035d7efe",
+      "run_exit": 0,
+      "stdout": "Inside\nDone\nOutside\n",
+      "stderr": "",
+      "expected_stdout": "Inside\nDone\nOutside\n",
+      "matched_expected": true
+    },
+    {
+      "id": "ownership--quiz-3-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/ownership--quiz-3-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/ownership--quiz-3-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "58f1267fbeef10a56dbefefd62db3f23b0bc19d64e44c993d2c7f30552197a2b",
+      "run_exit": 0,
+      "stdout": "1 8\n",
+      "stderr": "",
+      "expected_stdout": "1 8\n",
+      "matched_expected": true
+    },
+    {
+      "id": "understand-iterators--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/understand-iterators--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/understand-iterators--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "0c7e73be5e5acdb77ddefa74e3fd234a0138edc1c4897782e3db73d65687cec4",
+      "run_exit": 0,
+      "stdout": "Total: 0\nEmpty: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Inside `sum`'s iterator loop, add the value at `position` to `total`",
+          "pass": false,
+          "error": "Expected complete line: Total: 13"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "understand-iterators--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/understand-iterators--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/understand-iterators--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "0a21ada4a5df1a065a298115cd4dc96a38e0eb4c07f006f6999a65f56ca32bbb",
+      "run_exit": 0,
+      "stdout": "Total: 13\nEmpty: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Inside `sum`'s iterator loop, add the value at `position` to `total`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "understand-iterators--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/understand-iterators--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/understand-iterators--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "715a71a71f9bebb16f98544546379a2679a47c8af90ad1adb6aa8db6c61e6ec0",
+      "run_exit": 0,
+      "stdout": "7\n9\n",
+      "stderr": "",
+      "expected_stdout": "7\n9\n",
+      "matched_expected": true
+    },
+    {
+      "id": "sort-a-range--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/sort-a-range--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/sort-a-range--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "3e44af3f1f7d7ca7fc0c4d618db1c62605d2a9b45eefb581e61e6348ac745b55",
+      "run_exit": 0,
+      "stdout": "Prices: 450 120 300 120\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Use `std::sort` over the complete `prices` range",
+          "pass": false,
+          "error": "Expected complete line: Prices: 120 120 300 450"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "sort-a-range--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/sort-a-range--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/sort-a-range--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "018e806041fd82a73e98bddb53f86ee70b55da95d40fd2d1efdf83bee5bb597f",
+      "run_exit": 0,
+      "stdout": "Prices: 120 120 300 450\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Use `std::sort` over the complete `prices` range",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "sort-a-range--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/sort-a-range--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/sort-a-range--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "a9d78cf2f8de8420424807fd24af3817fc5625e9c1f1953b6b24ceaaa230ad48",
+      "run_exit": 0,
+      "stdout": "8\n11\n14\n",
+      "stderr": "",
+      "expected_stdout": "8\n11\n14\n",
+      "matched_expected": true
+    },
+    {
+      "id": "find-and-count--starter",
+      "expected": [
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/find-and-count--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/find-and-count--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "b8df47157e9be7cebc044f02ccd782202a1693e0f85690f45ae3f70dbb4d1c15",
+      "run_exit": 0,
+      "stdout": "Found: 0 0\nCopies: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Implement `contains()` with `std::find` and an endpoint comparison",
+          "pass": false,
+          "error": "Expected complete line: Found: 1 0"
+        },
+        {
+          "name": "Task 2: Implement `copies()` with `std::count`",
+          "pass": false,
+          "error": "Expected complete line: Copies: 3"
+        }
+      ],
+      "vector": [
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "find-and-count--solution",
+      "expected": [
+        true,
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/find-and-count--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/find-and-count--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "d1cdece5bcea36ba8e06a9113eea49418423107da3828f78681b2ba7b00686da",
+      "run_exit": 0,
+      "stdout": "Found: 1 0\nCopies: 3\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Implement `contains()` with `std::find` and an endpoint comparison",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Implement `copies()` with `std::count`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true,
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "find-and-count--prefix-1",
+      "expected": [
+        true,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/find-and-count--prefix-1/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/find-and-count--prefix-1/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "218b6c1d142981e318f49c8a4f8a7daecd4cc26412f3f7fafb4347cba63285e6",
+      "run_exit": 0,
+      "stdout": "Found: 1 0\nCopies: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Implement `contains()` with `std::find` and an endpoint comparison",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Implement `copies()` with `std::count`",
+          "pass": false,
+          "error": "Expected complete line: Copies: 3"
+        }
+      ],
+      "vector": [
+        true,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "find-and-count--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/find-and-count--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/find-and-count--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "391bde7382bc26318f5fd9f815fe329c16c9764e34c8842f860b64192ac66df0",
+      "run_exit": 0,
+      "stdout": "5\n2\n",
+      "stderr": "",
+      "expected_stdout": "5\n2\n",
+      "matched_expected": true
+    },
+    {
+      "id": "write-a-lambda--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/write-a-lambda--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/write-a-lambda--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "c8d7eb1ab6e43830a4cc4a9bc10e282b197f7fdf3c10cac0f6753583c465039e",
+      "run_exit": 0,
+      "stdout": "Long books: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Make the lambda return whether its `count` parameter is at least `120`",
+          "pass": false,
+          "error": "Expected complete line: Long books: 3"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "write-a-lambda--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/write-a-lambda--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/write-a-lambda--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "b6b66ae5f3392f7a2161028e20809e08edced87b59a72704125f45e37db20ba5",
+      "run_exit": 0,
+      "stdout": "Long books: 3\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Make the lambda return whether its `count` parameter is at least `120`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "write-a-lambda--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/write-a-lambda--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/write-a-lambda--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "b2ace15d8161a48c2dae83391cf12a471cba0a47966b7fba8572dfbc3032489a",
+      "run_exit": 0,
+      "stdout": "2\n",
+      "stderr": "",
+      "expected_stdout": "2\n",
+      "matched_expected": true
+    },
+    {
+      "id": "capture-a-value--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/capture-a-value--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/capture-a-value--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "59892879fae36f655005171a61a9be441d80b4250cbf978144a41229930ab8da",
+      "run_exit": 0,
+      "stdout": "Affordable: 0\nCurrent limit: 25\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Define `affordable` with `[limit]` capture by value and return whether `price <= limit`",
+          "pass": false,
+          "error": "Expected complete line: Affordable: 2"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "capture-a-value--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/capture-a-value--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/capture-a-value--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "5c7fbf46125bbd0f27425bb9a25825a4acc32950b4187aa8a0021f8da6ce4d81",
+      "run_exit": 0,
+      "stdout": "Affordable: 2\nCurrent limit: 25\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Define `affordable` with `[limit]` capture by value and return whether `price <= limit`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "capture-a-value--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/capture-a-value--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/capture-a-value--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "9ce993a5d1f4e80496a38cfa64bfa72002e3be6309ddc0e2bc8334eb48004a99",
+      "run_exit": 0,
+      "stdout": "1\n",
+      "stderr": "",
+      "expected_stdout": "1\n",
+      "matched_expected": true
+    },
+    {
+      "id": "accumulate-a-total--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/accumulate-a-total--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/accumulate-a-total--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "8560265b0282e1e1450b4d60ca87f287953cf9fd872c3ab6400d5be2ca39da34",
+      "run_exit": 0,
+      "stdout": "Payable cents: 0\nEmpty cents: 0\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Return `std::accumulate` over `prices`, starting with `fee`",
+          "pass": false,
+          "error": "Expected complete line: Payable cents: 500"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "accumulate-a-total--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/accumulate-a-total--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/accumulate-a-total--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "8792df719d6b649f02c6be02764404493de1b0b85d3360401ce83486ba7871ad",
+      "run_exit": 0,
+      "stdout": "Payable cents: 500\nEmpty cents: 50\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Return `std::accumulate` over `prices`, starting with `fee`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "accumulate-a-total--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/accumulate-a-total--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/accumulate-a-total--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "cba7360520be7e123870694f247e20cf7c62645b55192b8aab319022e851123f",
+      "run_exit": 0,
+      "stdout": "16\n",
+      "stderr": "",
+      "expected_stdout": "16\n",
+      "matched_expected": true
+    },
+    {
+      "id": "look-up-with-map--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/look-up-with-map--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/look-up-with-map--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "4a60353a2d8dc27c95e952ff836426e52c4f0bf9194c31d6d047e57350053fce",
+      "run_exit": 0,
+      "stdout": "Cups: -1\nNapkins: 0\nKeys: 2\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: After the supplied missing-key guard, return `position->second`",
+          "pass": false,
+          "error": "Expected complete line: Cups: 12"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "look-up-with-map--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/look-up-with-map--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/look-up-with-map--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "32ad2598c2494be23f64f0856c49602d5152d9e0f01fb25af5f138a664395049",
+      "run_exit": 0,
+      "stdout": "Cups: 12\nNapkins: 0\nKeys: 2\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: After the supplied missing-key guard, return `position->second`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "look-up-with-map--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/look-up-with-map--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/look-up-with-map--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "4a0d3aaa1deab430a5b343bb9880e39d90bb5f2f3ae9de84e956c2779d120814",
+      "run_exit": 0,
+      "stdout": "5\n",
+      "stderr": "",
+      "expected_stdout": "5\n",
+      "matched_expected": true
+    },
+    {
+      "id": "keep-unique-values--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/keep-unique-values--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/keep-unique-values--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "a274dcc5ae651350cb20add1a440d7c18048e13c849f4768ea71e88ad48c6177",
+      "run_exit": 0,
+      "stdout": "Distinct: 0\nDestinations:\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Insert each `place` into `destinations` inside the supplied loop",
+          "pass": false,
+          "error": "Expected complete line: Distinct: 3"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "keep-unique-values--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/keep-unique-values--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/keep-unique-values--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "40023d9610ba57b939e8f96bcc5bcdad1d7b7f773aa4507ef886edad372d1f3d",
+      "run_exit": 0,
+      "stdout": "Distinct: 3\nDestinations: Hall Library Park\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Insert each `place` into `destinations` inside the supplied loop",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "keep-unique-values--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/keep-unique-values--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/keep-unique-values--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "9239c0deaa1290c48f140fcce65828c55459f2ac02ade8c574e1286e1f4a6f68",
+      "run_exit": 0,
+      "stdout": "amber\nblue\n",
+      "stderr": "",
+      "expected_stdout": "amber\nblue\n",
+      "matched_expected": true
+    },
+    {
+      "id": "stack-and-queue--starter",
+      "expected": [
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/stack-and-queue--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/stack-and-queue--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "5d45bfce298f74afd2d35c9d407d80e267da827535a954feae37ff607ac2b1cf",
+      "run_exit": 0,
+      "stdout": "Undo next: 7\nWaiting next: 3\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Call `pop()` on the nonempty `undo` stack to remove its newest item",
+          "pass": false,
+          "error": "Expected complete line: Undo next: 3"
+        },
+        {
+          "name": "Task 2: Call `pop()` on the nonempty `waiting` queue to remove its oldest item",
+          "pass": false,
+          "error": "Expected complete line: Waiting next: 7"
+        }
+      ],
+      "vector": [
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "stack-and-queue--solution",
+      "expected": [
+        true,
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/stack-and-queue--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/stack-and-queue--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "181eea4dda3947eca56f84f9806395a092526e4efc113930b5990e4b44388de1",
+      "run_exit": 0,
+      "stdout": "Undo next: 3\nWaiting next: 7\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Call `pop()` on the nonempty `undo` stack to remove its newest item",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Call `pop()` on the nonempty `waiting` queue to remove its oldest item",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true,
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "stack-and-queue--prefix-1",
+      "expected": [
+        true,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/stack-and-queue--prefix-1/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/stack-and-queue--prefix-1/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "9ba77ab119a6afb08e589991722e575a8c9bff362197fcaefab69813b81f39e3",
+      "run_exit": 0,
+      "stdout": "Undo next: 3\nWaiting next: 3\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Call `pop()` on the nonempty `undo` stack to remove its newest item",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Call `pop()` on the nonempty `waiting` queue to remove its oldest item",
+          "pass": false,
+          "error": "Expected complete line: Waiting next: 7"
+        }
+      ],
+      "vector": [
+        true,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "stack-and-queue--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/stack-and-queue--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/stack-and-queue--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "82f3e288685d49e9729b0043e026fb49636949ddf4db3156197a5189931c2680",
+      "run_exit": 0,
+      "stdout": "20 10\n",
+      "stderr": "",
+      "expected_stdout": "20 10\n",
+      "matched_expected": true
+    },
+    {
+      "id": "work-at-both-ends--starter",
+      "expected": [
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/work-at-both-ends--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/work-at-both-ends--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "98699b63c500a685349732aa8389bfe9d91d9369c070069a09dce0cb414ece38",
+      "run_exit": 0,
+      "stdout": "First: Sort\nLast: Pack\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Use `push_front` to add `\"Inspect\"` before the existing jobs",
+          "pass": false,
+          "error": "Expected complete line: First: Inspect"
+        },
+        {
+          "name": "Task 2: Use `push_back` to add `\"Label\"` after the existing jobs",
+          "pass": false,
+          "error": "Expected complete line: Last: Label"
+        }
+      ],
+      "vector": [
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "work-at-both-ends--solution",
+      "expected": [
+        true,
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/work-at-both-ends--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/work-at-both-ends--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "95a155947b4afebfd15c8007f474f5db3c343a9a2adb784f5931e7afefd1ef43",
+      "run_exit": 0,
+      "stdout": "First: Inspect\nLast: Label\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Use `push_front` to add `\"Inspect\"` before the existing jobs",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Use `push_back` to add `\"Label\"` after the existing jobs",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true,
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "work-at-both-ends--prefix-1",
+      "expected": [
+        true,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/work-at-both-ends--prefix-1/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/work-at-both-ends--prefix-1/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "0913a92b85d2a5530c90e41bac0e0e68b5ec97364116cb3c90d492e728b51e3d",
+      "run_exit": 0,
+      "stdout": "First: Inspect\nLast: Pack\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Use `push_front` to add `\"Inspect\"` before the existing jobs",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Use `push_back` to add `\"Label\"` after the existing jobs",
+          "pass": false,
+          "error": "Expected complete line: Last: Label"
+        }
+      ],
+      "vector": [
+        true,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "work-at-both-ends--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/work-at-both-ends--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/work-at-both-ends--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "3e2474eddb996edb6e91935b60fcd5bf0c29e0cf9f27708c75c599d2df528da7",
+      "run_exit": 0,
+      "stdout": "10\n20\n30\n40\n",
+      "stderr": "",
+      "expected_stdout": "10\n20\n30\n40\n",
+      "matched_expected": true
+    },
+    {
+      "id": "insert-in-a-list--starter",
+      "expected": [
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/insert-in-a-list--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/insert-in-a-list--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "2c35f254808066753643ce9fa189d7b10c6776bd24cae931cfbc8f9b9500fcc4",
+      "run_exit": 0,
+      "stdout": "Steps: Prepare Serve\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Inside the supplied guard, insert `\"Cook\"` before `position`",
+          "pass": false,
+          "error": "Expected complete line: Steps: Prepare Cook Serve"
+        }
+      ],
+      "vector": [
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "insert-in-a-list--solution",
+      "expected": [
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/insert-in-a-list--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/insert-in-a-list--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "99e7df28ff62acabc42cc9d44aececc6f4fae68c72a792494388140dbbacd53a",
+      "run_exit": 0,
+      "stdout": "Steps: Prepare Cook Serve\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Inside the supplied guard, insert `\"Cook\"` before `position`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "insert-in-a-list--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/insert-in-a-list--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/insert-in-a-list--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "6e0fc0ea5cd69b786d316112fce0e6cd1d6c908bd18ef52b0b65d06142a8c3a6",
+      "run_exit": 0,
+      "stdout": "10\n20\n30\n",
+      "stderr": "",
+      "expected_stdout": "10\n20\n30\n",
+      "matched_expected": true
+    },
+    {
+      "id": "organize-a-packing-list--starter",
+      "expected": [
+        false,
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--starter/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--starter/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "410007b85d4b699da22d0cdbe51960330160729e48d8660d6dae952aa2a619f9",
+      "run_exit": 0,
+      "stdout": "Weights: 7 2 5 2\nHeavy parcels: 0\nDestinations:\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Sort the copied vector in `ordered()` with `std::sort`",
+          "pass": false,
+          "error": "Expected complete line: Weights: 2 2 5 7"
+        },
+        {
+          "name": "Task 2: Implement `heavyCount()` using `std::count_if` and a lambda that accepts weights of at least `5` kg",
+          "pass": false,
+          "error": "Expected complete line: Heavy parcels: 2"
+        },
+        {
+          "name": "Task 3: Insert each `name` into `result` inside `destinations()`",
+          "pass": false,
+          "error": "Expected complete line: Destinations: East West"
+        }
+      ],
+      "vector": [
+        false,
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "organize-a-packing-list--solution",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--solution/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--solution/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "0fa308d20b5d98fe29f822ac182b39007ad67cd3aae6c8d1d9bbfce95101190b",
+      "run_exit": 0,
+      "stdout": "Weights: 2 2 5 7\nHeavy parcels: 2\nDestinations: East West\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Sort the copied vector in `ordered()` with `std::sort`",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Implement `heavyCount()` using `std::count_if` and a lambda that accepts weights of at least `5` kg",
+          "pass": true
+        },
+        {
+          "name": "Task 3: Insert each `name` into `result` inside `destinations()`",
+          "pass": true
+        }
+      ],
+      "vector": [
+        true,
+        true,
+        true
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "organize-a-packing-list--prefix-1",
+      "expected": [
+        true,
+        false,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--prefix-1/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--prefix-1/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "0fa98aa59653bd8e55401a4a6ac06c7fbd65a8ef6e32759364f6b786c94ce3da",
+      "run_exit": 0,
+      "stdout": "Weights: 2 2 5 7\nHeavy parcels: 0\nDestinations:\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Sort the copied vector in `ordered()` with `std::sort`",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Implement `heavyCount()` using `std::count_if` and a lambda that accepts weights of at least `5` kg",
+          "pass": false,
+          "error": "Expected complete line: Heavy parcels: 2"
+        },
+        {
+          "name": "Task 3: Insert each `name` into `result` inside `destinations()`",
+          "pass": false,
+          "error": "Expected complete line: Destinations: East West"
+        }
+      ],
+      "vector": [
+        true,
+        false,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "organize-a-packing-list--prefix-2",
+      "expected": [
+        true,
+        true,
+        false
+      ],
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--prefix-2/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--prefix-2/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "be4e53d4d6c645cdcb5e1b9091dd60adb7d2cbcf2c33a782a3b372f032d6fe85",
+      "run_exit": 0,
+      "stdout": "Weights: 2 2 5 7\nHeavy parcels: 2\nDestinations:\n",
+      "stderr": "",
+      "results": [
+        {
+          "name": "Task 1: Sort the copied vector in `ordered()` with `std::sort`",
+          "pass": true
+        },
+        {
+          "name": "Task 2: Implement `heavyCount()` using `std::count_if` and a lambda that accepts weights of at least `5` kg",
+          "pass": true
+        },
+        {
+          "name": "Task 3: Insert each `name` into `result` inside `destinations()`",
+          "pass": false,
+          "error": "Expected complete line: Destinations: East West"
+        }
+      ],
+      "vector": [
+        true,
+        true,
+        false
+      ],
+      "matched_expected": true
+    },
+    {
+      "id": "organize-a-packing-list--example-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--example-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/organize-a-packing-list--example-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "62662863cad3e083f6c8dc8a19ad7fe089126ed5b86a143171084bff227317c8",
+      "run_exit": 0,
+      "stdout": "Office\nStudio\n",
+      "stderr": "",
+      "expected_stdout": "Office\nStudio\n",
+      "matched_expected": true
+    },
+    {
+      "id": "algorithms-and-containers--quiz-2-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/algorithms-and-containers--quiz-2-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/algorithms-and-containers--quiz-2-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "d1ea94d1282535474ed3811b9774beaedad0598707069e684ccb2ede5bf73ba2",
+      "run_exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "expected_stdout": "0\n",
+      "matched_expected": true
+    },
+    {
+      "id": "algorithms-and-containers--quiz-4-0",
+      "compile_command": [
+        "clang++",
+        "-std=c++14",
+        "-pedantic-errors",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/algorithms-and-containers--quiz-4-0/main.cpp",
+        "-o",
+        "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/batch-10-12-native/algorithms-and-containers--quiz-4-0/program"
+      ],
+      "compile_exit": 0,
+      "diagnostics": "",
+      "source_sha256": "4e8b565f893fc8c94cd8fd5d0ebab857229b5431a3e1d27d70316a2ad5b853ec",
+      "run_exit": 0,
+      "stdout": "9 5\n",
+      "stderr": "",
+      "expected_stdout": "9 5\n",
+      "matched_expected": true
+    }
+  ],
+  "failures": [],
+  "files": [
+    {
+      "path": "10-classes/01-introduce-a-class/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "10-classes/01-introduce-a-class/lesson.md",
+      "sha256": "6129c8d30db3c14ea6f415cf971ecc1d33a9d7e683e666ec4897440919f9a579"
+    },
+    {
+      "path": "10-classes/01-introduce-a-class/main.cpp",
+      "sha256": "d099c4c3d22f19af1654b81a303b6dc0107eb91b778ffc363d028dd9bb24368e"
+    },
+    {
+      "path": "10-classes/01-introduce-a-class/solution/main.cpp",
+      "sha256": "357d22aaa0728968e31568035bc1539518554b336296ac97073b26f0309f61ed"
+    },
+    {
+      "path": "10-classes/01-introduce-a-class/test.js",
+      "sha256": "76bdef54e77881a3a150d216197066b2f06e1992c5a3ab3d218bf929bd7690d6"
+    },
+    {
+      "path": "10-classes/02-initialize-with-a-constructor/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "10-classes/02-initialize-with-a-constructor/lesson.md",
+      "sha256": "7b491f18e2975ffa6a128ee66dbee2bc6c5edb80866ac66e7dec9bb298d856e2"
+    },
+    {
+      "path": "10-classes/02-initialize-with-a-constructor/main.cpp",
+      "sha256": "e34b58a8c67d303c89cfafba562496f4bf116a366c3b3e296d8dcdcd617118f8"
+    },
+    {
+      "path": "10-classes/02-initialize-with-a-constructor/solution/main.cpp",
+      "sha256": "ceeb0badec68e2c64086cfb5bdc746e198f0ff308d6636a070f14a7e02956e3c"
+    },
+    {
+      "path": "10-classes/02-initialize-with-a-constructor/test.js",
+      "sha256": "1d04e97f06ca9540daaa31386750a03b321030790d4e4b2dac5c32ef90b0c181"
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/lesson.md",
+      "sha256": "92973b7dfe88866895a998bb9f827fe23bcfab9d244ac6bba29a26f4c5edf9a7"
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/main.cpp",
+      "sha256": "1b077b795dd3955c139a8a3119e447d4e42f22ddb1755533495623896099ff7f"
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/solution/main.cpp",
+      "sha256": "e8455505767a2351313b3f8584961c67c0e08911131a2509800d5bfc890f2d64"
+    },
+    {
+      "path": "10-classes/03-protect-an-invariant/test.js",
+      "sha256": "25c61fc22fb89f1bebcc7f0a632d7b813dfa1015161599d2d29c56e55ecc74da"
+    },
+    {
+      "path": "10-classes/04-read-a-const-object/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "10-classes/04-read-a-const-object/lesson.md",
+      "sha256": "1caeb9222773dfd05296f872d914815923690021369538dcf6f68a19f33c25ca"
+    },
+    {
+      "path": "10-classes/04-read-a-const-object/main.cpp",
+      "sha256": "6869be093cd6d69ba3df9469c60afed127333857080feb7458bd27193d9d3ea1"
+    },
+    {
+      "path": "10-classes/04-read-a-const-object/solution/main.cpp",
+      "sha256": "c087c07305f6b04bccb28bbcbcad28ac63e6e667a9b292b92b8b7339b8bafe0c"
+    },
+    {
+      "path": "10-classes/04-read-a-const-object/test.js",
+      "sha256": "0418fe236cadbb6247bf4efb4cad2f676bfd521e883020af473e6a3b4fa34c06"
+    },
+    {
+      "path": "10-classes/05-compose-small-objects/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "10-classes/05-compose-small-objects/lesson.md",
+      "sha256": "11f15bae48a6a7f72d49889bf527d1671ed4d45b84475a1c5f47af1833e3fc26"
+    },
+    {
+      "path": "10-classes/05-compose-small-objects/main.cpp",
+      "sha256": "9632987d35edc1a415a2a613e753587cdeaf2a47ad9bd2e6597f8fd84ae75bfa"
+    },
+    {
+      "path": "10-classes/05-compose-small-objects/solution/main.cpp",
+      "sha256": "46ae8228a4a56088dac56bd98b257998e396809e8077753e0fdad7ec8e209af3"
+    },
+    {
+      "path": "10-classes/05-compose-small-objects/test.js",
+      "sha256": "502d6240248b3467baba22b806ca72b59f3ad79dec045755362dfa2f790dd751"
+    },
+    {
+      "path": "10-classes/06-share-a-class-constant/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "10-classes/06-share-a-class-constant/lesson.md",
+      "sha256": "0df821d263435595c5602badec433505363a48b6dfbf3b12486180e4bf680f90"
+    },
+    {
+      "path": "10-classes/06-share-a-class-constant/main.cpp",
+      "sha256": "b10e4d88983c15a968485915a388deea7749d3c0d9ce981b056b82cf69a36085"
+    },
+    {
+      "path": "10-classes/06-share-a-class-constant/solution/main.cpp",
+      "sha256": "81a044787cc88dee5cdc83a258c1ae60c4bb466125bf1ede661b00e27760ea5c"
+    },
+    {
+      "path": "10-classes/06-share-a-class-constant/test.js",
+      "sha256": "3b4d6175f705319e3681f807bd8873a4e83c6a6b96d2e547c3cad56b5c7c8a33"
+    },
+    {
+      "path": "10-classes/07-copy-an-object/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "10-classes/07-copy-an-object/lesson.md",
+      "sha256": "86b4a8024998cc6e66e4d593ea62c346247fed82438ce258bf4525c813138038"
+    },
+    {
+      "path": "10-classes/07-copy-an-object/main.cpp",
+      "sha256": "13143fb3c02fca2ec308c1b08c8b76e2e762618067b5b55643f7962152ecb91a"
+    },
+    {
+      "path": "10-classes/07-copy-an-object/solution/main.cpp",
+      "sha256": "eef5d47e9940a344644dbc73d0f427438a194e3f9f7dc7c61cccf09fcd653415"
+    },
+    {
+      "path": "10-classes/07-copy-an-object/test.js",
+      "sha256": "55786ce8847f51134fced57eab7f48a37c05e63bb83ade0034a43369f71357c4"
+    },
+    {
+      "path": "10-classes/08-grant-a-friend-access/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "10-classes/08-grant-a-friend-access/lesson.md",
+      "sha256": "dae142cad215d445e08e1c94fa54c7eab0611669905acd5943fdda9b8d81538b"
+    },
+    {
+      "path": "10-classes/08-grant-a-friend-access/main.cpp",
+      "sha256": "f29f533a31c0118d74534311737922d7a1a565575563047d77576a3329d8b9a8"
+    },
+    {
+      "path": "10-classes/08-grant-a-friend-access/solution/main.cpp",
+      "sha256": "d9d10f65ee8be4ad40f1a3373ded1a7680a8f31e1617f738891f8d9d797fea94"
+    },
+    {
+      "path": "10-classes/08-grant-a-friend-access/test.js",
+      "sha256": "7f78f1218b1aaf8b2d7a7839b6b2cd2d185887bd11efb4026983936060dd6a43"
+    },
+    {
+      "path": "10-classes/09-build-a-basket/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "10-classes/09-build-a-basket/lesson.md",
+      "sha256": "f6f5c426c0eb89167a548f0dde5bb66ee80ebf941e03e310d11860a40ce901d7"
+    },
+    {
+      "path": "10-classes/09-build-a-basket/main.cpp",
+      "sha256": "37c59426836dfc93828cab66f245e538b5f8b823f0e2e4959941007111deb897"
+    },
+    {
+      "path": "10-classes/09-build-a-basket/solution/main.cpp",
+      "sha256": "12a0b9ca80f456bd56a895a19784407052273af515f085ac59266e692954a08a"
+    },
+    {
+      "path": "10-classes/09-build-a-basket/test.js",
+      "sha256": "c1a048ec94e98f968e4bca15aeceeeccea9ba68dd604bc2632165488f59fe6ac"
+    },
+    {
+      "path": "10-classes/quiz/index.yaml",
+      "sha256": "e1ff586df7722a4ecb95575e1ca422b751590997bdf0382772bd8d3472dfe1c4"
+    },
+    {
+      "path": "10-classes/quiz/q01.md",
+      "sha256": "2168220fe26001258e5f8c694dce474cfd197a9954bb2c0f5f3a4cce92957726"
+    },
+    {
+      "path": "10-classes/quiz/q02.md",
+      "sha256": "df665c1be5c01120810fd0a7aba2a2f4abfcc53ce883b155b0aedc601d4df748"
+    },
+    {
+      "path": "10-classes/quiz/q03.md",
+      "sha256": "1c5075507acc2eaefd9df42978a0f2ac54ad7f933eace5b2f93cc1e40e82168a"
+    },
+    {
+      "path": "10-classes/quiz/q04.md",
+      "sha256": "6a2342da32cb7e58b843ab46a9273e8689c16b61939c07219077b0136bcf3b48"
+    },
+    {
+      "path": "11-ownership/01-follow-a-scope/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "11-ownership/01-follow-a-scope/lesson.md",
+      "sha256": "5dd24e3303295ae6429f063c55be643cf65d89289e210c716aa74d9f9d1c8d66"
+    },
+    {
+      "path": "11-ownership/01-follow-a-scope/main.cpp",
+      "sha256": "5827cfabfe6fecd449f4eb7dbf76b81856f381555f8593d21f3303d117a44678"
+    },
+    {
+      "path": "11-ownership/01-follow-a-scope/solution/main.cpp",
+      "sha256": "5f2499b3aa8b2bb3828632b26a664dcc4f85530ccffb4fdebc6e3646173ba4bd"
+    },
+    {
+      "path": "11-ownership/01-follow-a-scope/test.js",
+      "sha256": "ced5acb3c59f764b6ed30333b6d9a23de5dc6efe317e20eb976b7072d1635210"
+    },
+    {
+      "path": "11-ownership/02-observe-a-destructor/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "11-ownership/02-observe-a-destructor/lesson.md",
+      "sha256": "fc05bb1cbd5f4e70e802790459d3018f24b0f42e86effeb1747ea8d970cb4e65"
+    },
+    {
+      "path": "11-ownership/02-observe-a-destructor/main.cpp",
+      "sha256": "d74abc3ac7c56b84680fea0a6d0537580ea9e996d861518484b9bc00d052853e"
+    },
+    {
+      "path": "11-ownership/02-observe-a-destructor/solution/main.cpp",
+      "sha256": "cbdad8fcb12361dba3614619a98f36842f669bf76a239ac01bd056dc3739c3e8"
+    },
+    {
+      "path": "11-ownership/02-observe-a-destructor/test.js",
+      "sha256": "59a9b79f18a8208f991a35548390b5d64143d1c8286ae6eb732f0c6848fa6cda"
+    },
+    {
+      "path": "11-ownership/03-allocate-and-release/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "11-ownership/03-allocate-and-release/lesson.md",
+      "sha256": "dd505fe5239f3fe9a01b6a65485097b1fd1b09c29dbe0aef99e8afc32690c40b"
+    },
+    {
+      "path": "11-ownership/03-allocate-and-release/main.cpp",
+      "sha256": "b7807ae10a3411b2e3acc243606bd33b53c882fb5b4c135bf54c28a74ffed2b1"
+    },
+    {
+      "path": "11-ownership/03-allocate-and-release/solution/main.cpp",
+      "sha256": "44579143650ca9220d90ce3b820bc123e31a6432fc21832442b70b15c7fae5bc"
+    },
+    {
+      "path": "11-ownership/03-allocate-and-release/test.js",
+      "sha256": "c3a6ca64557fb45ba0a3e7ae24f9c13eb4e6cc508773d0c2f78c6d5ad8337222"
+    },
+    {
+      "path": "11-ownership/04-own-with-unique-ptr/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "11-ownership/04-own-with-unique-ptr/lesson.md",
+      "sha256": "e213a776b7b19b9b8cdddf39fa12ec9795da3f3522069d824612e5c443800df1"
+    },
+    {
+      "path": "11-ownership/04-own-with-unique-ptr/main.cpp",
+      "sha256": "117c828772f3985b845410cc7c16c66e78719a60198ec57fb52cde314085b37f"
+    },
+    {
+      "path": "11-ownership/04-own-with-unique-ptr/solution/main.cpp",
+      "sha256": "8ec35c87d8f0f1bb76655577ee42ff64d8c28661777e1327fb3c751d6c113bc6"
+    },
+    {
+      "path": "11-ownership/04-own-with-unique-ptr/test.js",
+      "sha256": "17dd54cf44adc339c89e4079271f3e92f50bf3967a3d7c21f3657aab8ce8d20e"
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/lesson.md",
+      "sha256": "4c919ddb0f3b2e5121f822a48ca1d3d3c51f6f2706f0718aafebdff99068eecb"
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/main.cpp",
+      "sha256": "a24e303a4713e4109b6ab44654fa4c78218d1b08ad104035d3cd690ff513038a"
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/solution/main.cpp",
+      "sha256": "84bf5baf0780bd881cea649ae57cbd907bcfd4d0ab1953ce3994c05cf4959180"
+    },
+    {
+      "path": "11-ownership/05-transfer-ownership/test.js",
+      "sha256": "d9a22f2a49da29c8bae41dd84885a1d3f2dc2baafc13b4f16eab3d9953711cd5"
+    },
+    {
+      "path": "11-ownership/06-prefer-the-rule-of-zero/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "11-ownership/06-prefer-the-rule-of-zero/lesson.md",
+      "sha256": "43092256dc6c7368eba041f6cf442c8866fb10a9a1d05e3af7bd977372f555a7"
+    },
+    {
+      "path": "11-ownership/06-prefer-the-rule-of-zero/main.cpp",
+      "sha256": "3fb2c6cf63e710860dda111a19f6a5a12ace9571766d0d7d40d4364c99cd014b"
+    },
+    {
+      "path": "11-ownership/06-prefer-the-rule-of-zero/solution/main.cpp",
+      "sha256": "8841ee16ebfda53fecbff552df3b840490282e9aad6b5c33271924ab2503a55f"
+    },
+    {
+      "path": "11-ownership/06-prefer-the-rule-of-zero/test.js",
+      "sha256": "b2ba1118753fd0b6fe8e7178097c7cd5b5dfb3962edf30e2304cc40a6c1135ca"
+    },
+    {
+      "path": "11-ownership/quiz/index.yaml",
+      "sha256": "a723e7ba5e9bfd4c0c43fa406cff5c416baa41949f9577d2286d14be2a5b4c7b"
+    },
+    {
+      "path": "11-ownership/quiz/q01.md",
+      "sha256": "12fbd95e406dc0a7d74e364ce5c5711465c40dea5eae7a46295d0770f30cea7d"
+    },
+    {
+      "path": "11-ownership/quiz/q02.md",
+      "sha256": "d7ef5718a11a0c3bdd231a4efee90793007d588908689ecf2d14c20ac609d14b"
+    },
+    {
+      "path": "11-ownership/quiz/q03.md",
+      "sha256": "c9331fb2965438f35128447f2ab45fc79517cf3eb8193aa15d64a06aa18db809"
+    },
+    {
+      "path": "11-ownership/quiz/q04.md",
+      "sha256": "48a6ce36a4b2d0875a768fa3ddf4cc48b7323f9c645b5b8955f5a89f82c6cde6"
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/lesson.md",
+      "sha256": "6c68211bd50f685fac7109705db495bae749a1ad82bb9d38d8e7cfedda849f87"
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/main.cpp",
+      "sha256": "0c7e73be5e5acdb77ddefa74e3fd234a0138edc1c4897782e3db73d65687cec4"
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/solution/main.cpp",
+      "sha256": "0a21ada4a5df1a065a298115cd4dc96a38e0eb4c07f006f6999a65f56ca32bbb"
+    },
+    {
+      "path": "12-algorithms-and-containers/01-understand-iterators/test.js",
+      "sha256": "d68b5ad643e0bdf1ef0b7acc880c3e593dcb14c824d09a378d06a45423152da7"
+    },
+    {
+      "path": "12-algorithms-and-containers/02-sort-a-range/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/02-sort-a-range/lesson.md",
+      "sha256": "6edcf2bae159fa855701ba842f3304e89122ec019d7a14037088a6885a423a23"
+    },
+    {
+      "path": "12-algorithms-and-containers/02-sort-a-range/main.cpp",
+      "sha256": "3e44af3f1f7d7ca7fc0c4d618db1c62605d2a9b45eefb581e61e6348ac745b55"
+    },
+    {
+      "path": "12-algorithms-and-containers/02-sort-a-range/solution/main.cpp",
+      "sha256": "018e806041fd82a73e98bddb53f86ee70b55da95d40fd2d1efdf83bee5bb597f"
+    },
+    {
+      "path": "12-algorithms-and-containers/02-sort-a-range/test.js",
+      "sha256": "8011716388e9a4ea493b677b3a6e05860372c719deef42acd33e3b67f459f486"
+    },
+    {
+      "path": "12-algorithms-and-containers/03-find-and-count/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/03-find-and-count/lesson.md",
+      "sha256": "b136be3e7270b82ebd60b60ddbc1106ce2419517e01c818b4533df7121c28af3"
+    },
+    {
+      "path": "12-algorithms-and-containers/03-find-and-count/main.cpp",
+      "sha256": "b8df47157e9be7cebc044f02ccd782202a1693e0f85690f45ae3f70dbb4d1c15"
+    },
+    {
+      "path": "12-algorithms-and-containers/03-find-and-count/solution/main.cpp",
+      "sha256": "d1cdece5bcea36ba8e06a9113eea49418423107da3828f78681b2ba7b00686da"
+    },
+    {
+      "path": "12-algorithms-and-containers/03-find-and-count/test.js",
+      "sha256": "a468d1a9fd6b5c20f019799a57c5d27aeffa04d67ffc97c6ca1e586de333f5d8"
+    },
+    {
+      "path": "12-algorithms-and-containers/04-write-a-lambda/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/04-write-a-lambda/lesson.md",
+      "sha256": "5d2d478093b69701c0202e8d157e9bfdb648992be44f28cc93c73bbfa73e4e51"
+    },
+    {
+      "path": "12-algorithms-and-containers/04-write-a-lambda/main.cpp",
+      "sha256": "c8d7eb1ab6e43830a4cc4a9bc10e282b197f7fdf3c10cac0f6753583c465039e"
+    },
+    {
+      "path": "12-algorithms-and-containers/04-write-a-lambda/solution/main.cpp",
+      "sha256": "b6b66ae5f3392f7a2161028e20809e08edced87b59a72704125f45e37db20ba5"
+    },
+    {
+      "path": "12-algorithms-and-containers/04-write-a-lambda/test.js",
+      "sha256": "6e5b1f1ad46e1ecd5871a8d10737bfc94009181d927e819ee60814b0c1875ad3"
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/lesson.md",
+      "sha256": "c88ebd7110f45ff8c767d5a24468836c22c36d30c9757f28990f715a93a9dc7c"
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/main.cpp",
+      "sha256": "59892879fae36f655005171a61a9be441d80b4250cbf978144a41229930ab8da"
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/solution/main.cpp",
+      "sha256": "5c7fbf46125bbd0f27425bb9a25825a4acc32950b4187aa8a0021f8da6ce4d81"
+    },
+    {
+      "path": "12-algorithms-and-containers/05-capture-a-value/test.js",
+      "sha256": "afe91a373e21afd98ae0d359ee9bd91af77fe8c2cb6b70dd9c094a1b4884381a"
+    },
+    {
+      "path": "12-algorithms-and-containers/06-accumulate-a-total/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/06-accumulate-a-total/lesson.md",
+      "sha256": "c57a26c8eb1d34f585a4838369f3dbb2486975e28a0a8e0cff45268b6336e414"
+    },
+    {
+      "path": "12-algorithms-and-containers/06-accumulate-a-total/main.cpp",
+      "sha256": "8560265b0282e1e1450b4d60ca87f287953cf9fd872c3ab6400d5be2ca39da34"
+    },
+    {
+      "path": "12-algorithms-and-containers/06-accumulate-a-total/solution/main.cpp",
+      "sha256": "8792df719d6b649f02c6be02764404493de1b0b85d3360401ce83486ba7871ad"
+    },
+    {
+      "path": "12-algorithms-and-containers/06-accumulate-a-total/test.js",
+      "sha256": "1d973cb11018dd18dd2abe04cfc12fce290830f60e6049a5bdf59d9544db28e7"
+    },
+    {
+      "path": "12-algorithms-and-containers/07-look-up-with-map/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/07-look-up-with-map/lesson.md",
+      "sha256": "597eb0788266e3b4398bb3c749b8741171ac441820b982551fc3a810e69e129f"
+    },
+    {
+      "path": "12-algorithms-and-containers/07-look-up-with-map/main.cpp",
+      "sha256": "4a60353a2d8dc27c95e952ff836426e52c4f0bf9194c31d6d047e57350053fce"
+    },
+    {
+      "path": "12-algorithms-and-containers/07-look-up-with-map/solution/main.cpp",
+      "sha256": "32ad2598c2494be23f64f0856c49602d5152d9e0f01fb25af5f138a664395049"
+    },
+    {
+      "path": "12-algorithms-and-containers/07-look-up-with-map/test.js",
+      "sha256": "5b4030433c2bf4c9d95ba9085050267a8e9084f679417960f22f057dac05be35"
+    },
+    {
+      "path": "12-algorithms-and-containers/08-keep-unique-values/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/08-keep-unique-values/lesson.md",
+      "sha256": "9486c2e157108d677dc3324bc19b35f5a7e016f5762ac9a3f31c78f0e0fb12a1"
+    },
+    {
+      "path": "12-algorithms-and-containers/08-keep-unique-values/main.cpp",
+      "sha256": "a274dcc5ae651350cb20add1a440d7c18048e13c849f4768ea71e88ad48c6177"
+    },
+    {
+      "path": "12-algorithms-and-containers/08-keep-unique-values/solution/main.cpp",
+      "sha256": "40023d9610ba57b939e8f96bcc5bcdad1d7b7f773aa4507ef886edad372d1f3d"
+    },
+    {
+      "path": "12-algorithms-and-containers/08-keep-unique-values/test.js",
+      "sha256": "5e192ab67fcb53beabf8046ee15e8b36396b77f2def7b4c851045bff9094dd4f"
+    },
+    {
+      "path": "12-algorithms-and-containers/09-stack-and-queue/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/09-stack-and-queue/lesson.md",
+      "sha256": "01aac9a2244f4ad868b645226a51c5a6e814cd773bc93e288b70d1afeb87911c"
+    },
+    {
+      "path": "12-algorithms-and-containers/09-stack-and-queue/main.cpp",
+      "sha256": "5d45bfce298f74afd2d35c9d407d80e267da827535a954feae37ff607ac2b1cf"
+    },
+    {
+      "path": "12-algorithms-and-containers/09-stack-and-queue/solution/main.cpp",
+      "sha256": "181eea4dda3947eca56f84f9806395a092526e4efc113930b5990e4b44388de1"
+    },
+    {
+      "path": "12-algorithms-and-containers/09-stack-and-queue/test.js",
+      "sha256": "703159452e003d604593f1da86fe0e3320c055a943a0cb1f6b1d55279c984365"
+    },
+    {
+      "path": "12-algorithms-and-containers/10-work-at-both-ends/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/10-work-at-both-ends/lesson.md",
+      "sha256": "334cbf877a4addfe2b76f8ca8957e30e24fba707094c50f43d628bcd288015f2"
+    },
+    {
+      "path": "12-algorithms-and-containers/10-work-at-both-ends/main.cpp",
+      "sha256": "98699b63c500a685349732aa8389bfe9d91d9369c070069a09dce0cb414ece38"
+    },
+    {
+      "path": "12-algorithms-and-containers/10-work-at-both-ends/solution/main.cpp",
+      "sha256": "95a155947b4afebfd15c8007f474f5db3c343a9a2adb784f5931e7afefd1ef43"
+    },
+    {
+      "path": "12-algorithms-and-containers/10-work-at-both-ends/test.js",
+      "sha256": "ba62b05a7ebab965af7ee428101e76457ba276ce7dab1e2d273b939a7d03bdbf"
+    },
+    {
+      "path": "12-algorithms-and-containers/11-insert-in-a-list/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/11-insert-in-a-list/lesson.md",
+      "sha256": "2cde145b22355a463b9edf8494ebe0a8874e9deadf257c5e61d1f3682fe4ba75"
+    },
+    {
+      "path": "12-algorithms-and-containers/11-insert-in-a-list/main.cpp",
+      "sha256": "2c35f254808066753643ce9fa189d7b10c6776bd24cae931cfbc8f9b9500fcc4"
+    },
+    {
+      "path": "12-algorithms-and-containers/11-insert-in-a-list/solution/main.cpp",
+      "sha256": "99e7df28ff62acabc42cc9d44aececc6f4fae68c72a792494388140dbbacd53a"
+    },
+    {
+      "path": "12-algorithms-and-containers/11-insert-in-a-list/test.js",
+      "sha256": "f56a7e00cd3af0643937626ff94054658a9280db94ca660525b42617407678cc"
+    },
+    {
+      "path": "12-algorithms-and-containers/12-organize-a-packing-list/files.yaml",
+      "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+    },
+    {
+      "path": "12-algorithms-and-containers/12-organize-a-packing-list/lesson.md",
+      "sha256": "c2fb97ca506ebcdae690d86b454a6f84ccbaf1ce1f341eb30242ad94ade5947b"
+    },
+    {
+      "path": "12-algorithms-and-containers/12-organize-a-packing-list/main.cpp",
+      "sha256": "410007b85d4b699da22d0cdbe51960330160729e48d8660d6dae952aa2a619f9"
+    },
+    {
+      "path": "12-algorithms-and-containers/12-organize-a-packing-list/solution/main.cpp",
+      "sha256": "0fa308d20b5d98fe29f822ac182b39007ad67cd3aae6c8d1d9bbfce95101190b"
+    },
+    {
+      "path": "12-algorithms-and-containers/12-organize-a-packing-list/test.js",
+      "sha256": "58d7b4cc854e6ee67cafd012c37d2e88c8a6853c8d92e67c983ff96a6bdf3f10"
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/index.yaml",
+      "sha256": "d7832429391c59fa54c2ecd6d5f440438cdf5355115ab0bfec08fe9c5013f394"
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q01.md",
+      "sha256": "977880c82a0f3a62d662f0013cd10debdb3be61eb8204eb25ccb5b56c0689495"
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q02.md",
+      "sha256": "b67db05bfd08cc1f7caf4d8a38f8157891a12b27647553b2945189b8ced5078a"
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q03.md",
+      "sha256": "46b5edd4489e9a8944e30ac1b89ff35c5f4c1b788c49c851e63faaa0d2d6a8e8"
+    },
+    {
+      "path": "12-algorithms-and-containers/quiz/q04.md",
+      "sha256": "44ed2bf8ed0a4e279aeaa311e6407386dfa7425f02e74fa7c10ce1301fc07a4f"
+    }
+  ]
+}

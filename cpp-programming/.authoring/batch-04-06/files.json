@@ -1,0 +1,486 @@
+[
+  {
+    "path": "04-loops/01-what-is-a-loop/lesson.md",
+    "sha256": "e017db6ee6f75b4e56630d5fea80acf976d110e4a23207617b39091c0c296ae0"
+  },
+  {
+    "path": "04-loops/02-repeat-with-while/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "04-loops/02-repeat-with-while/lesson.md",
+    "sha256": "8ae989f0400bb035d5cc19ed006696e6ebd630c63bc9532b70c4d2f4df777c03"
+  },
+  {
+    "path": "04-loops/02-repeat-with-while/main.cpp",
+    "sha256": "5c691497b9487cb62d24dd99e85fac685160c02feb18d9a6bcb4b4ebec9d60b5"
+  },
+  {
+    "path": "04-loops/02-repeat-with-while/solution/main.cpp",
+    "sha256": "e92e457c5d88fc4beea2ecb147651398c21328ee7820bd90386223c2076e9f60"
+  },
+  {
+    "path": "04-loops/02-repeat-with-while/test.js",
+    "sha256": "58dfd301f0b601b2619947763ff92788ac690d532c211ccfd772f3b4854e83b5"
+  },
+  {
+    "path": "04-loops/03-count-with-for/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "04-loops/03-count-with-for/lesson.md",
+    "sha256": "86ec99d462ae470b88dbba850e90c7dcf6004fd3119bb3b3179098b01aba8393"
+  },
+  {
+    "path": "04-loops/03-count-with-for/main.cpp",
+    "sha256": "2717fb28e1893a7d58d8e469853458ad6e6f705b05f064987eb8a5ffd4d976e9"
+  },
+  {
+    "path": "04-loops/03-count-with-for/solution/main.cpp",
+    "sha256": "cf1e56b9fc39e4f5a8dcd95081e6104ac277762380af217f893d6da130da99ea"
+  },
+  {
+    "path": "04-loops/03-count-with-for/test.js",
+    "sha256": "038e4c8ca424769c47819e48f0ec56a5f800acffc6be01e7eea0d34fe31b053d"
+  },
+  {
+    "path": "04-loops/04-build-a-running-total/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "04-loops/04-build-a-running-total/lesson.md",
+    "sha256": "1900277fd8daaeb119ed4a9a2a8017c5da8855bf289367fbf9adb05f06091c61"
+  },
+  {
+    "path": "04-loops/04-build-a-running-total/main.cpp",
+    "sha256": "6062c62f83c75ce1ee7ca4b45fcb05bdab4a5bb7050d295610e0d1f8dcdac1ae"
+  },
+  {
+    "path": "04-loops/04-build-a-running-total/solution/main.cpp",
+    "sha256": "8bb3eaf326be06bec14671066c0ca8f2e46ba5135b0232bf195dd305307bfe78"
+  },
+  {
+    "path": "04-loops/04-build-a-running-total/test.js",
+    "sha256": "28b323e175ba8ca8fb4f61bd13adf509491658f2d9fe0dc50f5dd9fb8f405f97"
+  },
+  {
+    "path": "04-loops/05-run-at-least-once/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "04-loops/05-run-at-least-once/lesson.md",
+    "sha256": "71181803f4c0cc86673df75b7a5f972a280a1e49cb27df0b6a315ce6c83caec1"
+  },
+  {
+    "path": "04-loops/05-run-at-least-once/main.cpp",
+    "sha256": "173086ccd6cf4e399690c41140993bdadae3d9aa7b2bdbb8efa016cae0749bb7"
+  },
+  {
+    "path": "04-loops/05-run-at-least-once/solution/main.cpp",
+    "sha256": "7618e6ce66982ecc8d887edbbf550400cf140d7a8f56063b9069a0369451b554"
+  },
+  {
+    "path": "04-loops/05-run-at-least-once/test.js",
+    "sha256": "f4219c070eff86563cafb0d31ea26db2f77ed609f5d6a3ee9bf6a5e9af9a03a9"
+  },
+  {
+    "path": "04-loops/06-stop-or-skip/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "04-loops/06-stop-or-skip/lesson.md",
+    "sha256": "e85a7ff17efa23950dc9ef9e54a0f1b3cbd335455ff1e2029741e03a9048a9a6"
+  },
+  {
+    "path": "04-loops/06-stop-or-skip/main.cpp",
+    "sha256": "cfe3196617cb9de9bce769163999ea322f4e2f95dccfdd693a58093273897036"
+  },
+  {
+    "path": "04-loops/06-stop-or-skip/solution/main.cpp",
+    "sha256": "af3123046ad1ee4b1fae0a9eee24cf53e482d68a292983c034db7856a6a409c0"
+  },
+  {
+    "path": "04-loops/06-stop-or-skip/test.js",
+    "sha256": "ef0eafe08353dbb4b20649cc8c9c334d2683541c114af8476226cc4c1ac828a5"
+  },
+  {
+    "path": "04-loops/07-rows-and-columns/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "04-loops/07-rows-and-columns/lesson.md",
+    "sha256": "f9cef90b799403909c09bad10bf16a382f4334acfafa4ed66eae4e8e05b7347f"
+  },
+  {
+    "path": "04-loops/07-rows-and-columns/main.cpp",
+    "sha256": "89697385053d119e30a1778eb54eb33e9c7b4314e83b805a3839f9d6b212cd1e"
+  },
+  {
+    "path": "04-loops/07-rows-and-columns/solution/main.cpp",
+    "sha256": "5555286ec0d6fd575faa4cc20e24f2d37e698b28efce5aacd6b0e3d88e7ac3fc"
+  },
+  {
+    "path": "04-loops/07-rows-and-columns/test.js",
+    "sha256": "79e710d7715b8defa7703f5fad0c5a7eeeebcd6aa7527e276716cb4c1ab9548a"
+  },
+  {
+    "path": "04-loops/08-plan-seating/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "04-loops/08-plan-seating/lesson.md",
+    "sha256": "ed3195a75cbb1a38dc6c7e9e0bca71d95c51fdb6d6048f6d7c3b73fb266eae67"
+  },
+  {
+    "path": "04-loops/08-plan-seating/main.cpp",
+    "sha256": "5f68cf73d4faeaf20c026951a301d95d422d540176722b77d8b1b0166ec67a01"
+  },
+  {
+    "path": "04-loops/08-plan-seating/solution/main.cpp",
+    "sha256": "c7c88820a2f565731c8944e58e06d22ba433c8477e3038a2a9cc6aa3f7778b77"
+  },
+  {
+    "path": "04-loops/08-plan-seating/test.js",
+    "sha256": "cf686c0827154d753d11cb2228384f032efde952f40674f7e7774db771a794d2"
+  },
+  {
+    "path": "04-loops/quiz/index.yaml",
+    "sha256": "ec8bb07964a080f9e456154e5740035b478ca33cfbc3ef5e022349de739f7192"
+  },
+  {
+    "path": "04-loops/quiz/q01.md",
+    "sha256": "911372f6b128317427b4b68f6255df9261dfc22ccf4717417b99a215c29fcc06"
+  },
+  {
+    "path": "04-loops/quiz/q02.md",
+    "sha256": "ea4c409d2bbe05c998e91a0337833c69938b0259a7aad4a9ac841a512f424e12"
+  },
+  {
+    "path": "04-loops/quiz/q03.md",
+    "sha256": "9989d92c0a05121a174eca5a04d354f8536ca386bfd814a2df031943c437fa2d"
+  },
+  {
+    "path": "04-loops/quiz/q04.md",
+    "sha256": "fc77b97e7ca23ee04a14b122e4ebc51eda6e439e28238035d09707f30c924681"
+  },
+  {
+    "path": "05-functions/01-return-a-result/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "05-functions/01-return-a-result/lesson.md",
+    "sha256": "bafcf45dca27bfc040c0af79b2870e6b38e24fcc60fd01082f346a5b9864cdf6"
+  },
+  {
+    "path": "05-functions/01-return-a-result/main.cpp",
+    "sha256": "974d7af1574cf131f7665d9d88b2a6432068be9ecc6e7ce9d9a2717d952d6003"
+  },
+  {
+    "path": "05-functions/01-return-a-result/solution/main.cpp",
+    "sha256": "43de98a043659bde71918fcfaaa9661fc8b0a2014418afbfa91595a07a03341b"
+  },
+  {
+    "path": "05-functions/01-return-a-result/test.js",
+    "sha256": "cf4ea3d81faa925299d5dd29627793c6514cc10d7fbf05be63247ff35ac0094b"
+  },
+  {
+    "path": "05-functions/02-pass-arguments/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "05-functions/02-pass-arguments/lesson.md",
+    "sha256": "9ee469592574fecc032c9b8d06052713ca8201e4f506201c6a9e041c79f38dc4"
+  },
+  {
+    "path": "05-functions/02-pass-arguments/main.cpp",
+    "sha256": "e91b7553bf9ecfd85d43ada75d42b086190de3d5e09641e45043345985647d92"
+  },
+  {
+    "path": "05-functions/02-pass-arguments/solution/main.cpp",
+    "sha256": "4451b821190ff0280580c3cd1ce3c4d63c9ef5ed3d0c232eef5def87db57202b"
+  },
+  {
+    "path": "05-functions/02-pass-arguments/test.js",
+    "sha256": "b3a2ed292ce35927e02939eea28ee0eff8372875be21e1e671867eacfcb6e45b"
+  },
+  {
+    "path": "05-functions/03-perform-an-action/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "05-functions/03-perform-an-action/lesson.md",
+    "sha256": "3d8bc78112b18ad5cae7d2e4ba95870228b79849f748f3d4cfef4a3aac21dd9f"
+  },
+  {
+    "path": "05-functions/03-perform-an-action/main.cpp",
+    "sha256": "07e2732b5030f246ba1d9fd31255c40cd84c81020ecea04912516eebb3b30342"
+  },
+  {
+    "path": "05-functions/03-perform-an-action/solution/main.cpp",
+    "sha256": "fbca4d89e7f55f6367b4be49d5c12fbcb79b78d92369e8f2d396236b8d147ad9"
+  },
+  {
+    "path": "05-functions/03-perform-an-action/test.js",
+    "sha256": "6f657c0385fc558716ad19e31756196bb5bf3c70701dff09864dd8cca950b454"
+  },
+  {
+    "path": "05-functions/04-local-names/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "05-functions/04-local-names/lesson.md",
+    "sha256": "435685593622d4cbdc7cae71899f252e3989a069b2ed14a55cde4edf644c32fd"
+  },
+  {
+    "path": "05-functions/04-local-names/main.cpp",
+    "sha256": "e987ea459091ee05ee55ee2db53bd34a10344ebc26c214d85facafa3ee6fec3e"
+  },
+  {
+    "path": "05-functions/04-local-names/solution/main.cpp",
+    "sha256": "758c11d2b8302b82cbdf68c5da3a8b851057e3971ce2530caee85132ae71f299"
+  },
+  {
+    "path": "05-functions/04-local-names/test.js",
+    "sha256": "390fe50380ec866513544e031534b8cd329d292dec0e81d4282de2a7e0636483"
+  },
+  {
+    "path": "05-functions/05-declare-before-use/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "05-functions/05-declare-before-use/lesson.md",
+    "sha256": "89da2519f7fb7db1746bc6a03b272e69b99194a6ac0dd1823346d4d8b9dff639"
+  },
+  {
+    "path": "05-functions/05-declare-before-use/main.cpp",
+    "sha256": "f870cc73345f3a82f1f7249d2109efd3138167c529ae4cf94edca41f6771380d"
+  },
+  {
+    "path": "05-functions/05-declare-before-use/solution/main.cpp",
+    "sha256": "f3fadcf0dcb9541a7de8abc540e01fe34b0b6ecff5aca7ba364cf8b2375c015b"
+  },
+  {
+    "path": "05-functions/05-declare-before-use/test.js",
+    "sha256": "9c1315310b0fbb11379e233f3ec767a098d45f3a945eaabdda10ceb7a482c87a"
+  },
+  {
+    "path": "05-functions/06-default-arguments/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "05-functions/06-default-arguments/lesson.md",
+    "sha256": "12599e8d6d25c2d63ae78f49b8bd2085439dab1a8c6dbb4814f9bbd406a54c41"
+  },
+  {
+    "path": "05-functions/06-default-arguments/main.cpp",
+    "sha256": "66dea7c98d7365d93466a1491961c97a06bd1c3dd01c2ac9eae8be437791815f"
+  },
+  {
+    "path": "05-functions/06-default-arguments/solution/main.cpp",
+    "sha256": "28cdd355ec7045c5580053d66554e8fdfe353be284f2b5cac293e33f7dd44bb2"
+  },
+  {
+    "path": "05-functions/06-default-arguments/test.js",
+    "sha256": "c8d490caef4cc0fb4565a8b7332b354fa9dad1a09286ccf5b75bc3c53c32a8ed"
+  },
+  {
+    "path": "05-functions/07-overload-a-function/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "05-functions/07-overload-a-function/lesson.md",
+    "sha256": "ba48c80ddefb329e9ad53f7543fd68ae5eacc65097290486cc5676d6b082673e"
+  },
+  {
+    "path": "05-functions/07-overload-a-function/main.cpp",
+    "sha256": "51c194837f62878aaf546450f63de326631101db48373ce6b4aba3f4fa67a929"
+  },
+  {
+    "path": "05-functions/07-overload-a-function/solution/main.cpp",
+    "sha256": "05a5d9bd0aaeae61af2b59f83adaf90d7e30cecaf733bab8862c58851642f342"
+  },
+  {
+    "path": "05-functions/07-overload-a-function/test.js",
+    "sha256": "f01667516c78bd7b0a5d0852b1286a30ccd4ff099ed03a4dda4caec99dd4bf9e"
+  },
+  {
+    "path": "05-functions/08-build-price-helpers/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "05-functions/08-build-price-helpers/lesson.md",
+    "sha256": "5abad46ccef52c2645fc8f31ac30eaea196fdd2391da5505baf0bc6ca62588cd"
+  },
+  {
+    "path": "05-functions/08-build-price-helpers/main.cpp",
+    "sha256": "b9f245fd1eec30ebbfe4de4620a7514f0f7e715cf9ea82c205d6682eff652137"
+  },
+  {
+    "path": "05-functions/08-build-price-helpers/solution/main.cpp",
+    "sha256": "564b14adef4d2b0f606a420f4fc57a08cb5e1b8ef619f392e9c0f5b9c88979dd"
+  },
+  {
+    "path": "05-functions/08-build-price-helpers/test.js",
+    "sha256": "08b515101e7ad9bc4e79ce92e1c228bc6b29476a2235f98985392db35400bf7d"
+  },
+  {
+    "path": "05-functions/quiz/index.yaml",
+    "sha256": "fe4494eeac1cd03fa95d3b20f581bc8c2e6154086285388edebd682ffcf2d9f8"
+  },
+  {
+    "path": "05-functions/quiz/q01.md",
+    "sha256": "b61cc8795e449a484175bf007a0c6d4f1aa6784eae1b4c56efa376a4d64ad482"
+  },
+  {
+    "path": "05-functions/quiz/q02.md",
+    "sha256": "4d47551a823b54f0cd72e36420fd44500d090abea8168d2d334b3ba2f7a3e15a"
+  },
+  {
+    "path": "05-functions/quiz/q03.md",
+    "sha256": "01ee6f5a17b0e8ba53293811a7c1fcd793b5f243735d7c2200c44f1eeef64c06"
+  },
+  {
+    "path": "05-functions/quiz/q04.md",
+    "sha256": "cb4d7872327cecb6d108803c044f017da0f9a7c5a059a67940920e119ce70ec8"
+  },
+  {
+    "path": "06-strings/01-store-and-join-text/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "06-strings/01-store-and-join-text/lesson.md",
+    "sha256": "70b6ac516a7e1795f180af015b064903cab17f7b6e1454912ba9f5d769ef1101"
+  },
+  {
+    "path": "06-strings/01-store-and-join-text/main.cpp",
+    "sha256": "8ef0b351d918737825ff2dba67876754bc5c3164ac4093151327961d7c24fbaa"
+  },
+  {
+    "path": "06-strings/01-store-and-join-text/solution/main.cpp",
+    "sha256": "9d88716d2c69f32feacc75c25dd308845b349f157bdf751d5da58f063c1a57b7"
+  },
+  {
+    "path": "06-strings/01-store-and-join-text/test.js",
+    "sha256": "56a3a1c8ade034924d7e0de29627a487873decbab45fde28bb1b4e076fd5ec1a"
+  },
+  {
+    "path": "06-strings/02-read-characters/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "06-strings/02-read-characters/lesson.md",
+    "sha256": "bd8e53cf9afc92c23c2a77883b05b1843e668ac7a9fec52914a94b276a82571c"
+  },
+  {
+    "path": "06-strings/02-read-characters/main.cpp",
+    "sha256": "67dadee252b25e8e64d67bec441e313f8cd4d6e4e92b4bc068cbcd15f2573717"
+  },
+  {
+    "path": "06-strings/02-read-characters/solution/main.cpp",
+    "sha256": "6f567495676c3a7b433dfd1a856650d16c565fd9b54893e47afe392acb66ea8e"
+  },
+  {
+    "path": "06-strings/02-read-characters/test.js",
+    "sha256": "a91dfc98aea487de04951411686ef67bed22312aff90a5cca959a71777a88f97"
+  },
+  {
+    "path": "06-strings/03-find-and-slice/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "06-strings/03-find-and-slice/lesson.md",
+    "sha256": "265225d618f724ca1442233d72d7719676042999bee7cbac3a92614ca52fd590"
+  },
+  {
+    "path": "06-strings/03-find-and-slice/main.cpp",
+    "sha256": "93b5977aea42c9ace2d77fc17056798540744d0f71f8551621036a7bf068cc24"
+  },
+  {
+    "path": "06-strings/03-find-and-slice/solution/main.cpp",
+    "sha256": "4e6db10e4dc02d60fbed4b28195f81f9891c2e23681188776bb675b63fa6b71e"
+  },
+  {
+    "path": "06-strings/03-find-and-slice/test.js",
+    "sha256": "db21c620f8d794d078b3fed8f860c28bcc681ac0cd11c77f6d0d23b2beb4381b"
+  },
+  {
+    "path": "06-strings/04-change-a-string/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "06-strings/04-change-a-string/lesson.md",
+    "sha256": "d542f732383fd71710a0cff512062920446af1633d0c57a437cafe4ee6d2f017"
+  },
+  {
+    "path": "06-strings/04-change-a-string/main.cpp",
+    "sha256": "a0ebd5f6cd2cf748475dad0c7a53d981b288169e77121cd70fb2e61f1a182ff6"
+  },
+  {
+    "path": "06-strings/04-change-a-string/solution/main.cpp",
+    "sha256": "7224b9811087a53786e8c2b852ba715fdf9919a51dd75e30a029f1eed28e8c5c"
+  },
+  {
+    "path": "06-strings/04-change-a-string/test.js",
+    "sha256": "a27bac0d6acb1e0111d1ff3de9737411df1c110e1962da6afa6c131ba51df569"
+  },
+  {
+    "path": "06-strings/05-read-values-from-text/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "06-strings/05-read-values-from-text/lesson.md",
+    "sha256": "7068079059b802577158f6a8051fb9cff04fa3b8bc44ddff15b3ff2048fae081"
+  },
+  {
+    "path": "06-strings/05-read-values-from-text/main.cpp",
+    "sha256": "277974c24c654c49756cf9986c8573005ada369176d7ee5927a7e929259f97d6"
+  },
+  {
+    "path": "06-strings/05-read-values-from-text/solution/main.cpp",
+    "sha256": "479eaeea77660e5d128498704e0b7282f746672729989244f8919cc9e8351864"
+  },
+  {
+    "path": "06-strings/05-read-values-from-text/test.js",
+    "sha256": "ecd6ea6d3675890c2587ec3f7d095497676a64231d3192ab0efffebab91c7505"
+  },
+  {
+    "path": "06-strings/06-write-a-text-report/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "06-strings/06-write-a-text-report/lesson.md",
+    "sha256": "b5327461591d5347165adc78b884444a0652a9fa84ae7ee549396012df8031bf"
+  },
+  {
+    "path": "06-strings/06-write-a-text-report/main.cpp",
+    "sha256": "66a36ac3d38ec7343f302ecdc2d00d957645983bc509ce6b3251fb72c2e95829"
+  },
+  {
+    "path": "06-strings/06-write-a-text-report/solution/main.cpp",
+    "sha256": "3e7d30a96b4a8f2adc5185a48d368831da00f57b81f6b41d13e440d84de36825"
+  },
+  {
+    "path": "06-strings/06-write-a-text-report/test.js",
+    "sha256": "afd598c54694b29869d13dbc2dd335c4dfad1abce438bb0d7244061339e1b3a8"
+  },
+  {
+    "path": "06-strings/quiz/index.yaml",
+    "sha256": "bb2be2ff678cecfd59eaa64767108015226fb4fd7f42901171b4f96011032f04"
+  },
+  {
+    "path": "06-strings/quiz/q01.md",
+    "sha256": "06413fbc98e9471d441221983eb8d88b7fe0b821501e0ab1ed1701af9cdb8d3c"
+  },
+  {
+    "path": "06-strings/quiz/q02.md",
+    "sha256": "b5fdb288b3300dbfa27b22c9bb2d56c8a20f79731c556171512014a1a606e046"
+  },
+  {
+    "path": "06-strings/quiz/q03.md",
+    "sha256": "52cbf1297bdc66e9844e5d6803a3667346653f3a069222ae3d8ae285629c594a"
+  },
+  {
+    "path": "06-strings/quiz/q04.md",
+    "sha256": "6f225a4e9c2975184bb4960e65ae1b26fea7c31564077c9ad426e6289acff7c1"
+  }
+]

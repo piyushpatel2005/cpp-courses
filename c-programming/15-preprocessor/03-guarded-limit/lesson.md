@@ -36,7 +36,9 @@ The same pattern protects a local header from repeated inclusion. This is a head
 ```c
 #ifndef WORKSHOP_RECORDS_H
 #define WORKSHOP_RECORDS_H
-struct Record { int count; };
+struct Record {
+    int count;
+};
 #endif
 ```
 

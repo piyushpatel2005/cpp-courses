@@ -17,7 +17,10 @@ The desk clerk prints kit labels from more than one record. Give the printing fu
 
 ```c run
 #include <stdio.h>
-struct Kit { const char *name; int pieces; };
+struct Kit {
+    const char *name;
+    int pieces;
+};
 void show_kit(struct Kit kit) {
     printf("%s: %d pieces\n", kit.name, kit.pieces);
 }

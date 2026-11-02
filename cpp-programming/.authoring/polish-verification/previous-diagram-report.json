@@ -1,0 +1,921 @@
+{
+  "count": 16,
+  "svg_count": 16,
+  "native_count": 16,
+  "course_root": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming",
+  "evidence_directory": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence",
+  "records": [
+    {
+      "slug": "read-a-program",
+      "lesson": "01-first-steps/04-read-a-program/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/04-read-a-program/read-a-program-example.svg",
+          "sha256": "ec13f2ae2a53a6d69eb6dd634c366a61fe6f65c128a98d90c4a118f0997a9b69"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/01-first-steps/04-read-a-program/read-a-program-example.excalidraw",
+          "sha256": "bf8dfbcfe207c6df77eb83b6ec3ea07db511fa1046aaee3f0338bfe3c85cc605"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/read-a-program.png",
+          "sha256": "0452695e6997de78bd76f021645b3784bef46368a47608680b623906f0f3d266"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/read-a-program-native.svg",
+          "sha256": "a1fa030d199fb04c5588a88bfdd35d98d0b491870d1f97592babca770c15d5f1"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/read-a-program-native.png",
+          "sha256": "441a7a68079cb4a64bc190089af9711df6e97d1f26abd2b7b0bef1ab6b0f550c"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/read-a-program-editor.png",
+          "sha256": "bf3d887dda00db0fe0cb2a45b38841cf750b46be11a107bae17e127275216c49"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 12
+      }
+    },
+    {
+      "slug": "choose-with-if",
+      "lesson": "03-decisions/03-choose-with-if/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/03-choose-with-if/choose-with-if-example.svg",
+          "sha256": "467dba09fd66b9984820e0d2a2decf2a56dafc28ca1af8539ee369adea14c39e"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/03-decisions/03-choose-with-if/choose-with-if-example.excalidraw",
+          "sha256": "c65a03ab7540370eb827319342919312da85de88092dce11922f3d32f7455b6f"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/choose-with-if.png",
+          "sha256": "ffb6765c6e4dc85be880311d753b6191c7dd57a86460f528be9f55c228fcabea"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/choose-with-if-native.svg",
+          "sha256": "baf61a0d2f758da15660b95a861d76613d6e7856dbf51b234030e2b64e02bb02"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/choose-with-if-native.png",
+          "sha256": "bd924aa01c0a8403052e48e5bb0101b642177216601946cffe55cca801145eb2"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/choose-with-if-editor.png",
+          "sha256": "9713cb3ef01d3edbbad447fa63f975acb6091cd238427eee276fba3a4b63c472"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 9
+      }
+    },
+    {
+      "slug": "what-is-a-loop",
+      "lesson": "04-loops/01-what-is-a-loop/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/01-what-is-a-loop/what-is-a-loop-example.svg",
+          "sha256": "76bfd82eb37a2189849bf1c89db5d1c37bdecd8c3daa3bfcc95a340d18c6e0e7"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/04-loops/01-what-is-a-loop/what-is-a-loop-example.excalidraw",
+          "sha256": "46591ea81d5392462be456c03cdcb8200e6dccb39c96e4c744712d2b1bcafb7a"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/what-is-a-loop.png",
+          "sha256": "7a8ef1a3685800a5632a7258aead2eb47167aa13f0d3d65b09564695bf53b37e"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/what-is-a-loop-native.svg",
+          "sha256": "486c43f465a5d71cbac53472d6cbaf18ca6d9eaf84b900f796d7a7118921cc1b"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/what-is-a-loop-native.png",
+          "sha256": "9a6ef80bf14dad1a7df94df63277df7bbb3998214f0af54a554f143aac27004d"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/what-is-a-loop-editor.png",
+          "sha256": "73444bd75c4bccc43079170d58d0b445fe0e43feee1c50401dc7dd782fd9da3e"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 9
+      }
+    },
+    {
+      "slug": "pass-arguments",
+      "lesson": "05-functions/02-pass-arguments/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/02-pass-arguments/pass-arguments-example.svg",
+          "sha256": "bd7568f67ba0a3e806f0669465fe28559300692a55660167e155475244de0968"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/05-functions/02-pass-arguments/pass-arguments-example.excalidraw",
+          "sha256": "f5646a0b2691bbc5675c0dceb3ef96c06f47ef76d59a14532987a3eed79a6f67"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/pass-arguments.png",
+          "sha256": "066964142f5738b5b7d33cf14d1344475c8205c54d6ebca2a3ac05e1f4eebdc2"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/pass-arguments-native.svg",
+          "sha256": "920e55f76101c478d7d6cfd585510de2e94507eab68054e9a88fa5a61e7b908d"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/pass-arguments-native.png",
+          "sha256": "9da8327b1f1595d65d6e73afd84cc093889735c6cc30bc5e1c17803be0f2844f"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/pass-arguments-editor.png",
+          "sha256": "f70886e945c0a438900f5515a9c3dc5ff183c1e590b9be422b90fff318618115"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 9
+      }
+    },
+    {
+      "slug": "fixed-size-arrays",
+      "lesson": "07-collections/01-fixed-size-arrays/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/01-fixed-size-arrays/fixed-size-arrays-example.svg",
+          "sha256": "4e51c343630433507e216b7741d4cbe7fd3a36e1bf66232b368a2b60f221f90c"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/01-fixed-size-arrays/fixed-size-arrays-example.excalidraw",
+          "sha256": "9261136aba0d86b27e41a2296881523fcf980087d1d27060dcb392af5ef7ea8f"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/fixed-size-arrays.png",
+          "sha256": "43bd8301f83f05c0ef4bd70b93060ce2781e64b982e6dee1552cd58675018d40"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/fixed-size-arrays-native.svg",
+          "sha256": "1f68559032774a22e13e7c8c30e917cdebc54c69f70d141d06476d2fe0d50544"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/fixed-size-arrays-native.png",
+          "sha256": "761cda9da8b54bc4efcc433ca9f86c89b68d93e6902e7354f234fb4d2a3f6efe"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/fixed-size-arrays-editor.png",
+          "sha256": "6935975d827b97f46e396003271b57fb0ea01245c8a8e60bb72262679bccb3d8"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 13
+      }
+    },
+    {
+      "slug": "tables-of-values",
+      "lesson": "07-collections/05-tables-of-values/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/05-tables-of-values/tables-of-values-example.svg",
+          "sha256": "5b4109dde8e8c7f7fb220ceecbdca5cdbdadb49d45d7ca34dec297678c11a401"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/07-collections/05-tables-of-values/tables-of-values-example.excalidraw",
+          "sha256": "7f57b82d2b132b60a04d5e48f629aae11b8ac4aefe861762523ad60aeb7eab65"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/tables-of-values.png",
+          "sha256": "f5423c6c65999df25c9a0b6fc5aefa2bb710702ecd47f0e8a40d661b7e3fc939"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/tables-of-values-native.svg",
+          "sha256": "5532cbc7417d1ae35c6dbea82bf8b7e74ced8a372c3cfaea889e324b8226bf95"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/tables-of-values-native.png",
+          "sha256": "1d0c4d150c60500cdee5369f2192f23d22b04422686294a18d8d850fa1e8538f"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/tables-of-values-editor.png",
+          "sha256": "efe0a3f5f25eda22dd79732140d9acd96eaae92f21a4880e630bc0be57db4967"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 15
+      }
+    },
+    {
+      "slug": "another-name-for-a-value",
+      "lesson": "08-references-and-pointers/01-another-name-for-a-value/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/01-another-name-for-a-value/another-name-for-a-value-example.svg",
+          "sha256": "73de967e41ee4b2ed4b98dab18d88f9f4c2a4e2d199057bbab4f20bfb00e23da"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/01-another-name-for-a-value/another-name-for-a-value-example.excalidraw",
+          "sha256": "b5fff8ab0df3edcf24fdd8ae5c7f04837cd1d4ceee8bbdd74827a32e3dd06f5a"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/another-name-for-a-value.png",
+          "sha256": "a63397ec8638db645982fae6955f74edef3ab22ad180be7b7baf6f7ec1079fa0"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/another-name-for-a-value-native.svg",
+          "sha256": "671a24fbb075b124e96524c028667d79b6fad70d150bd1be066b86a15247b723"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/another-name-for-a-value-native.png",
+          "sha256": "2bd73088670b1acfa4764fa349887a458d5f1cabdd533fb4bd73dabb0b00460e"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/another-name-for-a-value-editor.png",
+          "sha256": "818707bae9f2ca9839643635fe7b9ecbc97b04a59b3cfa81d5b1272ddbc49c3e"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 10
+      }
+    },
+    {
+      "slug": "point-to-an-object",
+      "lesson": "08-references-and-pointers/04-point-to-an-object/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/04-point-to-an-object/point-to-an-object-example.svg",
+          "sha256": "d5e886615fda97e2f60c772ebfedc91c3cd0b6f8a1f4717bb21de9afe6ad6a4d"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/04-point-to-an-object/point-to-an-object-example.excalidraw",
+          "sha256": "fd4081523c414f69d717528c14f083d0cede18a37de86dfa364c5cf103670b8b"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/point-to-an-object.png",
+          "sha256": "42a74333ae04cef24e04f13a485186e9126493fffc53bb913a45f34a53cf22b2"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/point-to-an-object-native.svg",
+          "sha256": "906c827196bdd78c23992b57c74c31e8ad1b41fef5d6c245e2c46c3de82c862d"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/point-to-an-object-native.png",
+          "sha256": "9c0fcbe7b259e8dc165e40ea9988839127e6f17e25f79cf8302365bce212dbc0"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/point-to-an-object-editor.png",
+          "sha256": "8a1689597c2e333799609ac0d24442ebcc682fe48b50dba9ff7a7b636d45707e"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 10
+      }
+    },
+    {
+      "slug": "respect-object-lifetimes",
+      "lesson": "08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/07-respect-object-lifetimes/respect-object-lifetimes-example.svg",
+          "sha256": "14fe2ca14c419f417489960f6ca28ea7348922cc7e390957c5b8ac2750016d30"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/08-references-and-pointers/07-respect-object-lifetimes/respect-object-lifetimes-example.excalidraw",
+          "sha256": "d3165bd6a9bd8869697fd8ca8a2de6c6e916b01292f2ad1903a3bf8d58166b95"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/respect-object-lifetimes.png",
+          "sha256": "fc622dcebb7cf64528d69d96f4fed4c6f8c128ac91e41dd0865a9b6e3b25443c"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/respect-object-lifetimes-native.svg",
+          "sha256": "069cc449dc86083ed2ca01cb02294db13a72112914cdd580bc0e88978e1bb21b"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/respect-object-lifetimes-native.png",
+          "sha256": "2baa6a11a08089c779c8b63efc6ca871032291250a8a0ca98e9f1955ebf6b338"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/respect-object-lifetimes-editor.png",
+          "sha256": "0def4c6a3e058c3f385586d8561b1006551064e1ef710c241aa085fe2678dbd5"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 11
+      }
+    },
+    {
+      "slug": "protect-an-invariant",
+      "lesson": "10-classes/03-protect-an-invariant/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/10-classes/03-protect-an-invariant/protect-an-invariant-example.svg",
+          "sha256": "9b01ce527db4cd000b35aab6ecb3959110bd5e1f4e0d9f3fc74fffbec83bbcb2"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/10-classes/03-protect-an-invariant/protect-an-invariant-example.excalidraw",
+          "sha256": "4ffdb0e4797469f8c14ceb4b7406c4ab41850b3f1599451d10c10a57e99ea89d"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/protect-an-invariant.png",
+          "sha256": "f6590c9c11cdd5f2850a01a7331d3a428e702808a977c3f11e6d0efb177601d9"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/protect-an-invariant-native.svg",
+          "sha256": "5aab87c0e446824fc0d3f3f65039dc5efa108f18c214679e35b2e372fed4537d"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/protect-an-invariant-native.png",
+          "sha256": "aacfdaecccab3ad23eb334c7b831ee537d57f194cbb2e85f933d0d2e5b9c34b8"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/protect-an-invariant-editor.png",
+          "sha256": "ee0c9fde25cacf096b488db5a168c96e4ff8fadeab83290efac8f062ed2b06a2"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 13
+      }
+    },
+    {
+      "slug": "transfer-ownership",
+      "lesson": "11-ownership/05-transfer-ownership/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/11-ownership/05-transfer-ownership/transfer-ownership-example.svg",
+          "sha256": "5eee8ebb3fc997da5de87832e712b023081a27d4bd727fee706c4ec742dd9263"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/11-ownership/05-transfer-ownership/transfer-ownership-example.excalidraw",
+          "sha256": "fd6d0c6cdce119659e9dde251430e3d677cff4e24942bc1eb93f5d460e8aa152"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/transfer-ownership.png",
+          "sha256": "4378556007c022ead80980e544464f36cf830c3b403eddb8c648983d7f70ce39"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/transfer-ownership-native.svg",
+          "sha256": "2b14556e4f1859da1cbac302f98745cbc3c1aeeaba0e9dcf49b81a2a1bc7ec36"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/transfer-ownership-native.png",
+          "sha256": "27fafb7807353404272d0ea667805a86a6987a38d0a8d948cb0c7d1a97110bad"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/transfer-ownership-editor.png",
+          "sha256": "66b57885db9b0d32dc9ed892e41c7d7263cc09146970724fbb49cadb3b18ccf6"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 14
+      }
+    },
+    {
+      "slug": "understand-iterators",
+      "lesson": "12-algorithms-and-containers/01-understand-iterators/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/12-algorithms-and-containers/01-understand-iterators/understand-iterators-example.svg",
+          "sha256": "b952cf6e1518e6ed31bf407a1695cf1d04618bbf3c1b5f7d528e65b28c0867a8"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/12-algorithms-and-containers/01-understand-iterators/understand-iterators-example.excalidraw",
+          "sha256": "1a3017eaa21cc91c227ebb985eb2c2b292858675e0ce69f84124260efa8ee314"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/understand-iterators.png",
+          "sha256": "4f212d5e28885017fdadfb2d8e81d345034f2b2487de3c84aa8efbdf122097a2"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/understand-iterators-native.svg",
+          "sha256": "88c21c5fb08a0a77ab3070f03327875c9fd45a8f64795323601b37f5ee15d3af"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/understand-iterators-native.png",
+          "sha256": "a368bf2a1a99e8333a626963fc79f23d78c491fcdaa0f3186e61a2c9b9db4efc"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/understand-iterators-editor.png",
+          "sha256": "281b22998ee89dc9df744ba582c5721aa9b60d6a334b60a19ebf328db27e86c7"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 11
+      }
+    },
+    {
+      "slug": "capture-a-value",
+      "lesson": "12-algorithms-and-containers/05-capture-a-value/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/12-algorithms-and-containers/05-capture-a-value/capture-a-value-example.svg",
+          "sha256": "7ce111872e0cfa05b55bb74cea420e20c5a42a9ca72153c487d9e316120fea5c"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/12-algorithms-and-containers/05-capture-a-value/capture-a-value-example.excalidraw",
+          "sha256": "8f27473699aec78e96dffd90406dd721ba39d5e0b48b2868369be63dd5d262c8"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/capture-a-value.png",
+          "sha256": "87af23634ec5490c662cb97f4fd08a0b4eb08e857cc85c159d301e26c6da90ca"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/capture-a-value-native.svg",
+          "sha256": "57892aced54d3f5311c3723f198d3fc57d88ebe1276efefe15208ebf5f17917d"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/capture-a-value-native.png",
+          "sha256": "97dd3f2d587059b512bf985081feca53608f9f27e1691acc72188bd9c994bbbd"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/capture-a-value-editor.png",
+          "sha256": "72530b0a6f6e48a6a11d617fd92fbc08f9c91247fc1fba904c28870bdc818375"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 11
+      }
+    },
+    {
+      "slug": "write-a-function-template",
+      "lesson": "13-reusable-code/05-write-a-function-template/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/05-write-a-function-template/write-a-function-template-example.svg",
+          "sha256": "20af7c29d102803a5a7f1509ce2f1de48b90d7ec3f63c7b43c92e67801f2a83c"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/05-write-a-function-template/write-a-function-template-example.excalidraw",
+          "sha256": "1b7b74877f10165f5621e67ea9f3424a7456b5c5ce991f3555911ad2e8ddc535"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/write-a-function-template.png",
+          "sha256": "cc11f1c0ef9d92dc71d34ce7c80a27f25b0f4c547672c41491d8da1cc809a074"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/write-a-function-template-native.svg",
+          "sha256": "fda1f843e347664363b67fe9dc3238016455e92c6f0fa0d0563aaa3b1c1ee6fe"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/write-a-function-template-native.png",
+          "sha256": "50dc10a181f6475e6fb97fabeb94980617c6276a1f8539cd4ac70f4ce5b307bf"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/write-a-function-template-editor.png",
+          "sha256": "90a5dae388d1912d75efd58dffb1a365bc4cbb6ef73c52342780575efd7d9107"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 12
+      }
+    },
+    {
+      "slug": "follow-recursion",
+      "lesson": "13-reusable-code/09-follow-recursion/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/09-follow-recursion/follow-recursion-example.svg",
+          "sha256": "e6b5e13e83de7981d8435dac4f05dce516f989608e1e750bf2ded62568de0ae7"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/13-reusable-code/09-follow-recursion/follow-recursion-example.excalidraw",
+          "sha256": "5e9c944e7f4895c6a3dbc04effce6e6a36a00e5d27cbb73d8b156262be85808c"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/follow-recursion.png",
+          "sha256": "ff352ae798df7b0f6306c814a5972e9cd5171a22624f1e25bd95b35e6f9974ce"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/follow-recursion-native.svg",
+          "sha256": "a668c76b85b692c132d038129dac028c0dd95a3d8d29ca9eceffdcae4b896995"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/follow-recursion-native.png",
+          "sha256": "be1a250f1b6c9e6964c10da22bb1e557402d822bb81520b084bbe4775a60b5d2"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/follow-recursion-editor.png",
+          "sha256": "864004a4cd42fcd64781cba5c3c3ab80bf1a85577c944970654cefd75af9aec9"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 14
+      }
+    },
+    {
+      "slug": "override-a-virtual-function",
+      "lesson": "14-inheritance/02-override-a-virtual-function/lesson.md",
+      "reading_width": 480,
+      "review": {
+        "faithfulness": "pass",
+        "coverage": "pass",
+        "readability": "pass",
+        "layout_connectors": "pass",
+        "style_consistency": "pass",
+        "deliverability": "pass"
+      },
+      "files": {
+        "svg": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/14-inheritance/02-override-a-virtual-function/override-a-virtual-function-example.svg",
+          "sha256": "1a45aece9a4dcb5c11efa89c44d0ef369e1275753ea964a35bd178dc94ba5ce3"
+        },
+        "native": {
+          "path": "/Users/piyush.patel/IdeaProjects/cpp-courses/cpp-programming/14-inheritance/02-override-a-virtual-function/override-a-virtual-function-example.excalidraw",
+          "sha256": "42a34c069ce077dd4ae830155633ac86103c9bb67b02d54ff9b37024f27ed95e"
+        },
+        "render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/override-a-virtual-function.png",
+          "sha256": "bc5fcca2f389c8ff0f4de353f131cf62a716aac5dd483dff5d85211e79efc52a"
+        },
+        "native_export": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/override-a-virtual-function-native.svg",
+          "sha256": "eb14aa08e9a4347863edd8a6f7ff10a8aef4b4062f47d0a0a755b37217620f26"
+        },
+        "native_render": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/override-a-virtual-function-native.png",
+          "sha256": "b37a2f11cbcf73f21b9b43697acb0933b92560eed818b0db104f0d6e8b89e6c5"
+        },
+        "editor_screenshot": {
+          "path": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/diagrams/evidence/override-a-virtual-function-editor.png",
+          "sha256": "9fa2e75df691e67c9bd2008b10f773c4714243fa44126941f6db49c3e9415c4c"
+        }
+      },
+      "editor_edit_export_reload": true,
+      "geometry": {
+        "over": [],
+        "hits": [],
+        "textCount": 10
+      }
+    }
+  ],
+  "negative_controls": {
+    "misaligned_endpoint": "rejected",
+    "crossing_card": "rejected"
+  },
+  "fixture_execution": "Ready\nAll 16 illustrative mechanisms verified\n",
+  "glossary_sources": [
+    {
+      "lesson": "01-first-steps/04-read-a-program/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "03-decisions/03-choose-with-if/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "04-loops/01-what-is-a-loop/lesson.md",
+      "exists": true,
+      "sha256": "e017db6ee6f75b4e56630d5fea80acf976d110e4a23207617b39091c0c296ae0"
+    },
+    {
+      "lesson": "05-functions/02-pass-arguments/lesson.md",
+      "exists": true,
+      "sha256": "9ee469592574fecc032c9b8d06052713ca8201e4f506201c6a9e041c79f38dc4"
+    },
+    {
+      "lesson": "07-collections/01-fixed-size-arrays/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "07-collections/05-tables-of-values/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "08-references-and-pointers/01-another-name-for-a-value/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "08-references-and-pointers/04-point-to-an-object/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "10-classes/03-protect-an-invariant/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "11-ownership/05-transfer-ownership/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "12-algorithms-and-containers/01-understand-iterators/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "12-algorithms-and-containers/05-capture-a-value/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "13-reusable-code/05-write-a-function-template/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "13-reusable-code/09-follow-recursion/lesson.md",
+      "exists": false,
+      "sha256": null
+    },
+    {
+      "lesson": "14-inheritance/02-override-a-virtual-function/lesson.md",
+      "exists": false,
+      "sha256": null
+    }
+  ],
+  "corrections": [
+    "Added clear gaps behind center-line labels in canonical SVG and bound labels in native arrows.",
+    "Bounded counter update by 100 - count to avoid suggesting unchecked signed overflow preserves the invariant."
+  ],
+  "limitations": [
+    "Independent illustrative examples, not lesson exercise answers.",
+    "Actual editor API text update/export/reload tested, not keyboard-driven editing.",
+    "Native Arial/Helvetica family 2 deliberately matches canonical sans-serif typography; native exported padding and corner radius differ slightly.",
+    "Native connectors have edge bindings; substantial layout changes may require manual orthogonal-bend adjustment.",
+    "Native Excalidraw has no per-text bold-weight property; hierarchy uses size.",
+    "Browser course integration remains parent-owned; no lesson links edited."
+  ],
+  "card_label_checks": {
+    "result": [
+      {
+        "slug": "read-a-program",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "choose-with-if",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "what-is-a-loop",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "pass-arguments",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "fixed-size-arrays",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "tables-of-values",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "another-name-for-a-value",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "point-to-an-object",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "respect-object-lifetimes",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "protect-an-invariant",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "transfer-ownership",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "understand-iterators",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "capture-a-value",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "write-a-function-template",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "follow-recursion",
+        "cardTextInsets": "pass"
+      },
+      {
+        "slug": "override-a-virtual-function",
+        "cardTextInsets": "pass"
+      }
+    ],
+    "oversizedTextNegativeControl": "rejected"
+  },
+  "evidence_hashes": {
+    "sheet-7-native.png": "9c251ddb815c456d3ce79da42ec2e07d17372f8310bb946b0c8689019d8360a5",
+    "sheet-2-native.png": "69dc53ed4afa4eb1212f75923b1b450b5c611bfa67dfbe7b1c85967e350254f0",
+    "sheet-8-native.png": "2aec6c838de00a9e4abced12dba34879c79773235dba3c4756e79745a07684c2",
+    "sheet-5-native.png": "fe56bdf18613dbc68e2c43e9d3a230b6355dbeb2226560de1f6ebbb0bb4d60f2",
+    "sheet-8.png": "c4b496410368355c435999e3bb2e445523c64cd26227ef20056f1827fb65d38a",
+    "sheet-6.png": "e052f9e169bb08ad9723e56af9198293b355ed047f60f85b1eab795fbb4b3492",
+    "sheet-7.png": "9d2fdfcbe5632f35949ed9c4838b76e95e992bd3488d9cd13ea4e54963b1b37d",
+    "sheet-3-native.png": "01a2cc80e4dbd08f91ed823e254d13769500a4dd5eff14c5103c5c72352d5df1",
+    "sheet-5.png": "ad3c9654ad2a568f322efcb1c47968eaf6f1933eaf8a91f986602b09d8e37fdb",
+    "sheet-4.png": "c4f7472b54bc8bc1556f08059ae86777da91cf45ffa6d69e3a62a52f2b3a7bf7",
+    "sheet-1.png": "478965476a42262c8961c33d30856b5ff57d2eadf5f29bf3cb9dfac48b42b690",
+    "sheet-3.png": "40120642a05fdbe5e43919506feb051d4b22694d25f80114a6ec28e02849c60d",
+    "sheet-6-native.png": "89c0d78a0bd87384cf03f05c332b0d48616ed36365afe55a27b61834d479be5e",
+    "sheet-2.png": "9d5d5df5eaf945f2c4a5d9bda11adaf2579208344a7700513851eae5f6e2e0ef",
+    "sheet-1-native.png": "77e63e8933c32c564f3e2877b6e4c54bd500b10c5599804ffe5caf0f21c6d941",
+    "sheet-4-native.png": "9361fb7526da420613f5f080533a719f048750aad80d4cb341ccc8b24cb29521"
+  },
+  "verification_source_hashes": {
+    "generate.py": "ed4543293e9ea138fc9293fea311e80af25c4975e933fb27520d32d1a1e88036",
+    "verify.mjs": "a757ea0aa344db624e1cbc43f3cf5fef1772111920c2c570ab3b4d037412ca9e",
+    "check-labels.mjs": "fb44093001cbca4ce762b00fe69d86e5cd4ff9d558ac11db5244d652639a4de4",
+    "fixtures.cpp": "8281e722406efaaec0e5193aaf8ec9eb9599fd96fffad588cd1d3785d6263162"
+  }
+}

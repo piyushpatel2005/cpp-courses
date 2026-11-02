@@ -1,0 +1,538 @@
+{
+  "first-steps/write-two-lines/solution": {
+    "code": "#include <iostream>\n\nint main() {\n    std::cout << \"Book swap\" << \"\\n\";\n    // Add the location here.\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "first-steps/announcement-card/solution": {
+    "code": "#include <iostream>\n\nint main() {\n    int places = 0;\n    std::cout << \"Community workshop\" << \"\\n\";\n    std::cout << \"Places: \" << places << \"\\n\";\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "values-and-calculations/choose-a-type/solution": {
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int guests = 14;\n    double hours = 0.0;\n    std::string room = \"Pending\";\n    std::cout << \"Guests: \" << guests << \"\\n\";\n    std::cout << \"Hours: \" << hours << \"\\n\";\n    std::cout << \"Room: \" << room << \"\\n\";\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false,
+      false
+    ]
+  },
+  "values-and-calculations/characters-and-booleans/solution": {
+    "code": "#include <iostream>\n\nint main() {\n    char zone = 'A';\n    bool open = false;\n    std::cout << \"Zone: \" << zone << \"\\n\";\n    std::cout << std::boolalpha;\n    std::cout << \"Open: \" << open << \"\\n\";\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "values-and-calculations/arithmetic-and-precedence/solution": {
+    "code": "#include <iostream>\n\nint main() {\n    int packs = 3;\n    int cupsPerPack = 6;\n    int spareCups = 4;\n    int tables = 2;\n    int mainChairs = 5;\n    int extraChairs = 2;\n    int cups = packs * cupsPerPack + spareCups;\n    int chairs = 0;\n    std::cout << \"Cups: \" << cups << \"\\n\";\n    std::cout << \"Chairs: \" << chairs << \"\\n\";\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "values-and-calculations/division-and-remainders/solution": {
+    "code": "#include <iostream>\n\nint main() {\n    int tags = 29;\n    int perBundle = 6;\n    int bundles = tags / perBundle;\n    int loose = 0;\n    std::cout << \"Bundles: \" << bundles << \"\\n\";\n    std::cout << \"Loose tags: \" << loose << \"\\n\";\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "values-and-calculations/calculate-a-receipt/solution": {
+    "code": "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int quantity = 3;\n    int unitCents = 275;\n    int deliveryCents = 125;\n    int subtotalCents = quantity * unitCents;\n    int totalCents = 0;\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Subtotal: $\" << static_cast<double>(subtotalCents) / 100 << \"\\n\";\n    std::cout << \"Amount due: $\" << static_cast<double>(totalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "decisions/compare-values/solution": {
+    "code": "#include <iostream>\n\nint main() {\n    int bookings = 18;\n    int capacity = 20;\n    bool hasSpace = bookings < capacity;\n    bool full = true;\n    std::cout << std::boolalpha;\n    std::cout << \"Has space: \" << hasSpace << \"\\n\";\n    std::cout << \"Full: \" << full << \"\\n\";\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "decisions/combine-conditions/solution": {
+    "code": "#include <iostream>\n\nint main() {\n    bool registered = true;\n    bool hasBadge = true;\n    bool walkIn = false;\n    bool ready = registered && hasBadge;\n    bool eligible = false;\n    bool needsRegistration = true;\n    std::cout << std::boolalpha;\n    std::cout << \"Ready: \" << ready << \"\\n\";\n    std::cout << \"Eligible: \" << eligible << \"\\n\";\n    std::cout << \"Needs registration: \" << needsRegistration << \"\\n\";\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false,
+      false
+    ]
+  },
+  "decisions/price-a-ticket/solution": {
+    "code": "#include <iostream>\n#include <iomanip>\n\nint main() {\n    int age = 16;\n    bool member = true;\n    int baseCents = 0;\n    if (age < 18) {\n        baseCents = 600;\n    } else {\n        baseCents = 1000;\n    }\n    int discountCents = 0;\n    int finalCents = 0;\n    std::cout << \"Base cents: \" << baseCents << \"\\n\";\n    std::cout << \"Discount cents: \" << discountCents << \"\\n\";\n    std::cout << std::fixed << std::setprecision(2);\n    std::cout << \"Ticket: $\" << static_cast<double>(finalCents) / 100 << \"\\n\";\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false,
+      false
+    ]
+  },
+  "loops/stop-or-skip/solution": {
+    "code": "#include <iostream>\n\nint main() {\n    int accepted = 0;\n    for (int entry = 1; entry <= 7; entry = entry + 1) {\n        if (entry == 4) {\n            break;\n        }\n        accepted = accepted + 1;\n    }\n    std::cout << \"Accepted: \" << accepted << '\\n';\n\n    int available = 0;\n    for (int seat = 1; seat <= 5; seat = seat + 1) {\n        // Skip seat 3 before counting it.\n        available = available + 1;\n    }\n    std::cout << \"Available: \" << available << '\\n';\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "loops/plan-seating/solution": {
+    "code": "#include <iostream>\n\nint main() {\n    int capacity = 0;\n    for (int row = 1; row <= 4; row = row + 1) {\n        capacity = capacity + row + 2;\n    }\n    std::cout << \"Capacity: \" << capacity << '\\n';\n\n    int reservedRows = 0;\n    // Count rows 1 and 2 using a condition in a loop.\n    std::cout << \"Reserved rows: \" << reservedRows << '\\n';\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "functions/overload-a-function/solution": {
+    "code": "#include <iostream>\n\nint doubleAmount(int amount) {\n    return amount * 2;\n}\n\ndouble doubleAmount(double amount) {\n    return 0.0;\n}\n\nint main() {\n    std::cout << \"Whole: \" << doubleAmount(7) << '\\n';\n    std::cout << \"Decimal: \" << doubleAmount(2.25) << '\\n';\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "functions/build-price-helpers/solution": {
+    "code": "#include <iostream>\n\nint itemsCents(int quantity, int unitCents) {\n    return quantity * unitCents;\n}\n\nint deliveryCents(int subtotalCents) {\n    return -1;\n}\n\nint main() {\n    std::cout << \"Items: \" << itemsCents(4, 325) << '\\n';\n    std::cout << \"Delivery small: \" << deliveryCents(1300) << '\\n';\n    std::cout << \"Delivery boundary: \" << deliveryCents(2000) << '\\n';\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "strings/read-characters/solution": {
+    "code": "#include <iostream>\n#include <string>\n#include <cstddef>\n\nint main() {\n    std::string code = \"BOOK\";\n    char first = code[0];\n    std::cout << \"First: \" << first << '\\n';\n    std::cout << \"Walk: \";\n    // Visit each valid index and print its character.\n    std::cout << '\\n';\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "strings/find-and-slice/solution": {
+    "code": "#include <iostream>\n#include <string>\n#include <cstddef>\n\nstd::string afterSeparator(std::string text, std::size_t position) {\n    return \"\";\n}\n\nint main() {\n    std::string record = \"club:Garden\";\n    std::size_t separator = record.find(':');\n    if (separator != std::string::npos) {\n        std::cout << \"Separator: \" << separator << '\\n';\n    } else {\n        std::cout << \"Separator: missing\\n\";\n    }\n    std::cout << \"Name: \" << afterSeparator(record, 4) << '\\n';\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "strings/change-a-string/solution": {
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    std::string heading = \"garden club\";\n    heading[0] = 'G';\n    std::cout << \"Heading: \" << heading << '\\n';\n\n    std::string status = \"Booking\";\n    // Append the status suffix.\n    std::cout << \"Status: \" << status << '\\n';\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "strings/write-a-text-report/solution": {
+    "code": "#include <iostream>\n#include <sstream>\n#include <string>\n\nstd::string memberLabel(std::string first, std::string last) {\n    return \"\";\n}\n\nint main() {\n    std::istringstream source(\"The Quiet Orchard\\n\");\n    std::string title = \"\";\n    if (std::getline(source, title)) {\n        std::cout << \"Book: \" << title << '\\n';\n    } else {\n        std::cout << \"Book not read\\n\";\n    }\n    std::cout << \"Member: \" << memberLabel(\"Lena\", \"Ortiz\") << '\\n';\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "records/build-a-stock-report/solution": {
+    "code": "#include <string>\n#include <vector>\n#include <iostream>\nenum class StockState { ready, ordered };\nstruct Item {\n    std::string name;\n    int units;\n    StockState state;\n};\nint readyUnits(const std::vector<Item>& catalog) {\n    int total = 0;\n    for (const Item& item : catalog) {\n        if (item.state == StockState::ready) {\n            total += item.units;\n        }\n    }\n    return total;\n}\nint orderedItems(const std::vector<Item>& catalog) {\n    int count = 0;\n    for (const Item& item : catalog) {\n        // Task 2: count ordered records.\n    }\n    return count;\n}\nint main() {\n    std::vector<Item> catalog{\n        {\"Pens\", 8, StockState::ready},\n        {\"Pads\", 3, StockState::ordered},\n        {\"Clips\", 5, StockState::ready}\n    };\n    std::cout << \"Ready units: \" << readyUnits(catalog) << '\\n';\n    std::cout << \"Ordered items: \" << orderedItems(catalog) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "records/group-a-record/solution": {
+    "code": "#include <string>\n#include <iostream>\nstruct Item {\n    std::string name;\n    int units;\n};\nint main() {\n    Item item{\"Notebooks\", 0};\n    std::cout << \"Item: \" << item.name << '\\n';\n    std::cout << \"Units: \" << item.units << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "records/store-many-records/solution": {
+    "code": "#include <string>\n#include <vector>\n#include <iostream>\nstruct Item {\n    std::string name;\n    int units;\n};\nint main() {\n    std::vector<Item> arrivals{{\"Pens\", 2}};\n    arrivals.push_back(Item{\"Folders\", 6});\n    std::cout << \"Arrivals: \" << arrivals.size();\n    if (arrivals.size() > 1) {\n        std::cout << \" \" << arrivals[1].name << \" \" << arrivals[1].units;\n    }\n    std::cout << '\\n';\n    std::vector<Item> catalog{{\"Pads\", 5}, {\"Clips\", 9}};\n    int total = 0;\n    for (const Item& item : catalog) {\n        // Task 2: total the catalog units.\n    }\n    std::cout << \"Catalog units: \" << total << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "records/name-a-state/solution": {
+    "code": "#include <string>\n#include <iostream>\nenum class StockState { ready, ordered };\nstd::string label(StockState state) {\n    switch (state) {\n        case StockState::ready:\n            return \"In stock\"; // Task 1\n        case StockState::ordered:\n            return \"Pending\"; // Task 2\n    }\n    return \"Unknown\";\n}\nint main() {\n    std::cout << \"Ready label: \" << label(StockState::ready) << '\\n';\n    std::cout << \"Order label: \" << label(StockState::ordered) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "records/pass-a-record/solution": {
+    "code": "#include <string>\n#include <iostream>\nstruct Item {\n    std::string name;\n    int units;\n};\nbool hasStock(const Item& item) {\n    return item.units > 0; // Task 1\n}\nvoid addUnits(Item& item, int delivered) {\n    // Task 2: update the record.\n}\nint main() {\n    Item pens{\"Pens\", 6};\n    std::cout << \"Available: \" << hasStock(pens) << '\\n';\n    Item pads{\"Pads\", 2};\n    addUnits(pads, 5);\n    std::cout << \"Updated units: \" << pads.units << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "collections/walk-through-values/solution": {
+    "code": "#include <cstddef>\n#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> stock{4, 9, 2, 7};\n    int total = 0;\n    for (int units : stock) {\n        total += units;\n    }\n    std::cout << \"Units: \" << total << '\\n';\n    int largeBins = 0;\n    for (std::size_t i = 0; i < stock.size(); ++i) {\n        // Task 2: count values greater than five.\n    }\n    std::cout << \"Large bins: \" << largeBins << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "collections/tables-of-values/solution": {
+    "code": "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<std::vector<int>> shelves{{3, 5, 2}, {7, 4, 6}};\n    int selected = shelves[1][2]; // Task 1\n    std::cout << \"Selected: \" << selected << '\\n';\n    int total = 0;\n    for (std::vector<int> row : shelves) {\n        for (int units : row) {\n            // Task 2: add the current bin.\n        }\n    }\n    std::cout << \"Table total: \" << total << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "collections/fixed-size-arrays/solution": {
+    "code": "#include <array>\n#include <iostream>\nint main() {\n    std::array<int, 3> stock{8, 5, 12};\n    int middle = stock[1]; // Task 1\n    std::cout << \"Middle: \" << middle << '\\n';\n    std::size_t compartments = 0; // Task 2\n    std::cout << \"Compartments: \" << compartments << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "collections/summarize-stock/solution": {
+    "code": "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> stock{7, 2, 0, 5};\n    int total = 0;\n    for (int units : stock) {\n        total += units;\n    }\n    std::cout << \"Stock units: \" << total << '\\n';\n    int low = 0;\n    for (int units : stock) {\n        // Task 2: count bins below three.\n    }\n    std::cout << \"Low bins: \" << low << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "collections/understand-raw-arrays/solution": {
+    "code": "#include <iostream>\nint main() {\n    int counts[3]{6, 1, 8};\n    int first = counts[0]; // Task 1\n    std::cout << \"First: \" << first << '\\n';\n    int total = 0;\n    for (int count : counts) {\n        // Task 2: add this value.\n    }\n    std::cout << \"Raw total: \" << total << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "collections/grow-a-vector/solution": {
+    "code": "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> morning{3, 6};\n    morning.push_back(9);\n    std::cout << \"Morning count: \" << morning.size() << '\\n';\n    if (morning.size() > 2) {\n        std::cout << \"Morning added: \" << morning[2] << '\\n';\n    }\n    std::vector<int> afternoon{8};\n    // Task 2: append to afternoon.\n    std::cout << \"Afternoon total: \" << afternoon[0];\n    if (afternoon.size() > 1) {\n        std::cout << \" + \" << afternoon[1];\n    }\n    std::cout << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "collections/change-and-remove-values/solution": {
+    "code": "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> corrected{2, 7};\n    if (!corrected.empty()) {\n        corrected[0] = 11;\n    }\n    std::cout << \"Corrected: \" << corrected[0] << '\\n';\n    std::vector<int> canceled{6, 4, 9};\n    if (!canceled.empty()) {\n        // Task 2: remove the last count.\n    }\n    std::cout << \"Remaining: \" << canceled.size() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "references-and-pointers/check-for-null/solution": {
+    "code": "#include <iostream>\nint readOrMissing(const int* units) {\n    if (units == nullptr) {\n        return -1; // Task 1\n    }\n    return -99; // Task 2\n}\nint main() {\n    int stock = 8;\n    std::cout << \"Missing: \" << readOrMissing(nullptr) << '\\n';\n    std::cout << \"Present: \" << readOrMissing(&stock) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "references-and-pointers/const-and-pointers/solution": {
+    "code": "#include <iostream>\nint main() {\n    int first = 4;\n    int second = 10;\n    const int* view = &first;\n    view = &second;\n    std::cout << \"Viewed: \" << *view << '\\n';\n    int reserve = 7;\n    int* const link = &reserve;\n    // Task 2: change reserve through link.\n    std::cout << \"Linked: \" << reserve << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "references-and-pointers/pass-a-read-only-reference/solution": {
+    "code": "#include <vector>\n#include <iostream>\nint totalUnits(const std::vector<int>& values) {\n    int total = 0; // Task 1\n    for (int value : values) {\n        // Task 2: add the current value.\n    }\n    return total;\n}\nint main() {\n    std::vector<int> empty{};\n    std::vector<int> stock{3, 8, 4};\n    std::cout << \"Empty total: \" << totalUnits(empty) << '\\n';\n    std::cout << \"Stock total: \" << totalUnits(stock) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "references-and-pointers/point-to-an-object/solution": {
+    "code": "#include <iostream>\nint main() {\n    int smallBin = 3;\n    int largeBin = 12;\n    int* selected = &largeBin; // Task 1\n    std::cout << \"Selected units: \" << *selected << '\\n';\n    int reserve = 4;\n    int* reservePointer = &reserve;\n    // Task 2: update reserve through its pointer.\n    std::cout << \"Reserve: \" << reserve << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "classes/introduce-a-class/solution": {
+    "code": "#include <iostream>\nclass VisitorCounter {\nprivate:\n    int visitors = 0;\npublic:\n    void arrive() { /* TODO: record one visitor. */ }\n    int count() { return visitors; } // TODO: read the stored count.\n};\nint main() {\n    VisitorCounter morning;\n    morning.arrive();\n    morning.arrive();\n    std::cout << \"Morning: \" << morning.count() << '\\n';\n    VisitorCounter evening;\n    std::cout << \"Evening: \" << evening.count() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "classes/protect-an-invariant/solution": {
+    "code": "#include <iostream>\nclass Wallet {\nprivate:\n    int cents;\npublic:\n    Wallet(int start) : cents(start < 0 ? 0 : start) {}\n    bool spend(int amount) {\n        if (amount < 0 || amount > cents) { return false; }\n        // TODO: subtract an accepted amount here.\n        return true;\n    }\n    int balance() { return cents; }\n};\nint main() {\n    Wallet tooSmall(500);\n    bool accepted = tooSmall.spend(600);\n    std::cout << \"Too much: \" << accepted << ' ' << tooSmall.balance() << '\\n';\n    Wallet negative(500);\n    accepted = negative.spend(-20);\n    std::cout << \"Negative: \" << accepted << ' ' << negative.balance() << '\\n';\n    Wallet normal(500);\n    accepted = normal.spend(125);\n    std::cout << \"Paid: \" << accepted << ' ' << normal.balance() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "classes/compose-small-objects/solution": {
+    "code": "#include <iostream>\nclass Weight {\nprivate:\n    int kilograms;\npublic:\n    Weight(int kg) : kilograms(kg) {}\n    int kg() const { return kilograms; }\n};\nclass Delivery {\nprivate:\n    Weight weight;\n    int centsPerKg;\npublic:\n    Delivery(int kg, int rate) : weight(kg), centsPerKg(rate) {} // TODO\n    int kg() const { return weight.kg(); }\n    int cost() const { return 0; } // TODO: use the contained weight.\n};\nint main() {\n    Delivery parcel(3, 80);\n    std::cout << \"Kilograms: \" << parcel.kg() << '\\n';\n    std::cout << \"Cost cents: \" << parcel.cost() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "classes/share-a-class-constant/solution": {
+    "code": "#include <iostream>\nclass Box {\npublic:\n    static const int capacity = 8; // TODO\n    bool fits(int items) const { return false; } // TODO\n};\nconst int Box::capacity;\nint main() {\n    Box carton;\n    std::cout << \"Capacity: \" << Box::capacity << '\\n';\n    std::cout << \"Fits: \" << carton.fits(8) << ' ' << carton.fits(9)\n              << ' ' << carton.fits(-1) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "classes/build-a-basket/solution": {
+    "code": "#include <iostream>\n#include <vector>\n#include <cstddef>\nclass Basket {\nprivate:\n    std::vector<int> prices;\npublic:\n    void add(int cents) {\n        if (cents < 0) { return; }\n        prices.push_back(cents);\n    }\n    std::size_t count() const { return prices.size(); }\n    int total() const { return 0; } // TODO: sum the stored prices.\n};\nint main() {\n    Basket basket;\n    basket.add(150);\n    basket.add(-40);\n    basket.add(225);\n    std::cout << \"Items: \" << basket.count() << '\\n';\n    std::cout << \"Total cents: \" << basket.total() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "algorithms-and-containers/find-and-count/solution": {
+    "code": "#include <algorithm>\n#include <iostream>\n#include <vector>\nbool contains(const std::vector<int>& values, int wanted) {\n    return std::find(values.begin(), values.end(), wanted) != values.end(); // TODO: search and compare with end.\n}\nint copies(const std::vector<int>& values, int wanted) {\n    return 0; // TODO: count matches in this small collection.\n}\nint main() {\n    std::vector<int> codes{4, 7, 4, 9, 4};\n    std::cout << \"Found: \" << contains(codes, 7) << ' ' << contains(codes, 8) << '\\n';\n    std::cout << \"Copies: \" << copies(codes, 4) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "algorithms-and-containers/stack-and-queue/solution": {
+    "code": "#include <iostream>\n#include <stack>\n#include <queue>\nint main() {\n    std::stack<int> undo;\n    undo.push(3);\n    undo.push(7);\n    undo.pop();\n    std::cout << \"Undo next: \" << (undo.empty() ? -1 : undo.top()) << '\\n';\n    std::queue<int> waiting;\n    waiting.push(3);\n    waiting.push(7);\n    // TODO: remove the oldest waiting item.\n    std::cout << \"Waiting next: \" << (waiting.empty() ? -1 : waiting.front()) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "algorithms-and-containers/organize-a-packing-list/solution": {
+    "code": "#include <algorithm>\n#include <iostream>\n#include <set>\n#include <string>\n#include <vector>\n\n// Return true when the first value should come earlier.\nbool smallerFirst(int left, int right) {\n    return left < right;\n}\n\nstd::vector<int> ordered(std::vector<int> weights) {\n    std::sort(weights.begin(), weights.end(), smallerFirst);\n    return weights;\n}\nint heavyCount(const std::vector<int>& weights) {\n    return 0; // TODO: count weights of at least 5 kg.\n}\nstd::set<std::string> destinations(const std::vector<std::string>& names) {\n    std::set<std::string> result;\n    for (std::string name : names) {\n        // TODO: keep each distinct name.\n    }\n    return result;\n}\nint main() {\n    std::vector<int> weights{7, 2, 5, 2};\n    std::cout << \"Weights:\";\n    for (int kg : ordered(weights)) { std::cout << ' ' << kg; }\n    std::cout << '\\n';\n    std::cout << \"Heavy parcels: \" << heavyCount(weights) << '\\n';\n    std::cout << \"Destinations:\";\n    for (std::string name : destinations({\"West\", \"East\", \"West\"})) {\n        std::cout << ' ' << name;\n    }\n    std::cout << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false,
+      false
+    ]
+  },
+  "algorithms-and-containers/work-at-both-ends/solution": {
+    "code": "#include <deque>\n#include <iostream>\n#include <string>\nint main() {\n    std::deque<std::string> jobs{\"Sort\", \"Pack\"};\n    jobs.push_front(\"Inspect\");\n    // TODO: put the closing job last.\n    std::cout << \"First: \" << jobs.front() << '\\n';\n    std::cout << \"Last: \" << jobs.back() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reusable-code/organize-with-namespaces/solution": {
+    "code": "#include <iostream>\nnamespace morning {\n    int places() { return 18; }\n}\nnamespace evening {\n    int places() { return 24; }\n}\nint main() {\n    int morningPlaces = morning::places();\n    int eveningPlaces = 0;\n    std::cout << \"Morning: \" << morningPlaces << '\\n';\n    std::cout << \"Evening: \" << eveningPlaces << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reusable-code/name-a-type/solution": {
+    "code": "#include <iostream>\n#include <string>\n#include <vector>\nusing ReadingList = std::vector<std::string>;\nReadingList makeList() {\n    return {\"River\", \"Garden\", \"Trail\"};\n}\nstd::string firstTitle(const ReadingList& titles) {\n    return \"unfinished\";\n}\nint main() {\n    ReadingList titles = makeList();\n    std::cout << \"Count: \" << titles.size() << '\\n';\n    ReadingList sample = {\"Harbor\", \"Orchard\"};\n    std::cout << \"First: \" << firstTitle(sample) << '\\n';\n    ReadingList empty;\n    std::cout << \"Empty first: \" << firstTitle(empty) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reusable-code/compute-with-constexpr/solution": {
+    "code": "#include <array>\n#include <iostream>\nconstexpr int capacity(int shelves) {\n    return shelves * 4;\n}\nint main() {\n    constexpr int firstCapacity = capacity(3);\n    constexpr int secondShelves = 0;\n    std::array<int, firstCapacity> first = {};\n    std::array<int, secondShelves * 4> second = {};\n    std::cout << \"First capacity: \" << first.size() << '\\n';\n    std::cout << \"Second capacity: \" << second.size() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reusable-code/check-an-assumption/solution": {
+    "code": "#include <cassert>\n#include <iostream>\nconstexpr int shelfCount = 4;\nstatic_assert(shelfCount > 0, \"Shelf count must be positive\");\nint freePlaces(int capacity, int used) {\n    assert(used >= 0 && used <= capacity);\n    return 0;\n}\nint main() {\n    std::cout << \"Configured shelves: \" << shelfCount << '\\n';\n    std::cout << \"Free places: \" << freePlaces(20, 7) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reusable-code/write-a-class-template/solution": {
+    "code": "#include <iostream>\n#include <string>\ntemplate <typename T>\nclass Holder {\n    T value;\npublic:\n    Holder(T initial) : value(initial) {}\n    T get() const { return value; }\n    void set(T replacement) { /* replace the stored value */ }\n    T inspect() const { return value; }\n};\nint main() {\n    Holder<int> count(8);\n    std::cout << \"Stored: \" << count.get() << '\\n';\n    Holder<std::string> title(\"Old\");\n    title.set(\"New\");\n    std::cout << \"Changed: \" << title.inspect() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reusable-code/pass-a-function/solution": {
+    "code": "#include <iostream>\nint addThree(int value) { return value + 3; }\nint doubleValue(int value) { return value * 2; }\nusing Transform = int (*)(int);\nint apply(int value, Transform operation) {\n    if (operation == nullptr) return value;\n    return operation(value);\n}\nint main() {\n    std::cout << \"Applied: \" << apply(4, addThree) << '\\n';\n    Transform selected = addThree;\n    std::cout << \"Selected: \" << selected(6) << '\\n';\n    std::cout << \"No callback: \" << apply(4, nullptr) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "inheritance/extend-a-class/solution": {
+    "code": "#include <iostream>\n#include <string>\nclass Member {\n    std::string name;\npublic:\n    Member(std::string memberName) : name(memberName) {}\n    std::string getName() const { return name; }\n};\nclass Volunteer : public Member {\n    int shift;\npublic:\n    Volunteer(std::string memberName, int assignedShift)\n        : Member(memberName), shift(0) {}\n    int getShift() const { return shift; }\n};\nint main() {\n    Volunteer helper(\"Mina\", 2);\n    std::cout << \"Member: \" << helper.getName() << '\\n';\n    std::cout << \"Shift: \" << helper.getShift() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "inheritance/override-a-virtual-function/solution": {
+    "code": "#include <iostream>\n#include <string>\nclass Delivery {\npublic:\n    virtual std::string label() const { return \"Delivery\"; }\n    virtual ~Delivery() = default;\n};\nclass Pickup : public Delivery {\npublic:\n    std::string label() const override { return \"Collect at desk\"; }\n};\nclass Courier : public Delivery {\npublic:\n    std::string label() const override { return \"unfinished courier\"; }\n};\nint main() {\n    Pickup pickup;\n    Courier courier;\n    const Delivery& first = pickup;\n    const Delivery& second = courier;\n    std::cout << \"First: \" << first.label() << '\\n';\n    std::cout << \"Second: \" << second.label() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "inheritance/use-an-abstract-base/solution": {
+    "code": "#include <iostream>\nclass FeePolicy {\npublic:\n    virtual int cents(int days) const = 0;\n    virtual ~FeePolicy() = default;\n};\nclass DailyFee : public FeePolicy {\npublic:\n    int cents(int days) const override { return days * 25; }\n};\nclass FreeLoan : public FeePolicy {\npublic:\n    int cents(int days) const override { return 1; }\n};\nint main() {\n    DailyFee daily;\n    FreeLoan free;\n    const FeePolicy& paidView = daily;\n    const FeePolicy& freeView = free;\n    std::cout << \"Daily cents: \" << paidView.cents(3) << '\\n';\n    std::cout << \"Free cents: \" << freeView.cents(3) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "inheritance/choose-composition/solution": {
+    "code": "#include <iostream>\nclass LoanCounter {\n    int count = 0;\npublic:\n    void record() { ++count; }\n    int total() const { return count; }\n};\nclass LibraryDesk {\n    LoanCounter loans;\npublic:\n    void lend() { loans.record(); }\n    int total() const { return -1; }\n    int inspect() const { return loans.total(); }\n};\nint main() {\n    LibraryDesk desk;\n    desk.lend();\n    desk.lend();\n    std::cout << \"Recorded: \" << desk.inspect() << '\\n';\n    LibraryDesk emptyDesk;\n    std::cout << \"Empty total: \" << emptyDesk.total() << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reliable-programs/read-binary-flags/solution": {
+    "code": "#include <iostream>\nconstexpr unsigned int borrow = 0b001u;\nconstexpr unsigned int edit = 0b010u;\nint main() {\n    unsigned int permissions = 0b101u;\n    bool canBorrow = (permissions & borrow) != 0;\n    bool canEdit = true;\n    std::cout << std::boolalpha;\n    std::cout << \"Borrow: \" << canBorrow << '\\n';\n    std::cout << \"Edit: \" << canEdit << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reliable-programs/combine-bit-masks/solution": {
+    "code": "#include <iostream>\nconstexpr unsigned int edit = 0b010u;\nint main() {\n    unsigned int granted = 0b001u;\n    granted |= edit;\n    unsigned int restricted = 0b111u;\n    // Clear the edit bit in restricted.\n    std::cout << \"Granted: \" << granted << '\\n';\n    std::cout << \"Restricted: \" << restricted << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reliable-programs/respect-numeric-limits/solution": {
+    "code": "#include <iostream>\n#include <limits>\nbool canAdd(int a, int b) {\n    if (a < 0 || b < 0) return false;\n    return a <= std::numeric_limits<int>::max() - b;\n}\nbool addChecked(int a, int b, int& result) {\n    if (!canAdd(a, b)) return false;\n    return false; // successful path\n}\nint main() {\n    std::cout << std::boolalpha;\n    std::cout << \"Small fits: \" << canAdd(12, 8) << '\\n';\n    std::cout << \"Too large fits: \" << canAdd(std::numeric_limits<int>::max(), 1) << '\\n';\n    int result = -1;\n    bool added = addChecked(12, 8, result);\n    std::cout << \"Added: \" << added << ' ' << result << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reliable-programs/return-a-status/solution": {
+    "code": "#include <iostream>\n#include <string>\nbool splitEvenly(int items, int people, int& each) {\n    if (items < 0 || people <= 0) return false;\n    if (items % people != 0) return false;\n    each = items / people;\n    return true;\n}\nstd::string statusText(bool success) {\n    return \"unfinished\";\n}\nint main() {\n    int each = -1;\n    bool success = splitEvenly(18, 3, each);\n    std::cout << std::boolalpha;\n    std::cout << \"Split: \" << success << ' ' << each << '\\n';\n    int preserved = 99;\n    bool rejected = splitEvenly(18, 0, preserved);\n    std::cout << \"Rejected: \" << rejected << ' ' << preserved << '\\n';\n    std::cout << \"Status: \" << statusText(false) << ' ' << statusText(true) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reliable-programs/repeat-a-random-sequence/solution": {
+    "code": "#include <iostream>\n#include <random>\nint main() {\n    std::mt19937 first(41);\n    std::mt19937 second(41);\n    std::uniform_int_distribution<int> left(1, 1000000);\n    std::uniform_int_distribution<int> right(1, 1000000);\n    bool same = first == second;\n    for (int i = 0; i < 6; ++i) {\n        int a = left(first);\n        int b = right(second);\n        if (a != b) same = false;\n    }\n    std::mt19937 sampleEngine(19);\n    std::uniform_int_distribution<int> sample(0, 0);\n    int value = sample(sampleEngine);\n    bool inRange = value >= 3 && value <= 8;\n    std::cout << std::boolalpha;\n    std::cout << \"Repeatable: \" << same << '\\n';\n    std::cout << \"In range: \" << inRange << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reliable-programs/use-math-functions/solution": {
+    "code": "#include <cmath>\n#include <iostream>\nint main() {\n    double area = 81.0;\n    double change = -4.5;\n    double estimate = 6.6;\n    double side = std::sqrt(area);\n    double magnitude = 0.0;\n    double rounded = 0.0;\n    std::cout << \"Side: \" << side << '\\n';\n    std::cout << \"Magnitude: \" << magnitude << '\\n';\n    std::cout << \"Rounded: \" << rounded << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false,
+      false
+    ]
+  },
+  "reading-club-project/create-the-catalog/solution": {
+    "code": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {0, \"unfinished second\", 0, false},\n        {0, \"unfinished third\", 0, false}\n    };\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false,
+      false
+    ]
+  },
+  "reading-club-project/find-a-book/solution": {
+    "code": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {102, \"City Gardens\", 240, true},\n        {103, \"Night Sky\", 120, false}\n    };\n}\nBook* findBook(std::vector<Book>& books, int id) {\n    for (Book& book : books) {\n        if (book.id == id) return &book;\n    }\n    return nullptr;\n}\nstd::string labelFor(const Book* book) {\n    return \"unfinished label\";\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n    Book* found = findBook(catalog, 102);\n    std::cout << \"Found id: \" << (found == nullptr ? -1 : found->id) << '\\n';\n    std::cout << \"Missing id: \" << (findBook(catalog, 999) == nullptr) << '\\n';\n    std::cout << \"Label: \" << labelFor(&catalog[0]) << '\\n';\n    std::cout << \"Missing label: \" << labelFor(nullptr) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reading-club-project/lend-and-return/solution": {
+    "code": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {102, \"City Gardens\", 240, true},\n        {103, \"Night Sky\", 120, false}\n    };\n}\nBook* findBook(std::vector<Book>& books, int id) {\n    for (Book& book : books) {\n        if (book.id == id) return &book;\n    }\n    return nullptr;\n}\nstd::string labelFor(const Book* book) {\n    if (book == nullptr) return \"missing\";\n    return book->title;\n}\nbool lendBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || book->onLoan) return false;\n    book->onLoan = true;\n    return true;\n}\nbool returnBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || !book->onLoan) return false;\n    return false; // successful return\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n    Book* found = findBook(catalog, 102);\n    std::cout << \"Found id: \" << (found == nullptr ? -1 : found->id) << '\\n';\n    std::cout << \"Missing id: \" << (findBook(catalog, 999) == nullptr) << '\\n';\n    std::cout << \"Label: \" << labelFor(&catalog[0]) << '\\n';\n    std::cout << \"Missing label: \" << labelFor(nullptr) << '\\n';\n    std::vector<Book> lendingTrial = catalog;\n    bool lent = lendBook(lendingTrial, 101);\n    bool lentAgain = lendBook(lendingTrial, 101);\n    bool lentMissing = lendBook(lendingTrial, 999);\n    std::cout << \"Lending: \" << lent << ' ' << lentAgain << ' ' << lentMissing\n              << \" | on loan: \" << lendingTrial[0].onLoan << '\\n';\n    std::vector<Book> returnTrial = catalog;\n    bool returned = returnBook(returnTrial, 102);\n    bool returnedAgain = returnBook(returnTrial, 102);\n    bool returnedMissing = returnBook(returnTrial, 999);\n    std::cout << \"Returning: \" << returned << ' ' << returnedAgain << ' ' << returnedMissing\n              << \" | on loan: \" << returnTrial[1].onLoan << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reading-club-project/summarize-the-shelves/solution": {
+    "code": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {102, \"City Gardens\", 240, true},\n        {103, \"Night Sky\", 120, false}\n    };\n}\nBook* findBook(std::vector<Book>& books, int id) {\n    for (Book& book : books) {\n        if (book.id == id) return &book;\n    }\n    return nullptr;\n}\nstd::string labelFor(const Book* book) {\n    if (book == nullptr) return \"missing\";\n    return book->title;\n}\nbool lendBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || book->onLoan) return false;\n    book->onLoan = true;\n    return true;\n}\nbool returnBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || !book->onLoan) return false;\n    book->onLoan = false;\n    return true;\n}\nint availableCount(const std::vector<Book>& books) {\n    int count = 0;\n    for (const Book& book : books) {\n        if (!book.onLoan) ++count;\n    }\n    return count;\n}\nint pageTotal(const std::vector<Book>& books) {\n    int total = 0;\n    // Add page counts.\n    return total;\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n    Book* found = findBook(catalog, 102);\n    std::cout << \"Found id: \" << (found == nullptr ? -1 : found->id) << '\\n';\n    std::cout << \"Missing id: \" << (findBook(catalog, 999) == nullptr) << '\\n';\n    std::cout << \"Label: \" << labelFor(&catalog[0]) << '\\n';\n    std::cout << \"Missing label: \" << labelFor(nullptr) << '\\n';\n    std::vector<Book> lendingTrial = catalog;\n    bool lent = lendBook(lendingTrial, 101);\n    bool lentAgain = lendBook(lendingTrial, 101);\n    bool lentMissing = lendBook(lendingTrial, 999);\n    std::cout << \"Lending: \" << lent << ' ' << lentAgain << ' ' << lentMissing\n              << \" | on loan: \" << lendingTrial[0].onLoan << '\\n';\n    std::vector<Book> returnTrial = catalog;\n    bool returned = returnBook(returnTrial, 102);\n    bool returnedAgain = returnBook(returnTrial, 102);\n    bool returnedMissing = returnBook(returnTrial, 999);\n    std::cout << \"Returning: \" << returned << ' ' << returnedAgain << ' ' << returnedMissing\n              << \" | on loan: \" << returnTrial[1].onLoan << '\\n';\n    std::cout << \"Available: \" << availableCount(catalog) << '\\n';\n    std::cout << \"Empty available: \" << availableCount({}) << '\\n';\n    std::cout << \"Pages: \" << pageTotal(catalog) << '\\n';\n    std::cout << \"Empty pages: \" << pageTotal({}) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reading-club-project/print-the-library-report/solution": {
+    "code": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nstruct Book {\n    int id;\n    std::string title;\n    int pages;\n    bool onLoan;\n};\nstd::vector<Book> makeCatalog() {\n    return {\n        {101, \"River Paths\", 180, false},\n        {102, \"City Gardens\", 240, true},\n        {103, \"Night Sky\", 120, false}\n    };\n}\nBook* findBook(std::vector<Book>& books, int id) {\n    for (Book& book : books) {\n        if (book.id == id) return &book;\n    }\n    return nullptr;\n}\nstd::string labelFor(const Book* book) {\n    if (book == nullptr) return \"missing\";\n    return book->title;\n}\nbool lendBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || book->onLoan) return false;\n    book->onLoan = true;\n    return true;\n}\nbool returnBook(std::vector<Book>& books, int id) {\n    Book* book = findBook(books, id);\n    if (book == nullptr || !book->onLoan) return false;\n    book->onLoan = false;\n    return true;\n}\nint availableCount(const std::vector<Book>& books) {\n    int count = 0;\n    for (const Book& book : books) {\n        if (!book.onLoan) ++count;\n    }\n    return count;\n}\nint pageTotal(const std::vector<Book>& books) {\n    int total = 0;\n    for (const Book& book : books) {\n        total += book.pages;\n    }\n    return total;\n}\nstd::string loanText(bool onLoan) {\n    return onLoan ? \"on loan\" : \"available\";\n}\nstd::string bookLine(const Book& book) {\n    std::ostringstream text;\n    // Build one book row.\n    return text.str();\n}\nstd::string summaryLine(const std::vector<Book>& books) {\n    std::ostringstream text;\n    // Build the summary.\n    return text.str();\n}\n\nint main() {\n    std::vector<Book> catalog = makeCatalog();\n    std::cout << std::boolalpha;\n    for (std::size_t i = 0; i < catalog.size(); ++i) {\n        const Book& book = catalog[i];\n        std::cout << \"Record \" << i + 1 << \": \" << book.id << \" | \"\n                  << book.title << \" | \" << book.pages << \" | \" << book.onLoan << '\\n';\n    }\n    Book* found = findBook(catalog, 102);\n    std::cout << \"Found id: \" << (found == nullptr ? -1 : found->id) << '\\n';\n    std::cout << \"Missing id: \" << (findBook(catalog, 999) == nullptr) << '\\n';\n    std::cout << \"Label: \" << labelFor(&catalog[0]) << '\\n';\n    std::cout << \"Missing label: \" << labelFor(nullptr) << '\\n';\n    std::vector<Book> lendingTrial = catalog;\n    bool lent = lendBook(lendingTrial, 101);\n    bool lentAgain = lendBook(lendingTrial, 101);\n    bool lentMissing = lendBook(lendingTrial, 999);\n    std::cout << \"Lending: \" << lent << ' ' << lentAgain << ' ' << lentMissing\n              << \" | on loan: \" << lendingTrial[0].onLoan << '\\n';\n    std::vector<Book> returnTrial = catalog;\n    bool returned = returnBook(returnTrial, 102);\n    bool returnedAgain = returnBook(returnTrial, 102);\n    bool returnedMissing = returnBook(returnTrial, 999);\n    std::cout << \"Returning: \" << returned << ' ' << returnedAgain << ' ' << returnedMissing\n              << \" | on loan: \" << returnTrial[1].onLoan << '\\n';\n    std::cout << \"Available: \" << availableCount(catalog) << '\\n';\n    std::cout << \"Empty available: \" << availableCount({}) << '\\n';\n    std::cout << \"Pages: \" << pageTotal(catalog) << '\\n';\n    std::cout << \"Empty pages: \" << pageTotal({}) << '\\n';\n    std::cout << \"Statuses: \" << loanText(false) << ' ' << loanText(true) << '\\n';\n    std::cout << \"Row: \" << bookLine(catalog[0]) << '\\n';\n    std::cout << \"Overview: \" << summaryLine(catalog) << '\\n';\n    std::cout << \"Reading club library\\n\";\n    for (const Book& book : catalog) {\n        std::cout << bookLine(book) << '\\n';\n    }\n    std::cout << summaryLine(catalog) << '\\n';\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false,
+      false
+    ]
+  },
+  "decisions/choose-an-alternative/solution": {
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int capacity = 12;\n    // Supplied probe: repeat the same decision for nearby values.\n    for (int booked = 11; booked <= 13; ++booked) {\n        std::string status = \"Pending\";\n        if (booked < capacity) {\n            status = \"Places available\";\n        } else {\n            // Task 2: assign \"Fully booked\" here.\n        }\n        std::cout << \"Booked \" << booked << \": \" << status << \"\\n\";\n    }\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "decisions/choose-between-ranges/solution": {
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    // Supplied probe: repeat the same decision for nearby values.\n    for (int age = 12; age <= 18; ++age) {\n        std::string category = \"Pending\";\n        if (age < 13) {\n            category = \"Child\";\n        } else if (age < 18) {\n            // Task 2: assign \"Teen\" here.\n        } else {\n            // Task 3: assign \"Adult\" here.\n        }\n        std::cout << \"Age \" << age << \": \" << category << \"\\n\";\n    }\n    return 0;\n}\n",
+    "kind": "first-task-partial",
+    "expected_vector": [
+      true,
+      false,
+      false
+    ]
+  }
+}

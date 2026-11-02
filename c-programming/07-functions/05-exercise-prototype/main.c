@@ -1,9 +1,9 @@
 #include <stdio.h>
 
-/* Add the function prototype here. */
+/* TODO (Task 1): Insert the matching function prototype here. */
 
 int main(void) {
-    /* Replace 0 with the conversion call after adding its prototype. */
+    /* TODO (Task 1): Replace 0 with the conversion call after adding the prototype. */
     printf("Items: %d\n", 0);
     return 0;
 }

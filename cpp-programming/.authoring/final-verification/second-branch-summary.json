@@ -1,0 +1,21 @@
+{
+  "out": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-course-build/runtime/second-branch",
+  "selected": 1,
+  "recorded": 1,
+  "accepted": 1,
+  "failed": [],
+  "inventoryIssues": [],
+  "drift": [],
+  "parity": {
+    "available": true,
+    "issues": []
+  },
+  "partialSelection": true,
+  "runtimeOnly": [],
+  "skipped": 2,
+  "scope": "Actual production cppRunner + full OUTPUT callback in real Chromium. Not application editor, navigation, rendered prose, or quiz UI acceptance.",
+  "fullOutputCoverage": true,
+  "acceptedAudit": true,
+  "completeCourseRuntimeAudit": false,
+  "completeCourseOutputAudit": false
+}

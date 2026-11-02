@@ -27,11 +27,11 @@ The sewing table has six spools of thread. Give that supply a record so its labe
 
 Edit `main.c`, use Run to inspect the output, then Submit to check your work.
 
-## Your Tasks
+## Your Task
 
-1. Above `main`, declare `struct Supply` with members `const char *label` and `int units`, in that order. End the declaration with a semicolon.
-2. In `main`, initialize a `struct Supply` named `spool` with `"Thread"` and `6`.
-3. Print the stored members as `Thread: 6` followed by a newline. Use `%s` for the label and `%d` for the units.
+1. Create and print a supply record: define `struct Supply` above `main` with `const char *label` and `int units` in that order, initialize `spool` with `"Thread"` and `6` inside `main`, then print its members as `Thread: 6` followed by a newline. Use `%s` for the label and `%d` for the units.
+
+Build it in that order: type definition, initialized object, then print. Remember the semicolon after the type definition. Run after the print is in place; Submit checks the complete label as one result, not separate credit for these stages.
 
 Check that you declared the type above `main`; two separate variables will not satisfy the `struct Supply` requirement.
 

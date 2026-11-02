@@ -1,0 +1,9 @@
+{
+  "tracked_application_files_compared": 1291,
+  "different_from_initial_baseline": [
+    "frontend/tests/pages/certificate-preparation.test.tsx",
+    "frontend/tests/pages/completion-certificate.test.tsx",
+    "platform/api-worker/test/certificates.acceptance.mjs"
+  ],
+  "note": "No InterCourses files were written by this authoring task. These test-file differences appeared during the task; final git status had no tracked modifications. Do not interpret a baseline comparison as attribution. Runtime/loader/WASM files used by the final audit had no in-run drift."
+}

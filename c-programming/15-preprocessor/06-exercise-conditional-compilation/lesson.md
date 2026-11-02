@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Gate an Inventory Diagnostic'
+title: 'Exercise: Show an Inventory Diagnostic When Enabled'
 slug: exercise-conditional-compilation
 order: 6
 language: c
 lesson_type: coding
 runtime: server
 summary: 'Wrap a debug print in #ifdef without changing the normal output.'
-seo_title: 'Exercise: Gate an Inventory Diagnostic | Learn C Programming'
+seo_title: 'Exercise: Show an Inventory Diagnostic When Enabled | Learn C Programming'
 seo_description: 'Wrap a debug print in #ifdef without changing the normal output.'
 seo_keywords:
 - C programming

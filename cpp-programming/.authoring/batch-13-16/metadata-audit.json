@@ -1,0 +1,147 @@
+[
+  {
+    "path": "13-reusable-code/01-organize-with-namespaces",
+    "type": "coding",
+    "prose_words": 298
+  },
+  {
+    "path": "13-reusable-code/02-name-a-type",
+    "type": "coding",
+    "prose_words": 320
+  },
+  {
+    "path": "13-reusable-code/03-compute-with-constexpr",
+    "type": "coding",
+    "prose_words": 314
+  },
+  {
+    "path": "13-reusable-code/04-check-an-assumption",
+    "type": "coding",
+    "prose_words": 324
+  },
+  {
+    "path": "13-reusable-code/05-write-a-function-template",
+    "type": "coding",
+    "prose_words": 334
+  },
+  {
+    "path": "13-reusable-code/06-write-a-class-template",
+    "type": "coding",
+    "prose_words": 327
+  },
+  {
+    "path": "13-reusable-code/07-overload-an-operator",
+    "type": "coding",
+    "prose_words": 305
+  },
+  {
+    "path": "13-reusable-code/08-pass-a-function",
+    "type": "coding",
+    "prose_words": 325
+  },
+  {
+    "path": "13-reusable-code/09-follow-recursion",
+    "type": "coding",
+    "prose_words": 320
+  },
+  {
+    "path": "14-inheritance/01-extend-a-class",
+    "type": "coding",
+    "prose_words": 305
+  },
+  {
+    "path": "14-inheritance/02-override-a-virtual-function",
+    "type": "coding",
+    "prose_words": 303
+  },
+  {
+    "path": "14-inheritance/03-use-an-abstract-base",
+    "type": "coding",
+    "prose_words": 319
+  },
+  {
+    "path": "14-inheritance/04-avoid-object-slicing",
+    "type": "coding",
+    "prose_words": 306
+  },
+  {
+    "path": "14-inheritance/05-destroy-through-a-base",
+    "type": "coding",
+    "prose_words": 320
+  },
+  {
+    "path": "14-inheritance/06-check-a-derived-type",
+    "type": "coding",
+    "prose_words": 330
+  },
+  {
+    "path": "14-inheritance/07-choose-composition",
+    "type": "coding",
+    "prose_words": 326
+  },
+  {
+    "path": "15-reliable-programs/01-read-binary-flags",
+    "type": "coding",
+    "prose_words": 319
+  },
+  {
+    "path": "15-reliable-programs/02-combine-bit-masks",
+    "type": "coding",
+    "prose_words": 347
+  },
+  {
+    "path": "15-reliable-programs/03-respect-numeric-limits",
+    "type": "coding",
+    "prose_words": 318
+  },
+  {
+    "path": "15-reliable-programs/04-return-a-status",
+    "type": "coding",
+    "prose_words": 326
+  },
+  {
+    "path": "15-reliable-programs/05-repeat-a-random-sequence",
+    "type": "coding",
+    "prose_words": 376
+  },
+  {
+    "path": "15-reliable-programs/06-use-math-functions",
+    "type": "coding",
+    "prose_words": 342
+  },
+  {
+    "path": "15-reliable-programs/07-diagnose-a-wrong-result",
+    "type": "coding",
+    "prose_words": 382
+  },
+  {
+    "path": "16-reading-club-project/01-create-the-catalog",
+    "type": "coding",
+    "prose_words": 436
+  },
+  {
+    "path": "16-reading-club-project/02-find-a-book",
+    "type": "coding",
+    "prose_words": 382
+  },
+  {
+    "path": "16-reading-club-project/03-lend-and-return",
+    "type": "coding",
+    "prose_words": 393
+  },
+  {
+    "path": "16-reading-club-project/04-summarize-the-shelves",
+    "type": "coding",
+    "prose_words": 397
+  },
+  {
+    "path": "16-reading-club-project/05-print-the-library-report",
+    "type": "coding",
+    "prose_words": 431
+  },
+  {
+    "path": "16-reading-club-project/06-where-to-go-next",
+    "type": "informational",
+    "prose_words": 440
+  }
+]

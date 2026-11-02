@@ -1,5 +1,5 @@
 #include <stdio.h>
 int main(void) {
-    /* Use fputs to print the ready message and newline. */
+    /* TODO (Task 1): Insert the fputs call with stdout and an explicit newline. */
     return 0;
 }

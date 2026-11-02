@@ -1,0 +1,42 @@
+{
+  "decisions/choose-an-alternative/solution": {
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int capacity = 12;\n    // Supplied probe: repeat the same decision for nearby values.\n    for (int booked = 11; booked <= 13; ++booked) {\n        std::string status = \"Pending\";\n        if (booked < capacity) {\n            status = \"Pending\";\n        } else {\n            status = \"Fully booked\";\n        }\n        std::cout << \"Booked \" << booked << \": \" << status << \"\\n\";\n    }\n    return 0;\n}\n",
+    "kind": "review-mutant",
+    "expected_vector": [
+      false,
+      true
+    ]
+  },
+  "decisions/choose-between-ranges/solution": {
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    // Supplied probe: repeat the same decision for nearby values.\n    for (int age = 12; age <= 18; ++age) {\n        std::string category = \"Pending\";\n        if (age < 13) {\n            category = \"Pending\";\n        } else if (age < 18) {\n            category = \"Teen\";\n        } else {\n            category = \"Pending\";\n        }\n        std::cout << \"Age \" << age << \": \" << category << \"\\n\";\n    }\n    return 0;\n}\n",
+    "kind": "review-mutant",
+    "expected_vector": [
+      false,
+      true,
+      false
+    ]
+  },
+  "collections/grow-a-vector/solution": {
+    "code": "#include <vector>\n#include <iostream>\nint main() {\n    std::vector<int> morning{3, 6};\n    morning.push_back(0);\n    std::cout << \"Morning count: \" << morning.size() << '\\n';\n    if (morning.size() > 2) {\n        std::cout << \"Morning added: \" << morning[2] << '\\n';\n    }\n    std::vector<int> afternoon{8};\n    afternoon.push_back(4);\n    std::cout << \"Afternoon total: \" << afternoon[0];\n    if (afternoon.size() > 1) {\n        std::cout << \" + \" << afternoon[1];\n    }\n    std::cout << '\\n';\n}\n",
+    "kind": "review-mutant",
+    "expected_vector": [
+      false,
+      true
+    ]
+  },
+  "reusable-code/name-a-type/solution": {
+    "code": "#include <iostream>\n#include <string>\n#include <vector>\nusing ReadingList = std::vector<std::string>;\nReadingList makeList() {\n    return {\"River\", \"Garden\", \"Trail\"};\n}\nstd::string firstTitle(const ReadingList& titles) {\n    return titles.empty() ? \"wrong\" : titles.front();\n}\nint main() {\n    ReadingList titles = makeList();\n    std::cout << \"Count: \" << titles.size() << '\\n';\n    ReadingList sample = {\"Harbor\", \"Orchard\"};\n    std::cout << \"First: \" << firstTitle(sample) << '\\n';\n    ReadingList empty;\n    std::cout << \"Empty first: \" << firstTitle(empty) << '\\n';\n}\n",
+    "kind": "review-mutant",
+    "expected_vector": [
+      true,
+      false
+    ]
+  },
+  "reusable-code/write-a-function-template/solution": {
+    "code": "#include <iostream>\ntemplate <typename T>\nT larger(T a, T b) {\n    return b;\n}\nint main() {\n    std::cout << \"Integer: \" << larger(3, 9) << '\\n';\n    std::cout << \"Decimal: \" << larger(1.5, 2.5) << '\\n';\n    std::cout << \"Reversed integer: \" << larger(9, 3) << '\\n';\n    std::cout << \"Reversed decimal: \" << larger(2.5, 1.5) << '\\n';\n    std::cout << \"Equal: \" << larger(4, 4) << '\\n';\n}\n",
+    "kind": "review-mutant",
+    "expected_vector": [
+      false
+    ]
+  }
+}

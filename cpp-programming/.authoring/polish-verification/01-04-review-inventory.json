@@ -1,0 +1,1723 @@
+[
+  {
+    "lesson": "01-first-steps/01-welcome-to-cpp/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "e86eeff61b708047e7a89059c80f01c960f0cb234ed5f0877ff5ea977522ee34",
+    "after_sha256": "8da060a3352b0f3e38642e18dc7cfe019e7f20f0a401440468cc724ec8523c50",
+    "tasks": [],
+    "prose_change": {
+      "lesson": "01-first-steps/01-welcome-to-cpp/lesson.md",
+      "before": "The code is the **source**: the instructions you can read and change. Before those instructions run, a compiler checks and translates them. The Console displays the program's **output**. Source and output are different: you will see the greeting, not the surrounding C++ punctuation.",
+      "after": "The code above is the **source**: the instructions written for the computer. When you press Run, a compiler checks and translates that source before the program executes. The Console shows the **output** produced by the running program. In this example, that is just the greeting; the quotes and semicolon belong to the source, so they do not appear in the message."
+    },
+    "todo_mapping": [],
+    "read_companions": [
+      {
+        "file": "01-first-steps/01-welcome-to-cpp/tests.yaml",
+        "sha256": "0ecbfd7cab80dda6ac6438aa6f8b239e33b529e81d1985c98fd343e93cd1ee27"
+      }
+    ],
+    "review_findings": {
+      "task_test_order": "No coding tasks or starter; no TODO required.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The code above is the **source**: the instructions written for the computer. When you press Run, a compiler checks and translates that source before the program executes. The Console shows the **output** produced by the running program. In this example, that is just the greeting; the quotes and semicolon belong to the source, so they do not appear in the message."
+    }
+  },
+  {
+    "lesson": "01-first-steps/02-change-a-message/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "40c04ced7725964f94db9b3d3b2ed42bc10a9d7ae9b5bceb91cfc5f956d65018",
+    "after_sha256": "812114f48d6f7ce7d9a451be4c20d45a47e04d4df70cdb470b70b96cd13ae529",
+    "tasks": [
+      "1. Change the message to print exactly `Community room open`."
+    ],
+    "prose_change": {
+      "lesson": "01-first-steps/02-change-a-message/lesson.md",
+      "before": "In the editor, click inside `Room closed` and replace only those words. The `\"\\n\"` after the message is a separate string that ends the output line. Do not replace it with the two ordinary letters `n` and `l`, or press Enter inside the message itself.",
+      "after": "In the editor, replace the words `Room closed` while leaving their surrounding quotes in place. Keep the separate `\"\\n\"` unchanged: its backslash and `n` tell C++ to end the output line. Pressing Enter inside the quoted message would split the source line instead and cause an error."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "01-first-steps/02-change-a-message/lesson.md",
+        "starter": "01-first-steps/02-change-a-message/main.cpp",
+        "task": 1,
+        "line": 4,
+        "comment": "// TODO (Task 1): Replace the temporary message inside these quotes.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "01-first-steps/02-change-a-message/main.cpp",
+        "sha256": "8c1592a4a5e393004c942e0dc9d0db9e0033c11a1497291c54832f43c39ba115"
+      },
+      {
+        "file": "01-first-steps/02-change-a-message/solution/main.cpp",
+        "sha256": "39d8c260460e091e7d012fc0fb383fe745cba2adb988a47235dedd433bd5074f"
+      },
+      {
+        "file": "01-first-steps/02-change-a-message/test.js",
+        "sha256": "4bc785b28af8eab3900a398861af0e6875bf69bad7c0e7f1b846898261bfdd20"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 22,
+      "before_sha256": "06ff16f27b5d103e4c9d8324c1b2a4f3e2dc5114be0942fca69e87d82cc3446c",
+      "after_sha256": "06ff16f27b5d103e4c9d8324c1b2a4f3e2dc5114be0942fca69e87d82cc3446c"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "In the editor, replace the words `Room closed` while leaving their surrounding quotes in place. Keep the separate `\"\\n\"` unchanged: its backslash and `n` tell C++ to end the output line. Pressing Enter inside the quoted message would split the source line instead and cause an error."
+    }
+  },
+  {
+    "lesson": "01-first-steps/03-write-two-lines/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "ecc18771af573419c48aa9e66c81a4d046e8c5c076485ced2023f2bcd3450924",
+    "after_sha256": "59416f8c45662bb9685263c6f564d6b2d937a9051c59adf7c18042d9f286f3ba",
+    "tasks": [
+      "1. At the first comment, write a statement that prints `Book swap` followed by a newline.",
+      "2. At the second comment, write a statement that prints `Room 4` followed by a newline."
+    ],
+    "prose_change": {
+      "lesson": "01-first-steps/03-write-two-lines/lesson.md",
+      "before": "The first statement sends a message and a newline to `std::cout`. The second statement then starts on the next output line. Instructions inside `main` run in their written order, from top to bottom. Reversing these two statements would reverse the lines in the Console.",
+      "after": "The first statement sends a message and a newline to `std::cout`. That newline is what puts `Workshop 2` below the heading. Writing the statements on separate source lines would not, by itself, separate their output. These instructions run from top to bottom, so reversing the statements would also reverse the two Console lines."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "01-first-steps/03-write-two-lines/lesson.md",
+        "starter": "01-first-steps/03-write-two-lines/main.cpp",
+        "task": 1,
+        "line": 4,
+        "comment": "// TODO (Task 1): Write the heading output statement here, ending with a newline.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "01-first-steps/03-write-two-lines/lesson.md",
+        "starter": "01-first-steps/03-write-two-lines/main.cpp",
+        "task": 2,
+        "line": 5,
+        "comment": "// TODO (Task 2): Write the location output statement here, ending with a newline.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "01-first-steps/03-write-two-lines/main.cpp",
+        "sha256": "9acc362f67f46821559637510b985c87bf688778dfe521379bb22e81a3a02183"
+      },
+      {
+        "file": "01-first-steps/03-write-two-lines/solution/main.cpp",
+        "sha256": "2aa1a826188eac378b94970505ea9a39adeef4dd125c189cb9048bbe46b34352"
+      },
+      {
+        "file": "01-first-steps/03-write-two-lines/test.js",
+        "sha256": "f224093a439e387d30172461e5595d8950e0f95521b12ee8fed5b264a2905950"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 14,
+      "before_sha256": "6b707d5746e8257174243ecaa9adbf6a5a67e8aaa6b083ab9d41fa4f9a9b7981",
+      "after_sha256": "6b707d5746e8257174243ecaa9adbf6a5a67e8aaa6b083ab9d41fa4f9a9b7981"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The first statement sends a message and a newline to `std::cout`. That newline is what puts `Workshop 2` below the heading. Writing the statements on separate source lines would not, by itself, separate their output. These instructions run from top to bottom, so reversing the statements would also reverse the two Console lines."
+    }
+  },
+  {
+    "lesson": "01-first-steps/04-read-a-program/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "db86dbf9067c204db9e6d0974fd97dd78f9d8bfb7cf00bdbe0fb4b5bda899021",
+    "after_sha256": "f06785f0eb743676be06ccfe840e0875efa9a825f950a21918a780a6ffaf0602",
+    "tasks": [],
+    "prose_change": {
+      "lesson": "01-first-steps/04-read-a-program/lesson.md",
+      "before": "You have changed the message and written output statements. Now read the frame that makes those instructions into a complete program.",
+      "after": "You have edited the lines inside `main` while leaving the surrounding code alone. Now connect those familiar output statements to the rest of the file: the header makes library names available, and `main` groups the instructions that run."
+    },
+    "todo_mapping": [],
+    "read_companions": [],
+    "review_findings": {
+      "task_test_order": "No coding tasks or starter; no TODO required.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "You have edited the lines inside `main` while leaving the surrounding code alone. Now connect those familiar output statements to the rest of the file: the header makes library names available, and `main` groups the instructions that run."
+    }
+  },
+  {
+    "lesson": "01-first-steps/05-comments-and-spacing/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "93fd89ab25f70b2fbf7d78a14e25f55a096b4ecccab77db773008ba83efaee9b",
+    "after_sha256": "ac9389a828b176a90b85508d3d6be4560e6d6a628d3ba131274c3653e9011655",
+    "tasks": [
+      "1. Remove the leading `//` from the prepared output statement so it prints `Collect name tags`."
+    ],
+    "prose_change": {
+      "lesson": "01-first-steps/05-comments-and-spacing/lesson.md",
+      "before": "The starter has one explanatory comment and one prepared, commented-out output statement. Keep the explanatory note. Activate only the statement, preserving its indentation, quotes, and semicolon.",
+      "after": "The starter has an English note, a TODO pointing to your edit, and a prepared output statement that begins with `//`. Remove `//` only from the line containing `std::cout`. The English note and TODO remain comments; the output statement becomes active code. Keep its quotes and semicolon."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "01-first-steps/05-comments-and-spacing/lesson.md",
+        "starter": "01-first-steps/05-comments-and-spacing/main.cpp",
+        "task": 1,
+        "line": 5,
+        "comment": "// TODO (Task 1): Remove // from the output statement below; keep the notes as comments.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "01-first-steps/05-comments-and-spacing/main.cpp",
+        "sha256": "98b983ff5f0a7cdf2c3d729e9fc7b7b3daf8c08ecd34529c3c6cf0ee41053774"
+      },
+      {
+        "file": "01-first-steps/05-comments-and-spacing/solution/main.cpp",
+        "sha256": "03c9b2afc31ec8bad519aafce8d663d06c7671071221a4a56801180804db6a86"
+      },
+      {
+        "file": "01-first-steps/05-comments-and-spacing/test.js",
+        "sha256": "67980d481bd6b28d297b8f6cebf9548b0ad3f4dea076a2245bac4dde520272c5"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 14,
+      "before_sha256": "6b707d5746e8257174243ecaa9adbf6a5a67e8aaa6b083ab9d41fa4f9a9b7981",
+      "after_sha256": "6b707d5746e8257174243ecaa9adbf6a5a67e8aaa6b083ab9d41fa4f9a9b7981"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The starter has an English note, a TODO pointing to your edit, and a prepared output statement that begins with `//`. Remove `//` only from the line containing `std::cout`. The English note and TODO remain comments; the output statement becomes active code. Keep its quotes and semicolon."
+    }
+  },
+  {
+    "lesson": "01-first-steps/06-name-a-value/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "13a952926651c7051fdf9839652f0cd047f4777dff2dad4ab010341c6dc058dd",
+    "after_sha256": "a2f0f5941402b6337e04bae7f6b1ba6e0350be1e2a482792d9c2a025f58c8ffe",
+    "tasks": [
+      "1. Initialize `chairs` to `18` so the supplied output shows `Chairs: 18`."
+    ],
+    "prose_change": {
+      "lesson": "01-first-steps/06-name-a-value/lesson.md",
+      "before": "In **main.cpp**, `chairs` is already declared with a placeholder value of zero. The output line is supplied so your one change is the initial count. Leave that line in place and change the number in the declaration.",
+      "after": "In **main.cpp**, `chairs` starts at zero so the unfinished program can still run. Replace that temporary value in the declaration, not in the output statement. The output already reads `chairs`, so changing the stored count is enough to change what it displays."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "01-first-steps/06-name-a-value/lesson.md",
+        "starter": "01-first-steps/06-name-a-value/main.cpp",
+        "task": 1,
+        "line": 4,
+        "comment": "// TODO (Task 1): Replace the temporary initial chair count.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "01-first-steps/06-name-a-value/main.cpp",
+        "sha256": "4f8f1ab9ab6c7411111342b8dd504e86fe2152b7c166eea7319d100c0ba23dfa"
+      },
+      {
+        "file": "01-first-steps/06-name-a-value/solution/main.cpp",
+        "sha256": "d2b11838ec077955d1882c4f7ee8a074d1df46da3f5eeca2540dd76ff07d84dd"
+      },
+      {
+        "file": "01-first-steps/06-name-a-value/test.js",
+        "sha256": "7b908ce4db81c5e851573fb8f7c88a71050338880e4a540516d9f98a994e97c2"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 29,
+      "before_sha256": "463cad653e19fdc201016052807db2a8d61a611a1af3d097deae28bef1e163c1",
+      "after_sha256": "463cad653e19fdc201016052807db2a8d61a611a1af3d097deae28bef1e163c1"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "In **main.cpp**, `chairs` starts at zero so the unfinished program can still run. Replace that temporary value in the declaration, not in the output statement. The output already reads `chairs`, so changing the stored count is enough to change what it displays."
+    }
+  },
+  {
+    "lesson": "01-first-steps/07-update-a-value/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "44426d08675cb850c09757cc15324ae458198c564618f7a7490f4dddebb0875f",
+    "after_sha256": "b900a18165a32448dec9a37e420d483d1b83edfe6bb2c22a07845d5eaf80e59f",
+    "tasks": [
+      "1. Assign `20` to the existing `chairs` variable at the comment. The supplied output should become `Available chairs: 20`."
+    ],
+    "prose_change": {
+      "lesson": "01-first-steps/07-update-a-value/lesson.md",
+      "before": "You will soon calculate new values from old ones. For now, use a direct replacement number. This keeps the difference between **declaring** a name and **assigning** an existing name clear.",
+      "after": "Keep the name `chairs` on the left of your assignment and put the new count on the right. Leave out `int`: the declaration above has already created this variable. In the next section, the right-hand side can become a calculation rather than a single replacement number."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "01-first-steps/07-update-a-value/lesson.md",
+        "starter": "01-first-steps/07-update-a-value/main.cpp",
+        "task": 1,
+        "line": 5,
+        "comment": "// TODO (Task 1): Assign the updated count to chairs here, without declaring it again.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "01-first-steps/07-update-a-value/main.cpp",
+        "sha256": "c5d3ac083dd72c9ffd7593703822813b36e3c666068ac84d415de798bee6e024"
+      },
+      {
+        "file": "01-first-steps/07-update-a-value/solution/main.cpp",
+        "sha256": "f490593b2a5976f8dc28c255bc10929bacbccf4d3bdc99312c90ecd298ae3b66"
+      },
+      {
+        "file": "01-first-steps/07-update-a-value/test.js",
+        "sha256": "d6ca809f9944f0256ace74fd33d64162b966656ae8be3728502682249fd28151"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 29,
+      "before_sha256": "8ce8321a67da3d6e341d2d7e587573c47aa2e114582d9594560bde2a73e68b14",
+      "after_sha256": "8ce8321a67da3d6e341d2d7e587573c47aa2e114582d9594560bde2a73e68b14"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Keep the name `chairs` on the left of your assignment and put the new count on the right. Leave out `int`: the declaration above has already created this variable. In the next section, the right-hand side can become a calculation rather than a single replacement number."
+    }
+  },
+  {
+    "lesson": "01-first-steps/08-announcement-card/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "c62e26f9613635ac5ea668d8170b4cbd391b21cc986fee23f53ba2a716003a5e",
+    "after_sha256": "4ca030baaaabba07fa72b9351eb7a02460609e43393e90db75698a9885262123",
+    "tasks": [
+      "1. At the heading comment, print `Community workshop` followed by a newline.",
+      "2. Initialize `places` to `24` so the supplied second line reads `Places: 24`."
+    ],
+    "prose_change": {
+      "lesson": "01-first-steps/08-announcement-card/lesson.md",
+      "before": "For your card, the starter already has the count's declaration and its output statement. You will write the heading statement and replace the placeholder count. Treat these as two small changes rather than rewriting the whole program. The comments identify where work belongs; the existing `#include`, `main`, and `return` remain useful.",
+      "after": "For your card, the starter already declares `places` and prints its value. Task 1 belongs below that declaration, where the heading must appear before the count line. Task 2 takes you back to the declaration to replace its temporary zero. The task numbers on the TODO comments show these two edit locations; they need not appear in numerical order in the source."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "01-first-steps/08-announcement-card/lesson.md",
+        "starter": "01-first-steps/08-announcement-card/main.cpp",
+        "task": 2,
+        "line": 4,
+        "comment": "// TODO (Task 2): Replace the temporary value of places with the workshop capacity.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "01-first-steps/08-announcement-card/lesson.md",
+        "starter": "01-first-steps/08-announcement-card/main.cpp",
+        "task": 1,
+        "line": 6,
+        "comment": "// TODO (Task 1): Print the workshop heading here, followed by a newline.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "01-first-steps/08-announcement-card/main.cpp",
+        "sha256": "a1ceacd3c10e09d300d1d312e79ce2e2df11fb004d69871cf8ea1fac44926eeb"
+      },
+      {
+        "file": "01-first-steps/08-announcement-card/solution/main.cpp",
+        "sha256": "a40f0feedeb4b42097d0ac21d3c5191ff3419d65f60c8fd77f1bd93d2ba06c50"
+      },
+      {
+        "file": "01-first-steps/08-announcement-card/test.js",
+        "sha256": "2c817134c6bd5e00aaaa510d9113478f69487d6346161aa7f3baf44e869ab0db"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 29,
+      "before_sha256": "3c9cc24feafcc75d7296fb7b9a54beb7ecafaf76beaf464c7a92cf1b2be9dc28",
+      "after_sha256": "3c9cc24feafcc75d7296fb7b9a54beb7ecafaf76beaf464c7a92cf1b2be9dc28"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "For your card, the starter already declares `places` and prints its value. Task 1 belongs below that declaration, where the heading must appear before the count line. Task 2 takes you back to the declaration to replace its temporary zero. The task numbers on the TODO comments show these two edit locations; they need not appear in numerical order in the source."
+    }
+  },
+  {
+    "lesson": "02-values-and-calculations/01-choose-a-type/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "8f3394ec3bb45206174e7783b06405067d8f017e728689bf4f7940855e862443",
+    "after_sha256": "0abd101089e8b500a45eb32455412fe04533e5e9aa06190430ec1d822811df9b",
+    "tasks": [
+      "1. Initialize the `int` variable `guests` to `14`.",
+      "2. Initialize the `double` variable `hours` to `2.5`.",
+      "3. Initialize the `std::string` variable `room` to `\"Oak Hall\"`."
+    ],
+    "prose_change": {
+      "lesson": "02-values-and-calculations/01-choose-a-type/lesson.md",
+      "before": "The starter supplies three initialized variables and three labeled output statements. Each placeholder is valid for its type, so you can run the program before doing any work. Replace the values one at a time; do not put a measurement in the text label or change the types to make the output look right.",
+      "after": "The chair count in the last section used `int`. Here the three declarations need different types because they describe a guest count, a duration in hours, and a room name. Their types and output statements are already supplied. Replace each temporary value beside its TODO, keeping quotes around the room name but not around the numbers."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "02-values-and-calculations/01-choose-a-type/lesson.md",
+        "starter": "02-values-and-calculations/01-choose-a-type/main.cpp",
+        "task": 1,
+        "line": 5,
+        "comment": "// TODO (Task 1): Replace the temporary guest count with the requested integer.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "02-values-and-calculations/01-choose-a-type/lesson.md",
+        "starter": "02-values-and-calculations/01-choose-a-type/main.cpp",
+        "task": 2,
+        "line": 7,
+        "comment": "// TODO (Task 2): Replace the temporary duration with the requested number of hours.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "02-values-and-calculations/01-choose-a-type/lesson.md",
+        "starter": "02-values-and-calculations/01-choose-a-type/main.cpp",
+        "task": 3,
+        "line": 9,
+        "comment": "// TODO (Task 3): Replace the temporary room name with the requested text.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "02-values-and-calculations/01-choose-a-type/main.cpp",
+        "sha256": "eabeee2f6cebc267e6e6445f0ec7fc3c11c5a286cccc70cd02881e679ec96387"
+      },
+      {
+        "file": "02-values-and-calculations/01-choose-a-type/solution/main.cpp",
+        "sha256": "a33ceab1065215e5a2e5cdef7ea6aba78fd92d56bdd1b837ce86b255983ed7df"
+      },
+      {
+        "file": "02-values-and-calculations/01-choose-a-type/test.js",
+        "sha256": "a2fea01086bde9f8d2ab39f07a6c7290613e0776235cb58dbe80fe7360200fb7"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 66,
+      "before_sha256": "6d1d3ecb8d009eca33202a4817e5b53656bb1c30f8e9c9dc9682da8fb0f0535d",
+      "after_sha256": "6d1d3ecb8d009eca33202a4817e5b53656bb1c30f8e9c9dc9682da8fb0f0535d"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The chair count in the last section used `int`. Here the three declarations need different types because they describe a guest count, a duration in hours, and a room name. Their types and output statements are already supplied. Replace each temporary value beside its TODO, keeping quotes around the room name but not around the numbers."
+    }
+  },
+  {
+    "lesson": "02-values-and-calculations/02-characters-and-booleans/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "1a89efead61f376dc4a0016c2883623c977344481e8e834e1ec46baa0070150f",
+    "after_sha256": "2fab399a6b7d8a7c3540a8ecd3f6343cdf864fa5e7a751cd9dd9d465ebb2cebe",
+    "tasks": [
+      "1. Set `zone` to the character `'A'`.",
+      "2. Set the boolean `open` to `true`."
+    ],
+    "prose_change": {
+      "lesson": "02-values-and-calculations/02-characters-and-booleans/lesson.md",
+      "before": "The starter already configures readable boolean output. Your changes are only the two initial values. A true status means the room is open; it is not the string `\"true\"` and not a message you need to print separately.",
+      "after": "The two starter values use different notation: the zone code needs single quotes, while the open status uses an unquoted boolean keyword. Leave `std::boolalpha` and the output statements in place. They already handle displaying the values, so neither task needs a new print statement."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "02-values-and-calculations/02-characters-and-booleans/lesson.md",
+        "starter": "02-values-and-calculations/02-characters-and-booleans/main.cpp",
+        "task": 1,
+        "line": 4,
+        "comment": "// TODO (Task 1): Replace the temporary zone code with the requested character.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "02-values-and-calculations/02-characters-and-booleans/lesson.md",
+        "starter": "02-values-and-calculations/02-characters-and-booleans/main.cpp",
+        "task": 2,
+        "line": 6,
+        "comment": "// TODO (Task 2): Replace the temporary open status with the requested boolean value.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "02-values-and-calculations/02-characters-and-booleans/main.cpp",
+        "sha256": "ceade7c3aa48435bd8b57ec5abdc20365eb465f20049d9a6dd890e96d2428d30"
+      },
+      {
+        "file": "02-values-and-calculations/02-characters-and-booleans/solution/main.cpp",
+        "sha256": "785d86621cf2ff7766429ab9caaffc0e9bbccbe7d9aa398c0149d6645d2e0a7a"
+      },
+      {
+        "file": "02-values-and-calculations/02-characters-and-booleans/test.js",
+        "sha256": "fd428cbb2ce379a929ccce56903db02f8b8004cd31bc89066d4ef750b0573c55"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 52,
+      "before_sha256": "f764441a906e9df6417992517f8a492b54fe2bd2e4a0058f784193bc5400e991",
+      "after_sha256": "f764441a906e9df6417992517f8a492b54fe2bd2e4a0058f784193bc5400e991"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The two starter values use different notation: the zone code needs single quotes, while the open status uses an unquoted boolean keyword. Leave `std::boolalpha` and the output statements in place. They already handle displaying the values, so neither task needs a new print statement."
+    }
+  },
+  {
+    "lesson": "02-values-and-calculations/03-keep-a-constant/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "bd2de051c0188ba3906ebfa220b1c1967233447a17172c7280a8e55def6262c6",
+    "after_sha256": "6d75eb46429a9b8cbeea56bebcb9bb04f8b268641cc27b14c7f2bcdbb001bc05",
+    "tasks": [
+      "1. Initialize the existing `const int capacity` to `30`, keeping it constant."
+    ],
+    "prose_change": {
+      "lesson": "02-values-and-calculations/03-keep-a-constant/lesson.md",
+      "before": "That last point is important: `const` does not prevent **you** from editing the source code before the next run. It prevents the running program's instructions from changing the initialized object. You may change the initializer and compile again.",
+      "after": "Editing the source and assigning during execution are different actions. You can replace `5` in the example before compiling a new program. But once that program initializes `tablesPerRoom`, a later assignment to it is not allowed. For your task, edit the initializer rather than adding an assignment below the declaration."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "02-values-and-calculations/03-keep-a-constant/lesson.md",
+        "starter": "02-values-and-calculations/03-keep-a-constant/main.cpp",
+        "task": 1,
+        "line": 4,
+        "comment": "// TODO (Task 1): Replace the temporary capacity value, keeping const int.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "02-values-and-calculations/03-keep-a-constant/main.cpp",
+        "sha256": "5b12dfba600344c7f162e7a9dd5b4b09e564637a5a987746438ec88693a1ec49"
+      },
+      {
+        "file": "02-values-and-calculations/03-keep-a-constant/solution/main.cpp",
+        "sha256": "2b91a67bd13e3de63bb67ce9923f2270091460df09feedf8e8264274cdd10b6b"
+      },
+      {
+        "file": "02-values-and-calculations/03-keep-a-constant/test.js",
+        "sha256": "0c6ca8b9633c9c4498cae8ecd6b8a2ec9029ab0d7ae1a505315a4ec3f37f847b"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 30,
+      "before_sha256": "538d35f89330df241c5eaf324b19cbd464a6a67d687a921d67a55e5dfd39ad8c",
+      "after_sha256": "538d35f89330df241c5eaf324b19cbd464a6a67d687a921d67a55e5dfd39ad8c"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Editing the source and assigning during execution are different actions. You can replace `5` in the example before compiling a new program. But once that program initializes `tablesPerRoom`, a later assignment to it is not allowed. For your task, edit the initializer rather than adding an assignment below the declaration."
+    }
+  },
+  {
+    "lesson": "02-values-and-calculations/04-arithmetic-and-precedence/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "ac70b31f2000beb17c977cfc4c51e176b4f3c49d3d726bbaa74c6524b6528f00",
+    "after_sha256": "b611fcca527a95ead8a5f434df8e8ef5e770d3e1d279b4a5e9cd089a502dd068",
+    "tasks": [
+      "1. Initialize `cups` with the pack count multiplied by cups per pack, plus the spare cups. The result should be `Cups: 22`.",
+      "2. Initialize `chairs` by multiplying `tables` by the parenthesized sum of `mainChairs` and `extraChairs`. The result should be `Chairs: 14`."
+    ],
+    "prose_change": {
+      "lesson": "02-values-and-calculations/04-arithmetic-and-precedence/lesson.md",
+      "before": "In the starter, three packs contain six cups each, and four extra cups are available. There are also two identical tables, each needing a main group of five chairs and an extra group of two. The fixture values are supplied. Replace each zero result with an expression using those names.",
+      "after": "The starter supplies two sets of quantities. For cups, count the cups in all packs, then add the spares once. For chairs, find the combined chair count for one table before multiplying by the number of tables. That difference tells you where grouping matters. Replace the zero in each result declaration with an expression using the supplied names."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "02-values-and-calculations/04-arithmetic-and-precedence/lesson.md",
+        "starter": "02-values-and-calculations/04-arithmetic-and-precedence/main.cpp",
+        "task": 1,
+        "line": 10,
+        "comment": "// TODO (Task 1): Replace the temporary value with the packed-cup and spare-cup calculation.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "02-values-and-calculations/04-arithmetic-and-precedence/lesson.md",
+        "starter": "02-values-and-calculations/04-arithmetic-and-precedence/main.cpp",
+        "task": 2,
+        "line": 12,
+        "comment": "// TODO (Task 2): Replace the temporary value with the table count times the grouped chair counts.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "02-values-and-calculations/04-arithmetic-and-precedence/main.cpp",
+        "sha256": "d9cd9fd9e07b301813d3961dc4bbf668d4cb263c788f03c593ad0dc8fb2defc0"
+      },
+      {
+        "file": "02-values-and-calculations/04-arithmetic-and-precedence/solution/main.cpp",
+        "sha256": "bddb2128e65c1bab3e8fd787148942340d8bfc6c7ae4b530f436a150e3939547"
+      },
+      {
+        "file": "02-values-and-calculations/04-arithmetic-and-precedence/test.js",
+        "sha256": "3c100d35b02b840a79e81f17859851b5d80ef5057347b1afc8a6b11352ad2f58"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 74,
+      "before_sha256": "84af59a1bee4b1d0d11d270b8b87ffb2ddb18434f6c5bc3af5bb990c22576c6e",
+      "after_sha256": "84af59a1bee4b1d0d11d270b8b87ffb2ddb18434f6c5bc3af5bb990c22576c6e"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The starter supplies two sets of quantities. For cups, count the cups in all packs, then add the spares once. For chairs, find the combined chair count for one table before multiplying by the number of tables. That difference tells you where grouping matters. Replace the zero in each result declaration with an expression using the supplied names."
+    }
+  },
+  {
+    "lesson": "02-values-and-calculations/05-division-and-remainders/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "0cddd9ee69cb329df6330643450c281e2595333e984c21577b40fac37f0063f3",
+    "after_sha256": "802f3b63df954830a3704a23603b7d83f570cf875b34bedbcf4ef50c7684dd1f",
+    "tasks": [
+      "1. Initialize `bundles` using integer division of `tags` by `perBundle`, producing `Bundles: 4`.",
+      "2. Initialize `loose` using the remainder of `tags` divided by `perBundle`, producing `Loose tags: 5`."
+    ],
+    "prose_change": {
+      "lesson": "02-values-and-calculations/05-division-and-remainders/lesson.md",
+      "before": "Your data describes `29` name tags bundled in groups of `6`. Two independent result variables have safe zero placeholders. Use the original tag count for both calculations rather than altering it after the first one; both answers describe the same starting supply.",
+      "after": "Your data describes `29` name tags bundled in groups of `6`. `bundles` answers how many full groups you can make; `loose` answers how many tags remain outside those groups. Replace their temporary zeros separately. Neither calculation should change `tags`, because both use the same starting supply."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "02-values-and-calculations/05-division-and-remainders/lesson.md",
+        "starter": "02-values-and-calculations/05-division-and-remainders/main.cpp",
+        "task": 1,
+        "line": 6,
+        "comment": "// TODO (Task 1): Replace the temporary value with the full-bundle calculation.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "02-values-and-calculations/05-division-and-remainders/lesson.md",
+        "starter": "02-values-and-calculations/05-division-and-remainders/main.cpp",
+        "task": 2,
+        "line": 8,
+        "comment": "// TODO (Task 2): Replace the temporary value with the leftover-tag calculation.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "02-values-and-calculations/05-division-and-remainders/main.cpp",
+        "sha256": "08b7558de95975a9f8ca553c2633be19bca175c2a3e1fa926970cd9a82b9d1d6"
+      },
+      {
+        "file": "02-values-and-calculations/05-division-and-remainders/solution/main.cpp",
+        "sha256": "ef4dc35a70c77e24f2038213855b603f390baf193e61307255be211c24f5aa49"
+      },
+      {
+        "file": "02-values-and-calculations/05-division-and-remainders/test.js",
+        "sha256": "8dccf620f3d4759cbaea8315a2e34df165383990294dd238e2727c29bb15a8d4"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 54,
+      "before_sha256": "566db78782fe1ef8c1a6952972b8a6ae6c04bbddd4b59b8f97f06b845107dc4f",
+      "after_sha256": "566db78782fe1ef8c1a6952972b8a6ae6c04bbddd4b59b8f97f06b845107dc4f"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Your data describes `29` name tags bundled in groups of `6`. `bundles` answers how many full groups you can make; `loose` answers how many tags remain outside those groups. Replace their temporary zeros separately. Neither calculation should change `tags`, because both use the same starting supply."
+    }
+  },
+  {
+    "lesson": "02-values-and-calculations/06-convert-a-number/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "7e75774af44ff7557bc70fac8129131d7b367b1f637f2169de834cbdb6c892d7",
+    "after_sha256": "7b1abd76ec87e678ad7ea6b1462bd7b4974e8a4b3b41e8ab59661fb402a88b1f",
+    "tasks": [
+      "1. Initialize `perDisplay` using `static_cast<double>(meters) / displays`, so the supplied line reads `Meters per display: 4.5`."
+    ],
+    "prose_change": {
+      "lesson": "02-values-and-calculations/06-convert-a-number/lesson.md",
+      "before": "The first line prints `3`, not `3.5`. Both division operands are integers, so the division discards the fraction. Storing that already-computed `3` in a `double` cannot recover it.",
+      "after": "The first output line prints `3`, not `3.5`. Evaluate the initializer first: `liters / containers` runs with two integer operands, producing an integer result. Only then is that result stored in `wholeFirst`. Choosing `double` for the destination happens too late to preserve the fraction."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "02-values-and-calculations/06-convert-a-number/lesson.md",
+        "starter": "02-values-and-calculations/06-convert-a-number/main.cpp",
+        "task": 1,
+        "line": 6,
+        "comment": "// TODO (Task 1): Replace the temporary value with division that converts meters to double first.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "02-values-and-calculations/06-convert-a-number/main.cpp",
+        "sha256": "b700a42f82b9be68a4190eaff711e173b925a84f613f540bfb159dfc37fbd23b"
+      },
+      {
+        "file": "02-values-and-calculations/06-convert-a-number/solution/main.cpp",
+        "sha256": "811f705656eb869df941b2b1d4375addc7462dc6187c4dfc71c2760507eec82c"
+      },
+      {
+        "file": "02-values-and-calculations/06-convert-a-number/test.js",
+        "sha256": "0e08709914f23d619cd89ee85d2a769e9ee85c8b51016593ae35ad6741f92976"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 39,
+      "before_sha256": "99192e9a94954fe4f2a6b7ac7294c226997e0ac7e59877ab26cad104eb121cfa",
+      "after_sha256": "99192e9a94954fe4f2a6b7ac7294c226997e0ac7e59877ab26cad104eb121cfa"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The first output line prints `3`, not `3.5`. Evaluate the initializer first: `liters / containers` runs with two integer operands, producing an integer result. Only then is that result stored in `wholeFirst`. Choosing `double` for the destination happens too late to preserve the fraction."
+    }
+  },
+  {
+    "lesson": "02-values-and-calculations/07-format-a-price/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "7f3b1f7eb1df3bec2df887dce4f776c18684e9bfc4bca799d5667391a90960e2",
+    "after_sha256": "a3420ebb2a2f6bda24315705b0532d68bee497e5222ed10a5ee767b6130bacfa",
+    "tasks": [
+      "1. Configure `std::cout` with `std::fixed` and `std::setprecision(2)` at the comment so the price prints as `Price: $4.50`."
+    ],
+    "prose_change": {
+      "lesson": "02-values-and-calculations/07-format-a-price/lesson.md",
+      "before": "Formatting does not make floating-point storage exact and does not change the original cents. It only controls the text shown to the reader. The program has already converted `450` cents into a dollar value. Your job is to add the formatting statement **before** the supplied price output, not to replace the price with a hardcoded text string.",
+      "after": "The starter already converts `450` cents to dollars. Run it unchanged to see the unformatted price, then add the formatting statement before that output. The number being displayed stays the same; your edit makes the trailing zero visible. Keep the calculation and output statement rather than replacing them with a fixed price string. Formatting controls presentation, not the exactness of floating-point storage."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "02-values-and-calculations/07-format-a-price/lesson.md",
+        "starter": "02-values-and-calculations/07-format-a-price/main.cpp",
+        "task": 1,
+        "line": 7,
+        "comment": "// TODO (Task 1): Set fixed two-decimal formatting here before the price is printed.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "02-values-and-calculations/07-format-a-price/main.cpp",
+        "sha256": "8b2f788bf5a3be5ccb2b2363c676234c66c8d1e0374abfec87d5ade643d7ccfc"
+      },
+      {
+        "file": "02-values-and-calculations/07-format-a-price/solution/main.cpp",
+        "sha256": "a3635d3508f760659818657b513aae3fd90712f8e4196d1f7273d7104455e40b"
+      },
+      {
+        "file": "02-values-and-calculations/07-format-a-price/test.js",
+        "sha256": "566cdfc08db4695ed8cd12afde6b1f677d82b739c6647c6fda4728432789801f"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 47,
+      "before_sha256": "989b3ca57c4b18e1d1c7973bd59f6f829ef7636abeca8a8145343e75714c5ce0",
+      "after_sha256": "989b3ca57c4b18e1d1c7973bd59f6f829ef7636abeca8a8145343e75714c5ce0"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The starter already converts `450` cents to dollars. Run it unchanged to see the unformatted price, then add the formatting statement before that output. The number being displayed stays the same; your edit makes the trailing zero visible. Keep the calculation and output statement rather than replacing them with a fixed price string. Formatting controls presentation, not the exactness of floating-point storage."
+    }
+  },
+  {
+    "lesson": "02-values-and-calculations/08-calculate-a-receipt/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "4988535c06972fbc64827f6e5072110b9a21e8ee03480435fbdc60464ffb6ffc",
+    "after_sha256": "688635d347b2dea373dc6f2ecc0ad539ed9531961310902b6ce1b7d082df53ab",
+    "tasks": [
+      "1. Initialize `subtotalCents` by multiplying `quantity` and `unitCents`. The supplied first line should read `Subtotal: $8.25`.",
+      "2. Initialize `totalCents` by adding `deliveryCents` to `subtotalCents`. The supplied second line should read `Amount due: $9.50`."
+    ],
+    "prose_change": {
+      "lesson": "02-values-and-calculations/08-calculate-a-receipt/lesson.md",
+      "before": "After completing only the subtotal, the first receipt line should be correct while the final amount is still the placeholder. Finish the second calculation to complete the receipt. This is a useful way to build larger programs: verify one meaningful intermediate result before relying on it in the next step.",
+      "after": "Check the first line before moving on: it should show the notebook cost without delivery. The amount-due line will still show its temporary zero until you complete Task 2. If the subtotal is right but the final amount is wrong, inspect the addition and the names used in `totalCents`; you do not need to rewrite the formatting."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "02-values-and-calculations/08-calculate-a-receipt/lesson.md",
+        "starter": "02-values-and-calculations/08-calculate-a-receipt/main.cpp",
+        "task": 1,
+        "line": 8,
+        "comment": "// TODO (Task 1): Replace the temporary subtotal with the notebook-cost calculation.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "02-values-and-calculations/08-calculate-a-receipt/lesson.md",
+        "starter": "02-values-and-calculations/08-calculate-a-receipt/main.cpp",
+        "task": 2,
+        "line": 10,
+        "comment": "// TODO (Task 2): Replace the temporary total with the subtotal plus delivery.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "02-values-and-calculations/08-calculate-a-receipt/main.cpp",
+        "sha256": "b2c488358eceadd5f9156eb39574014e0eed18ba0ee5fce2b811c7b4b6b11ad5"
+      },
+      {
+        "file": "02-values-and-calculations/08-calculate-a-receipt/solution/main.cpp",
+        "sha256": "78b46aba97e0336d93a1b3cfb52b85e48ee47a62fedd60029205283e3a7cca72"
+      },
+      {
+        "file": "02-values-and-calculations/08-calculate-a-receipt/test.js",
+        "sha256": "a2c51551ee0416c80ffbb1551af0620c258fab4b1b1d4c580b66b5be5f9425e4"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 95,
+      "before_sha256": "a61a312a5e2cc519cb0175a1232fe783af79de903dc1ea0763d24b87e302ec30",
+      "after_sha256": "a61a312a5e2cc519cb0175a1232fe783af79de903dc1ea0763d24b87e302ec30"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Check the first line before moving on: it should show the notebook cost without delivery. The amount-due line will still show its temporary zero until you complete Task 2. If the subtotal is right but the final amount is wrong, inspect the addition and the names used in `totalCents`; you do not need to rewrite the formatting."
+    }
+  },
+  {
+    "lesson": "03-decisions/01-compare-values/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "9742b538a39a75860db9e79ef23159ebe6ba197f880b85b34651d2008492763e",
+    "after_sha256": "b6f11557b4e9e416d4e97701a72867c9e19fab9d6938957e10330d42f299b2bb",
+    "tasks": [
+      "1. Initialize `hasSpace` with a comparison asking whether `bookings` is less than `capacity`. Expect `Has space: true`.",
+      "2. Initialize `full` with an equality comparison between `bookings` and `capacity`. Expect `Full: false`."
+    ],
+    "prose_change": {
+      "lesson": "03-decisions/01-compare-values/lesson.md",
+      "before": "A program can calculate whether a room is full, not just how many people are in it. A **comparison** relates two values and produces a `bool`: either `true` or `false`.",
+      "after": "The last section used expressions to calculate numbers. A **comparison** is an expression with a different kind of result: a `bool`, either `true` or `false`. Comparing a booking count with a capacity lets the program answer whether there is space, without changing either count."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "03-decisions/01-compare-values/lesson.md",
+        "starter": "03-decisions/01-compare-values/main.cpp",
+        "task": 1,
+        "line": 6,
+        "comment": "// TODO (Task 1): Replace the temporary value with the less-than capacity comparison.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "03-decisions/01-compare-values/lesson.md",
+        "starter": "03-decisions/01-compare-values/main.cpp",
+        "task": 2,
+        "line": 8,
+        "comment": "// TODO (Task 2): Replace the temporary value with an equality comparison of bookings and capacity.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "03-decisions/01-compare-values/main.cpp",
+        "sha256": "6ae81c6332733ac89ef09eda44ad39ec8d29aa89739bcc19b859858860adec45"
+      },
+      {
+        "file": "03-decisions/01-compare-values/solution/main.cpp",
+        "sha256": "5e330b773738b2caf9e6be939c4633b29908e2491db6a6eefe8a9bf03c399f3e"
+      },
+      {
+        "file": "03-decisions/01-compare-values/test.js",
+        "sha256": "cec4193789d0dfcad932029e16915d30306b8279e7f1b2810f9c64af975256a7"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 62,
+      "before_sha256": "7ad75e035c10c8263d40075960a744db713e074caf51bb91b04f2d688994a01f",
+      "after_sha256": "7ad75e035c10c8263d40075960a744db713e074caf51bb91b04f2d688994a01f"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The last section used expressions to calculate numbers. A **comparison** is an expression with a different kind of result: a `bool`, either `true` or `false`. Comparing a booking count with a capacity lets the program answer whether there is space, without changing either count."
+    }
+  },
+  {
+    "lesson": "03-decisions/02-combine-conditions/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "ebc69b8ce143042d58478e06191dba0d93031ff953476f0d99e1398960865b12",
+    "after_sha256": "5f357e25c549a26011cc505631ecc4cf642913110313c5d233484911aaf49fbb",
+    "tasks": [
+      "1. Initialize `ready` with `registered && hasBadge`. Expect `Ready: true`.",
+      "2. Initialize `eligible` using OR between `registered` and `walkIn`. Expect `Eligible: true`.",
+      "3. Initialize `needsRegistration` using NOT on `registered`. Expect `Needs registration: false`."
+    ],
+    "prose_change": {
+      "lesson": "03-decisions/02-combine-conditions/lesson.md",
+      "before": "Your starter supplies three boolean facts. Use those names to form the requested answers rather than replacing the results with the words you expect to see.",
+      "after": "The starter gives you the facts separately: whether the visitor registered, has a badge, or holds a walk-in pass. The three result variables ask different questions about those facts. Replace their temporary values with logical expressions so that a change to a fact would also change the relevant answer."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "03-decisions/02-combine-conditions/lesson.md",
+        "starter": "03-decisions/02-combine-conditions/main.cpp",
+        "task": 1,
+        "line": 7,
+        "comment": "// TODO (Task 1): Replace the temporary value by combining registration and badge status with AND.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "03-decisions/02-combine-conditions/lesson.md",
+        "starter": "03-decisions/02-combine-conditions/main.cpp",
+        "task": 2,
+        "line": 9,
+        "comment": "// TODO (Task 2): Replace the temporary value by combining registration and walk-in status with OR.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "03-decisions/02-combine-conditions/lesson.md",
+        "starter": "03-decisions/02-combine-conditions/main.cpp",
+        "task": 3,
+        "line": 11,
+        "comment": "// TODO (Task 3): Replace the temporary value with NOT applied to registered.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "03-decisions/02-combine-conditions/main.cpp",
+        "sha256": "6da1c5872166580b510ea263ab064f79e04d6c9f7e331af593e0bd73225c2580"
+      },
+      {
+        "file": "03-decisions/02-combine-conditions/solution/main.cpp",
+        "sha256": "22ad1052d00c91aadd68b0c98b6b4b353f150348aba83d570067723dfdd0157e"
+      },
+      {
+        "file": "03-decisions/02-combine-conditions/test.js",
+        "sha256": "e07e9644fbecc44755991c699e24d50c1ceec66042f92482b2b945addd0f3187"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 82,
+      "before_sha256": "f60fa7afa5687749b6e38eaabacfafc4e16b83f65b85ba5cd4bcc58e8365a309",
+      "after_sha256": "f60fa7afa5687749b6e38eaabacfafc4e16b83f65b85ba5cd4bcc58e8365a309"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The starter gives you the facts separately: whether the visitor registered, has a badge, or holds a walk-in pass. The three result variables ask different questions about those facts. Replace their temporary values with logical expressions so that a change to a fact would also change the relevant answer."
+    }
+  },
+  {
+    "lesson": "03-decisions/03-choose-with-if/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "3dfc0dadf6e9708a9853232d244dca061a005f515dc20ee2b561e5882b958616",
+    "after_sha256": "0b844c8532b9f335f4c4380c24ce13cf12474bebe3f416505c65e9ed40a5c866",
+    "tasks": [
+      "1. Add an `if` block that assigns `\"Bring more chairs\"` to `notice` when `chairs < 10`. The supplied output should print that notice."
+    ],
+    "prose_change": {
+      "lesson": "03-decisions/03-choose-with-if/lesson.md",
+      "before": "Your program checks whether the chair count needs attention. The supplied count is `8`, and fewer than `10` chairs means the notice should become `\"Bring more chairs\"`. Keep the initial fallback notice and the output statement. Add only the conditional block at the comment, assigning to the existing `notice` rather than declaring a new string inside the braces.",
+      "after": "Your program starts with the notice `\"Enough chairs\"`. The `if` you add should replace that notice only when the count is below `10`. Put the block at the TODO between the declaration and the output. Inside its braces, assign to the existing `notice` without repeating `std::string`; you want to update the value that the later output reads."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "03-decisions/03-choose-with-if/lesson.md",
+        "starter": "03-decisions/03-choose-with-if/main.cpp",
+        "task": 1,
+        "line": 7,
+        "comment": "// TODO (Task 1): Add an if block here to update notice when there are too few chairs.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "03-decisions/03-choose-with-if/main.cpp",
+        "sha256": "cfa3e0840378c04b2a8e49236cac924707a418de9e68955e347d8bb409c42faf"
+      },
+      {
+        "file": "03-decisions/03-choose-with-if/solution/main.cpp",
+        "sha256": "f79bb7b54dc9049590c7d84c0d24ba5f2edfe79eb5cdd305b27c4c2314fcaf92"
+      },
+      {
+        "file": "03-decisions/03-choose-with-if/test.js",
+        "sha256": "b0d306c1f7460e8adf34ae8ef515e7c7663e55d9a21a1561d1b31a50c3810713"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 39,
+      "before_sha256": "f3afb81e9b98b75bb0de299ea56b8b747a7579710445dde8ed88b01d641ff19d",
+      "after_sha256": "f3afb81e9b98b75bb0de299ea56b8b747a7579710445dde8ed88b01d641ff19d"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Your program starts with the notice `\"Enough chairs\"`. The `if` you add should replace that notice only when the count is below `10`. Put the block at the TODO between the declaration and the output. Inside its braces, assign to the existing `notice` without repeating `std::string`; you want to update the value that the later output reads."
+    }
+  },
+  {
+    "lesson": "03-decisions/04-choose-an-alternative/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "c7b0f7dbb4f36c31877db1ce05efa5ca7bd9610ded3e1c3713099324bc4e366e",
+    "after_sha256": "d0a2f58281b5a1ddc380c4c347e144491a139409500855663ef2bd0c76d9739f",
+    "tasks": [
+      "1. Inside the `if` block, assign `\"Places available\"` to `status`. The below-capacity probe should print `Booked 11: Places available`.",
+      "2. Inside the `else` block, assign `\"Fully booked\"` to `status`. Both the exact-capacity and over-capacity probes should print that status for bookings of `12` and `13`."
+    ],
+    "prose_change": {
+      "lesson": "03-decisions/04-choose-an-alternative/lesson.md",
+      "before": "The starter supplies the `if`/`else` structure. Fill one branch at a time; leave the other branch unfinished until its task. Each result begins as `\"Pending\"`, so unfinished work stays runnable without reporting success.",
+      "after": "The starter already decides which branch to enter. Your job is to give each branch its assignment. After Task 1, the below-capacity case should show its new status while the other cases still show `\"Pending\"`. Task 2 fills those remaining cases through the single `else` branch."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "03-decisions/04-choose-an-alternative/lesson.md",
+        "starter": "03-decisions/04-choose-an-alternative/main.cpp",
+        "task": 1,
+        "line": 10,
+        "comment": "// TODO (Task 1): Assign the available-places message to status in this branch.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "03-decisions/04-choose-an-alternative/lesson.md",
+        "starter": "03-decisions/04-choose-an-alternative/main.cpp",
+        "task": 2,
+        "line": 12,
+        "comment": "// TODO (Task 2): Assign the fully-booked message to status in this branch.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "03-decisions/04-choose-an-alternative/main.cpp",
+        "sha256": "44715bbcb8fc6f1c31d177e740f5ce8d53a3d325e796440bd0e13d34256023bc"
+      },
+      {
+        "file": "03-decisions/04-choose-an-alternative/solution/main.cpp",
+        "sha256": "c3c05c26a982d9534e8c9f645c5bbe013505ccf66ef640da2c8420ea7aae47f0"
+      },
+      {
+        "file": "03-decisions/04-choose-an-alternative/test.js",
+        "sha256": "76dd4a3791cf12616d3f4ced339dc18eb3392a9d8c0b834e3e9643ffdb99e8d3"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 72,
+      "before_sha256": "eccc21374a59f1f4393cdecdb802fda29fac5b724e581c1af3a95f19e0e58b7f",
+      "after_sha256": "eccc21374a59f1f4393cdecdb802fda29fac5b724e581c1af3a95f19e0e58b7f"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The starter already decides which branch to enter. Your job is to give each branch its assignment. After Task 1, the below-capacity case should show its new status while the other cases still show `\"Pending\"`. Task 2 fills those remaining cases through the single `else` branch."
+    }
+  },
+  {
+    "lesson": "03-decisions/05-choose-between-ranges/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "766d2e154aa97f1966f50c9c9d5655ac118741330f75da8a0f99e7f0c0ff6010",
+    "after_sha256": "750143d4585a2ac78482d9715679f5f854997df984efdf9389ed840602fa7099",
+    "tasks": [
+      "1. Inside the first `if` block, assign `\"Child\"` to `category`. Expect `Age 12: Child`.",
+      "2. Inside the `else if` block, assign `\"Teen\"` to `category`. Ages `13` through `17` should each report `Teen`.",
+      "3. Inside the final `else` block, assign `\"Adult\"` to `category`. Expect `Age 18: Adult`."
+    ],
+    "prose_change": {
+      "lesson": "03-decisions/05-choose-between-ranges/lesson.md",
+      "before": "Your task sorts a nonnegative age into an event category: below `13` is `\"Child\"`, from `13` through `17` is `\"Teen\"`, and `18` or above is `\"Adult\"`. The starter supplies the ordered conditions. Fill one branch at a time, leaving the remaining comments until their tasks. The temporary `\"Pending\"` value keeps unfinished branches runnable.",
+      "after": "Your task sorts a nonnegative age into an event category. The supplied conditions already separate ages below `13`, ages from `13` through `17`, and ages at least `18`. Read those conditions before filling the branch bodies. Each TODO needs an assignment to `category`, not another condition; unfinished branches can keep the temporary `\"Pending\"` result."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "03-decisions/05-choose-between-ranges/lesson.md",
+        "starter": "03-decisions/05-choose-between-ranges/main.cpp",
+        "task": 1,
+        "line": 9,
+        "comment": "// TODO (Task 1): Assign the child label to category in this branch.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "03-decisions/05-choose-between-ranges/lesson.md",
+        "starter": "03-decisions/05-choose-between-ranges/main.cpp",
+        "task": 2,
+        "line": 11,
+        "comment": "// TODO (Task 2): Assign the teen label to category in this branch.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "03-decisions/05-choose-between-ranges/lesson.md",
+        "starter": "03-decisions/05-choose-between-ranges/main.cpp",
+        "task": 3,
+        "line": 13,
+        "comment": "// TODO (Task 3): Assign the adult label to category in this branch.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "03-decisions/05-choose-between-ranges/main.cpp",
+        "sha256": "d42a0e8fff111591cf2a50ee72afe8ad67d21dec8a73c79d40035d6dc7f32eb6"
+      },
+      {
+        "file": "03-decisions/05-choose-between-ranges/solution/main.cpp",
+        "sha256": "def170159aeb30cf737a0f7b8536553ade5e8019311cbf184869af41b6d01b1b"
+      },
+      {
+        "file": "03-decisions/05-choose-between-ranges/test.js",
+        "sha256": "df1a02c06c9ff910b336d4c9425589af8ea5837dc1e28f1e18b84df0022a8c4a"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 76,
+      "before_sha256": "aae1937b442b1eef5eee1b8c55dbdd34c3ec8a19c66e5e9da51c009e0d1892b4",
+      "after_sha256": "aae1937b442b1eef5eee1b8c55dbdd34c3ec8a19c66e5e9da51c009e0d1892b4"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Your task sorts a nonnegative age into an event category. The supplied conditions already separate ages below `13`, ages from `13` through `17`, and ages at least `18`. Read those conditions before filling the branch bodies. Each TODO needs an assignment to `category`, not another condition; unfinished branches can keep the temporary `\"Pending\"` result."
+    }
+  },
+  {
+    "lesson": "03-decisions/06-select-with-switch/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "2070e7a1f3a5764273116402a096b1cc54697ec5cf311fb120f555b001396293",
+    "after_sha256": "f0d72a1565f92a89d009451241e885c64f1fb5edc402b2cceb341f443cf8c7c6",
+    "tasks": [
+      "1. Add `case 2` to assign `\"Craft table\"` to `session`, ending that case with `break;`. Expect `Session: Craft table`."
+    ],
+    "prose_change": {
+      "lesson": "03-decisions/06-select-with-switch/lesson.md",
+      "before": "The starter selects event session code `2`. It already handles code `1` and unknown codes. Add the missing `case 2` before `default`, assigning `\"Craft table\"` to `session` and then breaking. If you forget the break, the fallback will overwrite your selection, which you can see in the Console.",
+      "after": "The starter selects session code `2`, but has no matching case yet, so it reaches the fallback. Add your case at the TODO before `default`. It needs a label, an assignment to `session`, and a `break` to keep the fallback from overwriting that assignment. Leave the supplied case and default branch in place."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "03-decisions/06-select-with-switch/lesson.md",
+        "starter": "03-decisions/06-select-with-switch/main.cpp",
+        "task": 1,
+        "line": 11,
+        "comment": "// TODO (Task 1): Add case 2 here, assigning the craft session and ending with break.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "03-decisions/06-select-with-switch/main.cpp",
+        "sha256": "8cb1c48921a39feec10b4be7091d282085be1553c757c1f81f84efc1c4fdd43e"
+      },
+      {
+        "file": "03-decisions/06-select-with-switch/solution/main.cpp",
+        "sha256": "bab4d37feaa0e68cb8b1ee9e2f93c86a05f19e8f0bab21989a0a629cb0cbfe35"
+      },
+      {
+        "file": "03-decisions/06-select-with-switch/test.js",
+        "sha256": "19e117b2b03cb08d31b31902ca6f168df82a3f4688aeb3d55013edf3e1fa5c3f"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 64,
+      "before_sha256": "f16539d328bf27574f93f3ad78bc2cf302303749b64a93d2afbd09a5c27fbb67",
+      "after_sha256": "f16539d328bf27574f93f3ad78bc2cf302303749b64a93d2afbd09a5c27fbb67"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The starter selects session code `2`, but has no matching case yet, so it reaches the fallback. Add your case at the TODO before `default`. It needs a label, an assignment to `session`, and a `break` to keep the fallback from overwriting that assignment. Leave the supplied case and default branch in place."
+    }
+  },
+  {
+    "lesson": "03-decisions/07-pick-a-short-result/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "66aeeb63f909cd4435c0f091c1ccbe6fc140ef6d35efab11c790e67ff03c1edc",
+    "after_sha256": "e4865b71cb75f403550856aad01a3170923eb39cd41b93c253886b8051ddb4d1",
+    "tasks": [
+      "1. Initialize `desk` with the conditional operator, selecting `\"Check-in desk\"` when `hasBooking` is true and `\"Registration desk\"` otherwise. Expect `Go to: Registration desk`."
+    ],
+    "prose_change": {
+      "lesson": "03-decisions/07-pick-a-short-result/lesson.md",
+      "before": "Your starter supplies `hasBooking = false`. Use it to choose a desk label: a booked visitor goes to `\"Check-in desk\"`; a visitor without a booking goes to `\"Registration desk\"`. Replace the string initializer, leaving the labeled output statement unchanged.",
+      "after": "Replace `\"Pending\"` in the declaration of `desk` with the whole conditional expression. Start with `hasBooking`, then put the booked visitor's label after `?` and the other label after `:`. The supplied value is false, so the second label should appear. The existing output statement prints whichever value the expression selects."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "03-decisions/07-pick-a-short-result/lesson.md",
+        "starter": "03-decisions/07-pick-a-short-result/main.cpp",
+        "task": 1,
+        "line": 6,
+        "comment": "// TODO (Task 1): Replace the temporary label with a conditional expression using hasBooking.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "03-decisions/07-pick-a-short-result/main.cpp",
+        "sha256": "e51e67f6b5c84a5044eeb15e6717da2b35a91ec5139443a12247b14f7e162e1a"
+      },
+      {
+        "file": "03-decisions/07-pick-a-short-result/solution/main.cpp",
+        "sha256": "c6cc6e47f9508f31e8bcc4a8cff7ccb37818d5c256a1a6179f6faef4fd6aa26c"
+      },
+      {
+        "file": "03-decisions/07-pick-a-short-result/test.js",
+        "sha256": "abef01455810a259cc2c04af0602a5b5a297b98259d2622c3bc53e81576b8919"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 41,
+      "before_sha256": "11a654aa32facd2140876ee1234d0af4b1c385b282876e8e2b377a5764d387da",
+      "after_sha256": "11a654aa32facd2140876ee1234d0af4b1c385b282876e8e2b377a5764d387da"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Replace `\"Pending\"` in the declaration of `desk` with the whole conditional expression. Start with `hasBooking`, then put the booked visitor's label after `?` and the other label after `:`. The supplied value is false, so the second label should appear. The existing output statement prints whichever value the expression selects."
+    }
+  },
+  {
+    "lesson": "03-decisions/08-price-a-ticket/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "81cfbe768b15a19d4c2fc4eebbd777634d1155d044cac378ff8bc9053e652a7b",
+    "after_sha256": "ed43bc9d988f14bd7c84b2a31fb0f91b96eb89d73f45b4a76cfa4fe38741985f",
+    "tasks": [
+      "1. At the comment, use `if`/`else` to assign `baseCents`: 600 when `age < 18`, or 1000 otherwise. Expect `Base cents: 600`.",
+      "2. Initialize `discountCents` with `member ? 100 : 0`. Expect `Discount cents: 100`.",
+      "3. Initialize `finalCents` by subtracting `discountCents` from `baseCents`. Expect `Ticket: $5.00`."
+    ],
+    "prose_change": {
+      "lesson": "03-decisions/08-price-a-ticket/lesson.md",
+      "before": "The zero initializers keep the unfinished program safe to run. They are not valid completed answers. After the first task, only the base-price check should pass; after the second, the discount should also be correct. The final calculation connects the two completed pieces into the displayed ticket price.",
+      "after": "There are two kinds of edit here. For Task 1, leave the declaration of `baseCents` and insert the decision below it. For Tasks 2 and 3, replace the zeros in the existing declarations. This order matters: the age decision must set the base price before the final calculation reads it."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "03-decisions/08-price-a-ticket/lesson.md",
+        "starter": "03-decisions/08-price-a-ticket/main.cpp",
+        "task": 1,
+        "line": 8,
+        "comment": "// TODO (Task 1): Add the age-based if/else here to assign baseCents.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "03-decisions/08-price-a-ticket/lesson.md",
+        "starter": "03-decisions/08-price-a-ticket/main.cpp",
+        "task": 2,
+        "line": 9,
+        "comment": "// TODO (Task 2): Replace the temporary discount with the membership conditional expression.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "03-decisions/08-price-a-ticket/lesson.md",
+        "starter": "03-decisions/08-price-a-ticket/main.cpp",
+        "task": 3,
+        "line": 11,
+        "comment": "// TODO (Task 3): Replace the temporary final price with base cents minus discount cents.",
+        "reason": "Adjacent to the initializer to replace.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "03-decisions/08-price-a-ticket/main.cpp",
+        "sha256": "792ee4e561043a7f00c5dbd96bcda069566ca5cde78744a00e6f729ec959100b"
+      },
+      {
+        "file": "03-decisions/08-price-a-ticket/solution/main.cpp",
+        "sha256": "915acc040237b197c1ae16d2b10728c5fd5dbcfa893ce1509f0759138af73696"
+      },
+      {
+        "file": "03-decisions/08-price-a-ticket/test.js",
+        "sha256": "607f0dee5322a177f69879565d76aa198e6361d57bcd928ff8785d6b24024696"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 97,
+      "before_sha256": "c111ebe8372a3659c01fc6d4108017eb5e058615e4ef92c964ece087fbccb21e",
+      "after_sha256": "c111ebe8372a3659c01fc6d4108017eb5e058615e4ef92c964ece087fbccb21e"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "There are two kinds of edit here. For Task 1, leave the declaration of `baseCents` and insert the decision below it. For Tasks 2 and 3, replace the zeros in the existing declarations. This order matters: the age decision must set the base price before the final calculation reads it."
+    }
+  },
+  {
+    "lesson": "04-loops/01-what-is-a-loop/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "a2251e3dede0a1b6038f951b548737226017acb429dcda01f9ef7d93c336deaa",
+    "after_sha256": "9f1734d182f25f17ddddf1e3a64f60a6f96f0ca423603054e5e3125ffff08a7b",
+    "tasks": [],
+    "prose_change": {
+      "lesson": "04-loops/01-what-is-a-loop/lesson.md",
+      "before": "Imagine labeling three tables for a community lunch. You could write three separate output statements. That works, but the program would need another statement whenever the number of tables changed.",
+      "after": "The supplied `for` lines in the decision lessons ran one decision for several values. This section explains how that repetition works. Start with a smaller job: labeling three tables. Separate output statements would work, but a loop lets one statement handle each table number."
+    },
+    "todo_mapping": [],
+    "read_companions": [],
+    "review_findings": {
+      "task_test_order": "No coding tasks or starter; no TODO required.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The supplied `for` lines in the decision lessons ran one decision for several values. This section explains how that repetition works. Start with a smaller job: labeling three tables. Separate output statements would work, but a loop lets one statement handle each table number."
+    }
+  },
+  {
+    "lesson": "04-loops/02-repeat-with-while/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "8ae989f0400bb035d5cc19ed006696e6ebd630c63bc9532b70c4d2f4df777c03",
+    "after_sha256": "65477acf153fe4ce98fb0d50e3030a445f165dad03ba0481cb46bd9e320f9a73",
+    "tasks": [
+      "1. Write a `while` loop that prints `Table 1` through `Table 4`, one per line, updating `table` after each printed label."
+    ],
+    "prose_change": {
+      "lesson": "04-loops/02-repeat-with-while/lesson.md",
+      "before": "Your starter has a table number but no repetition yet. Keep the initial number at 1. Write the loop beneath the comment, using `table <= 4` as the condition. Inside, display the current table and then increase `table` by 1. The last increase reaches 5; the next check stops before displaying it.",
+      "after": "Your starter has a table number but no repetition yet. Keep its initial value at 1 and write the loop at the TODO. Unlike the countdown, this loop moves upward: test `table <= 4`, display the current table, then add 1. Before running, check that the update is inside the braces. The final update reaches 5, which must fail the next check rather than produce another label."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "04-loops/02-repeat-with-while/lesson.md",
+        "starter": "04-loops/02-repeat-with-while/main.cpp",
+        "task": 1,
+        "line": 5,
+        "comment": "// TODO (Task 1): Write the while loop here to label tables and advance table after each label.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "04-loops/02-repeat-with-while/main.cpp",
+        "sha256": "0c79678e657d4ae4fb9c45ab8bb5489cc2ff746899a55c1b5398140103ef3095"
+      },
+      {
+        "file": "04-loops/02-repeat-with-while/solution/main.cpp",
+        "sha256": "e92e457c5d88fc4beea2ecb147651398c21328ee7820bd90386223c2076e9f60"
+      },
+      {
+        "file": "04-loops/02-repeat-with-while/test.js",
+        "sha256": "58dfd301f0b601b2619947763ff92788ac690d532c211ccfd772f3b4854e83b5"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 19,
+      "before_sha256": "28f51c33a2db5d98326e071d59eeedd7889a7cdb2240b862255caa95f958fa74",
+      "after_sha256": "28f51c33a2db5d98326e071d59eeedd7889a7cdb2240b862255caa95f958fa74"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Your starter has a table number but no repetition yet. Keep its initial value at 1 and write the loop at the TODO. Unlike the countdown, this loop moves upward: test `table <= 4`, display the current table, then add 1. Before running, check that the update is inside the braces. The final update reaches 5, which must fail the next check rather than produce another label."
+    }
+  },
+  {
+    "lesson": "04-loops/03-count-with-for/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "86ec99d462ae470b88dbba850e90c7dcf6004fd3119bb3b3179098b01aba8393",
+    "after_sha256": "a7a4b7c4e9f13cb75254f7e339a4497252c5a5e75597c92e6a51999ba0dd3ed2",
+    "tasks": [
+      "1. Use a `for` loop to print `Ticket 3`, `Ticket 4`, `Ticket 5`, and `Ticket 6`, on separate lines."
+    ],
+    "prose_change": {
+      "lesson": "04-loops/03-count-with-for/lesson.md",
+      "before": "You will often see `++shelf` as a shorter way to increase it by one. Both forms work here. Using the longer assignment while you learn makes the state change visible.",
+      "after": "You saw the shorter update `++booked` in the supplied decision probes. It means the same increase by one as `booked = booked + 1` in that position. In your ticket loop, either form works. Keep the update in the header; there is no need to increase the counter again inside the body."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "04-loops/03-count-with-for/lesson.md",
+        "starter": "04-loops/03-count-with-for/main.cpp",
+        "task": 1,
+        "line": 4,
+        "comment": "// TODO (Task 1): Write a for loop here to print the requested ticket numbers in order.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "04-loops/03-count-with-for/main.cpp",
+        "sha256": "4c3e8f5ec71044424991374a77cbcf85c53743ee22b85be1b81a2e2c5d1b61a2"
+      },
+      {
+        "file": "04-loops/03-count-with-for/solution/main.cpp",
+        "sha256": "cf1e56b9fc39e4f5a8dcd95081e6104ac277762380af217f893d6da130da99ea"
+      },
+      {
+        "file": "04-loops/03-count-with-for/test.js",
+        "sha256": "038e4c8ca424769c47819e48f0ec56a5f800acffc6be01e7eea0d34fe31b053d"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 14,
+      "before_sha256": "6b707d5746e8257174243ecaa9adbf6a5a67e8aaa6b083ab9d41fa4f9a9b7981",
+      "after_sha256": "6b707d5746e8257174243ecaa9adbf6a5a67e8aaa6b083ab9d41fa4f9a9b7981"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "You saw the shorter update `++booked` in the supplied decision probes. It means the same increase by one as `booked = booked + 1` in that position. In your ticket loop, either form works. Keep the update in the header; there is no need to increase the counter again inside the body."
+    }
+  },
+  {
+    "lesson": "04-loops/04-build-a-running-total/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "1900277fd8daaeb119ed4a9a2a8017c5da8855bf289367fbf9adb05f06091c61",
+    "after_sha256": "595ac8c12cccb7bf9dafba33f25edba1d101cac76204139e869f837357be4721",
+    "tasks": [
+      "1. Use a `for` loop to add the day numbers 1 through 5 to `totalPacks`. The supplied output should become `Packs: 15`."
+    ],
+    "prose_change": {
+      "lesson": "04-loops/04-build-a-running-total/lesson.md",
+      "before": "In your program, volunteers prepare a growing number of packs: 1 on day 1, 2 on day 2, and so on through day 5. The day number is also that day's contribution. `totalPacks` and its output line are already supplied, so your only change is the accumulation loop. Keep its initial zero outside the loop.",
+      "after": "In your program, volunteers prepare 1 pack on day 1, 2 on day 2, and so on through day 5. Unlike the example's fixed contribution of 10 minutes, the amount added now changes each time: use the day counter itself. Keep `totalPacks` outside the loop and add each contribution to what it already holds. Its supplied output belongs after the loop, once all days have been counted."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "04-loops/04-build-a-running-total/lesson.md",
+        "starter": "04-loops/04-build-a-running-total/main.cpp",
+        "task": 1,
+        "line": 5,
+        "comment": "// TODO (Task 1): Write a for loop here to add each day number to totalPacks.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "04-loops/04-build-a-running-total/main.cpp",
+        "sha256": "ffd8b8ed5ace21765d4eeab5fa12dc3cdf806f8f7701f479e948c8131aa19fef"
+      },
+      {
+        "file": "04-loops/04-build-a-running-total/solution/main.cpp",
+        "sha256": "8bb3eaf326be06bec14671066c0ca8f2e46ba5135b0232bf195dd305307bfe78"
+      },
+      {
+        "file": "04-loops/04-build-a-running-total/test.js",
+        "sha256": "28b323e175ba8ca8fb4f61bd13adf509491658f2d9fe0dc50f5dd9fb8f405f97"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 29,
+      "before_sha256": "6f9e29bf9d23496737570752ee47608ab50e5ffb8c1bd5881aee10df193e868c",
+      "after_sha256": "6f9e29bf9d23496737570752ee47608ab50e5ffb8c1bd5881aee10df193e868c"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "In your program, volunteers prepare 1 pack on day 1, 2 on day 2, and so on through day 5. Unlike the example's fixed contribution of 10 minutes, the amount added now changes each time: use the day counter itself. Keep `totalPacks` outside the loop and add each contribution to what it already holds. Its supplied output belongs after the loop, once all days have been counted."
+    }
+  },
+  {
+    "lesson": "04-loops/05-run-at-least-once/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "71181803f4c0cc86673df75b7a5f972a280a1e49cb27df0b6a315ce6c83caec1",
+    "after_sha256": "a557fbc1f92461e7426c95a19c4b1f1cb47459230058c4ca6afdc60f5b193581",
+    "tasks": [
+      "1. Add a `do-while` loop that increases `inspections` by 1, then repeats while `inspections < requested`. The existing line should print `Inspections: 1`."
+    ],
+    "prose_change": {
+      "lesson": "04-loops/05-run-at-least-once/lesson.md",
+      "before": "The important difference is not the number of lines of syntax. It is **when the first check happens**. An ordinary `while` can run zero times. A `do-while` always runs its body at least once, even if the condition will be false immediately afterward.",
+      "after": "Trace the first action before comparing the loop forms. A `while` checks before entering its body, so it can skip the work entirely. A `do-while` reaches its condition only after the first body execution. That makes it suitable when the work must happen once even if no repetition is needed."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "04-loops/05-run-at-least-once/lesson.md",
+        "starter": "04-loops/05-run-at-least-once/main.cpp",
+        "task": 1,
+        "line": 6,
+        "comment": "// TODO (Task 1): Add a do-while loop here to increment inspections before testing whether to repeat.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "04-loops/05-run-at-least-once/main.cpp",
+        "sha256": "8fafb5ca5756c7a88fa96840419b6b17191f6eb4c8a17c570142b0d84cf71958"
+      },
+      {
+        "file": "04-loops/05-run-at-least-once/solution/main.cpp",
+        "sha256": "7618e6ce66982ecc8d887edbbf550400cf140d7a8f56063b9069a0369451b554"
+      },
+      {
+        "file": "04-loops/05-run-at-least-once/test.js",
+        "sha256": "f4219c070eff86563cafb0d31ea26db2f77ed609f5d6a3ee9bf6a5e9af9a03a9"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 34,
+      "before_sha256": "392bd4b8f3e73295ff10e21b53b86bbe2ac084111ebe6a934f1a7df42b8deb35",
+      "after_sha256": "392bd4b8f3e73295ff10e21b53b86bbe2ac084111ebe6a934f1a7df42b8deb35"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Trace the first action before comparing the loop forms. A `while` checks before entering its body, so it can skip the work entirely. A `do-while` reaches its condition only after the first body execution. That makes it suitable when the work must happen once even if no repetition is needed."
+    }
+  },
+  {
+    "lesson": "04-loops/06-stop-or-skip/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "e85a7ff17efa23950dc9ef9e54a0f1b3cbd335455ff1e2029741e03a9048a9a6",
+    "after_sha256": "03b11df7968bc8997bb3c8206af806281fbd73a3d54499e2359b6cb9b9e380b3",
+    "tasks": [
+      "1. In the first loop, use `break` when `entry == 4`, before updating `accepted`. The first line should be `Accepted: 3`.",
+      "2. In the second loop, use `continue` when `seat == 3`, before updating `available`. The second line should be `Available: 4`."
+    ],
+    "prose_change": {
+      "lesson": "04-loops/06-stop-or-skip/lesson.md",
+      "before": "Your editor has two independent counting loops, both safe to run unchanged. The first counts accepted entries until a stopping entry is reached. The second counts all numbered seats except one blocked seat. Insert each decision **before** its counter update. Doing so keeps an excluded item out of the count.",
+      "after": "Your editor has two independent loops. In the first, entry 4 should end counting altogether. In the second, seat 3 should be skipped but later seats should still count. Put each `if` at its TODO, before the supplied addition. If you put the decision after the addition, the excluded entry or seat would already have been counted."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "04-loops/06-stop-or-skip/lesson.md",
+        "starter": "04-loops/06-stop-or-skip/main.cpp",
+        "task": 1,
+        "line": 6,
+        "comment": "// TODO (Task 1): Add an if here that breaks at entry 4, before accepted increases.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "04-loops/06-stop-or-skip/lesson.md",
+        "starter": "04-loops/06-stop-or-skip/main.cpp",
+        "task": 2,
+        "line": 13,
+        "comment": "// TODO (Task 2): Add an if here that continues at seat 3, before available increases.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "04-loops/06-stop-or-skip/main.cpp",
+        "sha256": "972d42641f6fef47e3c9b83e721e8c710e1b8d7af1fdd99526133e38ae361778"
+      },
+      {
+        "file": "04-loops/06-stop-or-skip/solution/main.cpp",
+        "sha256": "af3123046ad1ee4b1fae0a9eee24cf53e482d68a292983c034db7856a6a409c0"
+      },
+      {
+        "file": "04-loops/06-stop-or-skip/test.js",
+        "sha256": "ef0eafe08353dbb4b20649cc8c9c334d2683541c114af8476226cc4c1ac828a5"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 94,
+      "before_sha256": "9f5252486cdf900045d40a9a1e9597dc2150ed119de166ac501b57f27222eacd",
+      "after_sha256": "9f5252486cdf900045d40a9a1e9597dc2150ed119de166ac501b57f27222eacd"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "Your editor has two independent loops. In the first, entry 4 should end counting altogether. In the second, seat 3 should be skipped but later seats should still count. Put each `if` at its TODO, before the supplied addition. If you put the decision after the addition, the excluded entry or seat would already have been counted."
+    }
+  },
+  {
+    "lesson": "04-loops/07-rows-and-columns/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "f9cef90b799403909c09bad10bf16a382f4334acfafa4ed66eae4e8e05b7347f",
+    "after_sha256": "643b564a5326afa9c8ec894b42eb89969f50e31ee1a96f00d6a6d191dac69571",
+    "tasks": [
+      "1. Inside the supplied row loop, add a seat loop from 1 through 2 that prints `Seat row-seat`, using the current numbers. Print `Seat 1-1` through `Seat 3-2` in row order, one label per line."
+    ],
+    "prose_change": {
+      "lesson": "04-loops/07-rows-and-columns/lesson.md",
+      "before": "For fixed positive bounds, the number of combinations is the number of rows multiplied by the seats per row. The example therefore prints six labels. Your program uses three rows and two seats per row instead. The outer row loop is supplied; add the inner loop where the comment sits. Its counter must start inside that outer body so every row begins with seat 1.",
+      "after": "The example has two rows with three seats each; your task reverses those dimensions to three rows with two seats each. Both produce six labels, but the label sequences differ. Keep the supplied outer loop and add the inner loop at its TODO. Declare the seat counter in that inner loop's header so each new row begins again at seat 1."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "04-loops/07-rows-and-columns/lesson.md",
+        "starter": "04-loops/07-rows-and-columns/main.cpp",
+        "task": 1,
+        "line": 5,
+        "comment": "// TODO (Task 1): Add the inner seat loop here and print each row-seat label inside it.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "04-loops/07-rows-and-columns/main.cpp",
+        "sha256": "b8b6b2c2034bde130e6f8a1c79234dc948382756e6c8da23f04d9b0f65dfcf0e"
+      },
+      {
+        "file": "04-loops/07-rows-and-columns/solution/main.cpp",
+        "sha256": "5555286ec0d6fd575faa4cc20e24f2d37e698b28efce5aacd6b0e3d88e7ac3fc"
+      },
+      {
+        "file": "04-loops/07-rows-and-columns/test.js",
+        "sha256": "79e710d7715b8defa7703f5fad0c5a7eeeebcd6aa7527e276716cb4c1ab9548a"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 33,
+      "before_sha256": "665dca861aa8785b1ae0c93d22786232f3a06f51e00b5f6de7ca657531cee0ba",
+      "after_sha256": "665dca861aa8785b1ae0c93d22786232f3a06f51e00b5f6de7ca657531cee0ba"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The example has two rows with three seats each; your task reverses those dimensions to three rows with two seats each. Both produce six labels, but the label sequences differ. Keep the supplied outer loop and add the inner loop at its TODO. Declare the seat counter in that inner loop's header so each new row begins again at seat 1."
+    }
+  },
+  {
+    "lesson": "04-loops/08-plan-seating/lesson.md",
+    "reviewed_in_published_order": true,
+    "before_sha256": "ed3195a75cbb1a38dc6c7e9e0bca71d95c51fdb6d6048f6d7c3b73fb266eae67",
+    "after_sha256": "e7cbccc6df5cedbcb7eaa9d85591e6e3258c77d90415a9e2dde4e624e6427613",
+    "tasks": [
+      "1. Use a loop over rows 1 through 4 to add `row + 2` to `capacity`. Expect `Capacity: 18`.",
+      "2. Use a separate loop over rows 1 through 4 and an `if` condition to count rows at most 2 in `reservedRows`. Expect `Reserved rows: 2`."
+    ],
+    "prose_change": {
+      "lesson": "04-loops/08-plan-seating/lesson.md",
+      "before": "Completing one calculation does not require the other to be finished. Run after the first change to inspect its line, then continue with the second. When both checks pass, you have combined loop boundaries, persistent totals, and conditions in one useful plan.",
+      "after": "The two loops count different things. Capacity adds the number of chairs in each row; `reservedRows` adds one for each row that meets the condition. Do not add chair counts to the row counter. You can finish and check either loop independently because each has its own accumulator and output line."
+    },
+    "todo_mapping": [
+      {
+        "lesson": "04-loops/08-plan-seating/lesson.md",
+        "starter": "04-loops/08-plan-seating/main.cpp",
+        "task": 1,
+        "line": 5,
+        "comment": "// TODO (Task 1): Add a loop here that accumulates the chair count for each row in capacity.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      },
+      {
+        "lesson": "04-loops/08-plan-seating/lesson.md",
+        "starter": "04-loops/08-plan-seating/main.cpp",
+        "task": 2,
+        "line": 9,
+        "comment": "// TODO (Task 2): Add a separate loop here that increments reservedRows only for qualifying rows.",
+        "reason": "At the insertion or uncommenting site for this task.",
+        "extra_same_task_site": false
+      }
+    ],
+    "read_companions": [
+      {
+        "file": "04-loops/08-plan-seating/main.cpp",
+        "sha256": "c6557ede0052447e26412d0c8dbf012a52bd5ed992f269a8ded1fd32fb598802"
+      },
+      {
+        "file": "04-loops/08-plan-seating/solution/main.cpp",
+        "sha256": "c7c88820a2f565731c8944e58e06d22ba433c8477e3038a2a9cc6aa3f7778b77"
+      },
+      {
+        "file": "04-loops/08-plan-seating/test.js",
+        "sha256": "cf686c0827154d753d11cb2228384f032efde952f40674f7e7774db771a794d2"
+      }
+    ],
+    "executable_tokens": {
+      "method": "Apple clang 21 -dump-raw-tokens; discard comment tokens and whitespace-only unknown tokens; reject unparsed dump text",
+      "equivalent": true,
+      "count": 44,
+      "before_sha256": "09cf43dcefae34f11738be8838b477be303ac637994ffcca04474c65f4398241",
+      "after_sha256": "09cf43dcefae34f11738be8838b477be303ac637994ffcca04474c65f4398241"
+    },
+    "review_findings": {
+      "task_test_order": "Preserved; one TODO per numbered task at the actual edit site.",
+      "prerequisites": "Read in module order; no unacknowledged new prerequisite needed for the assigned edit.",
+      "changed_focus": "The two loops count different things. Capacity adds the number of chairs in each row; `reservedRows` adds one for each row that meets the condition. Do not add chair counts to the row counter. You can finish and check either loop independently because each has its own accumulator and output line."
+    }
+  }
+]

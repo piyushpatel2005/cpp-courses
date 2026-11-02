@@ -17,7 +17,11 @@ seo_keywords:
 
 ![Bitwise AND retains a one only when both the original value and mask have one at that position.](bitwise-and-mask.svg)
 
-The workshop panel has four indicator switches. Each can be on (1) or off (0), so their states fit in the low bits of an `unsigned int`. Number bit positions from the right, starting at 0. Their values are 1, 2, 4, and 8. Thus `1010` means 8 + 2, or decimal 10. **Hexadecimal** uses base 16: digits 0–9 then A–F for 10–15. The prefix `0x` marks a hex constant, so `0xA` also means 10. Standard C11 does not define the `0b` binary-literal prefix, so the code uses hex. A mask with one set bit selects one position. Bitwise `&` keeps a 1 only where both values have a 1.
+The workshop panel has four indicator switches. Each can be on (1) or off (0), so their states fit in the low bits of an `unsigned int`. Number bit positions from the right, starting at 0. Their values are 1, 2, 4, and 8. Thus `1010` means 8 + 2, or decimal 10.
+
+**Hexadecimal** uses base 16: digits 0–9 then A–F for 10–15. The prefix `0x` marks a hex constant, so `0xA` also means 10. Standard C11 does not define the `0b` binary-literal prefix, so the code uses hex.
+
+A mask with one set bit selects one position. Bitwise `&` keeps a 1 only where both values have a 1.
 
 ```c run
 #include <stdio.h>

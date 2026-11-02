@@ -1,7 +1,8 @@
 #include <stdio.h>
 
 int square(int side) {
-    return side; /* Replace this placeholder calculation. */
+    /* TODO (Task 1): Replace the temporary return expression with the square. */
+    return side;
 }
 
 int main(void) {

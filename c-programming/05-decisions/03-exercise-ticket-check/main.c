@@ -2,11 +2,11 @@
 
 int main(void) {
     int age = 14;
-    /* Replace the temporary condition with the ticket threshold. */
+    /* TODO (Task 1): Replace the temporary condition with the ticket threshold. */
     if (age == 0) {
-        /* Print the standard message here. */
+        /* TODO (Task 1): Insert the standard-ticket print here. */
     } else {
-        /* Print the junior message here. */
+        /* TODO (Task 1): Insert the junior-ticket print here. */
     }
     return 0;
 }

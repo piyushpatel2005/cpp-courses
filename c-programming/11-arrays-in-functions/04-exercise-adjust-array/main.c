@@ -4,7 +4,7 @@ void add_delivery(int stations[], size_t count, int extra) {
     (void) stations;
     (void) count;
     (void) extra;
-    /* Add extra to every element here. */
+    /* TODO (Task 1): Insert the loop that adds extra to each element here. */
 }
 
 int main(void) {

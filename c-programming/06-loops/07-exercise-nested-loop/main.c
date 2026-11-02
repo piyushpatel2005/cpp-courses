@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main(void) {
-    /* Add an outer bay loop and an inner drawer loop. */
+    /* TODO (Task 1): Insert the nested bay/drawer loops and their print here. */
     return 0;
 }

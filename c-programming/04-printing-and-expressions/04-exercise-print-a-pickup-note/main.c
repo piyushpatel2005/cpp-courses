@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main(void) {
-    /* Build the two-line note with separate printf calls. */
+    /* TODO (Task 1): Insert separate calls for the two-line pickup note here. */
     return 0;
 }

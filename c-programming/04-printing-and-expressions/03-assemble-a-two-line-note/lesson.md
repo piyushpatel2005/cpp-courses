@@ -7,12 +7,12 @@ lesson_type: "interactive"
 runtime: "server"
 summary: "Use multiple C printf calls and newline, quote, and backslash escapes."
 seo_title: "Demo: Build lines with escapes and multiple calls | Learn C Programming"
-seo_description: "Use multiple C printf calls and newline, quote, and backslash escapes. Follow a neighborhood repair workshop example."
-seo_keywords: ["C programming", "C build lines with escapes and multiple calls", "beginner C exercises"]
+seo_description: "Print a repair note and a sample folder path with C string escapes."
+seo_keywords: ["C programming", "C printf escape sequences", "beginner C exercises"]
 ---
-# Write a lantern pickup note
+# Print a repair note
 
-The lantern's note should include the word "ready" in quotation marks and a pickup route with a visible backslash. Inside a C string, those characters need **escape sequences**: backslash-led spellings that represent particular characters.
+The workshop has finished repairing a radio. Its note needs quotation marks around "ready" and a sample folder path with a backslash. Inside a C string, you write those characters with **escape sequences**:
 
 | Source spelling | What it writes |
 | --- | --- |
@@ -24,15 +24,13 @@ The lantern's note should include the word "ready" in quotation marks and a pick
 #include <stdio.h>
 
 int main(void) {
-    printf("Lantern: ");
+    printf("Radio: ");
     printf("\"ready\"\n");
-    printf("Shelf \\ pickup\n");
+    printf("Folder: C:\\repairs\n");
     return 0;
 }
 ```
 
-Trace the three calls. The first writes `Lantern: `, including its trailing space, but no newline. The second continues that line with `"ready"`, then ends it. The third writes the route on a new line.
+The first call writes `Radio: ` without ending the line. The second adds `"ready"` and a newline. The third writes `Folder: C:\repairs` on the next line. This is only a printed example path; the program does not create or open a folder.
 
-Run the example. There are three calls but only two output lines. The number of calls does not determine the number of lines; the newlines do. Without the `\n` after `ready`, the route would join the first line.
-
-In the next exercise, the clock needs the same kinds of punctuation, but its own note.
+Run it. Three `printf` calls produce two lines because only two of the strings contain `\n`. The next exercise uses the same escapes for a different repair note.

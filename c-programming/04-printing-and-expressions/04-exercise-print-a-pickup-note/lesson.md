@@ -5,30 +5,26 @@ order: 4
 language: c
 lesson_type: coding
 runtime: server
-summary: Use multiple C printf calls and newline, quote, and backslash escapes.
+summary: Use multiple C printf calls to print a repair note and a folder path.
 seo_title: 'Exercise: Build lines with escapes and multiple calls | Learn C Programming'
-seo_description: Use multiple C printf calls and newline, quote, and backslash escapes.
-  Follow a neighborhood repair workshop example.
-seo_keywords:
-- C programming
-- C build lines with escapes and multiple calls
-- beginner C exercises
+seo_description: Print a repair note with quotation marks, a sample folder path, and two newlines.
+seo_keywords: [C programming, C printf escape sequences, beginner C exercises]
 hints:
-- 'The first call can end at `Clock: `; the next finishes the line with `\n`.'
+  - 'The first call can end at `Clock: `; the next finishes the line with `\n`.'
 validation_rules:
-- type: equals
-  target: output
-  value: 'Clock: "ready"
-
-    Desk \ pickup'
-  message: Match the requested output exactly (surrounding whitespace is ignored).
+  - type: equals
+    target: output
+    value: |-
+      Clock: "ready"
+      Folder: C:\pickup
+    message: Match the two requested lines exactly (surrounding whitespace is ignored).
 ---
-# Write a clock pickup note
+# Print a clock pickup note
 
-The clock is ready at the pickup desk. Use separate `printf` calls for its two output lines. You may build the first line from more than one call, as the lantern example did.
+The workshop has finished repairing a clock. Print its status and a sample folder path where its pickup note could be kept. As in the radio example, use separate `printf` calls and escape the quotation marks and backslash inside the C strings. The path is printed text; this program does not save a file.
 
 ## Your Task
 
-1. Print the two-line note with at least two `printf` calls: `Clock: "ready"` on the first line and `Desk \ pickup` on the second. End both lines with newlines, and use string escapes for the quotes and backslash.
+1. Print `Clock: "ready"` on the first line and `Folder: C:\pickup` on the second, using at least two `printf` calls. End both lines with `\n`.
 
-Build one line at a time in `main.c`. First Run to check the quotes around `ready`. Then add the route and Run again to check that it contains exactly one visible backslash. Submit compares the complete note together, not the two stages independently or the number of calls.
+Edit `main.c` and press Run after writing the first line. Add the folder path, Run again, then Submit. Submit checks the complete output, not the number of calls, so keep the requested separate calls even though a single call could produce the same text.

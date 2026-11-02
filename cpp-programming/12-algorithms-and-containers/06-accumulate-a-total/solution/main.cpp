@@ -1,0 +1,12 @@
+#include <iostream>
+#include <numeric>
+#include <vector>
+int payable(const std::vector<int>& prices, int fee) {
+    return std::accumulate(prices.begin(), prices.end(), fee);
+}
+int main() {
+    std::vector<int> items{125, 250, 75};
+    std::vector<int> empty;
+    std::cout << "Payable cents: " << payable(items, 50) << '\n';
+    std::cout << "Empty cents: " << payable(empty, 50) << '\n';
+}

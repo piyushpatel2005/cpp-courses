@@ -1,0 +1,426 @@
+[
+  {
+    "path": "07-collections/01-fixed-size-arrays/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "07-collections/01-fixed-size-arrays/lesson.md",
+    "sha256": "50976f979c10929e4a5c7ffe5b76f16de312013b3c9d9a65e2f598a6cad87bda"
+  },
+  {
+    "path": "07-collections/01-fixed-size-arrays/main.cpp",
+    "sha256": "79d0e7b87ee2a105e92dbf5e4e21e9db86e638e66d0bd394af8e299698c44e04"
+  },
+  {
+    "path": "07-collections/01-fixed-size-arrays/solution/main.cpp",
+    "sha256": "e58584aedc0571f17c9c15f6831b153ce2f53119d0774fb6b3819d1639fecc7d"
+  },
+  {
+    "path": "07-collections/01-fixed-size-arrays/test.js",
+    "sha256": "6d4a1bb58a95bb64c44606be5ce1d54e456b2eaa2cd96b3c419dce48a3ef4981"
+  },
+  {
+    "path": "07-collections/02-grow-a-vector/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "07-collections/02-grow-a-vector/lesson.md",
+    "sha256": "ef46bef68866db617da8216c4ef71d3ed8ed0d31d6d9f7dff81ccab1f33f8151"
+  },
+  {
+    "path": "07-collections/02-grow-a-vector/main.cpp",
+    "sha256": "6245e0750d40de37e139f639354dceca29089e221f733d5f40ef3392c55878f6"
+  },
+  {
+    "path": "07-collections/02-grow-a-vector/solution/main.cpp",
+    "sha256": "1d6d5d34d5aae143696a6b87ae5498f8bbbb0485ce81aa205389c51f732d06f7"
+  },
+  {
+    "path": "07-collections/02-grow-a-vector/test.js",
+    "sha256": "757d4a0a98e923abbeb41c888c25bddf5c3bd3be94a87f5cb597dc0e9ca4f578"
+  },
+  {
+    "path": "07-collections/03-walk-through-values/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "07-collections/03-walk-through-values/lesson.md",
+    "sha256": "152e1f18305ee349695dc26342bc06c67ba3000c62ba2253110ea12b466070cd"
+  },
+  {
+    "path": "07-collections/03-walk-through-values/main.cpp",
+    "sha256": "07a92c0e4d99440fa6c1d7d8abbbdd4487e4f446047251f32226dc0de8d6bb6d"
+  },
+  {
+    "path": "07-collections/03-walk-through-values/solution/main.cpp",
+    "sha256": "3311464ae4e01d1d39154d65f8932de55f444291976242efcdfd5cefbac5a03e"
+  },
+  {
+    "path": "07-collections/03-walk-through-values/test.js",
+    "sha256": "65843fb197eade29a88dcba51a01b2482a2a08501d077d8de387bbff4c74dbb0"
+  },
+  {
+    "path": "07-collections/04-change-and-remove-values/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "07-collections/04-change-and-remove-values/lesson.md",
+    "sha256": "00dc51e052a7c0abcb6192580fad2d58660f22424122cafea8be60b9eadafdab"
+  },
+  {
+    "path": "07-collections/04-change-and-remove-values/main.cpp",
+    "sha256": "0199987b2aa97c001afa9132c7fbaac073cfaefc3fb84a13d9f3a242e915ca7d"
+  },
+  {
+    "path": "07-collections/04-change-and-remove-values/solution/main.cpp",
+    "sha256": "3fdfaf9814779213ff8f612f799c39e18bb8deb0cd165fd94fcdb82493f6fbae"
+  },
+  {
+    "path": "07-collections/04-change-and-remove-values/test.js",
+    "sha256": "5516544a3f7075006af0c51bc825bf386a2432525d8ddcfe633080dcf9d64beb"
+  },
+  {
+    "path": "07-collections/05-tables-of-values/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "07-collections/05-tables-of-values/lesson.md",
+    "sha256": "f7859b75e6388d4ec7e5546af80372bc6396bd50b4ce4f67af815a3b0ab0671b"
+  },
+  {
+    "path": "07-collections/05-tables-of-values/main.cpp",
+    "sha256": "122f6ae4c089dbd186010f3686585ac5247f5cf544da3d5a3ff1e9e4a29d8054"
+  },
+  {
+    "path": "07-collections/05-tables-of-values/solution/main.cpp",
+    "sha256": "b41c2bbe2235968cfe7de1f0d67642a2d32025df821ea36f02392d35afbe0d32"
+  },
+  {
+    "path": "07-collections/05-tables-of-values/test.js",
+    "sha256": "a130b0eedad0516cff10fd65dc0d5a4b27ffbe932dcead31b6d4304cb5e7127c"
+  },
+  {
+    "path": "07-collections/06-understand-raw-arrays/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "07-collections/06-understand-raw-arrays/lesson.md",
+    "sha256": "30385b4e857e3ad78ad39ef6afc3d89a339336da7a58fba289770166c82e9942"
+  },
+  {
+    "path": "07-collections/06-understand-raw-arrays/main.cpp",
+    "sha256": "563d2294deb49de25b9c2ba0328f65660f6bb87ae3138022e36b3ba12bd89577"
+  },
+  {
+    "path": "07-collections/06-understand-raw-arrays/solution/main.cpp",
+    "sha256": "653e6a3619e2f48e87b8c691e55f0584aa6ca342a4f3ac689e82e693063d7481"
+  },
+  {
+    "path": "07-collections/06-understand-raw-arrays/test.js",
+    "sha256": "7cc8272639c229d448189b19efe514525e6be63e044b68e23871474032007dd1"
+  },
+  {
+    "path": "07-collections/07-summarize-stock/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "07-collections/07-summarize-stock/lesson.md",
+    "sha256": "2383604ccf8e1b0eaace0331f618fb87f4a7877d8923a9734cefa801e65f0db9"
+  },
+  {
+    "path": "07-collections/07-summarize-stock/main.cpp",
+    "sha256": "79e5636fef1aa74065522971c275796bb2835a5d8807ec2aab6a902adf908c08"
+  },
+  {
+    "path": "07-collections/07-summarize-stock/solution/main.cpp",
+    "sha256": "5c1049ab14880f477682dbe92f5b481433840dfd61fb00ce5637f74544f7670f"
+  },
+  {
+    "path": "07-collections/07-summarize-stock/test.js",
+    "sha256": "0f71ed0d59e788a1227f7417dcb1e0c37fd79c44945bc49bb7f4415f5fd226fb"
+  },
+  {
+    "path": "07-collections/quiz/index.yaml",
+    "sha256": "896313deeff0ad8251dd464ea6943d8c8c6660a4979ffb06a1c7ec2de4185022"
+  },
+  {
+    "path": "07-collections/quiz/q01.md",
+    "sha256": "4ded28b0e989ea274ea47c680ef90415112112d649d43fcedd3f2168a22ca8c9"
+  },
+  {
+    "path": "07-collections/quiz/q02.md",
+    "sha256": "ce28da2e7652c4d64ed1a8e6681289d2bc26385a2a464972f6502bbe4dbc1ce2"
+  },
+  {
+    "path": "07-collections/quiz/q03.md",
+    "sha256": "a5f58e0bf4cd5817fbc76a1e6b774ce5d0c395d00828cc498646765f5faf3763"
+  },
+  {
+    "path": "07-collections/quiz/q04.md",
+    "sha256": "808dc32d03968e5a98937b0af8d4cc6ffce13d6a54ddefbeef599b6e7bdafb61"
+  },
+  {
+    "path": "08-references-and-pointers/01-another-name-for-a-value/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "08-references-and-pointers/01-another-name-for-a-value/lesson.md",
+    "sha256": "842575391c537748aa193e82a9c7ea1c0c71a244e5268519edd4c0e4f5892906"
+  },
+  {
+    "path": "08-references-and-pointers/01-another-name-for-a-value/main.cpp",
+    "sha256": "cca9ce6cd4f5ad847cfe79db1731cb3771dc5eec1793fb06bb4bc4903bed0f07"
+  },
+  {
+    "path": "08-references-and-pointers/01-another-name-for-a-value/solution/main.cpp",
+    "sha256": "8594a19b1c3f334b702bcbf023fad95ff6b9b950bafeb144533acde0c91cb5a4"
+  },
+  {
+    "path": "08-references-and-pointers/01-another-name-for-a-value/test.js",
+    "sha256": "ef2c81f34b291e5f53327e4662508f6dffe6ff45c464e382a3ca79368618a9e9"
+  },
+  {
+    "path": "08-references-and-pointers/02-pass-a-read-only-reference/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "08-references-and-pointers/02-pass-a-read-only-reference/lesson.md",
+    "sha256": "0e453b12dc3926b1f545af23a88882f7d9fe6ad79fbb54b9d77dac4f32400515"
+  },
+  {
+    "path": "08-references-and-pointers/02-pass-a-read-only-reference/main.cpp",
+    "sha256": "52d990b11e4aa0ac4c11fa1e2ea577a9097923fff95892db5de76bbb168c0fad"
+  },
+  {
+    "path": "08-references-and-pointers/02-pass-a-read-only-reference/solution/main.cpp",
+    "sha256": "9c1e21386f6c42c8b818e6f57b5ac31a763935466affa6d2a592eeab30bbd64b"
+  },
+  {
+    "path": "08-references-and-pointers/02-pass-a-read-only-reference/test.js",
+    "sha256": "2309a3802b96960ee690d350d73d9527055c3fae0eb7965fabcabf04872b996d"
+  },
+  {
+    "path": "08-references-and-pointers/03-change-through-a-reference/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "08-references-and-pointers/03-change-through-a-reference/lesson.md",
+    "sha256": "454a36b21de7b0ec86328967076f458620ad82bbcf9d7def2794bb04640688a8"
+  },
+  {
+    "path": "08-references-and-pointers/03-change-through-a-reference/main.cpp",
+    "sha256": "8b0e2cd1b5f7ef9ea93eefb0c62226d42df372022adbef44ed61a0607a39c23f"
+  },
+  {
+    "path": "08-references-and-pointers/03-change-through-a-reference/solution/main.cpp",
+    "sha256": "d3cec1887273e860578e6b4535d64a86c7941705738b9bf9ce301f48c8a1211e"
+  },
+  {
+    "path": "08-references-and-pointers/03-change-through-a-reference/test.js",
+    "sha256": "d21edd79b6f7f5282a9cd4bd3f26b13ef481feb18ef94ea52cd9ceacfcd4d41f"
+  },
+  {
+    "path": "08-references-and-pointers/04-point-to-an-object/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "08-references-and-pointers/04-point-to-an-object/lesson.md",
+    "sha256": "f70637b42037fff5b9cac1254766b8090bd3912f1da4277782b372660a7161d0"
+  },
+  {
+    "path": "08-references-and-pointers/04-point-to-an-object/main.cpp",
+    "sha256": "05b54574191f260e95da2e92f3ab1deb8ba71046ca661f8aceb3b9201128ecde"
+  },
+  {
+    "path": "08-references-and-pointers/04-point-to-an-object/solution/main.cpp",
+    "sha256": "c3055944330a710513ddaae499c130ed505ca84c737ebab778ff40ce24532cb9"
+  },
+  {
+    "path": "08-references-and-pointers/04-point-to-an-object/test.js",
+    "sha256": "b41f692dcabc91ca3d3dfd26a3d68645bffe488cd89b5b1137aa6f0b2abd7acf"
+  },
+  {
+    "path": "08-references-and-pointers/05-check-for-null/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "08-references-and-pointers/05-check-for-null/lesson.md",
+    "sha256": "2c8f12e3f42c103004114e6d2f9623ef2475cec485ff8588fd2700643a7d3d12"
+  },
+  {
+    "path": "08-references-and-pointers/05-check-for-null/main.cpp",
+    "sha256": "011b91423d7a1126c29426acc3a6442d3b76a8ada4a36b46bc08691414325bb7"
+  },
+  {
+    "path": "08-references-and-pointers/05-check-for-null/solution/main.cpp",
+    "sha256": "2b6dc33253d5c67b31d8f6d5cf4a902bbd7f35a0c9dd3de45ff197e99f172248"
+  },
+  {
+    "path": "08-references-and-pointers/05-check-for-null/test.js",
+    "sha256": "ae2c880f678af18f06576ae89e6ccc68c25b5389e2f564aecde1cb7446f8b1c7"
+  },
+  {
+    "path": "08-references-and-pointers/06-const-and-pointers/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "08-references-and-pointers/06-const-and-pointers/lesson.md",
+    "sha256": "4b214619a82fd129efdc735843841db7b21a9aba0ebc43d327a1514eef4a67ff"
+  },
+  {
+    "path": "08-references-and-pointers/06-const-and-pointers/main.cpp",
+    "sha256": "9865a6bf4e22c6d99c9b842af8a277d037881a0c066eb115e6fae37dcceaf6a6"
+  },
+  {
+    "path": "08-references-and-pointers/06-const-and-pointers/solution/main.cpp",
+    "sha256": "da8554f10ef4ec017d23c04f0188b4acf337f8c0ad8dcef3838fbe83a002170d"
+  },
+  {
+    "path": "08-references-and-pointers/06-const-and-pointers/test.js",
+    "sha256": "627728767f5468c8049927ef8cec39922a6577b8bff6e589b2767a90fcb20ee8"
+  },
+  {
+    "path": "08-references-and-pointers/07-respect-object-lifetimes/lesson.md",
+    "sha256": "046f45940744c23f014c3af77d46fa8e4376de708e1956065d58432eab30b760"
+  },
+  {
+    "path": "08-references-and-pointers/quiz/index.yaml",
+    "sha256": "b0bdf52c7bac7b477e219d79e3876b5f55630d397d38f20a389cf768c7cb959b"
+  },
+  {
+    "path": "08-references-and-pointers/quiz/q01.md",
+    "sha256": "0f35674c47f5970b6ca4a15ae24b6db410363e07ea8c8079a4b85f82b27ed0a0"
+  },
+  {
+    "path": "08-references-and-pointers/quiz/q02.md",
+    "sha256": "9b5a4d2a7a52264efc60e0a19d0cc87f3e1494bf95563f40ee8c842ff5be9b73"
+  },
+  {
+    "path": "08-references-and-pointers/quiz/q03.md",
+    "sha256": "f6a221b680e651cd23edc3046f524c9f61bd77d782fa0f9e41cbe6311c8b6cad"
+  },
+  {
+    "path": "08-references-and-pointers/quiz/q04.md",
+    "sha256": "2788ad50b3ce4870eb5ffeddd9672a771c3cf8144f8412757a083323d88ead9a"
+  },
+  {
+    "path": "09-records/01-group-a-record/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "09-records/01-group-a-record/lesson.md",
+    "sha256": "1a3dcb285af7a63b73c5f4bf4ef4ba6e1b235047de2ef119b578f6da957e5382"
+  },
+  {
+    "path": "09-records/01-group-a-record/main.cpp",
+    "sha256": "b9b5b06c543beab98573b5cdf11bb0c68c55187d46b468481f7adebf2d8e692b"
+  },
+  {
+    "path": "09-records/01-group-a-record/solution/main.cpp",
+    "sha256": "8d4ae49b40390b1f7ed7219b7dc86ab98685e66453db4d670dce6a4b8e555d94"
+  },
+  {
+    "path": "09-records/01-group-a-record/test.js",
+    "sha256": "fe7773ed9790e6748e6a4e932cd3a4e435628045c5b0bcc05903bddf2a382f04"
+  },
+  {
+    "path": "09-records/02-pass-a-record/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "09-records/02-pass-a-record/lesson.md",
+    "sha256": "8e4c6f1dd6296de67fc1c26e9f9a43c0bfd380b0efe8dac69e46f0eb2007ec3a"
+  },
+  {
+    "path": "09-records/02-pass-a-record/main.cpp",
+    "sha256": "fd9bec73d576cdbda475f4fff2361d1b601317b127c4f3156aecfbc2e69dd956"
+  },
+  {
+    "path": "09-records/02-pass-a-record/solution/main.cpp",
+    "sha256": "6f84867a58342bb8a1f41b5888203af2c14397b8d63d81f163f77ecee4736e2d"
+  },
+  {
+    "path": "09-records/02-pass-a-record/test.js",
+    "sha256": "0d6a6e78bc9d0a0bef14e0ea6bca7e5ab34b518a4f6fe6f7d19c9dd08e9d47a0"
+  },
+  {
+    "path": "09-records/03-name-a-state/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "09-records/03-name-a-state/lesson.md",
+    "sha256": "233779330535d28fc15e0b72c7fa7f8dd56ce28e7782380ce9d9733493a949f5"
+  },
+  {
+    "path": "09-records/03-name-a-state/main.cpp",
+    "sha256": "0215e1c623c2a575b0aab77f0fb3a38bd84530b7d81b877a5e035fdf33f870b7"
+  },
+  {
+    "path": "09-records/03-name-a-state/solution/main.cpp",
+    "sha256": "e7fc5fdaeb62f20d5dea2a071c282a814ef7b2a3b705792e27df1462bf284eea"
+  },
+  {
+    "path": "09-records/03-name-a-state/test.js",
+    "sha256": "ab2e6de3c378a85c670ae262e0faf11a2cff5f8e24f501b361c318066c5e1117"
+  },
+  {
+    "path": "09-records/04-store-many-records/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "09-records/04-store-many-records/lesson.md",
+    "sha256": "1446ec2f3fc0a78ce039a6152553462664e3819e21895e47971976c3f484959d"
+  },
+  {
+    "path": "09-records/04-store-many-records/main.cpp",
+    "sha256": "b524c7c124d2e63b5b591eb20af56529655a5b4856eae093d403bb3978631add"
+  },
+  {
+    "path": "09-records/04-store-many-records/solution/main.cpp",
+    "sha256": "8cdf4549e1bdd2f4f8be7acba5aaee89c650fcc3fbf341aa0be2d388f879f3ab"
+  },
+  {
+    "path": "09-records/04-store-many-records/test.js",
+    "sha256": "4c92385b603e37ff046b7663bf8f5d533dd2a6c819ea61b4070c21c6931e00a6"
+  },
+  {
+    "path": "09-records/05-build-a-stock-report/files.yaml",
+    "sha256": "951fc627ccbaf589baf5f55931e01ae7df58565c1fa09d2511b08ae952d4e2fc"
+  },
+  {
+    "path": "09-records/05-build-a-stock-report/lesson.md",
+    "sha256": "4eda45137ca483efba30adfd3095eb18c8d2c2693168b15bb2d94196fc290994"
+  },
+  {
+    "path": "09-records/05-build-a-stock-report/main.cpp",
+    "sha256": "f028e14f365481ab227d725b93ea0a746cb3eef1d27a3622f1bc2b1ffac2dc6c"
+  },
+  {
+    "path": "09-records/05-build-a-stock-report/solution/main.cpp",
+    "sha256": "c8bd358e0d850dfa8cc79dddfc74e61cce7d1e0d36569e29312c57a59a7d6a53"
+  },
+  {
+    "path": "09-records/05-build-a-stock-report/test.js",
+    "sha256": "4e1966a0179351a4bd7f940d2b8bd6b9dab25b6c9634cf8ea563691978f516e1"
+  },
+  {
+    "path": "09-records/quiz/index.yaml",
+    "sha256": "2d8b720ffd47e7b5220e05d054532e68c2ecbf253205a108ea9c9c14bc14afc1"
+  },
+  {
+    "path": "09-records/quiz/q01.md",
+    "sha256": "3445141cfe8e94cc6a621ba657ae9afe8f2d406290b63e20393c82a58273f297"
+  },
+  {
+    "path": "09-records/quiz/q02.md",
+    "sha256": "a481229498952a645dfefeafe02232c901e2828cf9dc9bc5d35b3d882114cdab"
+  },
+  {
+    "path": "09-records/quiz/q03.md",
+    "sha256": "f1cb9cef84162738ccc569e18280e13784f0fb7b03fb47db53e0e76929974bdc"
+  },
+  {
+    "path": "09-records/quiz/q04.md",
+    "sha256": "ee114de1f99e5a275a1a147b61f46e4e454f5ed36b3d6e67cf8c44c7412019ef"
+  }
+]

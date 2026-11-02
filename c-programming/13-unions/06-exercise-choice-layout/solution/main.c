@@ -1,6 +1,9 @@
 #include <stdio.h>
 
-struct Crate { int items; double kilograms; };
+struct Crate {
+    int items;
+    double kilograms;
+};
 
 int main(void) {
     struct Crate crate = {.items = 3, .kilograms = 2.5};

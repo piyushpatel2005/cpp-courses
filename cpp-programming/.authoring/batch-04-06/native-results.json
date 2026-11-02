@@ -1,0 +1,1217 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "node": "v26.9.0",
+  "command": "clang++ -std=c++14 -pedantic-errors source.cpp -o binary",
+  "execution_timeout_seconds": 5,
+  "grading": "Separate new Function(OUTPUT, assert, test), strict === equal semantics matching LearnWorkspace.tsx lines 717-721.",
+  "scratch": "/Users/piyush.patel/.hermes/profiles/curriculum-dev/cache/scratch/cpp-04-06-native-hzcq79tw",
+  "runs": [
+    {
+      "label": "04-loops/02-repeat-with-while/starter",
+      "stdout": "",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "5c691497b9487cb62d24dd99e85fac685160c02feb18d9a6bcb4b4ebec9d60b5",
+      "tests": [
+        {
+          "name": "Task 1: Write a while loop that prints Table 1 through Table 4, one per line, updating table after each printed label.",
+          "passed": false,
+          "error": "Expected \"Table 1\\nTable 2\\nTable 3\\nTable 4\" but got \"\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "04-loops/02-repeat-with-while/solution",
+      "stdout": "Table 1\nTable 2\nTable 3\nTable 4\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "e92e457c5d88fc4beea2ecb147651398c21328ee7820bd90386223c2076e9f60",
+      "tests": [
+        {
+          "name": "Task 1: Write a while loop that prints Table 1 through Table 4, one per line, updating table after each printed label.",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "04-loops/02-repeat-with-while/worked-example-0",
+      "stdout": "Delivery 2\nDelivery 1\nFinished\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "e98d8b5a30d60025fcb894aa0f722b6a4d1ca4823ef5aca56646344ed02c7c39"
+    },
+    {
+      "label": "04-loops/03-count-with-for/starter",
+      "stdout": "",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "2717fb28e1893a7d58d8e469853458ad6e6f705b05f064987eb8a5ffd4d976e9",
+      "tests": [
+        {
+          "name": "Task 1: Use a for loop to print Ticket 3, Ticket 4, Ticket 5, and Ticket 6, on separate lines.",
+          "passed": false,
+          "error": "Expected \"Ticket 3\\nTicket 4\\nTicket 5\\nTicket 6\" but got \"\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "04-loops/03-count-with-for/solution",
+      "stdout": "Ticket 3\nTicket 4\nTicket 5\nTicket 6\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "cf1e56b9fc39e4f5a8dcd95081e6104ac277762380af217f893d6da130da99ea",
+      "tests": [
+        {
+          "name": "Task 1: Use a for loop to print Ticket 3, Ticket 4, Ticket 5, and Ticket 6, on separate lines.",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "04-loops/03-count-with-for/worked-example-0",
+      "stdout": "Shelf 2\nShelf 3\nShelf 4\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "c89428268899bb75431b38a402208038286a670734ca4db0ec3997b829962972"
+    },
+    {
+      "label": "04-loops/04-build-a-running-total/starter",
+      "stdout": "Packs: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "6062c62f83c75ce1ee7ca4b45fcb05bdab4a5bb7050d295610e0d1f8dcdac1ae",
+      "tests": [
+        {
+          "name": "Task 1: Use a for loop to add the day numbers 1 through 5 to totalPacks",
+          "passed": false,
+          "error": "Expected \"Packs: 15\" but got \"Packs: 0\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "04-loops/04-build-a-running-total/solution",
+      "stdout": "Packs: 15\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "8bb3eaf326be06bec14671066c0ca8f2e46ba5135b0232bf195dd305307bfe78",
+      "tests": [
+        {
+          "name": "Task 1: Use a for loop to add the day numbers 1 through 5 to totalPacks",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "04-loops/04-build-a-running-total/worked-example-0",
+      "stdout": "30\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "74e78f16189e3b4d390b3b875deb1ce0df4ac575544b60b7728c74e63352f814"
+    },
+    {
+      "label": "04-loops/05-run-at-least-once/starter",
+      "stdout": "Inspections: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "173086ccd6cf4e399690c41140993bdadae3d9aa7b2bdbb8efa016cae0749bb7",
+      "tests": [
+        {
+          "name": "Task 1: Add a do-while loop that increases inspections by 1, then repeats while inspections < requested",
+          "passed": false,
+          "error": "Expected \"Inspections: 1\" but got \"Inspections: 0\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "04-loops/05-run-at-least-once/solution",
+      "stdout": "Inspections: 1\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "7618e6ce66982ecc8d887edbbf550400cf140d7a8f56063b9069a0369451b554",
+      "tests": [
+        {
+          "name": "Task 1: Add a do-while loop that increases inspections by 1, then repeats while inspections < requested",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "04-loops/05-run-at-least-once/worked-example-0",
+      "stdout": "Checks: 2\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "e8c3cd41f581e191860fb8531ddcc592ca7b48fe4d2ab3b5fc863e11b969905a"
+    },
+    {
+      "label": "04-loops/06-stop-or-skip/starter",
+      "stdout": "Accepted: 7\nAvailable: 5\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "cfe3196617cb9de9bce769163999ea322f4e2f95dccfdd693a58093273897036",
+      "tests": [
+        {
+          "name": "Task 1: In the first loop, use break when entry == 4, before updating accepted",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        },
+        {
+          "name": "Task 2: In the second loop, use continue when seat == 3, before updating available",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        false,
+        false
+      ]
+    },
+    {
+      "label": "04-loops/06-stop-or-skip/solution",
+      "stdout": "Accepted: 3\nAvailable: 4\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "af3123046ad1ee4b1fae0a9eee24cf53e482d68a292983c034db7856a6a409c0",
+      "tests": [
+        {
+          "name": "Task 1: In the first loop, use break when entry == 4, before updating accepted",
+          "passed": true
+        },
+        {
+          "name": "Task 2: In the second loop, use continue when seat == 3, before updating available",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true,
+        true
+      ]
+    },
+    {
+      "label": "04-loops/06-stop-or-skip/first-task-only",
+      "stdout": "Accepted: 3\nAvailable: 5\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "d16f95dca34ab306aee017fccd642fba90601d2cc6a83eaeddf669d234b610a6",
+      "tests": [
+        {
+          "name": "Task 1: In the first loop, use break when entry == 4, before updating accepted",
+          "passed": true
+        },
+        {
+          "name": "Task 2: In the second loop, use continue when seat == 3, before updating available",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        true,
+        false
+      ]
+    },
+    {
+      "label": "04-loops/06-stop-or-skip/worked-example-0",
+      "stdout": "1\n3\n4\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "1276afc104815b405fc017dcd442e42157be802b369e781e9c8378de6cee0c67"
+    },
+    {
+      "label": "04-loops/07-rows-and-columns/starter",
+      "stdout": "",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "89697385053d119e30a1778eb54eb33e9c7b4314e83b805a3839f9d6b212cd1e",
+      "tests": [
+        {
+          "name": "Task 1: Inside the supplied row loop, add a seat loop from 1 through 2 that prints Seat row-seat, using the current numbers",
+          "passed": false,
+          "error": "Expected \"Seat 1-1\\nSeat 1-2\\nSeat 2-1\\nSeat 2-2\\nSeat 3-1\\nSeat 3-2\" but got \"\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "04-loops/07-rows-and-columns/solution",
+      "stdout": "Seat 1-1\nSeat 1-2\nSeat 2-1\nSeat 2-2\nSeat 3-1\nSeat 3-2\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "5555286ec0d6fd575faa4cc20e24f2d37e698b28efce5aacd6b0e3d88e7ac3fc",
+      "tests": [
+        {
+          "name": "Task 1: Inside the supplied row loop, add a seat loop from 1 through 2 that prints Seat row-seat, using the current numbers",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "04-loops/07-rows-and-columns/worked-example-0",
+      "stdout": "1:1\n1:2\n1:3\n2:1\n2:2\n2:3\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "fdcd87795354a834b6cc77c08c96f1a08988dd56ca0ac8201b29ff80b4d0d8a1"
+    },
+    {
+      "label": "04-loops/08-plan-seating/starter",
+      "stdout": "Capacity: 0\nReserved rows: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "5f68cf73d4faeaf20c026951a301d95d422d540176722b77d8b1b0166ec67a01",
+      "tests": [
+        {
+          "name": "Task 1: Use a loop over rows 1 through 4 to add row + 2 to capacity",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        },
+        {
+          "name": "Task 2: Use a separate loop over rows 1 through 4 and an if condition to count rows at most 2 in reservedRows",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        false,
+        false
+      ]
+    },
+    {
+      "label": "04-loops/08-plan-seating/solution",
+      "stdout": "Capacity: 18\nReserved rows: 2\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "c7c88820a2f565731c8944e58e06d22ba433c8477e3038a2a9cc6aa3f7778b77",
+      "tests": [
+        {
+          "name": "Task 1: Use a loop over rows 1 through 4 to add row + 2 to capacity",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Use a separate loop over rows 1 through 4 and an if condition to count rows at most 2 in reservedRows",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true,
+        true
+      ]
+    },
+    {
+      "label": "04-loops/08-plan-seating/first-task-only",
+      "stdout": "Capacity: 18\nReserved rows: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "a99ab28f898a8467b4eb9911b930a36cf3fcce1d8822f872079d52aad722d4b4",
+      "tests": [
+        {
+          "name": "Task 1: Use a loop over rows 1 through 4 to add row + 2 to capacity",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Use a separate loop over rows 1 through 4 and an if condition to count rows at most 2 in reservedRows",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        true,
+        false
+      ]
+    },
+    {
+      "label": "05-functions/01-return-a-result/starter",
+      "stdout": "Capacity: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "974d7af1574cf131f7665d9d88b2a6432068be9ecc6e7ce9d9a2717d952d6003",
+      "tests": [
+        {
+          "name": "Task 1: Change standardCapacity to return the integer 24",
+          "passed": false,
+          "error": "Expected \"Capacity: 24\" but got \"Capacity: 0\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "05-functions/01-return-a-result/solution",
+      "stdout": "Capacity: 24\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "43de98a043659bde71918fcfaaa9661fc8b0a2014418afbfa91595a07a03341b",
+      "tests": [
+        {
+          "name": "Task 1: Change standardCapacity to return the integer 24",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "05-functions/01-return-a-result/worked-example-0",
+      "stdout": "2\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "c421aa7f0c102ad5ef9fca95eb7bab551d5f7ccccd36c5920be5426c6ed79274"
+    },
+    {
+      "label": "05-functions/02-pass-arguments/starter",
+      "stdout": "Three: 0\nFive: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "e91b7553bf9ecfd85d43ada75d42b086190de3d5e09641e45043345985647d92",
+      "tests": [
+        {
+          "name": "Task 1: Make totalCents return quantity * unitCents",
+          "passed": false,
+          "error": "Expected \"Three: 375\\nFive: 625\" but got \"Three: 0\\nFive: 0\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "05-functions/02-pass-arguments/solution",
+      "stdout": "Three: 375\nFive: 625\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "4451b821190ff0280580c3cd1ce3c4d63c9ef5ed3d0c232eef5def87db57202b",
+      "tests": [
+        {
+          "name": "Task 1: Make totalCents return quantity * unitCents",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "05-functions/02-pass-arguments/worked-example-0",
+      "stdout": "24\n40\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "3482d88ae0e04a023581669d222b87c05f77ecbbdf54c15f938156003ae4234b"
+    },
+    {
+      "label": "05-functions/03-perform-an-action/starter",
+      "stdout": "",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "07e2732b5030f246ba1d9fd31255c40cd84c81020ecea04912516eebb3b30342",
+      "tests": [
+        {
+          "name": "Task 1: Add one statement to printWelcome that prints Welcome to the workshop followed by a newline",
+          "passed": false,
+          "error": "Expected \"Welcome to the workshop\\nWelcome to the workshop\" but got \"\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "05-functions/03-perform-an-action/solution",
+      "stdout": "Welcome to the workshop\nWelcome to the workshop\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "fbca4d89e7f55f6367b4be49d5c12fbcb79b78d92369e8f2d396236b8d147ad9",
+      "tests": [
+        {
+          "name": "Task 1: Add one statement to printWelcome that prints Welcome to the workshop followed by a newline",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "05-functions/03-perform-an-action/worked-example-0",
+      "stdout": "---\nSchedule\n---\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "2e0d8168c2afc13dabc37a2c9e97d70ff71d039ae5ad4c3b67ff23cec4f485f4"
+    },
+    {
+      "label": "05-functions/04-local-names/starter",
+      "stdout": "Remaining: 30\nOriginal: 30\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "e987ea459091ee05ee55ee2db53bd34a10344ebc26c214d85facafa3ee6fec3e",
+      "tests": [
+        {
+          "name": "Task 1: Inside afterReservation, initialize the local adjusted value to seats - 7",
+          "passed": false,
+          "error": "Expected \"Remaining: 23\\nOriginal: 30\" but got \"Remaining: 30\\nOriginal: 30\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "05-functions/04-local-names/solution",
+      "stdout": "Remaining: 23\nOriginal: 30\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "758c11d2b8302b82cbdf68c5da3a8b851057e3971ce2530caee85132ae71f299",
+      "tests": [
+        {
+          "name": "Task 1: Inside afterReservation, initialize the local adjusted value to seats - 7",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "05-functions/04-local-names/worked-example-0",
+      "stdout": "25\n20\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "f0b7d2e57362b77525dd40df67eb2949f66475b9c2b0ed1a1ea1e5108796e95e"
+    },
+    {
+      "label": "05-functions/05-declare-before-use/starter",
+      "stdout": "Two rows: 0\nFour rows: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "f870cc73345f3a82f1f7249d2109efd3138167c529ae4cf94edca41f6771380d",
+      "tests": [
+        {
+          "name": "Task 1: Complete the seatsForRows definition below main so it returns rows * 6, keeping the matching declaration above main",
+          "passed": false,
+          "error": "Expected \"Two rows: 12\\nFour rows: 24\" but got \"Two rows: 0\\nFour rows: 0\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "05-functions/05-declare-before-use/solution",
+      "stdout": "Two rows: 12\nFour rows: 24\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "f3fadcf0dcb9541a7de8abc540e01fe34b0b6ecff5aca7ba364cf8b2375c015b",
+      "tests": [
+        {
+          "name": "Task 1: Complete the seatsForRows definition below main so it returns rows * 6, keeping the matching declaration above main",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "05-functions/05-declare-before-use/worked-example-0",
+      "stdout": "12\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "7f80463ff2f408e11d52117418a6c591df9009eccbcaddc507f91c117a6adc26"
+    },
+    {
+      "label": "05-functions/06-default-arguments/starter",
+      "stdout": "Standard: 500\nCustom: 520\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "66dea7c98d7365d93466a1491961c97a06bd1c3dd01c2ac9eae8be437791815f",
+      "tests": [
+        {
+          "name": "Task 1: Give feeCents a default of 75",
+          "passed": false,
+          "error": "Expected \"Standard: 575\\nCustom: 520\" but got \"Standard: 500\\nCustom: 520\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "05-functions/06-default-arguments/solution",
+      "stdout": "Standard: 575\nCustom: 520\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "28cdd355ec7045c5580053d66554e8fdfe353be284f2b5cac293e33f7dd44bb2",
+      "tests": [
+        {
+          "name": "Task 1: Give feeCents a default of 75",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "05-functions/06-default-arguments/worked-example-0",
+      "stdout": "340\n310\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "5c2352e06fd8f78a0100467cf5d80fc96dd547c2db7e25836d04fe6f6024f1ff"
+    },
+    {
+      "label": "05-functions/07-overload-a-function/starter",
+      "stdout": "Whole: 0\nDecimal: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "51c194837f62878aaf546450f63de326631101db48373ce6b4aba3f4fa67a929",
+      "tests": [
+        {
+          "name": "Task 1: Complete the int overload to return twice its parameter",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        },
+        {
+          "name": "Task 2: Complete the double overload to return twice its parameter",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        false,
+        false
+      ]
+    },
+    {
+      "label": "05-functions/07-overload-a-function/solution",
+      "stdout": "Whole: 14\nDecimal: 4.5\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "05a5d9bd0aaeae61af2b59f83adaf90d7e30cecaf733bab8862c58851642f342",
+      "tests": [
+        {
+          "name": "Task 1: Complete the int overload to return twice its parameter",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Complete the double overload to return twice its parameter",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true,
+        true
+      ]
+    },
+    {
+      "label": "05-functions/07-overload-a-function/first-task-only",
+      "stdout": "Whole: 14\nDecimal: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "eb7ed828c9582b128e01e1fa1baa1cced61d9de2a96e298261b0cb97d19d7bfb",
+      "tests": [
+        {
+          "name": "Task 1: Complete the int overload to return twice its parameter",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Complete the double overload to return twice its parameter",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        true,
+        false
+      ]
+    },
+    {
+      "label": "05-functions/07-overload-a-function/worked-example-0",
+      "stdout": "12\n4.5\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "446b39b35823adcfc95c265ae1953d527a3f9362bb120b399db4bdb86552a6d0"
+    },
+    {
+      "label": "05-functions/08-build-price-helpers/starter",
+      "stdout": "Items: 0\nDelivery small: -1\nDelivery boundary: -1\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "b9f245fd1eec30ebbfe4de4620a7514f0f7e715cf9ea82c205d6682eff652137",
+      "tests": [
+        {
+          "name": "Task 1: Make itemsCents return the quantity multiplied by the unit price",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        },
+        {
+          "name": "Task 2: Implement the delivery rule in deliveryCents: return 0 at or above 2000 cents, otherwise 150",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        false,
+        false
+      ]
+    },
+    {
+      "label": "05-functions/08-build-price-helpers/solution",
+      "stdout": "Items: 1300\nDelivery small: 150\nDelivery boundary: 0\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "564b14adef4d2b0f606a420f4fc57a08cb5e1b8ef619f392e9c0f5b9c88979dd",
+      "tests": [
+        {
+          "name": "Task 1: Make itemsCents return the quantity multiplied by the unit price",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Implement the delivery rule in deliveryCents: return 0 at or above 2000 cents, otherwise 150",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true,
+        true
+      ]
+    },
+    {
+      "label": "05-functions/08-build-price-helpers/first-task-only",
+      "stdout": "Items: 1300\nDelivery small: -1\nDelivery boundary: -1\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "1820944c6f01419381757d13f9d50357dc551a00068371da70052f54428f5490",
+      "tests": [
+        {
+          "name": "Task 1: Make itemsCents return the quantity multiplied by the unit price",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Implement the delivery rule in deliveryCents: return 0 at or above 2000 cents, otherwise 150",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        true,
+        false
+      ]
+    },
+    {
+      "label": "06-strings/01-store-and-join-text/starter",
+      "stdout": "Member: \n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "8ef0b351d918737825ff2dba67876754bc5c3164ac4093151327961d7c24fbaa",
+      "tests": [
+        {
+          "name": "Task 1: Initialize displayName by joining firstName, one space, and lastName",
+          "passed": false,
+          "error": "Expected \"Member: Mina Patel\" but got \"Member:\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "06-strings/01-store-and-join-text/solution",
+      "stdout": "Member: Mina Patel\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "9d88716d2c69f32feacc75c25dd308845b349f157bdf751d5da58f063c1a57b7",
+      "tests": [
+        {
+          "name": "Task 1: Initialize displayName by joining firstName, one space, and lastName",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "06-strings/01-store-and-join-text/worked-example-0",
+      "stdout": "Riverside market\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "050dd25c9a69bb18e48488ddbbcfae1bde5ec1639aa2bd6e7b1c1ceeaa3e3521"
+    },
+    {
+      "label": "06-strings/02-read-characters/starter",
+      "stdout": "First: ?\nWalk: \n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "67dadee252b25e8e64d67bec441e313f8cd4d6e4e92b4bc068cbcd15f2573717",
+      "tests": [
+        {
+          "name": "Task 1: Initialize first from index 0 of code",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        },
+        {
+          "name": "Task 2: Use a std::size_t index loop from 0 while index < code.size() to print each character after the supplied Walk:  label",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        false,
+        false
+      ]
+    },
+    {
+      "label": "06-strings/02-read-characters/solution",
+      "stdout": "First: B\nWalk: BOOK\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "6f567495676c3a7b433dfd1a856650d16c565fd9b54893e47afe392acb66ea8e",
+      "tests": [
+        {
+          "name": "Task 1: Initialize first from index 0 of code",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Use a std::size_t index loop from 0 while index < code.size() to print each character after the supplied Walk:  label",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true,
+        true
+      ]
+    },
+    {
+      "label": "06-strings/02-read-characters/first-task-only",
+      "stdout": "First: B\nWalk: \n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "4a043586b71726a74c9fa144f085e333a2426f8c7b52ad86027197370b726160",
+      "tests": [
+        {
+          "name": "Task 1: Initialize first from index 0 of code",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Use a std::size_t index loop from 0 while index < code.size() to print each character after the supplied Walk:  label",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        true,
+        false
+      ]
+    },
+    {
+      "label": "06-strings/02-read-characters/worked-example-0",
+      "stdout": "M\nA\nP\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "0fe19fce0fba2b17b67879fc273326bf7707a92fdca6b1a80930100fa6f01652"
+    },
+    {
+      "label": "06-strings/03-find-and-slice/starter",
+      "stdout": "Separator: missing\nName: \n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "93b5977aea42c9ace2d77fc17056798540744d0f71f8551621036a7bf068cc24",
+      "tests": [
+        {
+          "name": "Task 1: Initialize separator using record.find(':')",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        },
+        {
+          "name": "Task 2: Make afterSeparator return the substring beginning one position after its valid position parameter",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        false,
+        false
+      ]
+    },
+    {
+      "label": "06-strings/03-find-and-slice/solution",
+      "stdout": "Separator: 4\nName: Garden\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "4e6db10e4dc02d60fbed4b28195f81f9891c2e23681188776bb675b63fa6b71e",
+      "tests": [
+        {
+          "name": "Task 1: Initialize separator using record.find(':')",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Make afterSeparator return the substring beginning one position after its valid position parameter",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true,
+        true
+      ]
+    },
+    {
+      "label": "06-strings/03-find-and-slice/first-task-only",
+      "stdout": "Separator: 4\nName: \n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "b6aa554175409c78c9a26fa1f42237fc534723eac52ada0eeb6bbf5346ae70ab",
+      "tests": [
+        {
+          "name": "Task 1: Initialize separator using record.find(':')",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Make afterSeparator return the substring beginning one position after its valid position parameter",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        true,
+        false
+      ]
+    },
+    {
+      "label": "06-strings/03-find-and-slice/worked-example-0",
+      "stdout": "west\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "4b4fcefb65c1b9a2ac17f96a89f15ad68db8dfc1c53810aed4f9c0d7a5234e92"
+    },
+    {
+      "label": "06-strings/04-change-a-string/starter",
+      "stdout": "Heading: garden club\nStatus: Booking\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "a0ebd5f6cd2cf748475dad0c7a53d981b288169e77121cd70fb2e61f1a182ff6",
+      "tests": [
+        {
+          "name": "Task 1: Use indexed assignment to change heading's first character to 'G'",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        },
+        {
+          "name": "Task 2: Use += to append \" confirmed\" to status",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        false,
+        false
+      ]
+    },
+    {
+      "label": "06-strings/04-change-a-string/solution",
+      "stdout": "Heading: Garden club\nStatus: Booking confirmed\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "7224b9811087a53786e8c2b852ba715fdf9919a51dd75e30a029f1eed28e8c5c",
+      "tests": [
+        {
+          "name": "Task 1: Use indexed assignment to change heading's first character to 'G'",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Use += to append \" confirmed\" to status",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true,
+        true
+      ]
+    },
+    {
+      "label": "06-strings/04-change-a-string/first-task-only",
+      "stdout": "Heading: Garden club\nStatus: Booking\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "525f3159a19cb67ca587e533ca3b423483ddc5580f6e8a5168d851b8eb3dd01b",
+      "tests": [
+        {
+          "name": "Task 1: Use indexed assignment to change heading's first character to 'G'",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Use += to append \" confirmed\" to status",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        true,
+        false
+      ]
+    },
+    {
+      "label": "06-strings/04-change-a-string/worked-example-0",
+      "stdout": "Hall B\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "bc09ea3ae4d2a7589d7b343f2dfc087dddea292e5e760f0af7f0dbe5672a7088"
+    },
+    {
+      "label": "06-strings/05-read-values-from-text/starter",
+      "stdout": "Order not read\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "277974c24c654c49756cf9986c8573005ada369176d7ee5927a7e929259f97d6",
+      "tests": [
+        {
+          "name": "Task 1: Replace false with a stream extraction chain that reads item and then quantity from record",
+          "passed": false,
+          "error": "Expected \"Order: Notebooks 8\" but got \"Order not read\""
+        }
+      ],
+      "expected_vector": [
+        false
+      ]
+    },
+    {
+      "label": "06-strings/05-read-values-from-text/solution",
+      "stdout": "Order: Notebooks 8\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "479eaeea77660e5d128498704e0b7282f746672729989244f8919cc9e8351864",
+      "tests": [
+        {
+          "name": "Task 1: Replace false with a stream extraction chain that reads item and then quantity from record",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true
+      ]
+    },
+    {
+      "label": "06-strings/05-read-values-from-text/worked-example-0",
+      "stdout": "Pens: 6\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "15307af2c7575c864d5db1a5f0eff703ac33a8937a7ace2223122541167fa3d2"
+    },
+    {
+      "label": "06-strings/06-write-a-text-report/starter",
+      "stdout": "Book not read\nMember: \n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "66a36ac3d38ec7343f302ecdc2d00d957645983bc509ce6b3251fb72c2e95829",
+      "tests": [
+        {
+          "name": "Task 1: Replace false with std::getline(source, title) to read and check the full title",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        },
+        {
+          "name": "Task 2: Make memberLabel return its two parameters joined with one space",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        false,
+        false
+      ]
+    },
+    {
+      "label": "06-strings/06-write-a-text-report/solution",
+      "stdout": "Book: The Quiet Orchard\nMember: Lena Ortiz\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "3e7d30a96b4a8f2adc5185a48d368831da00f57b81f6b41d13e440d84de36825",
+      "tests": [
+        {
+          "name": "Task 1: Replace false with std::getline(source, title) to read and check the full title",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Make memberLabel return its two parameters joined with one space",
+          "passed": true
+        }
+      ],
+      "expected_vector": [
+        true,
+        true
+      ]
+    },
+    {
+      "label": "06-strings/06-write-a-text-report/first-task-only",
+      "stdout": "Book: The Quiet Orchard\nMember: \n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "eb5ef18f6685bf91a47a21e26c084ec8bb80b724cc486b782ddd3fc31639af35",
+      "tests": [
+        {
+          "name": "Task 1: Replace false with std::getline(source, title) to read and check the full title",
+          "passed": true
+        },
+        {
+          "name": "Task 2: Make memberLabel return its two parameters joined with one space",
+          "passed": false,
+          "error": "Expected 1 but got 0"
+        }
+      ],
+      "expected_vector": [
+        true,
+        false
+      ]
+    },
+    {
+      "label": "06-strings/06-write-a-text-report/worked-example-0",
+      "stdout": "Title: Evening Walks\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "f29ae3ba71fa49d0fae95b9dd9b208c94cdfcacba5d0471b8613d0d42a2dfd07"
+    },
+    {
+      "label": "04-loops/quiz/q02",
+      "stdout": "6\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "d3e0be0256cf7c57ae1ce629f4129f54a3e9671a403d816f6d4c27e3e755e06b"
+    },
+    {
+      "label": "04-loops/quiz/q04",
+      "stdout": "8\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "ccee32c9b05ef63a6d04ea9c577a50bc27a4a0892651aac795762d0b738af24e"
+    },
+    {
+      "label": "05-functions/quiz/q02",
+      "stdout": "10 9\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "3336db7c5f66f25ee55e6dccbd821ba455e83b5526150b1a5a65fec8e531140d"
+    },
+    {
+      "label": "05-functions/quiz/q03",
+      "stdout": "130 105\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "1ecbdc3747b5a32d83cc146551013bfd56528fcf8a128163b9a4e7a3224f54fd"
+    },
+    {
+      "label": "06-strings/quiz/q01",
+      "stdout": "E\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "f9f301c8b73f478c03ba41fafed0ca81e27b6cda6c4189c8f5d370ed1ac06217"
+    },
+    {
+      "label": "06-strings/quiz/q03",
+      "stdout": "Shelf 2\n",
+      "stderr": "",
+      "compile_stderr": "",
+      "exit_code": 0,
+      "source_sha256": "ec836ea2e39b201f3d5c36365bba6db53801c287036702b6202f9306e794f7f2"
+    }
+  ]
+}
