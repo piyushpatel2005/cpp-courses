@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Name a Status with enum'
+title: "Confirm an Application Status"
 slug: exercise-enum-status
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: Use an enum name instead of an unexplained integer status.
-seo_title: 'Exercise: Name a Status with enum | Learn C Programming'
+seo_title: "Confirm an Application Status | Learn C Programming"
 seo_description: Use an enum name instead of an unexplained integer status.
 seo_keywords:
 - C programming
@@ -21,7 +21,7 @@ hints:
 - Use the supplied CONFIRMED enumerator as the initial value of state.
 ---
 
-# Exercise: Name a Status with enum
+# Confirm an Application Status
 
 The applicant is confirmed. Give that status a name so the comparison reads like a check of the application, not a test against an unexplained number.
 

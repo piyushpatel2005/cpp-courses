@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Count a Label'
+title: "Count a Label"
 slug: exercise-string-length
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: Use strlen to count characters while leaving room for the terminator.
-seo_title: 'Exercise: Count a Label | Learn C Programming'
+seo_title: "Count a Label | Learn C Programming"
 seo_description: Use strlen to count characters while leaving room for the terminator.
 seo_keywords:
 - C programming

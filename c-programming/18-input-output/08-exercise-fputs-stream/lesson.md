@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Write a Line to stdout with fputs"
+title: "Post the ready notice"
 slug: exercise-fputs-stream
 order: 8
 language: c
 lesson_type: coding
 runtime: server
 summary: "Use fputs with stdout and an explicit newline."
-seo_title: "Exercise: Write a Line to stdout with fputs | Learn C Programming"
+seo_title: "Post the ready notice | Learn C Programming"
 seo_description: "Use fputs with stdout and an explicit newline."
 seo_keywords: ["C programming", "exercise-fputs-stream", "workshop records"]
 validation_rules:

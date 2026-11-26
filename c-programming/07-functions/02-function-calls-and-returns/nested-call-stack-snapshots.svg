@@ -1,43 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="1433" viewBox="0 0 620 1433" role="img" aria-labelledby="title desc"><title id="title">Follow the Calls, Then Resume the Callers</title><desc id="desc">Five conceptual stack snapshots for main, booking_total and add_fee. Each frame records local values and the waiting return point, not physical memory slots.</desc><rect width="620" height="1433" fill="#fffdf8"/>
-<text x="310" y="34" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#172033" font-weight="700">Follow the Calls, Then Resume the Callers</text>
-<text x="310" y="65" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">Conceptual frames, not measured memory slots</text>
-<text x="310" y="115" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#172033" font-weight="700">1. Before A</text>
-<text x="310" y="145" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">main is running; about to call booking_total</text>
-<rect x="35" y="165" width="550" height="76" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="310" y="194" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">main: price = 5; bill not initialized</text>
-<text x="310" y="222" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">next: A, call booking_total(price)</text>
-<text x="310" y="302" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#172033" font-weight="700">2. At B</text>
-<text x="310" y="332" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">booking_total is running; main waits at A</text>
-<rect x="35" y="352" width="550" height="76" rx="9" fill="#e9ddff" stroke="#334155" stroke-width="2"/>
-<text x="310" y="381" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">booking_total: parameter price = 5</text>
-<text x="310" y="409" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">with_fee pending; return point: finish A in main</text>
-<rect x="35" y="434" width="550" height="76" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="310" y="463" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">main: price = 5; bill pending</text>
-<text x="310" y="491" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">waiting at A</text>
-<text x="310" y="571" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#172033" font-weight="700">3. After C</text>
-<text x="310" y="601" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">add_fee is running; two callers are waiting</text>
-<rect x="35" y="621" width="550" height="76" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="2"/>
-<text x="310" y="650" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">add_fee: parameter amount = 7; local fee = 2</text>
-<text x="310" y="678" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">return point: finish B in booking_total</text>
-<rect x="35" y="703" width="550" height="76" rx="9" fill="#e9ddff" stroke="#334155" stroke-width="2"/>
-<text x="310" y="732" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">booking_total: parameter price = 5</text>
-<text x="310" y="760" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">with_fee pending; waiting at B, later return to A</text>
-<rect x="35" y="785" width="550" height="76" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="310" y="814" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">main: price = 5; bill pending</text>
-<text x="310" y="842" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">waiting at A</text>
-<text x="310" y="922" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#172033" font-weight="700">4. After E</text>
-<text x="310" y="952" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">add_fee returned 7; its frame is gone</text>
-<rect x="35" y="972" width="550" height="76" rx="9" fill="#e9ddff" stroke="#334155" stroke-width="2"/>
-<text x="310" y="1001" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">booking_total: price = 5; with_fee = 7; total = 14</text>
-<text x="310" y="1029" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">next: F, return 14 to A</text>
-<rect x="35" y="1054" width="550" height="76" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="310" y="1083" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">main: price = 5; bill pending</text>
-<text x="310" y="1111" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">waiting at A</text>
-<text x="310" y="1191" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#172033" font-weight="700">5. At G</text>
-<text x="310" y="1221" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">booking_total returned 14; only main remains</text>
-<rect x="35" y="1241" width="550" height="76" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="310" y="1270" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">main: price = 5; bill = 14</text>
-<text x="310" y="1298" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">next: print, then return 0</text>
-<text x="310" y="1373" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">A returned value survives an ended call.</text>
-<text x="310" y="1401" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">That call&#x27;s ordinary local objects do not.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="1198" viewBox="0 0 467 1198" role="img" aria-labelledby="title desc"><title id="title">Nested Calls</title><desc id="desc">Concise visual model of nested calls.</desc><rect width="467" height="1198" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c11-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">Nested Calls</text>
+<g transform="translate(0,0)"><text id="c11-t2" x="233.5" y="96.24000000000001" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">1. A</text>
+<rect id="c11-s4" x="55" y="116" width="357" height="80" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c11-t5" x="233.5" y="147.64000000000001" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main</text>
+<text id="c11-t6" x="233.5" y="176.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">price = 5; bill pending</text>
+<text id="c11-t7" x="233.5" y="252.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">2. B</text>
+<rect id="c11-s9" x="55" y="272" width="357" height="80" rx="9" fill="#d0bfff" stroke="#334155" stroke-width="1.5"/>
+<text id="c11-t10" x="233.5" y="303.64" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">booking_total</text>
+<text id="c11-t11" x="233.5" y="332.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">price = 5</text>
+<rect id="c11-s13" x="55" y="360" width="357" height="80" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c11-t14" x="233.5" y="391.64" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main</text>
+<text id="c11-t15" x="233.5" y="420.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">waiting at A</text>
+<text id="c11-t16" x="233.5" y="496.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">3. C</text>
+<rect id="c11-s18" x="55" y="516" width="357" height="80" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="1.5"/>
+<text id="c11-t19" x="233.5" y="547.64" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">add_fee</text>
+<text id="c11-t20" x="233.5" y="576.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">amount = 7; fee = 2</text>
+<rect id="c11-s22" x="55" y="604" width="357" height="80" rx="9" fill="#d0bfff" stroke="#334155" stroke-width="1.5"/>
+<text id="c11-t23" x="233.5" y="635.64" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">booking_total</text>
+<text id="c11-t24" x="233.5" y="664.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">waiting at B</text>
+<rect id="c11-s26" x="55" y="692" width="357" height="80" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c11-t27" x="233.5" y="723.64" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main</text>
+<text id="c11-t28" x="233.5" y="752.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">waiting at A</text>
+<text id="c11-t29" x="233.5" y="828.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">4. E → F</text>
+<rect id="c11-s31" x="55" y="848" width="357" height="80" rx="9" fill="#d0bfff" stroke="#334155" stroke-width="1.5"/>
+<text id="c11-t32" x="233.5" y="879.64" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">booking_total</text>
+<text id="c11-t33" x="233.5" y="908.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">with_fee = 7; total = 14</text>
+<rect id="c11-s35" x="55" y="936" width="357" height="80" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c11-t36" x="233.5" y="967.64" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main</text>
+<text id="c11-t37" x="233.5" y="996.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">waiting at A</text>
+<text id="c11-t38" x="233.5" y="1072.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">5. G</text>
+<rect id="c11-s40" x="55" y="1092" width="357" height="80" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c11-t41" x="233.5" y="1123.64" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main</text>
+<text id="c11-t42" x="233.5" y="1152.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">bill = 14</text>
+</g></svg>

@@ -1,19 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc"><title id="title">A Result Value Can Outlive a Local Object</title><desc id="desc">During a helper call an ordinary local holds 7. On return a copied integer result remains useful but the local’s lifetime ends; an address would not preserve it.</desc><rect width="900" height="460" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="450.0" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#172033">A Result Value Can Outlive a Local Object</text>
-<text x="245" y="93" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#172033">During a helper call</text>
-<text x="685" y="93" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#172033">After that helper returns</text>
-<rect x="65" y="140" width="360" height="135" rx="9" fill="#e9ddff" stroke="#334155" stroke-width="2"/>
-<text x="245.0" y="188.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">ordinary local int</text>
-<text x="245.0" y="213.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">value = 7</text>
-<text x="245.0" y="238.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">lives during its block</text>
-<rect x="530" y="140" width="310" height="135" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="685.0" y="188.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">caller’s int result</text>
-<text x="685.0" y="213.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">copied value = 7</text>
-<text x="685.0" y="238.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">still usable</text>
-<line x1="425" y1="207.5" x2="530" y2="207.5" stroke="#334155" stroke-width="2" marker-end="url(#tip)"/>
-<text x="450" y="123" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#172033">return the value</text>
-<rect x="65" y="310" width="775" height="100" rx="9" fill="#ffd8a8" stroke="#334155" stroke-width="2"/>
-<text x="452.5" y="341.12" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">The ordinary local no longer lives after the call ends.</text>
-<text x="452.5" y="366.12" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">Keeping its address would not preserve the object.</text>
-<text x="452.5" y="391.12" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">Do not return that address or use a dangling pointer.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="418" viewBox="0 0 467 418" role="img" aria-labelledby="title desc"><title id="title">Value vs Local Lifetime</title><desc id="desc">Concise visual model of value vs local lifetime.</desc><rect width="467" height="418" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c19-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">Value vs Local Lifetime</text>
+<g transform="translate(0,0)"><rect id="c19-s3" x="55" y="80" width="357" height="79.2" rx="9" fill="#d0bfff" stroke="#334155" stroke-width="1.5"/>
+<text id="c19-t4" x="233.5" y="111.24000000000001" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Local</text>
+<text id="c19-t5" x="233.5" y="139.84" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">value = 7</text>
+<rect id="c19-s7" x="55" y="260" width="357" height="79.2" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c19-t8" x="233.5" y="291.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Caller</text>
+<text id="c19-t9" x="233.5" y="319.84000000000003" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">result = 7</text>
+<polyline id="c19-a10" points="233.5,159.2 233.5,260" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="192.5" y="192.25" width="82.0" height="34.7" fill="#fffdf8"/>
+<text id="c19-t11" x="233.5" y="214.73" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">return 7</text>
+<text id="c19-t12" x="233.5" y="383.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Local ended</text>
+</g></svg>

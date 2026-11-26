@@ -35,7 +35,9 @@ The declaration constructs `source` with the prefilled text. The extraction oper
 
 Read the chain from left to right: first fill `item`, then fill `quantity`. The stream keeps track of where it has reached, so the second extraction continues after the first word. In the `if` condition, the chain also checks whether both reads succeeded. If the quantity is missing or is not readable as an integer, the program takes the `else` path rather than reporting a complete record.
 
-Your editor holds `"Notebooks 8"`, an empty item name, and a zero quantity. The success and failure branches are already supplied. Replace only the placeholder condition with the extraction chain. On success, the existing statement displays the word and the numeric quantity. This is not splitting an arbitrary sentence: the expected record format is exactly a one-word item followed by an integer.
+Your editor holds `"Notebooks 8"`, an empty item name, and a zero quantity. The success and failure branches are already supplied. Replace only the placeholder condition with the extraction chain. On success, the existing statement displays the word and the numeric quantity. The supplied record has a one-word item followed by an integer; this is not a way to split an arbitrary sentence.
+
+Successful extraction means those two values were readable, not that the entire record was validated. Extra text after the integer can remain unread, and a readable negative quantity is still an integer. Checking for leftover text or enforcing a nonnegative quantity would be separate validation steps. Use the fields as a complete record only inside the success branch: if the second read fails, the first may already have changed `item`.
 
 ## Your Tasks
 

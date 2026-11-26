@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Formatting and Numeric Conversion'
+title: "Formatting and Numeric Conversion"
 slug: demo-formatting-and-conversion
 order: 4
 language: c
 lesson_type: interactive
 runtime: server
 summary: Use a conversion before division and select matching printf conversion specifiers.
-seo_title: 'Demo: Formatting and Numeric Conversion | Learn C Programming'
+seo_title: "Formatting and Numeric Conversion | Learn C Programming"
 seo_description: Use a conversion before division and select matching printf conversion specifiers.
 seo_keywords:
 - C programming
@@ -29,7 +29,7 @@ int main(void) {
 }
 ```
 
-`(double) apples` is a **cast**: it converts the value read from `apples` for this calculation. It does not change the declared type of the variable. Because one operand is now a `double`, the division uses floating-point arithmetic and the result is 2.5. `%.2f` displays it as `2.50`.
+`(double) apples` is a **cast**: it converts the value read from `apples` for this calculation without changing the variable's type. Because one operand is now a `double`, C converts the other operand to `double` too. The division uses 5.0 and 2.0, giving 2.5; `%.2f` displays that result as `2.50`.
 
 Compare the steps:
 

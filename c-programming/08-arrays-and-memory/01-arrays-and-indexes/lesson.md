@@ -17,9 +17,7 @@ Suppose you need to keep three temperature readings. An array gives those readin
 
 Indexes start at zero, so `temps[0]` is 18 and `temps[2]` is 22. There is no `temps[3]` element. Reading or writing there has undefined behavior: C promises no particular result, not even a helpful error. Do not test an invalid index by running it.
 
-A loop can visit the elements by index. The condition `i < 3` stops before index 3.
-
-Visit three temperatures and add them:
+A loop can visit the elements by index. Here `temps[i]` selects the current reading and `total += temps[i]` adds it to the running total. The condition `i < 3` stops before the invalid index 3.
 
 ```c run
 #include <stdio.h>

@@ -11,7 +11,7 @@ seo_description: "Copy a class containing a string and observe independent value
 seo_keywords: ["C++14", "Classes and Objects", "Copy an Object"]
 ---
 
-Making a copy is different from making a reference. `Card second = first;` creates a new object. Unless you define a different copy operation, C++ copies the object's members. For ordinary values such as integers, strings, and vectors, this gives useful value behavior: changing the copied object's string or vector does not change the original's string or vector.
+Making a copy is different from making a reference. `Card second = first;` creates a new object. For the class below, the compiler supplies a copy constructor that copies its members, so you do not need to write one. With value members such as the `std::string` here, changing the copied object's string does not change the original's string. A vector of integers behaves the same way when copied.
 
 Compare this with `Card& alias = first;`. A reference names the existing object, so a change through the alias is a change to `first`. Neither form is automatically better. Choose a copy when you need an independent value and a reference when you intentionally need access to the existing object.
 

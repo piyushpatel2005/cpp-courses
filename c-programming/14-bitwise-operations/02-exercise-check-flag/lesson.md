@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Check an Equipment Flag'
+title: "Check an Equipment Flag"
 slug: exercise-check-flag
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: Use a one-bit unsigned mask to report whether a flag is set.
-seo_title: 'Exercise: Check an Equipment Flag | Learn C Programming'
+seo_title: "Check an Equipment Flag | Learn C Programming"
 seo_description: Use a one-bit unsigned mask to report whether a flag is set.
 seo_keywords:
 - C programming

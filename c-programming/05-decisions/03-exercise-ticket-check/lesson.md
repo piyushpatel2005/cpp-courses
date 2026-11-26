@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Choose a Ticket Message"
+title: "Choose a Ticket Message"
 slug: exercise-ticket-check
 order: 3
 language: c
 lesson_type: coding
 runtime: server
 summary: "Use if/else and a comparison to print a message for a fixed age."
-seo_title: "Exercise: Choose a Ticket Message | Learn C Programming"
+seo_title: "Choose a Ticket Message | Learn C Programming"
 seo_description: "Use if/else and a comparison to print a message for a fixed age."
 seo_keywords: ["C programming", "C exercise ticket check", "learn C for beginners"]
 validation_rules:

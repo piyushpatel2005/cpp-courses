@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Pass an Address to a Function'
+title: "Pass an Address to a Function"
 slug: pointer-parameters
 order: 3
 language: c
 lesson_type: interactive
 runtime: server
 summary: Pass a copied pointer value while updating its live pointee.
-seo_title: 'Demo: Pass an Address to a Function | Learn C Programming'
+seo_title: "Pass an Address to a Function | Learn C Programming"
 seo_description: Pass a copied pointer value while updating its live pointee.
 seo_keywords:
 - C programming

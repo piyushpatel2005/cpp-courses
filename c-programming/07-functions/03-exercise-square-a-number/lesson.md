@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Return a Square"
+title: "Return a Square"
 slug: exercise-square-a-number
 order: 3
 language: c
 lesson_type: coding
 runtime: server
 summary: "Define an int function that returns the square of its parameter."
-seo_title: "Exercise: Return a Square | Learn C Programming"
+seo_title: "Return a Square | Learn C Programming"
 seo_description: "Define an int function that returns the square of its parameter."
 seo_keywords: ["C programming", "C exercise square a number", "learn C for beginners"]
 validation_rules:

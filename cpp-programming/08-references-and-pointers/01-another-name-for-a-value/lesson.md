@@ -34,6 +34,8 @@ The original object must remain alive for every use of its reference. Here both 
 Run the starter before editing it: `restock` changes, but the output reads `units`, which is still a separate integer. Change the declaration of `restock` so it becomes another name for `units`. Keep the existing increment and output in place. Their behavior will show the difference between updating a copy and updating the original object.
 
 
+The diagram uses `count` and `alias` to separate the number of names from the number of integer objects.
+
 ![Two Names, One Object.](another-name-for-a-value-example.svg)
 
 Both names identify the same `int` object. Assigning 9 through `alias` changes the value read through `count`; it does not rebind the reference.

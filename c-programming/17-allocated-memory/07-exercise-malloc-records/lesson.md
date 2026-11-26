@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Allocate and Release Records"
+title: "Allocate the parts report"
 slug: exercise-malloc-free
 order: 7
 language: c
 lesson_type: coding
 runtime: server
 summary: "Check malloc for NULL before use and free allocated storage."
-seo_title: "Exercise: Allocate and Release Records | Learn C Programming"
+seo_title: "Allocate the parts report | Learn C Programming"
 seo_description: "Check malloc for NULL before use and free allocated storage."
 seo_keywords: ["C programming", "exercise-malloc-free", "workshop records"]
 validation_rules:

@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Print the Opening Sign'
+title: "Print the Opening Sign"
 slug: exercise-workshop-sign
 order: 6
 language: c
 lesson_type: coding
 runtime: server
 summary: Change a complete C starter to print two distinct opening lines.
-seo_title: 'Exercise: Print the Opening Sign | Learn C Programming'
+seo_title: "Print the Opening Sign | Learn C Programming"
 seo_description: Change a complete C starter to print two distinct opening lines.
 seo_keywords:
 - C programming

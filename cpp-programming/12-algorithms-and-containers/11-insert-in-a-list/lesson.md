@@ -11,7 +11,7 @@ seo_description: "Insert before a known list position without numeric indexing."
 seo_keywords: ["C++14", "Algorithms and Containers", "Insert in a List"]
 ---
 
-A linked list stores a sequence as separate nodes connected to their neighbors. `std::list<T>`, from `<list>`, provides this structure. It can insert before a known iterator position without shifting the other elements as a vector insertion may need to do. Finding that position still takes work; a list does not make every operation faster.
+A linked list stores a sequence as separate nodes connected to their neighbors. `std::list<T>`, from `<list>`, provides this structure. It can insert before a known iterator position without shifting the other elements as a vector insertion may need to do. The insertion takes constant time once you have the position, but finding it with `std::find` may require visiting every element. Choosing a list does not make the whole search-and-insert operation constant time.
 
 List iterators can move forward with `++` and backward with `--` when a valid previous position exists. They do not support jumping with `position + 2`, and a list has no numeric `operator[]`. To reach a position, walk from an endpoint or use an algorithm such as `std::find`. The familiar `begin()` and `end()` still describe a half-open range.
 

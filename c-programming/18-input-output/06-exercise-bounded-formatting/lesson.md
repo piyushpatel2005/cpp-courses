@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Format into a Bounded Buffer"
+title: "Prepare the shelf label"
 slug: exercise-bounded-formatting
 order: 6
 language: c
 lesson_type: coding
 runtime: server
 summary: "Use snprintf, check truncation, then print the finished label."
-seo_title: "Exercise: Format into a Bounded Buffer | Learn C Programming"
+seo_title: "Prepare the shelf label | Learn C Programming"
 seo_description: "Use snprintf, check truncation, then print the finished label."
 seo_keywords: ["C programming", "exercise-bounded-formatting", "workshop records"]
 validation_rules:

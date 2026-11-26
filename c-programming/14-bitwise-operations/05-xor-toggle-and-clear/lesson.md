@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Toggle and Clear Individual Flags'
+title: "Toggle and Clear Individual Flags"
 slug: xor-toggle-and-clear
 order: 5
 language: c
 lesson_type: interactive
 runtime: server
 summary: Distinguish XOR toggling from clearing with AND and a complemented mask.
-seo_title: 'Demo: Toggle and Clear Individual Flags | Learn C Programming'
+seo_title: "Toggle and Clear Individual Flags | Learn C Programming"
 seo_description: Distinguish XOR toggling from clearing with AND and a complemented mask.
 seo_keywords:
 - C programming
@@ -15,7 +15,9 @@ seo_keywords:
 ---
 # Toggle or clear one flag
 
-XOR (`^`) flips a selected bit: on becomes off, and off becomes on. If you need the bit off regardless of its starting state, use `flags & ~mask` instead. `~` complements every bit of the unsigned mask; the following AND clears the selected bit while preserving the others. Logical `!` is different: it produces a truth value.
+OR always sets a selected bit. XOR (`^`) instead flips it: on becomes off, and off becomes on. Positions where the mask has a 0 stay unchanged.
+
+If you need the bit off regardless of its starting state, use `flags & ~mask` instead. `~` complements every bit of the unsigned mask: the selected 1 becomes 0, and the other zeros become ones. The following AND therefore clears the selected bit while preserving the others. Logical `!` is different: it produces a truth value.
 
 ```c run
 #include <stdio.h>

@@ -17,7 +17,7 @@ The final stage turns the retained catalog and summaries into a readable report.
 
 ## Build text before printing it
 
-`std::ostringstream`, already included from `<sstream>`, collects streamed values in memory rather than sending them to the Console. Write into it with `<<`, then call `.str()` to obtain the resulting `std::string`. For example, a small label could be built with `text << "Shelf " << number;`. This uses the same insertion notation as `std::cout`, but returns reusable text.
+`std::ostringstream`, already included from `<sstream>`, collects streamed values in memory rather than sending them to the Console. Write into it with `<<`, then call `.str()` to obtain the resulting `std::string`. For example, a small label could be built with `text << "Shelf " << number;`. The insertion writes into the stream; `.str()` then returns reusable text. The local stream can be destroyed when the helper returns because the returned string holds its own value. This is different from returning a pointer or reference to a local object.
 
 The row format is `id | title | pages pages | status`. The repeated word “pages” is a literal unit label after the number. The status is either `available` or `on loan`. The summary is `Summary: 3 books | 2 available | 540 pages` for this fixture. Use vector size and the completed helper results rather than copying those numbers into the function.
 

@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Parenthesize a Simple Macro'
+title: "Parenthesize a Simple Macro"
 slug: function-like-macros
 order: 7
 language: c
 lesson_type: interactive
 runtime: server
 summary: Read a function-like macro and avoid precedence mistakes or side-effect arguments.
-seo_title: 'Demo: Parenthesize a Simple Macro | Learn C Programming'
+seo_title: "Parenthesize a Simple Macro | Learn C Programming"
 seo_description: Read a function-like macro and avoid precedence mistakes or side-effect arguments.
 seo_keywords:
 - C programming

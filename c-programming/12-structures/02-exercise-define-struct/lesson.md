@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Define a Supply Record'
+title: "Record Thread Supplies"
 slug: exercise-define-struct
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: Define a struct to group related fields.
-seo_title: 'Exercise: Define a Supply Record | Learn C Programming'
+seo_title: "Record Thread Supplies | Learn C Programming"
 seo_description: Define a struct to group related fields.
 seo_keywords:
 - C programming
@@ -21,7 +21,7 @@ hints:
 - The type declaration goes above main; remember its final semicolon.
 ---
 
-# Exercise: Define a Supply Record
+# Record Thread Supplies
 
 The sewing table has six spools of thread. Give that supply a record so its label and quantity travel together.
 

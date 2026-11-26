@@ -1,23 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc"><title id="title">One Array, Two Copied Argument Values</title><desc id="desc">main owns three readings. The helper receives a pointer to the first element and a separate count, not a copied array.</desc><rect width="900" height="460" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="450.0" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#172033">One Array, Two Copied Argument Values</text>
-<text x="240" y="90" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#172033">main owns the array</text>
-<text x="675" y="90" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#172033">first_reading parameters</text>
-<rect x="60" y="170" width="120" height="100" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="120.0" y="213.3" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">[0]</text>
-<text x="120.0" y="240.3" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">18</text>
-<rect x="180" y="170" width="120" height="100" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="240.0" y="213.3" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">[1]</text>
-<text x="240.0" y="240.3" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">20</text>
-<rect x="300" y="170" width="120" height="100" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="360.0" y="213.3" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">[2]</text>
-<text x="360.0" y="240.3" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">22</text>
-<rect x="530" y="140" width="310" height="80" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="2"/>
-<text x="685.0" y="173.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">readings: const int *</text>
-<text x="685.0" y="198.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">value: &amp;main’s readings[0]</text>
-<rect x="530" y="305" width="310" height="70" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="685.0" y="346.12" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">count: size_t = 3</text>
-<polyline points="530,180 470,180 470,120 120,120 120,170" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#tip)"/>
-<text x="240" y="320" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">count is computed in main</text>
-<text x="240" y="348" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#172033">sizeof array / sizeof element</text>
-<text x="450" y="419" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">Inside the helper, sizeof readings measures a pointer, not this array.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="552" viewBox="0 0 467 552" role="img" aria-labelledby="title desc"><title id="title">Array and Length Arguments</title><desc id="desc">Concise visual model of array and length arguments.</desc><rect width="467" height="552" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c20-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">Array and Length Arguments</text>
+<g transform="translate(0,0)"><rect id="c20-s3" x="55" y="82" width="357" height="79.2" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="1.5"/>
+<text id="c20-t4" x="233.5" y="113.24000000000001" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">readings</text>
+<text id="c20-t5" x="233.5" y="141.84" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">const int *</text>
+<rect id="c20-s6" x="24.0" y="302" width="139.66666666666666" height="76" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c20-t7" x="93.83333333333333" y="328.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">[0]</text>
+<text id="c20-t8" x="93.83333333333333" y="362.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">18</text>
+<rect id="c20-s9" x="163.66666666666666" y="302" width="139.66666666666666" height="76" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c20-t10" x="233.5" y="328.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">[1]</text>
+<text id="c20-t11" x="233.5" y="362.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">20</text>
+<rect id="c20-s12" x="303.3333333333333" y="302" width="139.66666666666666" height="76" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c20-t13" x="373.16666666666663" y="328.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">[2]</text>
+<text id="c20-t14" x="373.16666666666663" y="362.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">22</text>
+<polyline id="c20-a15" points="233.5,161.2 233.5,248 93.83333333333333,248 93.83333333333333,302" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text id="c20-t16" x="233.5" y="424.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main’s readings</text>
+<rect id="c20-s18" x="55" y="462" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c20-t19" x="233.5" y="499.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">count: size_t = 3</text>
+</g></svg>

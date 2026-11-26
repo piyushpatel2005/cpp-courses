@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Declare and Convert'
+title: "Declare and Convert"
 slug: exercise-prototype
 order: 5
 language: c
 lesson_type: coding
 runtime: server
 summary: Declare a function before calling its supplied definition below main.
-seo_title: 'Exercise: Declare and Convert | Learn C Programming'
+seo_title: "Declare and Convert | Learn C Programming"
 seo_description: Declare a function before calling its supplied definition below main.
 seo_keywords:
 - C programming

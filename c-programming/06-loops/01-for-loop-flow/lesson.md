@@ -56,7 +56,7 @@ int main(void) {
 }
 ```
 
-An **accumulator** is a variable that keeps a running result. `sum` starts at zero outside the loop. Each pass adds the current `number`; it does not reset `sum` to zero again.
+An **accumulator** is a variable that keeps a running result. `sum` starts at zero outside the loop, so each pass adds to the result left by the previous pass. Initializing it inside the body would discard that earlier work on every iteration.
 
 ![Four loop passes add one, two, three, and four to a running sum, producing one, three, six, and ten.](accumulator-trace.svg)
 

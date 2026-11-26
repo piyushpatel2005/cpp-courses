@@ -32,7 +32,7 @@ This safe example prints `6`. `saved` is alive when `view` is used. The local `c
 
 ## When a collection changes
 
-A vector may move its elements to new storage as it grows. If that happens, pointers and references to the previous element locations are invalid. Removing an element also ends that element's lifetime. Do not keep and use an old element pointer across these operations.
+A vector may move its elements to new storage as it grows. If that happens, pointers and references to the previous element locations are invalid, even though the vector variable itself is still alive. Removing an element also ends that element's lifetime. Do not keep and use an old pointer to a removed element.
 
 A simple safe pattern is to finish structural changes first and then obtain any pointer or reference you need. For an element you will revisit, keeping an index can be useful, but validate it against the current size before accessing the vector again. An index is not a permanent identity if earlier elements are removed or reordered.
 
@@ -54,6 +54,8 @@ Here the reference is acquired after growth, and no later structural change occu
 A **dangling** pointer refers to an object whose lifetime has ended. It does not automatically turn into `nullptr`. Comparing such a saved pointer with null is not a way to establish that the former target is still alive. Arrange your code so it never uses that pointer after the target ends instead.
 
 When you read a pointer or reference in a program, trace it back to the object it identifies. Then check whether execution can leave that object's block, or change its collection's storage, before the access happens. A null check cannot answer those questions. Keep borrowed access short: use it while the target is known to be alive, and return a value when the caller needs to keep a local calculation's result. Later ownership lessons will cover objects that need a different lifetime.
+
+The diagram shows the other lifetime boundary: leaving a block rather than changing a collection. Follow the target's lifetime, not just the pointer variable's scope.
 
 ![An Address Does Not Extend Lifetime.](respect-object-lifetimes-example.svg)
 

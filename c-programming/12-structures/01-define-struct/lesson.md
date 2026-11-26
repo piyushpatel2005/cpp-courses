@@ -13,9 +13,9 @@ seo_keywords: ["C programming", "define-struct", "workshop records"]
 
 # Define a Supply Record
 
-![A structure groups a name pointer and a count as distinct members of one Tool record.](struct-fields-in-one-record.svg)
-
 An array groups values of one element type. A workshop tool needs two different kinds of information: a name and a count. A `struct` groups these named **members** into one record.
+
+![A structure groups a name pointer and a count as distinct members of one Tool record.](struct-fields-in-one-record.svg)
 
 `struct Tool { ... };` defines the record type; it does not create a tool yet. Inside `main`, `struct Tool tool` creates one object. Its initializer assigns `"Brush"` to `name` and `3` to `count`, in declaration order. The dot in `tool.count` means “the count member of tool.”
 

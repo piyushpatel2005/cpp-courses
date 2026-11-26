@@ -1,12 +1,12 @@
 ---
-title: "Demo: Assign a new value"
+title: "Assign a new value"
 slug: "update-a-count"
 order: 3
 language: "c"
 lesson_type: "interactive"
 runtime: "server"
 summary: "Distinguish C variable initialization from later assignment."
-seo_title: "Demo: Assign a new value | Learn C Programming"
+seo_title: "Assign a new value | Learn C Programming"
 seo_description: "Distinguish C variable initialization from later assignment. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C assign a new value", "beginner C exercises"]
 ---

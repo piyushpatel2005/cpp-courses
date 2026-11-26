@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Walk an Array of Records'
+title: "Total the Flyer Stacks"
 slug: exercise-array-of-structs
 order: 6
 language: c
 lesson_type: coding
 runtime: server
 summary: Index an array of structs and read each selected member.
-seo_title: 'Exercise: Walk an Array of Records | Learn C Programming'
+seo_title: "Total the Flyer Stacks | Learn C Programming"
 seo_description: Index an array of structs and read each selected member.
 seo_keywords:
 - C programming
@@ -21,15 +21,11 @@ hints:
 - Read stacks[i].sheets while i < 3.
 ---
 
-# Exercise: Walk an Array of Records
+# Total the Flyer Stacks
 
 The printer has blue, green, and red stacks of flyers. Add the sheet counts across all three records instead of entering the total by hand.
 
-The starter uses `(void)name;` placeholders to avoid unused-variable warnings. These discard a value without changing it; they can remain while you add the requested code.
-
-Edit `main.c`, use Run to inspect the output, then Submit to check your work.
-
-The records, zero total, and final print are supplied.
+The records, zero total, and final print are supplied in `main.c`. The `(void)stacks;` placeholder suppresses an unused-variable warning without changing the array; it can remain. Add your loop before the print, then Run and Submit.
 
 ## Your Task
 

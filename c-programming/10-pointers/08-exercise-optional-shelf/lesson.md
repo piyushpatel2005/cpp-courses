@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Handle an Optional Pointer'
+title: "Handle an Optional Pointer"
 slug: exercise-optional-shelf
 order: 8
 language: c
 lesson_type: coding
 runtime: server
 summary: Check an optional pointer before dereferencing it.
-seo_title: 'Exercise: Handle an Optional Pointer | Learn C Programming'
+seo_title: "Handle an Optional Pointer | Learn C Programming"
 seo_description: Check an optional pointer before dereferencing it.
 seo_keywords:
 - C programming

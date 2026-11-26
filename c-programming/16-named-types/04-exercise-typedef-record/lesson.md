@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Alias a Record Type with typedef'
+title: "Initialize a Ribbon Record"
 slug: exercise-typedef-record
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Give a struct type a short alias using typedef.
-seo_title: 'Exercise: Alias a Record Type with typedef | Learn C Programming'
+seo_title: "Initialize a Ribbon Record | Learn C Programming"
 seo_description: Give a struct type a short alias using typedef.
 seo_keywords:
 - C programming
@@ -21,7 +21,7 @@ hints:
 - "Initialize the object in member order: label first, then meters."
 ---
 
-# Exercise: Alias a Record Type with typedef
+# Initialize a Ribbon Record
 
 The ribbon ledger needs a type for entries with a label and a length in meters. The starter names that type `RibbonRecord`; give its example entry the correct values.
 

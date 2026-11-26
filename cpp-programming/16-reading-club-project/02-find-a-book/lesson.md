@@ -19,7 +19,7 @@ The catalog now contains the three completed records from the first stage. This 
 
 Use a range loop with `Book& book`. The reference matters: returning `&book` from a by-value loop would point at a temporary local copy whose lifetime ends. With a reference loop, `&book` points to the vector's real element. Return immediately when `book.id` matches the requested identifier. If the loop finishes without a match, return null.
 
-The catalog must remain alive while a returned pointer is used. Growing a vector can also invalidate pointers to its elements, so this project finishes construction first and never resizes the catalog while using these views.
+The vector owns the record; the returned pointer only borrows it. Do not `delete` this pointer or put it into a `unique_ptr`: the element is not a separately allocated object for the caller to release. The catalog must remain alive while the pointer is used. Growing a vector can also invalidate pointers to its elements, so this project finishes construction first and never resizes the catalog while using these views.
 
 A second helper, `labelFor`, converts an optional read-only book pointer into display text. Check for null before using `->title`. The supplied Console probes ask for an existing id, an absent id, a direct book label, and a missing label. The found-id output checks for null before reading `found->id`. That is why the unfinished search can safely print `-1`. The label probe uses `&catalog[0]` directly, so you can check `labelFor` even before lookup is complete. The earlier record output remains in place as a continuity check.
 

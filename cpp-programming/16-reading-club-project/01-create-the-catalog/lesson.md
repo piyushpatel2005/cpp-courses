@@ -13,9 +13,11 @@ seo_keywords: ["C++14", "Project: Reading Club Library", "create the catalog"]
 
 The reading club needs a small catalog that can find books, track loans, and print a shelf report. You will build it in one C++ file over five stages. Each next starter includes the completed earlier definitions and data, so you can focus on the next small capability. Everything lives in memory: each Run reconstructs the same starting catalog.
 
+The vector owns ordinary `Book` values, and the helpers will borrow records only when needed. There is no need for a separate allocation per book or an inheritance tree: all records have the same fields and loan rules. This project combines the earlier tools according to the problem, rather than using every feature you have learned.
+
 ## Agree on the records
 
-`Book` groups four facts. `id` identifies the book even if a title changes. `title` is display text. `pages` is a positive page count. `onLoan` is true when the book is away and false when it is available. The identifiers below are unique; later lookup and lending code rely on that promise.
+`Book` groups four facts. `id` identifies the book even if a title changes. `title` is display text. `pages` is a positive page count. `onLoan` is true when the book is away and false when it is available. The identifiers below are unique; later lookup and lending code rely on that promise. These are data rules, not checks enforced by `Book`: its public fields and the vector would allow duplicate ids or nonpositive page counts. For this fixed project, you establish the rules by entering the supplied records correctly.
 
 | id | title | pages | onLoan |
 | --- | --- | --- | --- |

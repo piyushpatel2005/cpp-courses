@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Total Readings in a Function'
+title: "Total Readings in a Function"
 slug: exercise-array-function
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: Use an array parameter and separate count to sum an entire caller-owned array.
-seo_title: 'Exercise: Total Readings in a Function | Learn C Programming'
+seo_title: "Total Readings in a Function | Learn C Programming"
 seo_description: Use an array parameter and separate count to sum an entire caller-owned array.
 seo_keywords:
 - C programming

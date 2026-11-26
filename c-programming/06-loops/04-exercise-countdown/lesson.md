@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Make a Countdown'
+title: "Make a Countdown"
 slug: exercise-countdown
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Use a while loop to produce a countdown and stop at zero.
-seo_title: 'Exercise: Make a Countdown | Learn C Programming'
+seo_title: "Make a Countdown | Learn C Programming"
 seo_description: Use a while loop to produce a countdown and stop at zero.
 seo_keywords:
 - C programming

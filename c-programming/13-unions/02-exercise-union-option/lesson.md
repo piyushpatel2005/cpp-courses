@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Record One Ticket Value'
+title: "Record One Ticket Value"
 slug: exercise-union-option
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: Update a union member and read only the member most recently stored.
-seo_title: 'Exercise: Record One Ticket Value | Learn C Programming'
+seo_title: "Record One Ticket Value | Learn C Programming"
 seo_description: Update a union member and read only the member most recently stored.
 seo_keywords:
 - C programming

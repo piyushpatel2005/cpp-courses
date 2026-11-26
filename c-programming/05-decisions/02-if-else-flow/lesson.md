@@ -37,7 +37,7 @@ The parentheses hold the condition. The braces hold the statements for each bran
 
 ## More than two choices
 
-Now you can choose between two paths. What if the club needs three messages: cold, mild, and warm? One `else` puts every remaining temperature in the same group. Add another condition with `else if` to divide that remaining group again. C checks the chain from top to bottom and stops at the first true condition; the final `else` catches what is left.
+For cold, mild, and warm messages, divide the remaining temperatures with `else if`. C checks the chain from top to bottom and runs the first matching branch; the final `else` handles temperatures that failed every earlier test.
 
 ```c run
 #include <stdio.h>

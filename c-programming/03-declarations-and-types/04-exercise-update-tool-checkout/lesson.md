@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Assign a new value"
+title: "Update the checkout board"
 slug: "exercise-update-tool-checkout"
 order: 4
 language: "c"
 lesson_type: "coding"
 runtime: "server"
 summary: "Distinguish C variable initialization from later assignment."
-seo_title: "Exercise: Assign a new value | Learn C Programming"
+seo_title: "Update the checkout board | Learn C Programming"
 seo_description: "Distinguish C variable initialization from later assignment. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C assign a new value", "beginner C exercises"]
 validation_rules:

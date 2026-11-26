@@ -37,9 +37,11 @@ Use braces even for one instruction. They show which work belongs to the decisio
 Your program starts with the notice `"Enough chairs"`. The `if` you add should replace that notice only when the count is below `10`. Put the block at the TODO between the declaration and the output. Inside its braces, assign to the existing `notice` without repeating `std::string`; you want to update the value that the later output reads.
 
 
+The diagram isolates the two routes through an `if`. Its separate example prints directly inside the body rather than updating a notice.
+
 ![One Condition, Two Paths.](choose-with-if-example.svg)
 
-Here, `seats` is 3. The condition is true, so the program prints `Space` before continuing. With no seats, it would skip that statement.
+Here, `seats` is 3. The condition is true, so the program prints `Space` before continuing. With no seats, it skips that statement. Both routes reach the code after the `if`; only the true route enters the body.
 
 ## Your Tasks
 

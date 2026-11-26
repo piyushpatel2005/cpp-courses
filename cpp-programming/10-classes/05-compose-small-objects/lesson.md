@@ -15,7 +15,7 @@ A delivery charge has a parcel weight and a rate. Rather than store every detail
 
 A containing constructor initializes its object members in the same initializer list used for integer members. `Sign(int number) : label(number) {}` passes `number` to the constructor of the `Label` member. That member is constructed before the outer constructor body starts.
 
-To use a contained object's public interface, select it with its member name, then use the dot as usual. A const member function sees its contained members as read-only, so the reading functions on the smaller class should be const too. Keep the smaller class responsible for its own representation.
+To use a contained object's public interface, select it with its member name, then use the dot as usual. Containment does not grant access to the smaller class's private fields: `Sign` asks `label.read()` for a value rather than reading `Label`'s private `code` directly. A const member function sees its contained members as read-only, so the reading functions on the smaller class should be const too. Keep the smaller class responsible for its own representation.
 
 ```cpp
 #include <iostream>

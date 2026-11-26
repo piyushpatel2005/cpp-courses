@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Add Array Elements"
+title: "Add Array Elements"
 slug: exercise-array-total
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: "Loop over an int array without going past its last index."
-seo_title: "Exercise: Add Array Elements | Learn C Programming"
+seo_title: "Add Array Elements | Learn C Programming"
 seo_description: Loop over an int array without going past its last index.
 seo_keywords: ["C programming", "C exercise array total", "learn C for beginners"]
 validation_rules:

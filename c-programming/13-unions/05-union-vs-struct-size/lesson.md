@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Compare Union and Struct Storage'
+title: "Compare Union and Struct Storage"
 slug: union-vs-struct-size
 order: 5
 language: c
 lesson_type: interactive
 runtime: server
 summary: Compare shared and separate members without assuming platform-specific byte counts.
-seo_title: 'Demo: Compare Union and Struct Storage | Learn C Programming'
+seo_title: "Compare Union and Struct Storage | Learn C Programming"
 seo_description: Compare shared and separate members without assuming platform-specific byte counts.
 seo_keywords:
 - C programming

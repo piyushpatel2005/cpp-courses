@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Count a Letter in a Label'
+title: "Count a Letter in a Label"
 slug: exercise-count-letter
 order: 6
 language: c
 lesson_type: coding
 runtime: server
 summary: Loop through a C string and count matching characters.
-seo_title: 'Exercise: Count a Letter in a Label | Learn C Programming'
+seo_title: "Count a Letter in a Label | Learn C Programming"
 seo_description: Loop through a C string and count matching characters.
 seo_keywords:
 - C programming

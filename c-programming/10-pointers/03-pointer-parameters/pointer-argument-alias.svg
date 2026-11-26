@@ -1,14 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370" role="img" aria-labelledby="title desc"><title id="title">The Copied Address Reaches the Caller’s Object</title><desc id="desc">The helper parameter item stores a copy of the address of main’s stock; dereferencing updates that single integer.</desc><rect width="900" height="370" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="450.0" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#172033">The Copied Address Reaches the Caller’s Object</text>
-<text x="220" y="95" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">correct_count invocation</text>
-<text x="680" y="95" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">main invocation (waiting)</text>
-<rect x="70" y="125" width="300" height="130" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="2"/>
-<text x="220.0" y="183.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">item: local int *</text>
-<text x="220.0" y="208.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">copied value: &amp;stock</text>
-<rect x="530" y="125" width="300" height="130" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="680.0" y="183.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">stock: caller’s int</text>
-<text x="680.0" y="208.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">7 becomes 11</text>
-<line x1="370" y1="190" x2="530" y2="190" stroke="#334155" stroke-width="2" marker-end="url(#tip)"/>
-<text x="450" y="303" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">*item += 4 follows the address and changes stock.</text>
-<text x="450" y="338" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">item has separate storage; there is no second copy of stock.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="328" viewBox="0 0 467 328" role="img" aria-labelledby="title desc"><title id="title">Pointer Argument</title><desc id="desc">Concise visual model of pointer argument.</desc><rect width="467" height="328" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c16-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">Pointer Argument</text>
+<g transform="translate(0,0)"><rect id="c16-s3" x="55" y="80" width="357" height="64" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="1.5"/>
+<text id="c16-t4" x="233.5" y="117.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">item = &amp;stock</text>
+<rect id="c16-s6" x="55" y="238" width="357" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c16-t7" x="233.5" y="275.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">stock: 7 → 11</text>
+<polyline id="c16-a8" points="233.5,144 233.5,238" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="182.5" y="173.65" width="102.0" height="34.7" fill="#fffdf8"/>
+<text id="c16-t9" x="233.5" y="196.13" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">*item += 4</text>
+</g></svg>

@@ -13,7 +13,7 @@ seo_keywords: ["C++14", "Reliable Small Programs", "respect numeric limits"]
 
 An integer type has a finite range. Do not assume a particular number of bytes or that every platform has the same largest `int`. `<limits>` supplies `std::numeric_limits<int>::max()` to ask the implementation for its largest supported value.
 
-Signed overflow is not a reliable wraparound mechanism. A guard must run **before** the addition; checking a result after overflow is too late. For nonnegative operands `a` and `b`, adding is safe when `a <= maximum - b`. Subtraction is safe here because `b` is between zero and the maximum.
+Signed integer overflow is undefined behavior; you cannot rely on a wrapped result. Using an unsigned type would give defined wraparound, but that would still be the wrong result for a total that must fit. A guard must run **before** the addition; checking a result after overflow is too late. For nonnegative operands `a` and `b`, adding is safe when `a <= maximum - b`. Subtraction is safe here because `b` is between zero and the maximum.
 
 ```cpp
 #include <iostream>

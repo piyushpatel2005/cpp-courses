@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Label a Two-Row Shelf'
+title: "Label a Two-Row Shelf"
 slug: nested-loop-demo
 order: 6
 language: c
 lesson_type: interactive
 runtime: server
 summary: Trace the full inner loop for every outer-loop row.
-seo_title: 'Demo: Label a Two-Row Shelf | Learn C Programming'
+seo_title: "Label a Two-Row Shelf | Learn C Programming"
 seo_description: Trace the full inner loop for every outer-loop row.
 seo_keywords:
 - C programming

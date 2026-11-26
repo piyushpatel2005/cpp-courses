@@ -13,7 +13,7 @@ seo_keywords: ["C++14", "Lifetime and Ownership", "Transfer Ownership"]
 
 Sole ownership can change hands without creating a second owner. A unique pointer cannot be copied, but it can be moved. After a successful move from one unique pointer into another, the destination owns the object and the source is empty. The object itself need not be copied.
 
-`std::move`, declared in `<utility>`, marks an expression as eligible to supply a movable value. It does not perform the transfer by itself. The receiving type's move construction or move assignment performs that work. For `std::unique_ptr`, assigning `target = std::move(source)` transfers ownership into `target`.
+`std::move`, declared in `<utility>`, marks an expression as eligible to supply a movable value. It does not perform the transfer by itself. The receiving type's move construction or move assignment performs that work. For `std::unique_ptr`, assigning `target = std::move(source)` transfers ownership into `target`. If `target` already owns a different object, move assignment also releases that old object. In this lesson, the destination starts empty, so only the ownership transfer is visible.
 
 The source variable still exists afterward. In this particular type, its defined moved-from state is empty, so compare it with `nullptr` or use it as a boolean before any access. Never dereference an empty unique pointer. Do not assume every moved-from type becomes empty: other library types have their own guarantees.
 

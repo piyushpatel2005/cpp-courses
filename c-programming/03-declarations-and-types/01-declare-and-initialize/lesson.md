@@ -1,18 +1,18 @@
 ---
-title: "Demo: Declare and initialize variables"
+title: "Declare and initialize variables"
 slug: "declare-and-initialize"
 order: 1
 language: "c"
 lesson_type: "interactive"
 runtime: "server"
 summary: "Declare and initialize C int variables before using them."
-seo_title: "Demo: Declare and initialize variables | Learn C Programming"
+seo_title: "Declare and initialize variables | Learn C Programming"
 seo_description: "Declare and initialize C int variables before using them. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C declare and initialize variables", "beginner C exercises"]
 ---
 # Give the shelf counts names
 
-A box of glue tubes has arrived at the repair workshop. This section slows down the declarations from the previous examples so you can write them yourself.
+A box of glue tubes has arrived at the repair workshop. Keep the tube count and shelf count in separate variables so one can change without changing the other.
 
 ```c run
 #include <stdio.h>

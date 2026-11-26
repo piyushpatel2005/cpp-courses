@@ -1,12 +1,12 @@
 ---
-title: "Demo: Keep local names and constants clear"
+title: "Keep local names and constants clear"
 slug: "local-scope-and-const"
 order: 7
 language: "c"
 lesson_type: "interactive"
 runtime: "server"
 summary: "Use const for a fixed C value and understand a name limited to its block."
-seo_title: "Demo: Keep local names and constants clear | Learn C Programming"
+seo_title: "Keep local names and constants clear | Learn C Programming"
 seo_description: "Use const for a fixed C value and understand a name limited to its block. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C keep local names and constants clear", "beginner C exercises"]
 ---
@@ -33,6 +33,6 @@ int main(void) {
 
 The extra pair of braces creates an **inner block** inside `main`. A block groups statements and declarations. A local name is available from its declaration until that block's closing brace; this region is its **scope**.
 
-`open_spots` is declared inside the inner block, so its print call must stay there. `rack_capacity` is declared in the outer block, so both print calls can use it. Moving the first print below the inner closing brace would produce a compiler error because `open_spots` is no longer in scope.
+`open_spots` is declared inside the inner block, so its print call must stay there. `rack_capacity` is declared before that block, so code both inside and after it can use the name. Moving the first print below the inner closing brace would produce a compiler error because `open_spots` is no longer in scope. Scope controls where a name can be used; `const` controls whether its value can be reassigned. They are separate rules.
 
 Run the unchanged example. The inner block calculates and prints four open spots; the outer block then prints the capacity of ten. Finishing an inner block does not end `main`.

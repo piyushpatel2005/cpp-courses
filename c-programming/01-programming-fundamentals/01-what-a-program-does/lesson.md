@@ -35,4 +35,4 @@ If you add donations before resetting the count, you erase today's work. If you 
 
 At the start of the next day, repeat the steps with a fresh count of zero. Programs can repeat work and choose between actions; they do not always run every instruction just once. Later, you'll write those repetitions as loops and those choices as conditions.
 
-For now, trace one more donation on paper. If a visitor adds 4 tools after the count reaches 5, what should the workshop display? It should show 9. The computer needs instructions for that update, just as you did.
+For now, trace one more donation on paper: start with the current count of 5 and add 4 tools. The count becomes 9 without resetting to zero. The computer needs an instruction to update the remembered count, just as you did.

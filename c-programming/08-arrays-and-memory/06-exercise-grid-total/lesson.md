@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Total a Two-Row Grid'
+title: "Total a Two-Row Grid"
 slug: exercise-grid-total
 order: 6
 language: c
 lesson_type: coding
 runtime: server
 summary: Traverse each row and column of a fixed grid exactly once.
-seo_title: 'Exercise: Total a Two-Row Grid | Learn C Programming'
+seo_title: "Total a Two-Row Grid | Learn C Programming"
 seo_description: Traverse each row and column of a fixed grid exactly once.
 seo_keywords:
 - C programming

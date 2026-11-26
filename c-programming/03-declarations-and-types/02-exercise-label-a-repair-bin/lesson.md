@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Declare and initialize variables"
+title: "Label the parts bin"
 slug: "exercise-label-a-repair-bin"
 order: 2
 language: "c"
 lesson_type: "coding"
 runtime: "server"
 summary: "Declare and initialize C int variables before using them."
-seo_title: "Exercise: Declare and initialize variables | Learn C Programming"
+seo_title: "Label the parts bin | Learn C Programming"
 seo_description: "Declare and initialize C int variables before using them. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C declare and initialize variables", "beginner C exercises"]
 validation_rules:

@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Update a Record Member'
+title: "Update the Paper Stock"
 slug: exercise-update-member
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Initialize a struct and update one member with dot notation.
-seo_title: 'Exercise: Update a Record Member | Learn C Programming'
+seo_title: "Update the Paper Stock | Learn C Programming"
 seo_description: Initialize a struct and update one member with dot notation.
 seo_keywords:
 - C programming
@@ -21,13 +21,11 @@ hints:
 - Use poster.rolls += 2 before printf.
 ---
 
-# Exercise: Update a Record Member
+# Update the Paper Stock
 
 The poster-paper record says four rolls, and two more have arrived. Change the stored count before printing the label.
 
-Edit `main.c`, use Run to inspect the output, then Submit to check your work.
-
-The record and print call are supplied. Run first to see the original four rolls.
+The record and print call are supplied in `main.c`. Run first to see the original four rolls, add the member update, then Run again before submitting.
 
 ## Your Task
 

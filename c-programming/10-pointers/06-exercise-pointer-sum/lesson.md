@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Total with an In-Bounds Pointer'
+title: "Total with an In-Bounds Pointer"
 slug: exercise-pointer-sum
 order: 6
 language: c
 lesson_type: coding
 runtime: server
 summary: Advance a pointer through a fixed local array while tracking its known length.
-seo_title: 'Exercise: Total with an In-Bounds Pointer | Learn C Programming'
+seo_title: "Total with an In-Bounds Pointer | Learn C Programming"
 seo_description: Advance a pointer through a fixed local array while tracking its known length.
 seo_keywords:
 - C programming

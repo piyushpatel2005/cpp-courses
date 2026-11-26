@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Swap Two Counts'
+title: "Swap Two Counts"
 slug: exercise-swap-counts
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Use two valid pointer parameters and a temporary value to swap caller integers.
-seo_title: 'Exercise: Swap Two Counts | Learn C Programming'
+seo_title: "Swap Two Counts | Learn C Programming"
 seo_description: Use two valid pointer parameters and a temporary value to swap caller integers.
 seo_keywords:
 - C programming

@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Pass a Record to a Function'
+title: "Print a Badge Record"
 slug: exercise-struct-argument
 order: 8
 language: c
 lesson_type: coding
 runtime: server
 summary: Pass a small struct by value to a printing function.
-seo_title: 'Exercise: Pass a Record to a Function | Learn C Programming'
+seo_title: "Print a Badge Record | Learn C Programming"
 seo_description: Pass a small struct by value to a printing function.
 seo_keywords:
 - C programming
@@ -21,15 +21,11 @@ hints:
 - Use badge.number and badge.name inside the supplied function.
 ---
 
-# Exercise: Pass a Record to a Function
+# Print a Badge Record
 
-Ari has been assigned badge 12. Have `main` set up the badge and let a separate function print its details.
+Ari has been assigned badge 12. The supplied `main` already creates the badge and calls `print_badge`. Complete that function so it prints the member values from its own record parameter.
 
-The starter uses `(void)name;` placeholders to avoid unused-variable warnings. These discard a value without changing it; they can remain while you add the requested code.
-
-Edit `main.c`, use Run to inspect the output, then Submit to check your work.
-
-The function signature and call are supplied. Its body has a placeholder that does nothing.
+Edit the function body in `main.c`. Its `(void)badge;` placeholder suppresses an unused-variable warning without changing the record. Replace it with the print, then Run and Submit.
 
 ## Your Task
 

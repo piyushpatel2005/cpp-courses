@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Pass an Array and Its Length'
+title: "Pass an Array and Its Length"
 slug: array-and-length
 order: 1
 language: c
 lesson_type: interactive
 runtime: server
 summary: Explain array parameter adjustment and pass the element count separately.
-seo_title: 'Demo: Pass an Array and Its Length | Learn C Programming'
+seo_title: "Pass an Array and Its Length | Learn C Programming"
 seo_description: Explain array parameter adjustment and pass the element count separately.
 seo_keywords:
 - C programming
@@ -15,6 +15,8 @@ seo_keywords:
 ---
 
 # Pass the readings with their count
+
+To reuse an array in a helper, pass where its elements start and how many the helper may access:
 
 ![An array argument designates its first element but does not carry its element count.](array-and-length-arguments.svg)
 
@@ -41,7 +43,7 @@ int main(void) {
 }
 ```
 
-`sizeof readings / sizeof readings[0]` counts elements in `main`, where `readings` is an array. Inside `first_reading`, `readings` is a separate pointer parameter despite having the same name. Taking its `sizeof` measures that pointer, not the caller array.
+The two names `readings` have different roles: an array in `main` and a pointer parameter in `first_reading`. Compute `sizeof readings / sizeof readings[0]` in `main`, before that array information is lost at the call.
 
 The call supplies two copied values: the address of element 0 and the count 3. The array itself stays in `main` and remains alive while the helper runs. Passing a count does not make C check it: the caller must supply enough live elements for the promised count. Here `count == 0` means the helper returns 0 without reading any element; 0 is a chosen fallback, not a universal rule for empty data.
 

@@ -35,6 +35,8 @@ When `main` calls a helper, `main` waits while the helper runs. We often draw th
 
 Allocated storage is usually called the **heap**. We draw it outside those frames because returning from a function does not release it. Stack and heap are a conventional implementation model, not a memory layout required by C. There are no promised numeric addresses, growth directions, or gaps between these boxes. An optimizing compiler may keep locals in registers or inline a call; the lifetime rules still apply.
 
+Read the rows as successive moments for one allocation: the left box is a pointer object, and the right box is the separately allocated integer.
+
 ![A helper allocates and initializes storage, returns its address to main, and main releases it after use.](ownership-return-lifecycle.svg)
 
 ## A pointer is not the object it points to

@@ -35,6 +35,8 @@ A dot selects a member of an object: `morning.title` reads the name, while `morn
 
 Use a struct when the fields describe one thing. You can create several independent objects of the same type, each with its own field values. You can also copy one record into another. Editing a field of the copy then leaves the original record unchanged.
 
+Grouping fields does not enforce rules about their values. For example, a public integer field can still be assigned a negative stock count. These simple records rely on the surrounding code to supply sensible values. The classes section will show how to put updates behind operations that preserve such rules.
+
 The starter supplies the `Item` type, so you do not need to write another struct definition. In `item`'s braces, the first value fills `name` and the second fills `units`. Replace those temporary values one at a time. The two output lines read the fields separately, letting you see which initializer each change affects.
 
 ## Your Tasks

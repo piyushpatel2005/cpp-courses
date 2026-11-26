@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Start Allocated Counters at Zero'
+title: "Start Allocated Counters at Zero"
 slug: calloc-demo
 order: 4
 language: c
 lesson_type: interactive
 runtime: server
 summary: Use calloc for zero-initialized integer storage and check the returned pointer.
-seo_title: 'Demo: Start Allocated Counters at Zero | Learn C Programming'
+seo_title: "Start Allocated Counters at Zero | Learn C Programming"
 seo_description: Use calloc for zero-initialized integer storage and check the returned pointer.
 seo_keywords:
 - C programming

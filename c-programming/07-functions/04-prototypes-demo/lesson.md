@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Declare Before a Function Call'
+title: "Declare Before a Function Call"
 slug: prototypes-demo
 order: 4
 language: c
 lesson_type: interactive
 runtime: server
 summary: Use a function prototype when its definition comes after main.
-seo_title: 'Demo: Declare Before a Function Call | Learn C Programming'
+seo_title: "Declare Before a Function Call | Learn C Programming"
 seo_description: Use a function prototype when its definition comes after main.
 seo_keywords:
 - C programming

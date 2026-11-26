@@ -32,7 +32,7 @@ The example prints `1` because creating `qualifies` copied the earlier threshold
 
 ![A Capture Keeps Its Own Copy.](capture-a-value-example.svg)
 
-The lambda stores its own copy of 3 when it is created. Changing the outside `limit` to 8 afterward does not change that captured value.
+Here `auto saved = [limit]() { return limit; };` is created while `limit` is 3. Changing the outside `limit` to 8 afterward leaves the captured copy unchanged, so `saved()` returns 3.
 
 ## Your Tasks
 

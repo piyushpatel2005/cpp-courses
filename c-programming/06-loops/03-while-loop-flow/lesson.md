@@ -12,7 +12,7 @@ seo_keywords: ["C programming", "C while loop flow", "learn C for beginners"]
 ---
 # Keep going until the limit
 
-A `while` loop uses the same test-before-work idea as `for`, but places the setup and update in ordinary statements. The program below labels spaces 1 through 3.
+A `while` loop uses the same test-before-work idea as `for`, but its header contains only the condition. Here the setup comes before the loop and the update goes inside its body. The program labels spaces 1 through 3.
 
 ![A while loop starts space at one, checks space less than or equal to three, prints and updates it, then returns to the test.](while-loop-control-flow.svg)
 

@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Request and Release an Array'
+title: "Request and Release an Array"
 slug: malloc-demo
 order: 2
 language: c
 lesson_type: interactive
 runtime: server
 summary: Allocate space for three integers, check for failure, initialize every element, then free it.
-seo_title: 'Demo: Request and Release an Array | Learn C Programming'
+seo_title: "Request and Release an Array | Learn C Programming"
 seo_description: Allocate space for three integers, check for failure, initialize every element, then free it.
 seo_keywords:
 - C programming
@@ -16,15 +16,16 @@ seo_keywords:
 
 # Make room for a variable-sized count
 
-![A local pointer refers to allocated storage, whose lifetime ends when freed.](allocated-array-lifetime.svg)
-
-
 The desk needs three counts in this example. We keep that count in a variable so the allocation expression can use it. `malloc` requests enough bytes for them and returns a pointer, or `NULL` on failure. The expression `sizeof *counts` measures one element without repeating its type. Because the allocated elements start without usable values, check the pointer first and initialize every element before reading it. Release the allocation with `free` after the last use.
+
+Each row shows the same pointer and three-element allocation at a later moment; question marks mean uninitialized elements, not zeroes.
+
+![A local pointer refers to allocated storage, whose lifetime ends when freed.](allocated-array-lifetime.svg)
 
 Read `int *counts = malloc(n * sizeof *counts);` in pieces:
 
 - `counts` is a pointer to `int`, not an array that remembers its length.
-- `n` is the number of elements. `size_t` is the unsigned integer type used for sizes and counts; keep `n` so loops know where to stop.
+- `n` is the number of elements. `size_t` is the unsigned integer type used for sizes and counts; keep `n` so loops know where to stop. Changing `n` after allocation would not resize the storage.
 - `sizeof *counts` gives the size of one `int` in bytes. Here `sizeof` uses the type without reading through the pointer. `sizeof counts` would measure the pointer itself, not the requested array.
 - Multiplying the element count by the element size gives the byte count that `malloc` expects. Do not assume every machine uses the same sizes.
 

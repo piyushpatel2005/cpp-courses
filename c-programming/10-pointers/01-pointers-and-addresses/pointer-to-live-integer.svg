@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc"><title id="title">Two Objects, One Pointed-To Integer</title><desc id="desc">location is a pointer object storing the address of count. The arrow leads to the single integer object.</desc><rect width="900" height="360" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="450.0" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#172033">Two Objects, One Pointed-To Integer</text>
-<rect x="65" y="115" width="290" height="120" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="2"/>
-<text x="210.0" y="168.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">location: int *</text>
-<text x="210.0" y="193.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">value: &amp;count</text>
-<rect x="545" y="115" width="290" height="120" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="690.0" y="168.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">count: int</text>
-<text x="690.0" y="193.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">3, then 5</text>
-<line x1="355" y1="175" x2="545" y2="175" stroke="#334155" stroke-width="2" marker-end="url(#tip)"/>
-<text x="450" y="95" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">*location reaches count</text>
-<text x="450" y="285" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">*location = 5 changes count, not the address stored in location.</text>
-<text x="450" y="320" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#172033">&amp;count is a symbolic address label, not a measured numeric address.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="369" viewBox="0 0 467 369" role="img" aria-labelledby="title desc"><title id="title">Pointer and Pointee</title><desc id="desc">Concise visual model of pointer and pointee.</desc><rect width="467" height="369" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c15-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">Pointer and Pointee</text>
+<g transform="translate(0,0)"><rect id="c15-s3" x="55" y="80" width="357" height="79.2" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="1.5"/>
+<text id="c15-t4" x="233.5" y="111.24000000000001" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">location</text>
+<text id="c15-t5" x="233.5" y="139.84" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">&amp;count</text>
+<rect id="c15-s7" x="55" y="264" width="357" height="79.2" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c15-t8" x="233.5" y="295.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">count</text>
+<text id="c15-t9" x="233.5" y="323.84000000000003" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">3 → 5</text>
+<polyline id="c15-a10" points="233.5,159.2 233.5,264" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="172.5" y="194.25" width="122.0" height="34.7" fill="#fffdf8"/>
+<text id="c15-t11" x="233.5" y="216.73" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">*location = 5</text>
+</g></svg>

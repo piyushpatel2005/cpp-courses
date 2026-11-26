@@ -1,12 +1,12 @@
 ---
-title: "Demo: Match printf placeholders and arguments"
+title: "Match printf placeholders and arguments"
 slug: "format-a-status-line"
 order: 1
 language: "c"
 lesson_type: "interactive"
 runtime: "server"
 summary: "Match C printf format conversions to ordered argument types."
-seo_title: "Demo: Match printf placeholders and arguments | Learn C Programming"
+seo_title: "Match printf placeholders and arguments | Learn C Programming"
 seo_description: "Match C printf format conversions to ordered argument types. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C match printf placeholders and arguments", "beginner C exercises"]
 ---

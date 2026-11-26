@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Label Tool Drawers'
+title: "Label Tool Drawers"
 slug: exercise-nested-loop
 order: 7
 language: c
 lesson_type: coding
 runtime: server
 summary: Use an outer row loop and an inner drawer loop to print every location.
-seo_title: 'Exercise: Label Tool Drawers | Learn C Programming'
+seo_title: "Label Tool Drawers | Learn C Programming"
 seo_description: Use an outer row loop and an inner drawer loop to print every location.
 seo_keywords:
 - C programming

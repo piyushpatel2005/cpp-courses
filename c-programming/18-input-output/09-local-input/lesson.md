@@ -50,7 +50,7 @@ int main(void) {
 }
 ```
 
-`fflush(stdout)` asks the stream to deliver the prompt before the input call; the prompt has no newline. `fgets` reads at most 31 characters into this 32-byte array and adds the null terminator. A `NULL` return means no usable input string was obtained, so that branch must not print `name`.
+`fflush(stdout)` asks the stream to deliver the prompt before the input call; the prompt has no newline. On success, `fgets` reads at most 31 characters into this 32-byte array, stops after a newline if it reaches one, and adds the null terminator. A `NULL` return means no usable input string was obtained, so that branch must not print `name`.
 
 `strchr`, declared in `<string.h>`, searches a string for a character and returns its address, or `NULL` if it is absent. Here it checks whether the line's newline reached the buffer. We reject input without that newline and end the program rather than accidentally accept the first part of a long name. This also rejects a final unterminated line at end of input. A program that asked again would first need to deal with unread characters left in stdin.
 

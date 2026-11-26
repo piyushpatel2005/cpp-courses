@@ -15,7 +15,7 @@ Most local values do not need manual memory management. Occasionally you will re
 
 Someone must eventually release the allocation. For one object created with plain `new`, use `delete` on its owning pointer exactly once. Deleting destroys the object and releases its storage. It does not automatically change the pointer variable to null. Set the pointer to `nullptr` afterward if the variable remains in use, and never dereference it after deletion.
 
-Losing the only pointer without deleting the object leaks storage. Deleting twice or reading the released object is invalid. We will not run either mistake. Arrays have a different matching allocation form; this lesson uses only one integer.
+Losing the only pointer without deleting the object leaks storage. Deleting twice or reading the released object is invalid. We will not run either mistake. Assigning `nullptr` clears only that pointer variable; it cannot repair another pointer that still holds the released address. Arrays have a different matching allocation form; this lesson uses only one integer.
 
 ```cpp
 #include <iostream>

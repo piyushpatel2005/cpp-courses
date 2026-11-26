@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Compare Complete Strings'
+title: "Compare Complete Strings"
 slug: compare-labels
 order: 3
 language: c
 lesson_type: interactive
 runtime: server
 summary: Use strcmp rather than == to compare the characters of two C strings.
-seo_title: 'Demo: Compare Complete Strings | Learn C Programming'
+seo_title: "Compare Complete Strings | Learn C Programming"
 seo_description: Use strcmp rather than == to compare the characters of two C strings.
 seo_keywords:
 - C programming
@@ -16,7 +16,7 @@ seo_keywords:
 
 # Check an incoming label
 
-The desk should release a part only when its received label matches the approved one. You cannot compare two arrays as whole values with `==`; use `strcmp` from `<string.h>` to compare their terminated character sequences. Zero means they match. For a mismatch, use the sign of the result if ordering matters, not an assumed nonzero value.
+The desk should release a part only when its received label matches the approved one. You cannot compare two arrays as whole values with `==`; use `strcmp` from `<string.h>` to compare their terminated character sequences. Zero means they match. A negative result means the first string sorts before the second; a positive result means it sorts after. Test the sign, not a particular value such as -1 or 1.
 
 ```c run
 #include <stdio.h>

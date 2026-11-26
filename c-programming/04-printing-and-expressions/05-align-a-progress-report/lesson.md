@@ -1,12 +1,12 @@
 ---
-title: "Demo: Print percent signs and aligned values"
+title: "Print percent signs and aligned values"
 slug: "align-a-progress-report"
 order: 5
 language: "c"
 lesson_type: "interactive"
 runtime: "server"
 summary: "Use %% for a literal percent sign and printf width and precision for aligned C output."
-seo_title: "Demo: Print percent signs and aligned values | Learn C Programming"
+seo_title: "Print percent signs and aligned values | Learn C Programming"
 seo_description: "Use %% for a literal percent sign and printf width and precision for aligned C output. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C print percent signs and aligned values", "beginner C exercises"]
 ---

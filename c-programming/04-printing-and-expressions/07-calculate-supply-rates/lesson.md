@@ -1,18 +1,18 @@
 ---
-title: "Demo: Evaluate expressions before printing"
+title: "Evaluate expressions before printing"
 slug: "calculate-supply-rates"
 order: 7
 language: "c"
 lesson_type: "interactive"
 runtime: "server"
 summary: "Use C expression precedence and convert before division for a fractional result."
-seo_title: "Demo: Evaluate expressions before printing | Learn C Programming"
+seo_title: "Evaluate expressions before printing | Learn C Programming"
 seo_description: "Use C expression precedence and convert before division for a fractional result. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C evaluate expressions before printing", "beginner C exercises"]
 ---
 # Count bolts and work out an average
 
-Two bags contain four bolts each, and three bolts are loose. If you share all the bolts evenly between the two bags, how many would each receive? The program prints both a whole-number quotient and a fractional average.
+Two bags contain four bolts each, and three bolts are loose. Count them all, then compare the whole-number share per bag with the fractional average. The average describes the ratio; it does not mean cutting a bolt in half.
 
 ```c run
 #include <stdio.h>

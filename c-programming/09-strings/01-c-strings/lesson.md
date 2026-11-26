@@ -13,6 +13,8 @@ seo_keywords: ["C programming", "C c strings", "learn C for beginners"]
 
 # Store a label and its ending
 
+An integer array needed a separate count. A C string marks its end with a special character stored inside the array:
+
 ![The character array for Map holds three letters followed by a null terminator.](string-null-terminator.svg)
 
 
@@ -20,7 +22,7 @@ A *character* is one value such as `'M'`, written in single quotes. A string lit
 
 The final null character has value zero; it is not the printable digit `'0'` and is not a newline. It tells `%s` where the string ends. Use `%c` for one character and `%s` for the entire terminated string. `strlen` from `<string.h>` reports 3 because it does not count `\0`.
 
-Print a whole string and one character from it:
+The first print reads up to the terminator; the second reads only element 0:
 
 ```c run
 #include <stdio.h>

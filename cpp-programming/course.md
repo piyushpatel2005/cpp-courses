@@ -1,8 +1,10 @@
 ---
 slug: cpp-programming
+image: cover.svg
 title: "C++ Programming"
 description: "Learn C++ step by step: write small programs, work with data and objects, and build an in-memory library catalog."
 language: cpp
+execution_mode: server
 level: Beginner
 format: Interactive Lessons
 sort_order: 2

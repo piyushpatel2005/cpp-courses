@@ -36,7 +36,7 @@ int main(void) {
 
 Run it to see `Crate #7`. That text uses eight characters, so a complete stored string needs nine slots including `\0`. `written` is 8, not 9, and not the capacity 32.
 
-The `||` condition checks for a negative result first. If that check succeeds, C does not evaluate the right side. Otherwise the cast to `size_t` lets us compare the nonnegative length with the array's capacity. An equal result also means failure to fit: there would be no room for the terminator.
+The `||` condition checks for a negative result first. If that check succeeds, C does not evaluate the right side. Otherwise the cast to `size_t` lets us compare the nonnegative length with the array's capacity. An equal result also means failure to fit: the full text would leave no room for its terminator, so the stored text must be shortened.
 
 This second, separate example deliberately uses an eight-byte array. It prints a status message instead of treating the shortened text as a complete label:
 
@@ -57,5 +57,7 @@ int main(void) {
     return 0;
 }
 ```
+
+Here `written` is still 8: it describes the full result, not how much was stored. The array contains `Crate #` followed by `\0`, so the program reports `Label did not fit` rather than printing an incomplete label.
 
 With a positive capacity and a successful formatting operation, `snprintf` writes at most capacity minus one characters and terminates what it stores. It prevents writing past this correctly sized buffer, but it cannot decide whether a shortened label is acceptable. Our program rejects truncation. Do not substitute `sprintf`, which has no capacity argument.

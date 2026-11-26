@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Guard a Macro Default'
+title: "Set a Fallback Badge Limit"
 slug: exercise-guarded-limit
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Contrast a guarded macro constant with a typed const object.
-seo_title: 'Exercise: Guard a Macro Default | Learn C Programming'
+seo_title: "Set a Fallback Badge Limit | Learn C Programming"
 seo_description: Contrast a guarded macro constant with a typed const object.
 seo_keywords:
 - C programming
@@ -21,7 +21,7 @@ hints:
 - 'Put #ifndef, #define, #endif before main.'
 ---
 
-# Exercise: Guard a Macro Default
+# Set a Fallback Badge Limit
 
 There are six badge slots, four of them occupied. Supply a fallback limit that will leave an existing `BADGE_LIMIT` alone.
 

@@ -17,7 +17,7 @@ An inventory can allocate records just as it allocates integer counts. Here `n` 
 
 You have already used a structure to group fields. The allocation step changes where the records live, not how you access their fields: `items[0]` selects the first record, and `.units` selects its member. `sizeof *items` measures a whole `struct Count`, including any padding the implementation needs.
 
-Here `main` owns the allocation from start to finish. If a helper returned this allocated array instead, the caller would need both its address and its element count, plus a clear agreement about who calls `free`.
+Here `main` owns one allocation containing both records. One `free(items)` releases the entire block; you must not free each array element separately. If a helper returned this allocated array instead, the caller would need both its address and its element count, plus a clear agreement about who calls `free`.
 
 ```c run
 #include <stdio.h>

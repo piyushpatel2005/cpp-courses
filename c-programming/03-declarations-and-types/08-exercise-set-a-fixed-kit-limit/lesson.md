@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Keep local names and constants clear'
+title: "Count free kit slots"
 slug: exercise-set-a-fixed-kit-limit
 order: 8
 language: c
 lesson_type: coding
 runtime: server
 summary: Use const for a fixed C value and understand a name limited to its block.
-seo_title: 'Exercise: Keep local names and constants clear | Learn C Programming'
+seo_title: "Count free kit slots | Learn C Programming"
 seo_description: Use const for a fixed C value and understand a name limited to its
   block. Follow a neighborhood repair workshop example.
 seo_keywords:

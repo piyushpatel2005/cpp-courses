@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Build a Position Mask'
+title: "Build a Position Mask"
 slug: exercise-build-mask
 order: 8
 language: c
 lesson_type: coding
 runtime: server
 summary: Build a small unsigned bit mask by shifting rather than using a literal.
-seo_title: 'Exercise: Build a Position Mask | Learn C Programming'
+seo_title: "Build a Position Mask | Learn C Programming"
 seo_description: Build a small unsigned bit mask by shifting rather than using a literal.
 seo_keywords:
 - C programming

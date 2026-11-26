@@ -1,22 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc"><title id="title">Row 0 Is Followed by Row 1</title><desc id="desc">bins[1][0] starts row 1. bins[0][3] is not a valid access.</desc><rect width="900" height="300" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="450.0" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#172033">Row 0 Is Followed by Row 1</text>
-<rect x="50.0" y="95" width="133.33333333333334" height="115" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="116.66666666666667" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">[0][0]</text>
-<text x="116.66666666666667" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">2</text>
-<rect x="183.33333333333334" y="95" width="133.33333333333334" height="115" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="250.0" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">[0][1]</text>
-<text x="250.0" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">4</text>
-<rect x="316.6666666666667" y="95" width="133.33333333333334" height="115" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="383.33333333333337" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">[0][2]</text>
-<text x="383.33333333333337" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">6</text>
-<rect x="450.0" y="95" width="133.33333333333334" height="115" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="516.6666666666666" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">[1][0]</text>
-<text x="516.6666666666666" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">1</text>
-<rect x="583.3333333333334" y="95" width="133.33333333333334" height="115" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="650.0" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">[1][1]</text>
-<text x="650.0" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">3</text>
-<rect x="716.6666666666667" y="95" width="133.33333333333334" height="115" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="783.3333333333334" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">[1][2]</text>
-<text x="783.3333333333334" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">5</text>
-<text x="450" y="254" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#172033">bins[1][0] starts row 1. bins[0][3] is not a valid access.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="275" viewBox="0 0 467 275" role="img" aria-labelledby="title desc"><title id="title">Row-Major Memory</title><desc id="desc">Concise visual model of row-major memory.</desc><rect width="467" height="275" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c13-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">Row-Major Memory</text>
+<g transform="translate(0,0)"><text id="c13-t2" x="128.75" y="96.24000000000001" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Row 0</text>
+<text id="c13-t3" x="338.25" y="96.24000000000001" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Row 1</text>
+<rect id="c13-s4" x="24.0" y="120" width="69.83333333333333" height="76" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c13-t5" x="58.916666666666664" y="146.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">0</text>
+<text id="c13-t6" x="58.916666666666664" y="180.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">2</text>
+<rect id="c13-s7" x="93.83333333333333" y="120" width="69.83333333333333" height="76" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c13-t8" x="128.75" y="146.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">1</text>
+<text id="c13-t9" x="128.75" y="180.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">4</text>
+<rect id="c13-s10" x="163.66666666666666" y="120" width="69.83333333333333" height="76" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c13-t11" x="198.58333333333331" y="146.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">2</text>
+<text id="c13-t12" x="198.58333333333331" y="180.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">6</text>
+<rect id="c13-s13" x="233.5" y="120" width="69.83333333333333" height="76" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c13-t14" x="268.41666666666663" y="146.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">0</text>
+<text id="c13-t15" x="268.41666666666663" y="180.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">1</text>
+<rect id="c13-s16" x="303.3333333333333" y="120" width="69.83333333333333" height="76" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c13-t17" x="338.25" y="146.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">1</text>
+<text id="c13-t18" x="338.25" y="180.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">3</text>
+<rect id="c13-s19" x="373.16666666666663" y="120" width="69.83333333333333" height="76" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c13-t20" x="408.0833333333333" y="146.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">2</text>
+<text id="c13-t21" x="408.0833333333333" y="180.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">5</text>
+<text id="c13-t22" x="233.5" y="240.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">bins[1][0] = 1</text>
+</g></svg>

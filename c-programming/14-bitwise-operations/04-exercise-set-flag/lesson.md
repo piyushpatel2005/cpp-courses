@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Mark a Kit Ready'
+title: "Mark a Kit Ready"
 slug: exercise-set-flag
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Set one flag using OR without removing existing flags.
-seo_title: 'Exercise: Mark a Kit Ready | Learn C Programming'
+seo_title: "Mark a Kit Ready | Learn C Programming"
 seo_description: Set one flag using OR without removing existing flags.
 seo_keywords:
 - C programming

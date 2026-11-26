@@ -31,6 +31,8 @@ int main() {
 
 The parentheses hold a true-or-false condition, just as they do after `if`. Unlike `if`, `while` returns to that condition after reaching the closing brace. There is no semicolon between the condition and its opening brace.
 
+The output uses `'\n'`, a character literal containing one newline. It moves output to the next line just as the earlier `"\n"` string literal does. You can also include the escape inside a longer string, as in `"Finished\n"`; neither form prints a backslash and an `n`.
+
 The example displays `Delivery 2`, then `Delivery 1`, then `Finished`. When `remaining` becomes 0, the condition is false and execution continues after the loop. The update belongs inside the body so it happens on every iteration. An update after the loop would be too late to help it stop.
 
 Your starter has a table number but no repetition yet. Keep its initial value at 1 and write the loop at the TODO. Unlike the countdown, this loop moves upward: test `table <= 4`, display the current table, then add 1. Before running, check that the update is inside the braces. The final update reaches 5, which must fail the next check rather than produce another label.

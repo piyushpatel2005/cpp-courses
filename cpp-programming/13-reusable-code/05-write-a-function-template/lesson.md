@@ -36,7 +36,7 @@ The Console contains both integer and decimal calls. They belong to the same tas
 
 ![One Recipe, Two Types.](write-a-function-template-example.svg)
 
-For this small `twice` template, an `int` call and a `double` call use the same written expression with different concrete types.
+This separate `twice` template returns `value + value` as type `T`. Calling `twice(3)` deduces `int`; calling `twice(2.5)` deduces `double`. The branches represent compile-time instantiations, not a runtime decision.
 
 ## Your Tasks
 

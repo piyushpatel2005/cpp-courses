@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Print Characters with putchar"
+title: "Build a two-letter mark"
 slug: exercise-character-output
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: "Write individual characters to stdout with putchar."
-seo_title: "Exercise: Print Characters with putchar | Learn C Programming"
+seo_title: "Build a two-letter mark | Learn C Programming"
 seo_description: "Write individual characters to stdout with putchar."
 seo_keywords: ["C programming", "exercise-character-output", "workshop records"]
 validation_rules:

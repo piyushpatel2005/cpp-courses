@@ -40,9 +40,11 @@ The outer range loop above copies one row at a time. The inner loop copies its i
 The starter has two rows of three values. For the first task, locate the row before counting across to the column; both counts start at zero. For the total, use the innermost TODO: that body runs once per bin. Adding there includes every bin, whereas adding only in the outer body would happen once per row.
 
 
+Follow the two selections in this separate table: first choose a whole row, then choose one position within that row.
+
 ![Choose a Row, Then a Column.](tables-of-values-example.svg)
 
-The first index chooses the row and the second chooses the column. In this separate table, `table[1][2]` selects 12.
+Here `table[1][2]` selects 12. The starter's `shelves` has the same row-and-column selection rule but different values, so use its own contents when checking your result.
 
 ## Your Tasks
 

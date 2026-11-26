@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Read a Tagged Repair Ticket'
+title: "Read a Tagged Repair Ticket"
 slug: exercise-tagged-ticket
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Select the active union member from an enum tag.
-seo_title: 'Exercise: Read a Tagged Repair Ticket | Learn C Programming'
+seo_title: "Read a Tagged Repair Ticket | Learn C Programming"
 seo_description: Select the active union member from an enum tag.
 seo_keywords:
 - C programming

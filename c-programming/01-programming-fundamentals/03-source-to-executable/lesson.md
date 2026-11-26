@@ -26,7 +26,7 @@ You write C instructions as text in a **source file**, usually with a `.c` endin
 3. The **linker** connects object code with the other code it needs, including library functions. The result is an **executable**. Some library connections may be completed when the program loads.
 4. Running that executable starts the program. Its instructions can now produce output.
 
-A library is reusable code provided for programs to call. We'll use its `printf` function to print text shortly.
+A **library** provides reusable code for programs to call. We'll use `printf` from the C standard library to print text. The header tells the compiler how to call it; linking connects the program to the code that does the printing.
 
 ## Building is different from running
 

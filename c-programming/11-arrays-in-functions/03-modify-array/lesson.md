@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Change Array Elements Through a Parameter'
+title: "Change Array Elements Through a Parameter"
 slug: modify-array
 order: 3
 language: c
 lesson_type: interactive
 runtime: server
 summary: Show that changing a pointed-to element affects the caller array.
-seo_title: 'Demo: Change Array Elements Through a Parameter | Learn C Programming'
+seo_title: "Change Array Elements Through a Parameter | Learn C Programming"
 seo_description: Show that changing a pointed-to element affects the caller array.
 seo_keywords:
 - C programming

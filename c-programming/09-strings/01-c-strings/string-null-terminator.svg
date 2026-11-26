@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc"><title id="title">A String Includes Its Terminator</title><desc id="desc">sizeof label is 4 bytes; strlen(label) is 3 bytes before the terminator.</desc><rect width="900" height="300" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="450.0" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#172033">A String Includes Its Terminator</text>
-<rect x="50.0" y="95" width="200.0" height="115" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="150.0" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">index 0</text>
-<text x="150.0" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">&#x27;M&#x27;</text>
-<rect x="250.0" y="95" width="200.0" height="115" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="350.0" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">index 1</text>
-<text x="350.0" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">&#x27;a&#x27;</text>
-<rect x="450.0" y="95" width="200.0" height="115" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="550.0" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">index 2</text>
-<text x="550.0" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">&#x27;p&#x27;</text>
-<rect x="650.0" y="95" width="200.0" height="115" rx="9" fill="#ffd8a8" stroke="#334155" stroke-width="2"/>
-<text x="750.0" y="145.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">index 3</text>
-<text x="750.0" y="172.8" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#172033">&#x27;\0&#x27;</text>
-<text x="450" y="254" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#172033">sizeof label is 4 bytes; strlen(label) is 3 bytes before the terminator.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="245" viewBox="0 0 467 245" role="img" aria-labelledby="title desc"><title id="title">String Terminator</title><desc id="desc">Concise visual model of string terminator.</desc><rect width="467" height="245" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c14-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">String Terminator</text>
+<g transform="translate(0,0)"><rect id="c14-s2" x="24.0" y="90" width="104.75" height="76" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c14-t3" x="76.375" y="116.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">[0]</text>
+<text id="c14-t4" x="76.375" y="150.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">&#x27;M&#x27;</text>
+<rect id="c14-s5" x="128.75" y="90" width="104.75" height="76" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c14-t6" x="181.125" y="116.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">[1]</text>
+<text id="c14-t7" x="181.125" y="150.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">&#x27;a&#x27;</text>
+<rect id="c14-s8" x="233.5" y="90" width="104.75" height="76" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c14-t9" x="285.875" y="116.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">[2]</text>
+<text id="c14-t10" x="285.875" y="150.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">&#x27;p&#x27;</text>
+<rect id="c14-s11" x="338.25" y="90" width="104.75" height="76" rx="9" fill="#ffd8a8" stroke="#334155" stroke-width="1.5"/>
+<text id="c14-t12" x="390.625" y="116.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">[3]</text>
+<text id="c14-t13" x="390.625" y="150.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">&#x27;\0&#x27;</text>
+<text id="c14-t14" x="233.5" y="210.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">sizeof label = 4; strlen(label) = 3</text>
+</g></svg>

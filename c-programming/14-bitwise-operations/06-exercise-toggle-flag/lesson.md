@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Toggle a Warning Flag'
+title: "Toggle a Warning Flag"
 slug: exercise-toggle-flag
 order: 6
 language: c
 lesson_type: coding
 runtime: server
 summary: Toggle exactly one unsigned flag using XOR.
-seo_title: 'Exercise: Toggle a Warning Flag | Learn C Programming'
+seo_title: "Toggle a Warning Flag | Learn C Programming"
 seo_description: Toggle exactly one unsigned flag using XOR.
 seo_keywords:
 - C programming

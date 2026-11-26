@@ -15,7 +15,9 @@ A basket needs to remember item prices and report a total. This practical combin
 
 The vector is a member of the basket. Each basket therefore owns its own sequence of prices. An empty vector is already a valid initial state, so no custom constructor is needed. A public adding function is the only entry point for new prices; it can reject negative values before they reach the private collection.
 
-A const total function walks through the stored prices without changing them. Reading each integer by value in a range loop is sufficient. A local running total starts at zero each time the function is called; it should not be a member that accidentally accumulates the same items again across calls.
+A const total function walks through the stored prices without changing them. Reading each integer by value in a range loop is sufficient. A local running total starts at zero each time the function is called; it should not be a member that accidentally accumulates the same items again across calls. An empty basket therefore totals zero, and reading the total twice should give the same result if no prices were added between calls.
+
+Integer cents avoid fractional rounding in this exercise, but an `int` still has a finite range. The supplied prices and their sum fit comfortably. A larger application would also need to keep accumulated totals within its chosen integer type's range; rejecting negative prices alone does not establish that.
 
 ```cpp
 #include <iostream>

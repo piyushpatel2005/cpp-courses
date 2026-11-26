@@ -1,25 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="730" viewBox="0 0 900 730" role="img" aria-labelledby="title desc"><title id="title">Before, During, and After the Pointer Call</title><desc id="desc">The callee parameter ends at return, but stock in the waiting caller remains alive and retains the update.</desc><rect width="900" height="730" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="450.0" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#172033">Before, During, and After the Pointer Call</text>
-<text x="450" y="88" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#172033">These are conceptual invocation frames, not physical stack slots.</text>
-<text x="450" y="120" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#172033">1. Before the call</text>
-<rect x="250" y="150" width="400" height="105" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="450.0" y="183.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">main is running</text>
-<text x="450.0" y="208.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">stock = 7</text>
-<text x="450.0" y="233.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">next: correct_count(&amp;stock)</text>
-<text x="450" y="310" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#172033">2. During correct_count</text>
-<rect x="55" y="340" width="330" height="105" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="2"/>
-<text x="220.0" y="373.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">correct_count is running</text>
-<text x="220.0" y="398.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">item = &amp;stock</text>
-<text x="220.0" y="423.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">return point: main’s printf</text>
-<rect x="515" y="340" width="330" height="105" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="680.0" y="373.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">main is waiting</text>
-<text x="680.0" y="398.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">stock = 11</text>
-<text x="680.0" y="423.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">updated through *item</text>
-<line x1="385" y1="392.5" x2="515" y2="392.5" stroke="#334155" stroke-width="2" marker-end="url(#tip)"/>
-<text x="450" y="500" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#172033">3. After return</text>
-<rect x="250" y="530" width="400" height="105" rx="9" fill="#d6eaff" stroke="#334155" stroke-width="2"/>
-<text x="450.0" y="563.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">main is running again</text>
-<text x="450.0" y="588.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">stock = 11</text>
-<text x="450.0" y="613.62" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">next: printf reads stock</text>
-<text x="450" y="670" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#172033">item no longer lives; stock still does.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="717" viewBox="0 0 467 717" role="img" aria-labelledby="title desc"><title id="title">Pointer Call Lifetime</title><desc id="desc">Concise visual model of pointer call lifetime.</desc><rect width="467" height="717" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c17-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">Pointer Call Lifetime</text>
+<g transform="translate(0,0)"><text id="c17-t2" x="233.5" y="96.24000000000001" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Before</text>
+<rect id="c17-s4" x="55" y="116" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c17-t5" x="233.5" y="153.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main: stock = 7</text>
+<text id="c17-t6" x="233.5" y="242.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">During correct_count</text>
+<rect id="c17-s8" x="55" y="270" width="357" height="64" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="1.5"/>
+<text id="c17-t9" x="233.5" y="307.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">item = &amp;stock</text>
+<rect id="c17-s11" x="55" y="418" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c17-t12" x="233.5" y="455.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main: stock = 11</text>
+<polyline id="c17-a13" points="233.5,334 233.5,418" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="182.5" y="358.65" width="102.0" height="34.7" fill="#fffdf8"/>
+<text id="c17-t14" x="233.5" y="381.13" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">*item += 4</text>
+<text id="c17-t15" x="233.5" y="552.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">After Return</text>
+<rect id="c17-s17" x="55" y="574" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c17-t18" x="233.5" y="611.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main: stock = 11</text>
+<text id="c17-t19" x="233.5" y="682.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">item ended</text>
+</g></svg>

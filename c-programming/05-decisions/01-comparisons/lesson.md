@@ -40,7 +40,7 @@ int main(void) {
 
 Run the example. `12 < 15` gives 1; `12 == 15` gives 0. The final expression combines two comparisons with `&&`, meaning both must be true. Twelve is greater than zero and no greater than the capacity, so `Valid` is 1.
 
-`||` means at least one condition is true. `!` reverses a truth value: `!0` is 1, and `!1` is 0. Do not confuse `==` with `=`: the first compares; the second assigns a value.
+`||` means at least one condition is true. `!` reverses a truth value: `!0` is 1, and applying `!` to any nonzero value gives 0. Like comparisons, these logical operators produce 0 or 1. Do not confuse `==` with `=`: the first compares; the second assigns a value.
 
 ## Stop when the answer is known
 

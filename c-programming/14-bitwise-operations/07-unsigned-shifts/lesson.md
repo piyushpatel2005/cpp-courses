@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Move a Bit into Position'
+title: "Move a Bit into Position"
 slug: unsigned-shifts
 order: 7
 language: c
 lesson_type: interactive
 runtime: server
 summary: Use an unsigned left shift to build a mask and a right shift to inspect a field.
-seo_title: 'Demo: Move a Bit into Position | Learn C Programming'
+seo_title: "Move a Bit into Position | Learn C Programming"
 seo_description: Use an unsigned left shift to build a mask and a right shift to inspect a field.
 seo_keywords:
 - C programming
@@ -34,4 +34,4 @@ int main(void) {
 ```
 ![An unsigned left shift moves 0001 to 1000; a right shift moves 1010 to 0001. Only low bits are shown.](unsigned-shift-trace.svg)
 
-In `0xA` (`1010`), bit 3 is on, so the second printed value is 1. The `& 1u` selects that single bit after the shift. Bitwise `&` is not logical `&&`, which tests whole expressions for truth.
+In `0xA` (`1010`), bit 3 is on, so the second printed value is 1. The shift brings that bit to position 0; `& 1u` discards every other position. That final mask matters if the original value also has bits set above position 3: shifting alone would leave those bits in the result.

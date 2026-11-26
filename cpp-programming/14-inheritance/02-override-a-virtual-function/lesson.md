@@ -11,7 +11,7 @@ seo_description: "Choose derived behavior through a base reference with virtual 
 seo_keywords: ["C++14", "Inheritance and Polymorphism", "override a virtual function"]
 ---
 
-Suppose several kinds of notices have a label. A function receiving a reference to the general notice type should still get the label for the actual object. A **virtual function** supports that runtime choice.
+Suppose several kinds of notices have a label. A function receiving a reference to the general notice type should still get the label for the actual object. A **virtual function** supports that runtime choice. Unlike a function template, which forms functions for concrete types during compilation, this shared base interface lets a call select derived behavior while the program runs.
 
 ```cpp
 #include <iostream>

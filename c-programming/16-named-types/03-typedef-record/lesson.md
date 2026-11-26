@@ -28,6 +28,6 @@ int main(void) {
 }
 ```
 
-Run and check `Brushes: 2`. `KitRecord` is a type name; `kit` is an object with storage for its members. Changing the object's count would not change the type.
+Run and check `Brushes: 2`. `KitRecord` is a type name; `kit` is an object with storage for its members. Its `name` member holds a pointer to the string literal, not a separate copy of the characters. Changing the object's count would not change the type.
 
 You can also alias a type you already know: `typedef int Count;` lets you declare `Count total = 3;`. A typedef does not reserve memory until you declare an object. In the next section, these record types will also describe objects in dynamically allocated storage.

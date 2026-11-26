@@ -38,7 +38,9 @@ This prints `false` and `true`. The first result needs two true facts, but `hasB
 
 C++'s OR includes the situation where both sides are true. It does not mean “exactly one.” Write two vertical bars for `||` and two ampersands for `&&`; the single-character operators have different purposes.
 
-You can combine comparisons too, such as `(age >= 12) && (age <= 17)`. Parentheses around each comparison make the two questions easy to see. For `&&`, C++ skips the right side when the left is false; for `||`, it skips the right side when the left is true. This is called short-circuit evaluation.
+You can combine comparisons too, such as `(age >= 12) && (age <= 17)`. Parentheses around each comparison make the two questions easy to see. Repeat `age` in both comparisons: mathematical shorthand such as `12 <= age <= 17` does not express a range test in C++. C++ would first compare `12` with `age`, then compare that boolean result with `17`.
+
+For `&&`, C++ skips the right side when the left is false; for `||`, it skips the right side when the left is true. This is called short-circuit evaluation.
 
 The starter gives you the facts separately: whether the visitor registered, has a badge, or holds a walk-in pass. The three result variables ask different questions about those facts. Replace their temporary values with logical expressions so that a change to a fact would also change the relevant answer.
 

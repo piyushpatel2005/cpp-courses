@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Match printf placeholders and arguments"
+title: "Print a radio test slip"
 slug: "exercise-print-a-donation-label"
 order: 2
 language: "c"
 lesson_type: "coding"
 runtime: "server"
 summary: "Match C printf format conversions to ordered argument types."
-seo_title: "Exercise: Match printf placeholders and arguments | Learn C Programming"
+seo_title: "Print a radio test slip | Learn C Programming"
 seo_description: "Match C printf format conversions to ordered argument types. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C match printf placeholders and arguments", "beginner C exercises"]
 validation_rules:

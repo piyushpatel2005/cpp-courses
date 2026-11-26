@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Store Three Repair Counts'
+title: "Store Three Repair Counts"
 slug: exercise-malloc-counts
 order: 3
 language: c
 lesson_type: coding
 runtime: server
 summary: Check malloc, initialize all elements, compute a sum, and release the allocation.
-seo_title: 'Exercise: Store Three Repair Counts | Learn C Programming'
+seo_title: "Store Three Repair Counts | Learn C Programming"
 seo_description: Check malloc, initialize all elements, compute a sum, and release the allocation.
 seo_keywords:
 - C programming

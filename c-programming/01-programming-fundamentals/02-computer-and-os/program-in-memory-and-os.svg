@@ -1,21 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="445" viewBox="0 0 960 445" role="img" aria-labelledby="title desc"><title id="title">A Program Uses Memory While It Runs</title><desc id="desc">A saved program is loaded into memory. The processor follows its instructions and produces output. The operating system starts the program and manages memory, files, and device access.</desc><rect width="960" height="445" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="480.0" y="40" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#172033">A Program Uses Memory While It Runs</text>
-<rect x="30" y="95" width="180" height="120" rx="14" fill="#c3fae8" stroke="#334155" stroke-width="2"/>
-<text x="120.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">1. Storage</text>
-<text x="120.0" y="175.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">Saved program file</text>
-<rect x="270" y="95" width="180" height="120" rx="14" fill="#a5d8ff" stroke="#334155" stroke-width="2"/>
-<text x="360.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">2. Working Memory</text>
-<text x="360.0" y="175.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">Instructions + data</text>
-<rect x="510" y="95" width="180" height="120" rx="14" fill="#d0bfff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">3. Processor</text>
-<text x="600.0" y="175.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">Runs instructions</text>
-<rect x="750" y="95" width="180" height="120" rx="14" fill="#ffd8a8" stroke="#334155" stroke-width="2"/>
-<text x="840.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">4. Output</text>
-<text x="840.0" y="175.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">Text in the console</text>
-<polyline points="210,155 270,155" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<polyline points="450,155 510,155" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<polyline points="690,155 750,155" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<rect x="160" y="275" width="640" height="95" rx="14" fill="#b2f2bb" stroke="#334155" stroke-width="2"/>
-<text x="480.0" y="314.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">Operating System</text>
-<text x="480.0" y="342.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">Starts programs; manages memory, files, and devices</text>
-<text x="480" y="410" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">Working values are not saved files. Saving requires a separate action.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="613" viewBox="0 0 467 613" role="img" aria-labelledby="title desc"><title id="title">Program and Computer</title><desc id="desc">Concise visual model of program and computer.</desc><rect width="467" height="613" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c2-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">Program and Computer</text>
+<g transform="translate(0,0)"><rect id="c2-s3" x="55" y="80" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c2-t4" x="233.5" y="117.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Storage</text>
+<rect id="c2-s6" x="55" y="197" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c2-t7" x="233.5" y="234.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Memory</text>
+<rect id="c2-s9" x="55" y="314" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c2-t10" x="233.5" y="351.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Processor</text>
+<rect id="c2-s12" x="55" y="431" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c2-t13" x="233.5" y="468.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Output</text>
+<polyline id="c2-a14" points="233.5,144 233.5,197" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="207.0" y="153.15" width="53.0" height="34.7" fill="#fffdf8"/>
+<text id="c2-t15" x="233.5" y="175.63" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">load</text>
+<polyline id="c2-a16" points="233.5,261 233.5,314" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="204.5" y="270.15" width="58.0" height="34.7" fill="#fffdf8"/>
+<text id="c2-t17" x="233.5" y="292.63" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">fetch</text>
+<polyline id="c2-a18" points="233.5,378 233.5,431" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="205.5" y="387.15" width="56.0" height="34.7" fill="#fffdf8"/>
+<text id="c2-t19" x="233.5" y="409.63" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">write</text>
+<rect id="c2-s21" x="55" y="523" width="357" height="64" rx="9" fill="#b2f2bb" stroke="#334155" stroke-width="1.5"/>
+<text id="c2-t22" x="233.5" y="560.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Operating System</text>
+</g></svg>

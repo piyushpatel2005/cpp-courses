@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Build lines with escapes and multiple calls'
+title: "Print a clock pickup note"
 slug: exercise-print-a-pickup-note
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Use multiple C printf calls to print a repair note and a folder path.
-seo_title: 'Exercise: Build lines with escapes and multiple calls | Learn C Programming'
+seo_title: "Print a clock pickup note | Learn C Programming"
 seo_description: Print a repair note with quotation marks, a sample folder path, and two newlines.
 seo_keywords: [C programming, C printf escape sequences, beginner C exercises]
 hints:

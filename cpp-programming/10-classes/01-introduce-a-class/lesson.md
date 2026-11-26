@@ -11,7 +11,7 @@ seo_description: "Keep a counter and its operations together in a class."
 seo_keywords: ["C++14", "Classes and Objects", "Introduce a Class"]
 ---
 
-A visitor counter has both a number and an action: record another arrival. A class lets you describe those together. Like a struct, it defines a type from which you can create objects. Each object has its own non-static data members. Calling a member function on one object changes that object's data, not every object of the class.
+A visitor counter has both a number and an action: record another arrival. A class lets you describe those together. Like a struct, it defines a type from which you can create objects. Each object has its own non-static data members. A member function works with the object it is called on: `tick()` updates that object's counter, while `read()` only reports it. Neither operation changes every object of the class.
 
 The class body ends with `};`, including the semicolon. Inside it, `private:` marks details that outside code cannot access directly. `public:` marks operations that other code may call. These labels apply until another access label appears. Classes are private by default; structs are public by default. Both can have data and functions.
 

@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Count Array Slots Safely'
+title: "Count Array Slots Safely"
 slug: array-size-and-bounds
 order: 3
 language: c
 lesson_type: interactive
 runtime: server
 summary: Use sizeof on a local array to compute its element count and avoid one-past-end access.
-seo_title: 'Demo: Count Array Slots Safely | Learn C Programming'
+seo_title: "Count Array Slots Safely | Learn C Programming"
 seo_description: Use sizeof on a local array to compute its element count and avoid one-past-end access.
 seo_keywords:
 - C programming
@@ -16,10 +16,12 @@ seo_keywords:
 
 # Count the bins before indexing
 
+Five bins need five positions, but their last index is 4:
+
 ![Array indexes start at zero; five integer elements use indexes zero through four.](array-indexed-slots.svg)
 
 
-There are five screw counts in this array, at indexes 0 through 4. Index 5 is outside it, and C will not check for you. To find the count without repeating the number 5, divide the size of the whole local array by the size of one element. `sizeof screws` counts bytes in the whole array, while `sizeof screws[0]` counts bytes in one element. Their quotient counts elements without assuming an `int` has a particular byte size.
+Index 5 is outside this array, and C will not check for you. To find the count without repeating the number 5, divide the size of the whole local array by the size of one element. `sizeof screws` counts bytes in the whole array, while `sizeof screws[0]` counts bytes in one element. Their quotient counts elements without assuming an `int` has a particular byte size.
 
 The result has type `size_t`, an unsigned integer type used for sizes and counts; `printf` displays it with `%zu`. An empty `[]` in this initialized declaration lets C count the five initial values for you.
 

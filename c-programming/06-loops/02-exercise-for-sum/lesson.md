@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Add Daily Contributions'
+title: "Add Daily Contributions"
 slug: exercise-for-sum
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: Use a for loop with an initialized accumulator and an inclusive limit.
-seo_title: 'Exercise: Add Daily Contributions | Learn C Programming'
+seo_title: "Add Daily Contributions | Learn C Programming"
 seo_description: Use a for loop with an initialized accumulator and an inclusive limit.
 seo_keywords:
 - C programming

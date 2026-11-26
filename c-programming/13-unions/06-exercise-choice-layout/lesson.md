@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Choose the Right Storage'
+title: "Choose the Right Storage"
 slug: exercise-choice-layout
 order: 6
 language: c
 lesson_type: coding
 runtime: server
 summary: Use a struct when a record needs both fields at the same time.
-seo_title: 'Exercise: Choose the Right Storage | Learn C Programming'
+seo_title: "Choose the Right Storage | Learn C Programming"
 seo_description: Use a struct when a record needs both fields at the same time.
 seo_keywords:
 - C programming

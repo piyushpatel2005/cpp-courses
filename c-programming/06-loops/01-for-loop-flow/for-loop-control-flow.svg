@@ -1,26 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="690" viewBox="0 0 960 690" role="img" aria-labelledby="title desc"><title id="title">Trace The for Loop</title><desc id="desc">Initialize at one, test before each pass, print values one through three, update toward four, and leave when four fails the condition.</desc><rect width="960" height="690" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="480.0" y="40" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#172033">Trace The for Loop</text>
-<rect x="330" y="80" width="300" height="70" rx="14" fill="#a5d8ff" stroke="#334155" stroke-width="2"/>
-<text x="480.0" y="121.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">1. Set box = 1</text>
-<polygon points="480,180 660,250 480,320 300,250" fill="#fff3bf" stroke="#334155" stroke-width="2"/>
-<text x="480.0" y="242.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">2. Test box &lt;= 3</text>
-<text x="480.0" y="270.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">True for 1, 2, 3</text>
-<rect x="590" y="355" width="310" height="85" rx="14" fill="#b2f2bb" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="389.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">3. Body: Print</text>
-<text x="745.0" y="417.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">Box 1, then 2, then 3</text>
-<rect x="590" y="500" width="310" height="80" rx="14" fill="#d0bfff" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="532.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">4. Update</text>
-<text x="745.0" y="560.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">box++</text>
-<rect x="60" y="355" width="310" height="85" rx="14" fill="#a5d8ff" stroke="#334155" stroke-width="2"/>
-<text x="215.0" y="389.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">5. At 4: Exit</text>
-<text x="215.0" y="417.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">All boxes labeled</text>
-<polyline points="480,150 480,180" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<polyline points="660,250 745,250 745,355" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="750" y="227" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">Yes</text>
-<polyline points="300,250 215,250 215,355" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="215" y="227" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">No at 4</text>
-<polyline points="745,440 745,500" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<polyline points="590,540 480,540 480,320" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<text x="285" y="520" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="400" fill="#172033">Check again after updating</text>
-<text x="480" y="630" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#172033">Tests: 1 → true; 2 → true; 3 → true; 4 → false.</text>
-<text x="480" y="665" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="400" fill="#172033">A false first test would skip the body entirely.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="808" viewBox="0 0 467 808" role="img" aria-labelledby="title desc"><title id="title">for Loop</title><desc id="desc">Concise visual model of for loop.</desc><rect width="467" height="808" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c8-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">for Loop</text>
+<g transform="translate(0,0)"><rect id="c8-s3" x="99" y="76" width="269" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c8-t4" x="233.5" y="113.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">box = 1</text>
+<polygon id="c8-s5" points="233.5,194 368,264.0 233.5,334 99,264.0" fill="#fff3bf" stroke="#334155" stroke-width="1.5"/>
+<text id="c8-t6" x="233.5" y="267.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">box &lt;= 3?</text>
+<polyline id="c8-a7" points="233.5,140 233.5,194" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect id="c8-s9" x="99" y="416" width="269" height="64" rx="9" fill="#b2f2bb" stroke="#334155" stroke-width="1.5"/>
+<text id="c8-t10" x="233.5" y="453.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Print Box</text>
+<rect id="c8-s12" x="99" y="551" width="269" height="64" rx="9" fill="#d0bfff" stroke="#334155" stroke-width="1.5"/>
+<text id="c8-t13" x="233.5" y="588.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">box++</text>
+<rect id="c8-s15" x="99" y="718" width="269" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c8-t16" x="233.5" y="755.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">All boxes labeled</text>
+<polyline id="c8-a17" points="233.5,334 233.5,416" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="208.5078125" y="357.65" width="49.984375" height="34.7" fill="#fffdf8"/>
+<text id="c8-t18" x="233.5" y="380.13" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Yes</text>
+<polyline id="c8-a19" points="233.5,480 233.5,551" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline id="c8-a20" points="99,583.0 50,583.0 50,264 99,264" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline id="c8-a21" points="368,264 416,264 416,750.0 368,750.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text id="c8-t22" x="439" y="383.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">No</text>
+</g></svg>

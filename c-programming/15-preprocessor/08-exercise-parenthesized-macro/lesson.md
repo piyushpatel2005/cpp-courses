@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Keep a Macro Calculation Grouped'
+title: "Keep a Macro Calculation Grouped"
 slug: exercise-parenthesized-macro
 order: 8
 language: c
 lesson_type: coding
 runtime: server
 summary: Define a small parenthesized macro and test it with a sum argument.
-seo_title: 'Exercise: Keep a Macro Calculation Grouped | Learn C Programming'
+seo_title: "Keep a Macro Calculation Grouped | Learn C Programming"
 seo_description: Define a small parenthesized macro and test it with a sum argument.
 seo_keywords:
 - C programming

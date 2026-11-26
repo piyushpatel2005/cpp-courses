@@ -38,6 +38,8 @@ int main() {
 
 `double` is a floating-point type. It can represent fractional measurements, but many decimal fractions are only approximations in binary storage. We will use integer cents for exact small price calculations and convert for display later. A whole-number count does not need a fractional part, so `int` is a clearer choice for boxes or people.
 
+An `int` has a limited range; it is not an unlimited mathematical integer. The small counts and cent amounts here fit within that range. For larger calculations, both the inputs and the calculated result must fit the chosen type.
+
 The chair count in the last section used `int`. Here the three declarations need different types because they describe a guest count, a duration in hours, and a room name. Their types and output statements are already supplied. Replace each temporary value beside its TODO, keeping quotes around the room name but not around the numbers.
 
 ## Your Tasks

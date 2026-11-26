@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Start Station Counters at Zero'
+title: "Start Station Counters at Zero"
 slug: exercise-calloc-stations
 order: 5
 language: c
 lesson_type: coding
 runtime: server
 summary: Allocate zero-initialized counters, update one, then free them.
-seo_title: 'Exercise: Start Station Counters at Zero | Learn C Programming'
+seo_title: "Start Station Counters at Zero | Learn C Programming"
 seo_description: Allocate zero-initialized counters, update one, then free them.
 seo_keywords:
 - C programming

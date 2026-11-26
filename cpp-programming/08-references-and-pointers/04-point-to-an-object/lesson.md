@@ -34,9 +34,11 @@ Only dereference a pointer that identifies a live object of the appropriate type
 For the first task, change the address stored when `selected` is initialized. You are choosing a bin, not changing either bin's count. For the second, leave `reservePointer` pointing at `reserve` and add the update through `*reservePointer`. Keeping these edits separate helps you see which operation changes an address and which changes an integer.
 
 
+Compare this diagram with the reference diagram: the pointer needs its own stored value, which identifies the target object.
+
 ![A Pointer Is a Separate Object.](point-to-an-object-example.svg)
 
-Unlike the reference above, `p` is a separate object storing an address. Writing through `*p` changes `score` while leaving that address in `p` unchanged.
+Unlike the reference in the earlier lesson, `p` is a separate object storing an address. Writing through `*p` changes `score` while leaving that address in `p` unchanged.
 
 ## Your Tasks
 

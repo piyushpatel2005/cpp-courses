@@ -1,18 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img" aria-labelledby="title desc"><title id="title">Follow The Print Call</title><desc id="desc">Execution enters main, calls printf with Library open and a newline, writes that text to standard output, then continues at return zero.</desc><rect width="920" height="430" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="460.0" y="40" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#172033">Follow The Print Call</text>
-<rect x="40" y="95" width="240" height="130" rx="14" fill="#a5d8ff" stroke="#334155" stroke-width="2"/>
-<text x="160.0" y="152.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">1. Enter main</text>
-<text x="160.0" y="180.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">Reach the printf call</text>
-<rect x="340" y="95" width="240" height="130" rx="14" fill="#fff3bf" stroke="#334155" stroke-width="2"/>
-<text x="460.0" y="152.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">2. Call printf</text>
-<text x="460.0" y="180.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">&quot;Library open\n&quot;</text>
-<rect x="640" y="95" width="240" height="130" rx="14" fill="#b2f2bb" stroke="#334155" stroke-width="2"/>
-<text x="760.0" y="138.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">3. Standard Output</text>
-<text x="760.0" y="166.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">Library open</text>
-<text x="760.0" y="194.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">then a newline</text>
-<polyline points="280,160 340,160" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<polyline points="580,160 640,160" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<rect x="220" y="300" width="480" height="80" rx="14" fill="#d0bfff" stroke="#334155" stroke-width="2"/>
-<text x="460.0" y="332.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">4. Continue After The Call</text>
-<text x="460.0" y="360.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">return 0; reports success, without printing 0</text>
-<polyline points="760,225 760,340 700,340" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="521" viewBox="0 0 467 521" role="img" aria-labelledby="title desc"><title id="title">printf Call</title><desc id="desc">Concise visual model of printf call.</desc><rect width="467" height="521" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c4-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">printf Call</text>
+<g transform="translate(0,0)"><rect id="c4-s3" x="55" y="80" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c4-t4" x="233.5" y="117.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">main</text>
+<rect id="c4-s6" x="55" y="197" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c4-t7" x="233.5" y="234.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">printf(&quot;Library open\n&quot;)</text>
+<rect id="c4-s9" x="55" y="314" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c4-t10" x="233.5" y="351.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">Library open</text>
+<rect id="c4-s12" x="55" y="431" width="357" height="64" rx="9" fill="#a5d8ff" stroke="#334155" stroke-width="1.5"/>
+<text id="c4-t13" x="233.5" y="468.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">return 0;</text>
+<polyline id="c4-a14" points="233.5,144 233.5,197" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="211.0" y="153.15" width="45.0" height="34.7" fill="#fffdf8"/>
+<text id="c4-t15" x="233.5" y="175.63" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">call</text>
+<polyline id="c4-a16" points="233.5,261 233.5,314" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="199.0" y="270.15" width="69.0" height="34.7" fill="#fffdf8"/>
+<text id="c4-t17" x="233.5" y="292.63" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">stdout</text>
+<polyline id="c4-a18" points="233.5,378 233.5,431" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="193.0" y="387.15" width="81.0" height="34.7" fill="#fffdf8"/>
+<text id="c4-t19" x="233.5" y="409.63" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">resume</text>
+</g></svg>

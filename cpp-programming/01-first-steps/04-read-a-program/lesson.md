@@ -42,6 +42,8 @@ The compiler checks source before running it. A missing quote, unknown name, or 
 
 A program can also compile and still print the wrong message. Compilation checks whether the code is valid; comparing output checks whether it does what you intended. Both habits matter.
 
+The diagram separates editing source, compiling it, and running the result. It uses a different greeting, `Ready`, from the `Doors open` example above.
+
 ![From Source to Output.](read-a-program-example.svg)
 
-The browser handles compilation when you run `main.cpp`. In this small program, execution reaches the output statement and displays `Ready`.
+The output statement shown belongs inside `main` in a complete source file. The browser builds that source before running the executable; `Ready` is program output, not a compiler message.

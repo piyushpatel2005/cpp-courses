@@ -24,7 +24,7 @@ int main() {
 }
 ```
 
-For `sumDown(3)`, the outer call waits for `sumDown(2)`, which waits for `sumDown(1)`. The call with zero returns immediately. The waiting additions then finish in reverse order. Each active call has its own parameter `n`; changing the argument in the next call does not overwrite the caller's parameter.
+For `sumDown(3)`, the outer call waits for `sumDown(2)`, which waits for `sumDown(1)`. The call with zero returns immediately. The waiting additions then finish in reverse order: the call with `n = 1` returns `1 + 0`, the call with `n = 2` returns `2 + 1`, and the original call returns `3 + 3`. Each active call has its own parameter `n`; changing the argument in the next call does not overwrite the caller's parameter.
 
 The `n <= 0` branch is the **base case**. The subtraction makes progress. Without either part, calls could continue until the program runs out of space for active calls. A loop would be a simpler choice for many counting jobs, and it avoids this growth in call depth.
 
@@ -35,7 +35,7 @@ Before running your edit, trace a call with two links. The calls should reach on
 
 ![Calls Go Down, Results Come Back.](follow-recursion-example.svg)
 
-This trace uses a separate `sum` function with a nonnegative argument of 2. Each call waits for the next result; the base case returns 0, then the waiting calls return 1 and 3.
+This separate `sum` example uses the nonnegative argument 2: return 0 when `n == 0`, otherwise return `n + sum(n - 1)`. The base call returns 0; the waiting calls then return 1 and 3.
 
 ## Your Tasks
 

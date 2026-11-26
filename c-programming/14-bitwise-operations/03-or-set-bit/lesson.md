@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Turn a Flag On with OR'
+title: "Turn a Flag On with OR"
 slug: or-set-bit
 order: 3
 language: c
 lesson_type: interactive
 runtime: server
 summary: Use bitwise OR to set an unsigned flag while preserving other bits.
-seo_title: 'Demo: Turn a Flag On with OR | Learn C Programming'
+seo_title: "Turn a Flag On with OR | Learn C Programming"
 seo_description: Use bitwise OR to set an unsigned flag while preserving other bits.
 seo_keywords:
 - C programming
@@ -15,7 +15,7 @@ seo_keywords:
 ---
 # Mark a repair complete
 
-The panel uses a bit to mark completed work. Bitwise OR (`|`) produces a 1 wherever either input has a 1, so it can turn on the completion bit without clearing the others. The current low bits are `0001`; the completion mask is `0100`.
+You have used AND to read a flag. To turn one on, use bitwise OR (`|`): it produces a 1 wherever either input has a 1. A 1 in the mask sets that position; a 0 leaves the existing bit unchanged. The panel's current low bits are `0001`; the completion mask is `0100`.
 
 ```c run
 #include <stdio.h>

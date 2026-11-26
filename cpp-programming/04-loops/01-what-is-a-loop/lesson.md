@@ -40,6 +40,8 @@ If the number never changed, the same true condition would be checked again and 
 
 A loop is different from an `if`: an `if` chooses whether to run its body once, while a loop can return to its condition and run its body again. Next, you will translate this repeat-and-check plan into C++ syntax.
 
+The diagram uses a shorter count starting at 0 to show where execution goes after each update. Unlike the table-label plan, its condition is `i < 2`.
+
 ![Check, Work, Repeat.](what-is-a-loop-example.svg)
 
-Follow the counter through two turns. It starts at 0, prints 0, increases to 1, prints 1, and increases to 2. The next check is false. The notation `++i` means “add one to i.”
+Follow the counter through two turns. It starts at 0, prints 0, increases to 1, prints 1, and increases to 2. Execution returns to the check after each update; only the false check takes the exit route. The notation `++i` means “add one to i.”

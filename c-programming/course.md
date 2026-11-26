@@ -1,8 +1,10 @@
 ---
 slug: c-programming
+image: cover.svg
 title: C Programming for Beginners
 description: Start with how programs run, then write C for output, decisions, data, records, and memory.
 language: c
+execution_mode: server
 level: Beginner
 format: Interactive Lessons
 summary: A first programming course with short demonstrations, workshop exercises, diagrams, and section quizzes.

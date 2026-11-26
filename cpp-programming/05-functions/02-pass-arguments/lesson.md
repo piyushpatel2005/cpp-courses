@@ -36,9 +36,11 @@ Your `totalCents` helper takes a quantity and a unit price measured in cents. Us
 Leave the two output statements in `main` as they are. Replace the temporary return value inside `totalCents`, using the parameter names in your calculation. When you run it, compare both lines: changing the quantity should change the result without requiring a second version of the function.
 
 
+The diagram follows one call from arguments to parameter copies to the returned value. It uses addition to keep the value flow separate from your price calculation.
+
 ![Values Go In, a Result Comes Out.](pass-arguments-example.svg)
 
-This example calls `add(4, 7)`. The function receives copies in its `int` parameters and returns 11 to its caller.
+For `add(4, 7)`, the first argument initializes the `int` parameter `a` and the second initializes the `int` parameter `b`. The function returns `a + b`, so the caller receives 11; it is not automatically printed. Your multiplication helper follows the same call-and-return pattern.
 
 ## Your Tasks
 

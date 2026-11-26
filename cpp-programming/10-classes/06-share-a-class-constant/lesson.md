@@ -31,7 +31,9 @@ int main() {
 }
 ```
 
-The example prints `12 1`: the class supplies the limit, and the object answers whether the group fits. In the starter, set `capacity` before completing `fits()`, because its check should use that constant rather than a second copy of the number. An item count is valid only when it meets both bounds. The supplied calls check the capacity itself, one above it, and a negative count.
+The example prints `12 1`: the class supplies the limit, and the object answers whether the group fits. Its short `fits()` checks only the upper bound and assumes a nonnegative guest count. The starter asks for a stricter check that rejects negative counts too.
+
+Set `capacity` before completing `fits()`, because its check should use that constant rather than a second copy of the number. An item count is valid only when it meets both bounds. The supplied calls check the capacity itself, one above it, and a negative count. Naming a limit does not enforce it; the function must still compare its argument with that limit.
 
 ## Your Tasks
 

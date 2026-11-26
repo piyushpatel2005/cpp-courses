@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Print a Formatted Label"
+title: "Print the carving sign"
 slug: exercise-formatted-stdout
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: "Use printf to send formatted values to stdout."
-seo_title: "Exercise: Print a Formatted Label | Learn C Programming"
+seo_title: "Print the carving sign | Learn C Programming"
 seo_description: "Use printf to send formatted values to stdout."
 seo_keywords: ["C programming", "exercise-formatted-stdout", "workshop records"]
 validation_rules:

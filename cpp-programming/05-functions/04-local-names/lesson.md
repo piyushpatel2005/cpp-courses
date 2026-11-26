@@ -11,7 +11,9 @@ seo_description: "Use a local variable and observe that a by-value parameter is 
 seo_keywords: ["C++", "functions", "local names"]
 ---
 
-A name is not automatically available everywhere in a program. Its **scope** is the region where code can use it. A variable declared inside a function belongs to that function's block; a parameter belongs to that function call.
+A name is not automatically available everywhere in a program. Its **scope** is the region where code can use it. A variable declared in a block is local to that block, starting at its declaration. Parameters are available throughout the function body; each call receives its own parameter objects.
+
+You have already met this boundary in loops: a counter declared in a `for` header cannot be used after the loop. Likewise, a variable declared inside an `if` block cannot be used after that block. To update a value that later code needs, declare it in the surrounding block, as you did with the decision lessons' notice variables.
 
 ```cpp
 #include <iostream>

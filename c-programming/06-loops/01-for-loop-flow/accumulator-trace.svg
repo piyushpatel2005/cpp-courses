@@ -1,33 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="505" viewBox="0 0 920 505" role="img" aria-labelledby="title desc"><title id="title">A Running Total Across Four Passes</title><desc id="desc">Sum starts at zero. Adding numbers one, two, three, and four produces totals one, three, six, and ten. The number five fails the next condition.</desc><rect width="920" height="505" fill="#fffdf8"/><defs><marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
-<text x="460.0" y="40" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#172033">A Running Total Across Four Passes</text>
-<text x="460" y="83" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#172033">Before the loop: int sum = 0;</text>
-<rect x="25" y="135" width="180" height="185" rx="14" fill="#d0bfff" stroke="#334155" stroke-width="2"/>
-<text x="115.0" y="177.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">Pass 1</text>
-<text x="115.0" y="205.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">number: 1</text>
-<text x="115.0" y="233.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">sum before: 0</text>
-<text x="115.0" y="261.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">0 + 1 = 1</text>
-<text x="115.0" y="289.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">sum after: 1</text>
-<polyline points="205,227.5 255,227.5" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<rect x="255" y="135" width="180" height="185" rx="14" fill="#d0bfff" stroke="#334155" stroke-width="2"/>
-<text x="345.0" y="177.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">Pass 2</text>
-<text x="345.0" y="205.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">number: 2</text>
-<text x="345.0" y="233.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">sum before: 1</text>
-<text x="345.0" y="261.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">1 + 2 = 3</text>
-<text x="345.0" y="289.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">sum after: 3</text>
-<polyline points="435,227.5 485,227.5" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<rect x="485" y="135" width="180" height="185" rx="14" fill="#d0bfff" stroke="#334155" stroke-width="2"/>
-<text x="575.0" y="177.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">Pass 3</text>
-<text x="575.0" y="205.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">number: 3</text>
-<text x="575.0" y="233.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">sum before: 3</text>
-<text x="575.0" y="261.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">3 + 3 = 6</text>
-<text x="575.0" y="289.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">sum after: 6</text>
-<polyline points="665,227.5 715,227.5" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
-<rect x="715" y="135" width="180" height="185" rx="14" fill="#b2f2bb" stroke="#334155" stroke-width="2"/>
-<text x="805.0" y="177.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">Pass 4</text>
-<text x="805.0" y="205.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">number: 4</text>
-<text x="805.0" y="233.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">sum before: 6</text>
-<text x="805.0" y="261.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">6 + 4 = 10</text>
-<text x="805.0" y="289.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">sum after: 10</text>
-<rect x="220" y="370" width="480" height="85" rx="14" fill="#fff3bf" stroke="#334155" stroke-width="2"/>
-<text x="460.0" y="404.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#172033">Next Test: number = 5</text>
-<text x="460.0" y="432.5" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="400" fill="#172033">5 &lt;= 4 is false → print Sum: 10</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="529" viewBox="0 0 467 529" role="img" aria-labelledby="title desc"><title id="title">Accumulator Trace</title><desc id="desc">Concise visual model of accumulator trace.</desc><rect width="467" height="529" fill="#fffdf8"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<text id="c7-t1" x="233.5" y="44.08" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033" xml:space="preserve" style="white-space:pre">Accumulator Trace</text>
+<g transform="translate(0,0)"><text id="c7-t2" x="233.5" y="96.24000000000001" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">sum = 0</text>
+<rect id="c7-s4" x="20" y="130" width="143" height="64" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t5" x="91.5" y="167.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">number</text>
+<rect id="c7-s7" x="163" y="130" width="143" height="64" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t8" x="234.5" y="167.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">before</text>
+<rect id="c7-s10" x="306" y="130" width="143" height="64" rx="9" fill="#fff3bf" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t11" x="377.5" y="167.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">after</text>
+<rect id="c7-s13" x="20" y="194" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t14" x="91.5" y="231.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">1</text>
+<rect id="c7-s16" x="163" y="194" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t17" x="234.5" y="231.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">0</text>
+<rect id="c7-s19" x="306" y="194" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t20" x="377.5" y="231.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">1</text>
+<rect id="c7-s22" x="20" y="258" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t23" x="91.5" y="295.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">2</text>
+<rect id="c7-s25" x="163" y="258" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t26" x="234.5" y="295.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">1</text>
+<rect id="c7-s28" x="306" y="258" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t29" x="377.5" y="295.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">3</text>
+<rect id="c7-s31" x="20" y="322" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t32" x="91.5" y="359.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">3</text>
+<rect id="c7-s34" x="163" y="322" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t35" x="234.5" y="359.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">3</text>
+<rect id="c7-s37" x="306" y="322" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t38" x="377.5" y="359.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">6</text>
+<rect id="c7-s40" x="20" y="386" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t41" x="91.5" y="423.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">4</text>
+<rect id="c7-s43" x="163" y="386" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t44" x="234.5" y="423.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">6</text>
+<rect id="c7-s46" x="306" y="386" width="143" height="64" rx="9" fill="#c3fae8" stroke="#334155" stroke-width="1.5"/>
+<text id="c7-t47" x="377.5" y="423.94" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">10</text>
+<text id="c7-t48" x="233.5" y="494.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#172033" xml:space="preserve" style="white-space:pre">number = 5 → exit</text>
+</g></svg>

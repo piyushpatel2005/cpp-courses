@@ -34,6 +34,8 @@ The indexing idea is the same one you used for string characters. What changes i
 The starter uses `std::size_t` for `compartments`. This standard unsigned integer type represents sizes and nonnegative indices; the `<array>` header makes it available here. It is not a negative-number type. Keeping a size in its size type avoids squeezing a potentially large count into an `int`.
 
 
+The diagram uses a separate four-element array to show why a count and a final index differ.
+
 ![Four Elements, Zero-Based Indexes.](fixed-size-arrays-example.svg)
 
 This array has four elements but no element at index 4. The notation `[0, 4)` includes 0 and stops before 4.

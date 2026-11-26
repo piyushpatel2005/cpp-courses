@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Average Workshop Ratings'
+title: "Average Workshop Ratings"
 slug: exercise-array-average
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Find the local array length, total its elements, and avoid integer truncation.
-seo_title: 'Exercise: Average Workshop Ratings | Learn C Programming'
+seo_title: "Average Workshop Ratings | Learn C Programming"
 seo_description: Find the local array length, total its elements, and avoid integer truncation.
 seo_keywords:
 - C programming

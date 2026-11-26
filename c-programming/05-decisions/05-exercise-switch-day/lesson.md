@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Choose a Service Desk'
+title: "Choose a Service Desk"
 slug: exercise-switch-day
 order: 5
 language: c
 lesson_type: coding
 runtime: server
 summary: Select a named service desk with switch and a default branch.
-seo_title: 'Exercise: Choose a Service Desk | Learn C Programming'
+seo_title: "Choose a Service Desk | Learn C Programming"
 seo_description: Select a named service desk with switch and a default branch.
 seo_keywords:
 - C programming

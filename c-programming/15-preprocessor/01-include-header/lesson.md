@@ -29,4 +29,6 @@ int main(void) {
 
 Run and check `Tag length: 5`. `strlen` counts characters before the terminating null character, not including it. With `"Kit"`, the count would be 3.
 
-Angle brackets, as in `<string.h>`, ask the implementation to find a standard header. In a local project, `#include "records.h"` first uses the implementation's search rules for a quoted header, commonly starting near the source file. Including a header makes its declarations available; it does not by itself copy a library's compiled function bodies into your source. These exercises keep all your own code in `main.c`; they do not need a second source file. For local practice, compile this file as C, for example with `clang -std=c11 -Wall -Wextra -Wpedantic main.c -o program`. Do not use the C++ driver `clang++` for these examples.
+Including a header makes its declarations available; it does not by itself copy a library's compiled function bodies into your source. Angle brackets, as in `<string.h>`, use the implementation's header search rules. A quoted include such as `#include "records.h"` uses a different search, commonly starting near the source file, for a header in your own project.
+
+These exercises keep all your own code in `main.c`; they do not need a second source file. For local practice, compile this file as C, for example with `clang -std=c11 -Wall -Wextra -Wpedantic main.c -o program`. Do not use the C++ driver `clang++` for these examples.

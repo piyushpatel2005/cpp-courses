@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Include the Right Header'
+title: "Measure a Label with strlen"
 slug: exercise-include-header
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: Include string.h to declare strlen.
-seo_title: 'Exercise: Include the Right Header | Learn C Programming'
+seo_title: "Measure a Label with strlen | Learn C Programming"
 seo_description: Include string.h to declare strlen.
 seo_keywords:
 - C programming
@@ -21,7 +21,7 @@ hints:
 - Include string.h before main, then use strlen with %zu.
 ---
 
-# Exercise: Include the Right Header
+# Measure a Label with strlen
 
 The storage team calls its tag `Bins`. Ask `strlen` for its length instead of putting the number 4 directly in the print statement.
 

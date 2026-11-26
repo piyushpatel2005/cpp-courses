@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Update Through a Pointer'
+title: "Update Through a Pointer"
 slug: exercise-pointer-update
 order: 2
 language: c
 lesson_type: coding
 runtime: server
 summary: Use an initialized int pointer to change the pointed-to value.
-seo_title: 'Exercise: Update Through a Pointer | Learn C Programming'
+seo_title: "Update Through a Pointer | Learn C Programming"
 seo_description: Use an initialized int pointer to change the pointed-to value.
 seo_keywords:
 - C programming

@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Run Once with do while'
+title: "Run Once with do while"
 slug: do-while-demo
 order: 5
 language: c
 lesson_type: interactive
 runtime: server
 summary: Contrast post-tested do while with a pre-tested while loop.
-seo_title: 'Demo: Run Once with do while | Learn C Programming'
+seo_title: "Run Once with do while | Learn C Programming"
 seo_description: See how a do while loop records an attempt before checking whether to repeat.
 seo_keywords:
   - C programming

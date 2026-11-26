@@ -1,5 +1,5 @@
 ---
-title: 'Exercise: Evaluate expressions before printing'
+title: "Divide reflectors among trays"
 slug: exercise-calculate-repair-batches
 order: 8
 language: c
@@ -7,7 +7,7 @@ lesson_type: coding
 runtime: server
 summary: Use C expression precedence and convert before division for a fractional
   result.
-seo_title: 'Exercise: Evaluate expressions before printing | Learn C Programming'
+seo_title: "Divide reflectors among trays | Learn C Programming"
 seo_description: Use C expression precedence and convert before division for a fractional
   result. Follow a neighborhood repair workshop example.
 seo_keywords:

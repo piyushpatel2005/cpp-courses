@@ -22,7 +22,7 @@ Variables let the program remember numbers. An **expression** combines values to
 | `/` | Divide | `7 / 2` |
 | `%` | Integer remainder | `7 % 2` |
 
-In the receipt below, multiplication happens before addition. This rule is called **precedence**. The expression first calculates `3 * 4`, then adds the fee of 2.
+In the receipt below, multiplication has higher **precedence** than addition, so `items * price + fee` groups as `(items * price) + fee`. Multiply the item count by the price, then add the fee. Precedence determines grouping; it is not a general rule about which operand C evaluates first.
 
 ```c run
 #include <stdio.h>

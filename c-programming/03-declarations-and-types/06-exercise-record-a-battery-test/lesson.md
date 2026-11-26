@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Choose int, double, and char"
+title: "Write a battery test label"
 slug: "exercise-record-a-battery-test"
 order: 6
 language: "c"
 lesson_type: "coding"
 runtime: "server"
 summary: "Use int, double, and char for whole counts, decimal measurements, and single-character labels."
-seo_title: "Exercise: Choose int, double, and char | Learn C Programming"
+seo_title: "Write a battery test label | Learn C Programming"
 seo_description: "Use int, double, and char for whole counts, decimal measurements, and single-character labels. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C choose int, double, and char", "beginner C exercises"]
 validation_rules:

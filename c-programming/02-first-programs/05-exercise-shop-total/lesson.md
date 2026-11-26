@@ -1,12 +1,12 @@
 ---
-title: "Exercise: Calculate a Shop Total"
+title: "Calculate a Shop Total"
 slug: exercise-shop-total
 order: 5
 language: c
 lesson_type: coding
 runtime: server
 summary: "Use integer variables and arithmetic to calculate a purchase total."
-seo_title: "Exercise: Calculate a Shop Total | Learn C Programming"
+seo_title: "Calculate a Shop Total | Learn C Programming"
 seo_description: "Use integer variables and arithmetic to calculate a purchase total."
 seo_keywords: ["C programming", "C exercise shop total", "learn C for beginners"]
 validation_rules:

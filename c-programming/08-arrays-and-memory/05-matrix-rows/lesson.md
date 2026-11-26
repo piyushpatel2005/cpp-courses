@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Rows and Columns in Memory'
+title: "Rows and Columns in Memory"
 slug: matrix-rows
 order: 5
 language: c
 lesson_type: interactive
 runtime: server
 summary: Use two indexes to read a two-dimensional array in row-major order.
-seo_title: 'Demo: Rows and Columns in Memory | Learn C Programming'
+seo_title: "Rows and Columns in Memory | Learn C Programming"
 seo_description: Use two indexes to read a two-dimensional array in row-major order.
 seo_keywords:
 - C programming
@@ -15,6 +15,8 @@ seo_keywords:
 ---
 
 # A cabinet with rows and columns
+
+The two indexes select a row and then an element within that row. The diagram connects this grid view to its storage order:
 
 ![A two by three C array holds the first row before the second row in memory.](matrix-row-major-memory.svg)
 

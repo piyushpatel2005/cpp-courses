@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Include Code Only for Debug Builds'
+title: "Include Code Only for Debug Builds"
 slug: conditional-compilation
 order: 5
 language: c
 lesson_type: interactive
 runtime: server
 summary: 'Use #ifdef and #endif to compile a small diagnostic only when a name is defined.'
-seo_title: 'Demo: Include Code Only for Debug Builds | Learn C Programming'
+seo_title: "Include Code Only for Debug Builds | Learn C Programming"
 seo_description: 'Use #ifdef and #endif to compile a small diagnostic only when a name is defined.'
 seo_keywords:
 - C programming
@@ -16,9 +16,9 @@ seo_keywords:
 
 # Keep a debug line out of the normal report
 
-![A conditional directive selects source lines before the compiler checks the program.](conditional-compilation-stages.svg)
-
 The workshop report always needs its repair count. During debugging, a second line can show the value before the public report. `#ifdef TRACE` keeps the enclosed source only when `TRACE` is defined; the preprocessor makes that choice before C compilation. Here it is defined so both lines appear.
+
+![A conditional directive selects source lines before the compiler checks the program.](conditional-compilation-stages.svg)
 
 ```c run
 #include <stdio.h>

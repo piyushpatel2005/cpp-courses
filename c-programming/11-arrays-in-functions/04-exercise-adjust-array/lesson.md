@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Update Each Stock Count'
+title: "Update Each Stock Count"
 slug: exercise-adjust-array
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Write a void function that updates every in-bounds array element.
-seo_title: 'Exercise: Update Each Stock Count | Learn C Programming'
+seo_title: "Update Each Stock Count | Learn C Programming"
 seo_description: Write a void function that updates every in-bounds array element.
 seo_keywords:
 - C programming

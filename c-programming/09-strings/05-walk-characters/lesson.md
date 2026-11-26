@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Visit Each Character'
+title: "Visit Each Character"
 slug: walk-characters
 order: 5
 language: c
 lesson_type: interactive
 runtime: server
 summary: Walk a null-terminated array until the terminator without printing it.
-seo_title: 'Demo: Visit Each Character | Learn C Programming'
+seo_title: "Visit Each Character | Learn C Programming"
 seo_description: Walk a null-terminated array until the terminator without printing it.
 seo_keywords:
 - C programming

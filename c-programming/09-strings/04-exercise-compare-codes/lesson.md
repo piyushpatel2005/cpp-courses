@@ -1,12 +1,12 @@
 ---
-title: 'Exercise: Verify a Pickup Code'
+title: "Verify a Pickup Code"
 slug: exercise-compare-codes
 order: 4
 language: c
 lesson_type: coding
 runtime: server
 summary: Use strcmp to check a whole code and print one result.
-seo_title: 'Exercise: Verify a Pickup Code | Learn C Programming'
+seo_title: "Verify a Pickup Code | Learn C Programming"
 seo_description: Use strcmp to check a whole code and print one result.
 seo_keywords:
 - C programming

@@ -1,12 +1,12 @@
 ---
-title: "Demo: Choose int, double, and char"
+title: "Choose int, double, and char"
 slug: "choose-value-types"
 order: 5
 language: "c"
 lesson_type: "interactive"
 runtime: "server"
 summary: "Use int, double, and char for whole counts, decimal measurements, and single-character labels."
-seo_title: "Demo: Choose int, double, and char | Learn C Programming"
+seo_title: "Choose int, double, and char | Learn C Programming"
 seo_description: "Use int, double, and char for whole counts, decimal measurements, and single-character labels. Follow a neighborhood repair workshop example."
 seo_keywords: ["C programming", "C choose int, double, and char", "beginner C exercises"]
 ---

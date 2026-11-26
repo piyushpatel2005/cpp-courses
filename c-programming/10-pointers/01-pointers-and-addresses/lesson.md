@@ -22,9 +22,7 @@ An *object* is a region of storage holding a value, such as the integer variable
 
 After declaring `count`, `int *location = &count;` gives `location` the address of `count`. The `*` in the declaration makes this an `int` pointer; later, `*location` means the integer at that address. Reading or assigning through it reaches `count` itself, not a separate copy. Always initialize a pointer before dereferencing it; an uninitialized pointer does not identify an object you can use.
 
-The first print reads through the pointer. The assignment through `*location` changes `count`, so the second print sees the new value.
-
-Use an initialized pointer to update the original value:
+The first print reads through the pointer. The assignment through `*location` changes `count`, so the second print sees the new value. The address stored in `location` stays the same:
 
 ```c run
 #include <stdio.h>

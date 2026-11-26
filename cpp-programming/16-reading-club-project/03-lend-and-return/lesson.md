@@ -17,7 +17,7 @@ Two small functions express the allowed transitions. Lending changes an availabl
 
 ## Keep rejection separate from mutation
 
-Each helper already looks up its id and checks the current state. The guards reject a missing id before dereferencing the pointer. They also reject lending an already-borrowed book or returning a book that is already available. Complete only the successful transition after these guards. Assign the new state, then return true. This pair is one operation: the success status must describe a mutation that actually occurred.
+Each helper already looks up its id and checks the current state. In `book == nullptr || book->onLoan`, logical OR short-circuits: when the pointer is null, the right-hand side is not evaluated. That order rejects a missing id without accessing a nonexistent book. The guards also reject lending an already-borrowed book or returning a book that is already available. Complete only the successful transition after these guards. Assign the new state, then return true. This pair is one operation: the success status must describe a mutation that actually occurred.
 
 The probes create copies named `lendingTrial` and `returnTrial`. Copying this vector copies its Book values and strings, so changing a trial does not change `catalog`. Lending book 101 twice should succeed once and fail once. Returning book 102 twice should do the same. A missing-id request should fail without changing another record.
 

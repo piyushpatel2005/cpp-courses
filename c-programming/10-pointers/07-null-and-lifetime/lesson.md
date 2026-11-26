@@ -1,12 +1,12 @@
 ---
-title: 'Demo: Null, Validity, and Lifetime'
+title: "Null, Validity, and Lifetime"
 slug: null-and-lifetime
 order: 7
 language: c
 lesson_type: interactive
 runtime: server
 summary: Check a pointer for NULL and avoid using an expired local object.
-seo_title: 'Demo: Null, Validity, and Lifetime | Learn C Programming'
+seo_title: "Null, Validity, and Lifetime | Learn C Programming"
 seo_description: Check a pointer for NULL and avoid using an expired local object.
 seo_keywords:
 - C programming
@@ -39,7 +39,9 @@ The first branch prints a message without dereferencing `selected`. Once `select
 
 ## Returning a value versus returning a local address
 
-![An ordinary local integer ends its lifetime when its function returns; a copied integer result remains usable but a saved address does not keep the local alive.](local-return-lifetime.svg)
+This separate illustration follows a helper that returns the value `7`; it is not a trace of the `shelf` example above.
+
+![Returning a Value Versus a Local Address](local-return-lifetime.svg)
 
 The `add_fee` example earlier returned an integer value. That result remains usable after the helper ends. Returning the address of an ordinary local variable would be different: the caller would have no live object to read through that address. Such a stale pointer is often called *dangling*. Do not dereference it, print it, or compare it with `NULL` to test whether it is safe. An object's lifetime ending does not automatically reset other pointers to `NULL`.
 
